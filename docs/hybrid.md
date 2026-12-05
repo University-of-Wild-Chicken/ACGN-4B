@@ -1,5 +1,11 @@
 # Retrieval and mutation from verified model proposals
 
+## Direct-RLVR pivots on frozen v3.6
+
+In the 706-update replication, 55 of the 58 discoveries unique to the direct model’s eight-draw sample were outside the full one-step mutation menu. A follow-up spent eight model draws and 24 mutation draws per input. Mutating verified model pivots found 378 rewrites on 209 inputs. Always mutating the original after those same eight model draws found 273 on 209 inputs. Pure uniform mutation found 252 on 197 inputs. This experiment used the archived direct model outputs and no retrieval. [All 58 rewrites, draw accounting, and replay instructions](../evidence/v3.6/pivot-search-32/README.md)
+
+## Retrieval-assisted search
+
 The first eight slots draw from the original predicate's mutation menu. The next eight slots are model proposals with found-output exclusion. In the final sixteen slots the hybrid mutates verified model answers outside that original menu, cycling through eligible answers. When there is no usable answer, it mutates the original predicate. Each candidate is verified against the original predicate and declarations. The paired control shares the first sixteen proposals and spends its last sixteen slots at the original predicate.
 
 ## Replay the historical demonstration selections

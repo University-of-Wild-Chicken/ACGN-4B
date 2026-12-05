@@ -1,0 +1,40 @@
+{
+  "inputs": 649,
+  "seed": 7493,
+  "input_resamples": 20000,
+  "method": "Paired percentile bootstrap over the 649 inputs, conditional on this single run.",
+  "comparisons": {
+    "hybrid_minus_always_root": {
+      "distinct_rewrites": {
+        "difference": 105,
+        "percentile_95": [
+          71.0,
+          142.0
+        ]
+      },
+      "inputs_with_a_discovery": {
+        "difference": 0,
+        "percentile_95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "hybrid_minus_uniform": {
+      "distinct_rewrites": {
+        "difference": 126,
+        "percentile_95": [
+          78.0,
+          178.0
+        ]
+      },
+      "inputs_with_a_discovery": {
+        "difference": 12,
+        "percentile_95": [
+          -1.0,
+          25.0
+        ]
+      }
+    }
+  }
+}

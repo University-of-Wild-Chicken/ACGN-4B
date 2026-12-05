@@ -1,0 +1,17 @@
+{
+  "complete": true,
+  "counts": {
+    "untyped": 0,
+    "normalized": 9195,
+    "unresolved_options": 0,
+    "inputs": 649,
+    "uniform32": 9195,
+    "uniform10": 5386
+  },
+  "menu_sha256": "26d0de661e2838c2a7af55ccec50d89ab75ff8deaf9b726f47d557a83a3c8b04",
+  "schedule_sha256": "4b6f5125798f05734041c1e9f92b6c2c525d5886b78ec936fd7855e7f2c5a4f7",
+  "normalizer_sha256": "1fce281ea9e621d6ed6cea7e06c00614dae745f05972200e2abf0bf455fe5256",
+  "normalizer_runtime_sha256": "16b4d5ee3c7986d41cc838fb9f133d03b34479892d45c44303d299d79d0db2be",
+  "strict_class_sha256": "e82ba6bfd83d183af272bd0d6ea34fe0eef0a67250b65393a9ad52aa88ae3a02",
+  "builder_sha256": "9f387860e4ba19b97071d43fcac0f4f3ef2430154e1bb951596ef7297b7fd470"
+}

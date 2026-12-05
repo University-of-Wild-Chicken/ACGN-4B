@@ -1,0 +1,18 @@
+{
+  "inputs": 649,
+  "seed": 7493,
+  "budget": 32,
+  "model_prefix": 8,
+  "acgn_commit": "444c4079f8b67f2d4940ed660662fef755d70487",
+  "source_sha256": "dfffe21649fcbe62de8438854ba8c73b2246a4b8c8b3c44cdb0eac8a69b28f4d",
+  "adapter_sha256": "1a49fdb4ded8118b7e8204d3706a4ea320f114a087d2512d8e93fd9794af0539",
+  "schedule_sha256": "4b6f5125798f05734041c1e9f92b6c2c525d5886b78ec936fd7855e7f2c5a4f7",
+  "menu_sha256": "26d0de661e2838c2a7af55ccec50d89ab75ff8deaf9b726f47d557a83a3c8b04",
+  "dataset_sha256": "110bd2044eb592165fe67b586e5ca8e089b3cafb4a93870e117d11533b64d2f9",
+  "verifier_build_sha256": "cc72dc7590ac5e57321b3c33e78296898facbedee31ed39e4d547740ab9e5751",
+  "normalizer_build_sha256": "1fce281ea9e621d6ed6cea7e06c00614dae745f05972200e2abf0bf455fe5256",
+  "generated_sha256": "80bc3cd146768cf2347411423276851f21ab6466cabe830e808f309a15a15cac",
+  "previous_model_draws_sha256": "2b76e50f33e72f288517da95ccfc00dd5f011484ee6eed4d3e157dd883f51207",
+  "mutation_stream": "stable_seed(seed, 'pivot-search32-v1', input_key, slot, normalized_parent)",
+  "empty_menu": "Submit original predicate as a charged identity fallback"
+}

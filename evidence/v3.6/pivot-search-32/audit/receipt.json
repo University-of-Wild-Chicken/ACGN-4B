@@ -1,0 +1,98 @@
+{
+  "audit_files": {
+    "menu-hashes.json": "eb8d01a593c0808431c213447101bbdddc1f90eab81801535151414b1041bc62",
+    "native.jsonl.gz": "e14cc2c458db132bdeb76549cb5ce014e1048dbbad9ca65636eab05b5855a820",
+    "per-pivot.jsonl": "9ccf4b48e0eb97aabe7da94d82ef119740b2f7a7caa98055c0978171c7e18f7f",
+    "raw-extra-hashes.json": "5172b936e7b0cf2d46f45acba1337eb0899519365bf2d2b3c1b62fb5fd07d7d8",
+    "references.json": "382a716171fd91f174e027592dc77e650f40af2fb31653179f5649563a6d6ed3"
+  },
+  "result": {
+    "acgn_commit": "444c4079f8b67f2d4940ed660662fef755d70487",
+    "actionable_32_common_inputs": 647,
+    "arms": {
+      "always_root": {
+        "common_nonidentity": {
+          "discoveries": 273,
+          "inputs_with_discovery": 209
+        },
+        "discoveries": 273,
+        "draws": 20768,
+        "inputs_with_discovery": 209,
+        "pivot_inputs": {
+          "discoveries": 75,
+          "inputs_with_discovery": 46
+        },
+        "stages": {
+          "empty_identity": 48,
+          "model": 5192,
+          "root": 15528
+        },
+        "typed": 19124,
+        "typed_repeats": 10455
+      },
+      "hybrid": {
+        "common_nonidentity": {
+          "discoveries": 378,
+          "inputs_with_discovery": 209
+        },
+        "discoveries": 378,
+        "draws": 20768,
+        "inputs_with_discovery": 209,
+        "pivot_inputs": {
+          "discoveries": 180,
+          "inputs_with_discovery": 46
+        },
+        "stages": {
+          "empty_identity": 48,
+          "model": 5192,
+          "pivot": 1104,
+          "root": 14424
+        },
+        "typed": 19124,
+        "typed_repeats": 10435
+      },
+      "uniform": {
+        "common_nonidentity": {
+          "discoveries": 252,
+          "inputs_with_discovery": 197
+        },
+        "discoveries": 252,
+        "draws": 20768,
+        "inputs_with_discovery": 197,
+        "pivot_inputs": {
+          "discoveries": 26,
+          "inputs_with_discovery": 18
+        },
+        "stages": {
+          "empty_identity": 64,
+          "root": 20704
+        },
+        "typed": 20768,
+        "typed_repeats": 13200
+      }
+    },
+    "complete": true,
+    "descendant_inputs": 43,
+    "descendants_found_by_always_root": 1,
+    "descendants_found_by_uniform32": 1,
+    "direct_only_full_menu": {
+      "inside": 3,
+      "outside": 55
+    },
+    "discoveries_shared_with_always_root": 255,
+    "discoveries_shared_with_uniform32": 196,
+    "distinct_descendants": 124,
+    "eligible_pivots": 55,
+    "inputs": 649,
+    "native_unique_surfaces": 12636,
+    "outside_original_menu_descendants": 123,
+    "outside_unrestricted_proposal_menu_descendants": 123,
+    "pivot_inputs": 46,
+    "slots_per_input": 32,
+    "source_menu_sizes": [
+      0,
+      35
+    ],
+    "unresolved_uncredited_pairs": []
+  }
+}

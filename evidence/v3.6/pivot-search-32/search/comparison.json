@@ -1,0 +1,115 @@
+{
+  "complete": true,
+  "inputs": 649,
+  "draws_per_arm": 20768,
+  "protocol_sha256": "73477a8f678e90d3a7105e858f6456330b809d59ce5b3f325f4e78f434fe19b7",
+  "references_sha256": "bc19819eb682e9345c8393dbd2446dadc4966e84f27fbf4adf96de3cdaf7849c",
+  "pivot_menus_sha256": "efec9f069e0763c102303a0d464a5c6fcc6421d821deaee76b48d06ff9e7443c",
+  "arms": {
+    "uniform": {
+      "draws": 20768,
+      "discoveries": 252,
+      "typed": 20768,
+      "typed_repeats": 13200,
+      "discovery_inputs": 197,
+      "hit_at_32": 0.3035439137134052,
+      "typed_repeat_rate": 0.635593220338983,
+      "unresolved_additional_pairs": 0,
+      "by_stage": {
+        "model": {},
+        "root": {
+          "draws": 20704,
+          "discoveries": 252,
+          "typed": 20704,
+          "typed_repeats": 13138
+        },
+        "pivot": {},
+        "empty_identity": {
+          "draws": 64,
+          "discoveries": 0,
+          "typed": 64,
+          "typed_repeats": 62
+        }
+      },
+      "draws_sha256": "7d44a4ac763273fd88f4304478438259ed60927aab8641b707c9e11162b1898a",
+      "common_full_draw_inputs": 647,
+      "common_full_draw_discoveries": 252,
+      "common_full_draw_hits": 197
+    },
+    "always_root": {
+      "draws": 20768,
+      "discoveries": 273,
+      "typed": 19124,
+      "typed_repeats": 10455,
+      "discovery_inputs": 209,
+      "hit_at_32": 0.3220338983050847,
+      "typed_repeat_rate": 0.5466952520393223,
+      "unresolved_additional_pairs": 0,
+      "by_stage": {
+        "model": {
+          "draws": 5192,
+          "discoveries": 62,
+          "typed": 3548,
+          "typed_repeats": 1267
+        },
+        "root": {
+          "draws": 15528,
+          "discoveries": 211,
+          "typed": 15528,
+          "typed_repeats": 9140
+        },
+        "pivot": {},
+        "empty_identity": {
+          "draws": 48,
+          "discoveries": 0,
+          "typed": 48,
+          "typed_repeats": 48
+        }
+      },
+      "draws_sha256": "fde9196d5edfe48483f7bacd8abda13f1e1737b741471b132407db2bb6c8d322",
+      "common_full_draw_inputs": 647,
+      "common_full_draw_discoveries": 273,
+      "common_full_draw_hits": 209
+    },
+    "hybrid": {
+      "draws": 20768,
+      "discoveries": 378,
+      "typed": 19124,
+      "typed_repeats": 10435,
+      "discovery_inputs": 209,
+      "hit_at_32": 0.3220338983050847,
+      "typed_repeat_rate": 0.5456494457226522,
+      "unresolved_additional_pairs": 0,
+      "by_stage": {
+        "model": {
+          "draws": 5192,
+          "discoveries": 62,
+          "typed": 3548,
+          "typed_repeats": 1267
+        },
+        "root": {
+          "draws": 14424,
+          "discoveries": 192,
+          "typed": 14424,
+          "typed_repeats": 8543
+        },
+        "pivot": {
+          "draws": 1104,
+          "discoveries": 124,
+          "typed": 1104,
+          "typed_repeats": 577
+        },
+        "empty_identity": {
+          "draws": 48,
+          "discoveries": 0,
+          "typed": 48,
+          "typed_repeats": 48
+        }
+      },
+      "draws_sha256": "feaed61e47579f350caeef203663210af49065d3618cd88ec8664f7d58e72ea0",
+      "common_full_draw_inputs": 647,
+      "common_full_draw_discoveries": 378,
+      "common_full_draw_hits": 209
+    }
+  }
+}

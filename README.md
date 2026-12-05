@@ -14,6 +14,8 @@ With eight attempts on each of 649 held-out predicates, uniform mutation found 1
 python3 evidence/v3.6/matched-706/recount.py
 ```
 
+At 32 draws per input, mutating the direct model’s verified out-of-menu rewrites found 378 distinct rewrites, compared with 273 for the same eight model draws followed by original-only mutation and 252 for uniform mutation. [Pivot experiment and catalogue of model rewrites](evidence/v3.6/pivot-search-32/README.md)
+
 ## Replay the original experiments on CPU
 
 From the repository root, run the following with Python 3.8 or later. It reads the compressed ledgers included in Git and checks their contents against the original digest and reported counts.
