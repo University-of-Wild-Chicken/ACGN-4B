@@ -1,0 +1,27 @@
+{
+  "complete": true,
+  "arm": "uniform",
+  "seed": 7493,
+  "inputs": 649,
+  "attempts_per_input": 8,
+  "acgn_commit": "444c4079f8b67f2d4940ed660662fef755d70487",
+  "verifier_build_sha256": "cc72dc7590ac5e57321b3c33e78296898facbedee31ed39e4d547740ab9e5751",
+  "cohort_sha256": "6251065cd026853dcb6b51ee0f63fc5273fc50de4f1d4d50b6ed26d8f067a173",
+  "data_sha256": "110bd2044eb592165fe67b586e5ca8e089b3cafb4a93870e117d11533b64d2f9",
+  "normalizer_sha256": "1fce281ea9e621d6ed6cea7e06c00614dae745f05972200e2abf0bf455fe5256",
+  "input_origins": {
+    "alloy4fun": 303,
+    "synthetic": 346
+  },
+  "typed_repeat_rate": 0.36729583975346686,
+  "discovery_inputs": 129,
+  "draws": 5192,
+  "typed": 5192,
+  "typed_repeats": 1907,
+  "syntax_positive": 5192,
+  "accepted": 1975,
+  "discoveries": 140,
+  "draws_sha256": "0c46d7ad8461177ed8bee67324faca2933875e4f3fc60ee38f97c3f40f33fd7d",
+  "discoveries_sha256": "7979036b2c05047ffa4a2fcbef738b41c0b2b543d960e583cb8100025ad33022",
+  "historical_pair_intersection": 140
+}

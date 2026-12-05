@@ -1,0 +1,224 @@
+{
+  "complete": true,
+  "inputs": 2,
+  "arms": {
+    "hybrid": {
+      "inputs": 2,
+      "draws": 64,
+      "typed": 63,
+      "typed_repeats": 38,
+      "typed_rate": 0.984375,
+      "typed_repeat_rate": 0.6031746031746031,
+      "allocated_slots": 64,
+      "unused_slots": 0,
+      "distinct": 2,
+      "hits": 1,
+      "hit_rate": 0.5,
+      "verified_ood": 2,
+      "possible_additional_pairs": 0,
+      "stage_counts": {
+        "uniform_replay": {
+          "draws": 16,
+          "typed": 16,
+          "typed_repeats": 8,
+          "discoveries": 0,
+          "blocked": 0
+        },
+        "model_replay": {
+          "draws": 16,
+          "typed": 15,
+          "typed_repeats": 5,
+          "discoveries": 1,
+          "blocked": 0,
+          "outside_root_menu": 1
+        },
+        "local_pivot": {
+          "draws": 16,
+          "typed": 16,
+          "typed_repeats": 13,
+          "discoveries": 1,
+          "blocked": 0,
+          "outside_root_menu": 1
+        },
+        "local_root": {
+          "draws": 16,
+          "typed": 16,
+          "typed_repeats": 12,
+          "discoveries": 0,
+          "blocked": 0
+        }
+      },
+      "at": {
+        "1": {
+          "hits": 0,
+          "discoveries": 0
+        },
+        "8": {
+          "hits": 0,
+          "discoveries": 0
+        },
+        "16": {
+          "hits": 1,
+          "discoveries": 1
+        },
+        "32": {
+          "hits": 1,
+          "discoveries": 2
+        }
+      }
+    },
+    "always_root": {
+      "inputs": 2,
+      "draws": 64,
+      "typed": 63,
+      "typed_repeats": 41,
+      "typed_rate": 0.984375,
+      "typed_repeat_rate": 0.6507936507936508,
+      "allocated_slots": 64,
+      "unused_slots": 0,
+      "distinct": 1,
+      "hits": 1,
+      "hit_rate": 0.5,
+      "verified_ood": 1,
+      "possible_additional_pairs": 0,
+      "stage_counts": {
+        "uniform_replay": {
+          "draws": 16,
+          "typed": 16,
+          "typed_repeats": 8,
+          "discoveries": 0,
+          "blocked": 0
+        },
+        "model_replay": {
+          "draws": 16,
+          "typed": 15,
+          "typed_repeats": 5,
+          "discoveries": 1,
+          "blocked": 0,
+          "outside_root_menu": 1
+        },
+        "local_root": {
+          "draws": 32,
+          "typed": 32,
+          "typed_repeats": 28,
+          "discoveries": 0,
+          "blocked": 0
+        }
+      },
+      "at": {
+        "1": {
+          "hits": 0,
+          "discoveries": 0
+        },
+        "8": {
+          "hits": 0,
+          "discoveries": 0
+        },
+        "16": {
+          "hits": 1,
+          "discoveries": 1
+        },
+        "32": {
+          "hits": 1,
+          "discoveries": 1
+        }
+      }
+    },
+    "uniform32": {
+      "inputs": 2,
+      "draws": 64,
+      "typed": 64,
+      "typed_repeats": 52,
+      "typed_rate": 1.0,
+      "typed_repeat_rate": 0.8125,
+      "allocated_slots": 64,
+      "unused_slots": 0,
+      "distinct": 0,
+      "hits": 0,
+      "hit_rate": 0.0,
+      "verified_ood": 0,
+      "possible_additional_pairs": 0,
+      "stage_counts": {
+        "uniform": {
+          "draws": 64,
+          "typed": 64,
+          "typed_repeats": 52,
+          "discoveries": 0,
+          "blocked": 0
+        }
+      },
+      "at": {
+        "1": {
+          "hits": 0,
+          "discoveries": 0
+        },
+        "8": {
+          "hits": 0,
+          "discoveries": 0
+        },
+        "16": {
+          "hits": 0,
+          "discoveries": 0
+        },
+        "32": {
+          "hits": 0,
+          "discoveries": 0
+        }
+      }
+    }
+  },
+  "paired": {
+    "hybrid-vs-always_root": {
+      "rewrites_both": 1,
+      "rewrites_first_only": 1,
+      "rewrites_second_only": 0,
+      "inputs_first_only": 0,
+      "inputs_second_only": 0,
+      "inputs_with_more_first": 1,
+      "inputs_with_more_second": 0
+    },
+    "hybrid-vs-uniform32": {
+      "rewrites_both": 0,
+      "rewrites_first_only": 2,
+      "rewrites_second_only": 0,
+      "inputs_first_only": 1,
+      "inputs_second_only": 0,
+      "inputs_with_more_first": 1,
+      "inputs_with_more_second": 0
+    },
+    "always_root-vs-uniform32": {
+      "rewrites_both": 0,
+      "rewrites_first_only": 1,
+      "rewrites_second_only": 0,
+      "inputs_first_only": 1,
+      "inputs_second_only": 0,
+      "inputs_with_more_first": 1,
+      "inputs_with_more_second": 0
+    }
+  },
+  "eligible_pivot_inputs": 1,
+  "pivot_cohort": {
+    "hybrid": {
+      "hits": 1,
+      "distinct": 2,
+      "stage3_discoveries": 1
+    },
+    "always_root": {
+      "hits": 1,
+      "distinct": 1,
+      "stage3_discoveries": 0
+    },
+    "uniform32": {
+      "hits": 0,
+      "distinct": 0,
+      "stage3_discoveries": 0
+    }
+  },
+  "ledger_sha256": {
+    "hybrid": "936bc1223580bd337820a5ec5e05ffe6cfe83a54adf88f1388fae2cff6d63aed",
+    "always_root": "e42fa431d6dc97deec1e41d2e568f0d1a6ba8a75ab30ff6069f99e549d76117b",
+    "uniform32": "41112e3a16d9cdd3bd806a28bcfe1be1de3269c7051c650ba6b5de2a21e8aa44"
+  },
+  "protocol_sha256": "59f43de44192f7ef63638b3bdf60461b7ef0ad00606178dac5baae439a075c35",
+  "comparison_sha256": "f04e4a78389fc086af5433d3b5e0232b548657555242abdd5b2e6a299bab06ca"
+}

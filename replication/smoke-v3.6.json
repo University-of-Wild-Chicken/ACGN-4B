@@ -1,0 +1,117 @@
+{
+  "kind": "integration-smoke",
+  "acgn_commit": "444c4079f8b67f2d4940ed660662fef755d70487",
+  "heldout_inputs": 1,
+  "shape": {
+    "sft_updates": 1,
+    "rlvr_updates_per_arm": 1,
+    "rlvr_draws_per_group": 8,
+    "heldout_draws_per_arm": 8
+  },
+  "regenerated_dataset_sha256": "110bd2044eb592165fe67b586e5ca8e089b3cafb4a93870e117d11533b64d2f9",
+  "base_manifest_sha256": "dec07a514468e6ba55cbef7a4ca9de89cc05d54ed0c6c417b3dae374184c6f56",
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "runtime": {
+    "bitsandbytes": "0.50.2",
+    "peft": "0.20.0",
+    "torch": "2.11.0",
+    "transformers": "5.5.0"
+  },
+  "stages": {
+    "training/sft": {
+      "complete": true,
+      "stage": "sft",
+      "samples": 4,
+      "updates": 1,
+      "ledger_sha256": "626a2c45d2901d934af428e2c9c00dbef8271747ddf5f63c52f221add825f244",
+      "adapter_sha256": "79939a085555675d3fd1d74ac570cd93902b6d6ded3e503e2653434dc93a5260",
+      "peak_cuda_bytes": 5664813056
+    },
+    "training/direct": {
+      "complete": true,
+      "stage": "rl",
+      "draws": 8,
+      "updates": 1,
+      "ledger_sha256": "3a7bb09a39449056ceed404dad1031500791a15d778cffd097f97764f9c61f15",
+      "adapter_sha256": "b0fcc970653d04c4920cd60dffea9c7dbf7689d95f594d989b5022ab5d99f8b8",
+      "peak_cuda_bytes": 5664813056
+    },
+    "training/sft_rlvr": {
+      "complete": true,
+      "stage": "rl",
+      "draws": 8,
+      "updates": 1,
+      "ledger_sha256": "f0742a574b9bf02af6d1bc7694a3c457f0d2cf870191cddcbbced56ea8457d36",
+      "adapter_sha256": "ff36f2e2316f7cab249ebd9222d3645e460f3dda33ec1f171ec7bf6ad3ed7679",
+      "parent_adapter_sha256": "79939a085555675d3fd1d74ac570cd93902b6d6ded3e503e2653434dc93a5260",
+      "peak_cuda_bytes": 5664813056
+    },
+    "generated/untuned": {
+      "complete": true,
+      "stage": "evaluate",
+      "inputs": 1,
+      "draws": 8,
+      "ledger_sha256": "a75f88dc9eb94d31a2d675729b19011658676738fc9c402972eb7db270e1eb33",
+      "peak_cuda_bytes": 5664813056
+    },
+    "generated/direct": {
+      "complete": true,
+      "stage": "evaluate",
+      "inputs": 1,
+      "draws": 8,
+      "ledger_sha256": "a1a60c2499f615b1ce2bd866b672bb5a442788032f3c67c2c7d47931b82508bf",
+      "parent_adapter_sha256": "b0fcc970653d04c4920cd60dffea9c7dbf7689d95f594d989b5022ab5d99f8b8",
+      "peak_cuda_bytes": 5664813056
+    },
+    "generated/sft_rlvr": {
+      "complete": true,
+      "stage": "evaluate",
+      "inputs": 1,
+      "draws": 8,
+      "ledger_sha256": "307123f4e9b1efe2364edc1052439e534937ca22bdd8f87098d97f136b0f2b8a",
+      "parent_adapter_sha256": "ff36f2e2316f7cab249ebd9222d3645e460f3dda33ec1f171ec7bf6ad3ed7679",
+      "peak_cuda_bytes": 5664813056
+    }
+  },
+  "comparison": {
+    "acgn_commit": "444c4079f8b67f2d4940ed660662fef755d70487",
+    "inputs": 1,
+    "seed": 7493,
+    "cohort_sha256": "044f3312b73939ba6e812ddbc0c16630b9832bc18b0fe35097f121037b3424fb",
+    "normalizer_sha256": "1fce281ea9e621d6ed6cea7e06c00614dae745f05972200e2abf0bf455fe5256",
+    "arms": {
+      "untuned": {
+        "draws": 8,
+        "typed": 4,
+        "typed_repeats": 2,
+        "typed_repeat_rate": 0.5,
+        "discoveries": 0,
+        "discovery_inputs": 0
+      },
+      "direct": {
+        "draws": 8,
+        "typed": 5,
+        "typed_repeats": 3,
+        "typed_repeat_rate": 0.6,
+        "discoveries": 0,
+        "discovery_inputs": 0
+      },
+      "sft_rlvr": {
+        "draws": 8,
+        "typed": 5,
+        "typed_repeats": 2,
+        "typed_repeat_rate": 0.4,
+        "discoveries": 0,
+        "discovery_inputs": 0
+      },
+      "uniform": {
+        "draws": 8,
+        "typed": 8,
+        "typed_repeats": 6,
+        "typed_repeat_rate": 0.75,
+        "discoveries": 0,
+        "discovery_inputs": 0
+      }
+    }
+  }
+}

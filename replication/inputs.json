@@ -1,0 +1,38 @@
+{
+  "cohort/dataset/examples.jsonl": {
+    "sha256": "110bd2044eb592165fe67b586e5ca8e089b3cafb4a93870e117d11533b64d2f9",
+    "bytes": 3175748
+  },
+  "cohort/dataset/summary.json": {
+    "sha256": "5acb26e1c5eff8ea693167f00ae4ab2e85cb307616853dbf970369fc0e635610",
+    "bytes": 1281
+  },
+  "cohort/blind/selected-inputs.jsonl": {
+    "sha256": "7876d53ca3fa511a4f719e49bfa3075d2cf81bb664c9c7186da8335223687cd5",
+    "bytes": 301833
+  },
+  "cohort/blind/selected-reward-exclusions.jsonl": {
+    "sha256": "1f97ead5af7c07c0aca719a24eb0a01934a64f39c8e2445103c0cafd4a34a463",
+    "bytes": 259688
+  },
+  "cohort/blind/selected-report.json": {
+    "sha256": "e46c97e5c8a236b6d9d1eb146fc80d25c5fce5824e5a5059288729ec3a9783b4",
+    "bytes": 933
+  },
+  "cohort/selection/selected.jsonl": {
+    "sha256": "3d7fc2ab0eec2a48f290ed65c2d8443714c685a88a4af78d41ce0ef32fd70219",
+    "bytes": 81896
+  },
+  "cohort/selection/report.json": {
+    "sha256": "b092e5faa6b8c627a55f9137749a1f0b254c1c7a679a2cc52495ca0c76fc0ddd",
+    "bytes": 506
+  },
+  "schedules/train.jsonl": {
+    "sha256": "ec24e019bb44f47019557559bbb9784c6ca30761ac37ff11f57078cdb4a1dccf",
+    "bytes": 328578
+  },
+  "schedules/heldout.jsonl": {
+    "sha256": "4b6f5125798f05734041c1e9f92b6c2c525d5886b78ec936fd7855e7f2c5a4f7",
+    "bytes": 234008
+  }
+}

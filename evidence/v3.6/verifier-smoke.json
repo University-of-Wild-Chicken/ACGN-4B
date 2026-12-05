@@ -1,0 +1,33 @@
+{
+  "bootstrap": "shallow GitHub checkout of the pinned public tag",
+  "checked_scopes": [
+    3,
+    4,
+    5
+  ],
+  "command": "scripts/verifier_smoke.sh",
+  "commit": "444c4079f8b67f2d4940ed660662fef755d70487",
+  "fresh_run": true,
+  "javac": "javac 17.0.21.1",
+  "local_and_public_build_receipts_identical": true,
+  "masked_slots": {
+    "F": 128,
+    "S": 128,
+    "V": 256
+  },
+  "normalizer_build_sha256": "1fce281ea9e621d6ed6cea7e06c00614dae745f05972200e2abf0bf455fe5256",
+  "parser_terminals": 127,
+  "pipeline": "canonical-alloy-pipeline-v42-guarded-image-membership",
+  "release": "v3.6",
+  "rewarder": 1,
+  "scope3_cases": 25,
+  "semantic_classes": {
+    "files": 1,
+    "sha256": "ecde46c4314a21efddef22b2ad76db894b9f22ad28561890315da2e2f8590b26"
+  },
+  "solver": "sat4j",
+  "verifier_classes": {
+    "files": 1632,
+    "sha256": "b7d6708b68a33952dba646c03da7c6013dc99fa6e50f5d8363c1b803af736166"
+  }
+}

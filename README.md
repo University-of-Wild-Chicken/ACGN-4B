@@ -1,0 +1,38 @@
+# ACGN-4B
+
+ACGN-4B tests whether a local Qwen3.5-4B model can propose equivalent Alloy predicates that give uniform mutation search better starting points. It includes the masked Alloy4Fun corpus, train/test schedules, QLoRA and RLVR training code, three retrieval policies, and proposal-level evidence for the reported comparisons.
+
+The exporter masks declarations and binders using 128 signature names, 128 field names, and 256 bound-variable names. The 4B model reads these names with its native tokenizer.
+
+Fresh experiments use the annotated ACGN **v3.6** release at commit `444c4079f8b67f2d4940ed660662fef755d70487`. The retained experiments used `9551f35d0f011ef1ac2c6382eaf32574d1322ff8`. Each has its own evidence and instructions. [Dependency lock](deps/acgn.json) · [Historical results](docs/results.md) · [v3.6 checks](evidence/v3.6)
+
+## Reproduce the reported results on CPU
+
+From the repository root, run the following with Python 3.8 or later. It reads the compressed ledgers included in Git and checks their contents against the original digest and reported counts.
+
+```bash
+python3 scripts/replay_results.py
+```
+
+At eight draws on each of 649 held-out predicates, uniform mutation found 140 distinct verified rewrites, direct RLVR found 56, untuned Qwen found 47, and the SFT model with matched RLVR training found 4. At 32 allocated slots per input, the BM25 hybrid found 571 rewrites. A control given the same first sixteen proposals found 357 when its final mutations started at the original predicate. Both reached the same 253 inputs. [Per-arm results, budgets and replay instructions](docs/results.md)
+
+## Run the v3.6 verifier
+
+On Linux with Git, Bash, Python 3 and JDK 17, run the following. To build offline from a local checkout that contains the release, pass its directory to the first command.
+
+```bash
+scripts/acgn_fetch.sh
+scripts/verifier_smoke.sh
+```
+
+The smoke test exercises CanDis canonicalization, the Alloy type checker, Pardinus/Kodkod with SAT4J, the ACGN Rewarder, and normalization. The search counts a distinct discovery per input only after excluding normalized copies, known teacher answers, repeats and rewrites already recognized by CanDis. Semantic evidence is bounded to scopes 3, 4 and 5 in the declared Alloy context. [Verifier and scope details](docs/verifier.md)
+
+## Train and evaluate Qwen
+
+The four-arm recipe pins the official Qwen3.5-4B revision and checks its weight shards. It includes the 706-update direct and SFT-initialized RLVR schedules, eight proposals per update, and 5,192 held-out attempts per arm. The GPU smoke mode runs both training lineages and scores all four arms on one input. The base model, generated checkpoints and intermediate outputs go into the experiment directory chosen by the caller. [Setup, corpus regeneration and commands](docs/replication.md)
+
+The hybrid recipe rebuilds the training-only retrieval bank, continues RLVR with an extra reward for new verified rewrites outside the original mutation menu, and ranks demonstrations by BM25, by the yield of their own rewrites, or by the descendants they produce when shown on other training inputs. A separate CPU path uses saved model text to exercise fresh v3.6 search and verification. [Hybrid and retrieval commands](docs/hybrid.md)
+
+The repository also includes the feedback-selected LoRA mask, its training scores, and a CPU script that reconstructs the original edited adapter from the parent weights. [Ablation recipe and adapter fingerprints](docs/results.md#reconstruct-the-feedback-selected-lora-edit)
+
+The code derived from ACGN retains its MIT license. The Qwen snapshot includes its original model license. Dataset and third-party software provenance appear in the replication guide and the pinned ACGN checkout. [Code license](LICENSE) · [Data and model sources](docs/replication.md)

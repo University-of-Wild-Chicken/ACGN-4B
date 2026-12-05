@@ -1,0 +1,62 @@
+{
+  "files": {
+    "rewrite-bank-v2.jsonl": {
+      "run": "acgn-qwen35-hybrid-rag-XyQzfENj",
+      "member": "training/rewrite-bank-v2.jsonl",
+      "sha256": "9eb4518d65cc362f4d1b798694886772d9b4e5d777c17beb6c2e0d8efe420b5d"
+    },
+    "rewrite-bank.jsonl": {
+      "run": "acgn-qwen35-hybrid-rag-XyQzfENj",
+      "member": "training/rewrite-bank.jsonl",
+      "sha256": "097e6c19f5bdb4bb38994864b3feda72388d118324bfa2afda24bc50d866459b"
+    },
+    "pivot-yields.jsonl": {
+      "run": "acgn-qwen35-pivot-yield-sW8f60q6",
+      "member": "training/pivot-yields.jsonl",
+      "sha256": "516f28fb58faeec4b4c46ecbb9cc9ea4d22e255ef460ef67984e930288744d6e"
+    },
+    "pivot-yields.report.json": {
+      "run": "acgn-qwen35-pivot-yield-sW8f60q6",
+      "member": "training/pivot-yields.report.json",
+      "sha256": "38d378605a85d38a3b9315462e0440da46e973a5761d4cc78567af5a0acfce85"
+    },
+    "transfer-yields.jsonl": {
+      "run": "acgn-qwen35-transfer-yield-tq5LbiCy",
+      "member": "training/transfer-yields.jsonl",
+      "sha256": "9516ff48e6284c2c2802a9fec52406d3a9a4608f816de90c83ef7281c77d02f8"
+    },
+    "transfer-yields.report.json": {
+      "run": "acgn-qwen35-transfer-yield-tq5LbiCy",
+      "member": "training/transfer-yields.report.json",
+      "sha256": "6fbbee68cb4289ca1078ba9ed72c654e66dca048d99a7e4fb4be8c23ceeb02b9"
+    },
+    "train-schedule.jsonl": {
+      "run": "acgn-qwen35-hybrid-rag-XyQzfENj",
+      "member": "evidence/train-schedule.jsonl",
+      "sha256": "567594ffbb31179cf36fce8191dee4e4603c537f3da2280d19df94bb439d7120"
+    },
+    "bm25-middle.jsonl": {
+      "sha256": "cef315a2aec2c62e72668db5e5a61b1ad8f9075adeaf0c0ef9e985a9cd10fcba",
+      "run": "acgn-qwen35-transfer-yield-tq5LbiCy",
+      "member": "heldout/current-middle/draws.jsonl",
+      "parent_sha256": "a7e6fb788797d175a6d3899f889bdbad4f46904eb878c4291bfc37637549394e",
+      "projection": [
+        "id",
+        "input_key",
+        "ordinal",
+        "seed",
+        "candidate"
+      ]
+    }
+  },
+  "expected_heldout": {
+    "bm25": "6e87aa989b9596c32297833ed8c18657b1f8646ca697dd3769b4fe36b646e6f6",
+    "intrinsic": "3fc2dcb3f176826ebe083e16073857d44d974a85d5fa4f1abe19b8456544dfca",
+    "transfer": "9d7327e43211aa2566c64e3e80585ceae6d2456e4cbfd563f4530445898766ec"
+  },
+  "selection_sha256": {
+    "bm25": "6654954f68e268bd6cd986950c322f0de868c9217fcf6e510a6e86fcbada88a2",
+    "intrinsic": "2731a58c29c786d770fed8d516532f3c0192c1b1c9f6a4b6ff58dc4b03c7613e",
+    "transfer": "f248445484bd368b995f5a469f6dec170cca20e4739fcab67dcfe604baa71182"
+  }
+}

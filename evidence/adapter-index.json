@@ -1,0 +1,128 @@
+{
+  "format": 1,
+  "base_model": "Qwen/Qwen3.5-4B",
+  "base_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "origin": "Paths are relative to the operator-provided directory containing the retained historical experiment runs. No public adapter URL is registered.",
+  "adapters": {
+    "direct706": {
+      "directory": "acgn-qwen35-full-rlvr-EevWAk10/training/direct/adapter",
+      "files": {
+        "adapter_config.json": {
+          "sha256": "473230a69302dc636bca4795789aaccdd475d27819aa97edf1cd661b23e1a841",
+          "bytes": 1211,
+          "listed_in_source_sha256sums": true
+        },
+        "adapter_model.safetensors": {
+          "sha256": "ee282c11cdfc25420556f0990dfc24b0bbbe8a39fb7040988954f10f332373b6",
+          "bytes": 84968408,
+          "listed_in_source_sha256sums": true
+        }
+      }
+    },
+    "sft256": {
+      "directory": "acgn-qwen35-4b-qlora-20261202-xnplwte6/pilot/sft/adapter",
+      "files": {
+        "adapter_config.json": {
+          "sha256": "473230a69302dc636bca4795789aaccdd475d27819aa97edf1cd661b23e1a841",
+          "bytes": 1211,
+          "listed_in_source_sha256sums": true
+        },
+        "adapter_model.safetensors": {
+          "sha256": "eda375d38db060d8b9dd62ef95407ab1ec5fc5b1bb810a040dd39231ff1ee1c5",
+          "bytes": 84968408,
+          "listed_in_source_sha256sums": true
+        }
+      }
+    },
+    "sft256_rlvr64": {
+      "directory": "acgn-qwen35-4b-qlora-20261202-xnplwte6/pilot/rlvr/adapter",
+      "files": {
+        "adapter_config.json": {
+          "sha256": "473230a69302dc636bca4795789aaccdd475d27819aa97edf1cd661b23e1a841",
+          "bytes": 1211,
+          "listed_in_source_sha256sums": true
+        },
+        "adapter_model.safetensors": {
+          "sha256": "89bb0afc49613059432d61df39e59650ff5312ee37484615593171b27d71ec53",
+          "bytes": 84968408,
+          "listed_in_source_sha256sums": true
+        }
+      }
+    },
+    "sft256_rlvr706": {
+      "directory": "acgn-qwen35-matched-sft-rlvr-MvFOcyMN/training/sft_rlvr/adapter",
+      "files": {
+        "adapter_config.json": {
+          "sha256": "473230a69302dc636bca4795789aaccdd475d27819aa97edf1cd661b23e1a841",
+          "bytes": 1211,
+          "listed_in_source_sha256sums": true
+        },
+        "adapter_model.safetensors": {
+          "sha256": "f9046303a950a39043cfaac29a86a84a11ec7173b023200473b0951c1afa071f",
+          "bytes": 84968408,
+          "listed_in_source_sha256sums": true
+        }
+      }
+    },
+    "feedback_ablation": {
+      "directory": "acgn-qwen35-feedback-ablation-U39Pm1CU/adapters/feedback/adapter",
+      "files": {
+        "adapter_config.json": {
+          "sha256": "473230a69302dc636bca4795789aaccdd475d27819aa97edf1cd661b23e1a841",
+          "bytes": 1211,
+          "listed_in_source_sha256sums": true
+        },
+        "adapter_model.safetensors": {
+          "sha256": "646ec20e5cab3561cb7f205950b87e89e590371590388598e729c92dfbfb7c43",
+          "bytes": 84968408,
+          "listed_in_source_sha256sums": true
+        }
+      }
+    },
+    "rag_rlvr_pilot": {
+      "directory": "acgn-qwen35-hybrid-rag-XyQzfENj/training/ood-rlvr/adapter",
+      "files": {
+        "adapter_config.json": {
+          "sha256": "32465b8baa3e5a676655bf1a966ab1e72b8d18bade1359b8d65016a62b101c13",
+          "bytes": 1211,
+          "listed_in_source_sha256sums": false
+        },
+        "adapter_model.safetensors": {
+          "sha256": "67bc934647eeb7950d68aa1f1d8ae9983b4bddb6853a6490d0d894f31476a7c7",
+          "bytes": 84968408,
+          "listed_in_source_sha256sums": true
+        }
+      }
+    },
+    "svd_rank4": {
+      "directory": "acgn-qwen35-direct-weight-edit-O753BxQZ/adapters/rank4",
+      "files": {
+        "adapter_config.json": {
+          "sha256": "473230a69302dc636bca4795789aaccdd475d27819aa97edf1cd661b23e1a841",
+          "bytes": 1211,
+          "listed_in_source_sha256sums": true
+        },
+        "adapter_model.safetensors": {
+          "sha256": "4701f3674058e3ab000b8b0cdc1b74f9426bf82cbb05ec61e75e14a42b8e1256",
+          "bytes": 84968408,
+          "listed_in_source_sha256sums": true
+        }
+      }
+    },
+    "fullrank_numerical_control": {
+      "directory": "acgn-qwen35-direct-weight-edit-O753BxQZ/adapters/fullrank-control/adapter",
+      "files": {
+        "adapter_config.json": {
+          "sha256": "473230a69302dc636bca4795789aaccdd475d27819aa97edf1cd661b23e1a841",
+          "bytes": 1211,
+          "listed_in_source_sha256sums": true
+        },
+        "adapter_model.safetensors": {
+          "sha256": "91ffa615963b184b1c6d0a8579fc956181f35fb4e2e8ff196daf77c31b82e601",
+          "bytes": 84968408,
+          "listed_in_source_sha256sums": true
+        }
+      }
+    }
+  }
+}

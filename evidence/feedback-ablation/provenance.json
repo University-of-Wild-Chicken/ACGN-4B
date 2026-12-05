@@ -1,0 +1,23 @@
+{
+  "source_run": "acgn-qwen35-feedback-ablation-U39Pm1CU",
+  "files_sha256": {
+    "selected-mask.json": "9f79fade010b09fb29ba74a96805e00e4de2b0df9c8f8b51f1d6eb372da81584",
+    "orientation-fit-scores.jsonl": "0f1bdbe7debf1ffaec46c56a62d5d9e2ccd78d584c007ee5d8c2bf137e4a3486",
+    "rotated-selection-protocol.json": "5f908fe406417e0b28af16b0d5894080eb7fb41e25c4de9933f5f9bc4a8be8ff",
+    "mask-audit.json": "fb9e5a128ae992fe30877bcc65eb1c760e052c1b026c53e9ff3ced6a1811cc96",
+    "training-attribution.json": "f0474f0bf43ac50fe0921fb7612a06231a08a902ec71822fa0e943f830022a5b"
+  },
+  "original_sha256sums_sha256": "26f14cb57c0d99567b52edff2a2910262cdf7c0a84741061fbe064c4bae2b5a4",
+  "primary_selection_protocol_sha256": "6c13d98acce31c15e7b2916f7e49dff87b8668139245462ae2907a1bfe308e9e",
+  "original_fit_code_sha256": {
+    "fit_feedback.py": "226d5b9a3ca5f3819bf99bdf1d540ca5d1883c71e76858e5aca9d0b29e2f7124",
+    "fit_rotated.py": "3c0d7f6d986a00f14b0eebfefaf8045bc09d4156bf95387be803e16ca4567fbe",
+    "rotated_analysis.py": "98b611459fbf5ec203dc02254c61c3d799db763d34beea57c2cb03c99c55d037",
+    "feedback_common.py": "5bb6365dd0f75746bcb2608a5bfb2ab6baa12ca31d5b5fe42ff8a0649427432a"
+  },
+  "historical_heldout_arms": [
+    "at8/direct706",
+    "at8/feedback-ablation",
+    "at8/uniform"
+  ]
+}

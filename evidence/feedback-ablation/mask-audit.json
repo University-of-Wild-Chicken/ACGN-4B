@@ -1,0 +1,31 @@
+{
+  "complete": true,
+  "selected": 19,
+  "eligible": 19,
+  "affected_projections": 16,
+  "removed_energy_fraction": 0.003381680340159538,
+  "removed_by_family": {
+    "up_proj": 4,
+    "o_proj": 4,
+    "down_proj": 3,
+    "gate_proj": 5,
+    "v_proj": 1,
+    "k_proj": 1,
+    "q_proj": 1
+  },
+  "removed_by_oriented_candidate_ordinal": {
+    "1": 15,
+    "2": 3,
+    "3": 1
+  },
+  "max_effective_edit_relative_error": 2.560821213245627e-08,
+  "fit_keys": 573,
+  "reserve_keys": 133,
+  "confirmed_reserve_generation_inputs": 64,
+  "heldout_keys": 649,
+  "fit_data_only_in_reselection": true,
+  "candidate_orientations_replayed_on_first_fit_half": true,
+  "design_sha256": "5f908fe406417e0b28af16b0d5894080eb7fb41e25c4de9933f5f9bc4a8be8ff",
+  "mask_sha256": "9f79fade010b09fb29ba74a96805e00e4de2b0df9c8f8b51f1d6eb372da81584",
+  "adapter_sha256": "646ec20e5cab3561cb7f205950b87e89e590371590388598e729c92dfbfb7c43"
+}

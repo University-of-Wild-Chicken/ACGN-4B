@@ -1,0 +1,560 @@
+{
+  "arms": {
+    "at32/direct": {
+      "budget": 32,
+      "expected": {
+        "discoveries": 157,
+        "discovery_inputs": 112,
+        "draws": 20768,
+        "inputs": 649,
+        "outside_menu": 145,
+        "typed": 14289,
+        "typed_repeats": 8547
+      },
+      "ledger": "at32/direct.jsonl"
+    },
+    "at32/feedback": {
+      "budget": 32,
+      "expected": {
+        "discoveries": 170,
+        "discovery_inputs": 123,
+        "draws": 20768,
+        "inputs": 649,
+        "outside_menu": 157,
+        "typed": 14253,
+        "typed_repeats": 8472
+      },
+      "ledger": "at32/feedback.jsonl"
+    },
+    "at32/uniform10": {
+      "budget": 32,
+      "expected": {
+        "discoveries": 206,
+        "discovery_inputs": 177,
+        "draws": 20704,
+        "inputs": 649,
+        "outside_menu": 0,
+        "typed": 20704,
+        "typed_repeats": 15616
+      },
+      "ledger": "at32/uniform10.jsonl"
+    },
+    "at32/uniform32": {
+      "budget": 32,
+      "expected": {
+        "discoveries": 244,
+        "discovery_inputs": 196,
+        "draws": 20704,
+        "inputs": 649,
+        "outside_menu": 0,
+        "typed": 20704,
+        "typed_repeats": 13145
+      },
+      "ledger": "at32/uniform32.jsonl"
+    },
+    "at8/direct706": {
+      "budget": 8,
+      "expected": {
+        "discoveries": 56,
+        "discovery_inputs": 49,
+        "draws": 5192,
+        "inputs": 649,
+        "typed": 3594,
+        "typed_repeats": 1299
+      },
+      "ledger": "at8/direct706.jsonl"
+    },
+    "at8/feedback-ablation": {
+      "budget": 8,
+      "expected": {
+        "discoveries": 55,
+        "discovery_inputs": 45,
+        "draws": 5192,
+        "inputs": 649,
+        "typed": 3583,
+        "typed_repeats": 1295
+      },
+      "ledger": "at8/feedback-ablation.jsonl"
+    },
+    "at8/fullrank-control": {
+      "budget": 8,
+      "expected": {
+        "discoveries": 52,
+        "discovery_inputs": 46,
+        "draws": 5192,
+        "inputs": 649,
+        "typed": 3590,
+        "typed_repeats": 1287
+      },
+      "ledger": "at8/fullrank-control.jsonl"
+    },
+    "at8/sft64": {
+      "budget": 8,
+      "expected": {
+        "discoveries": 2,
+        "discovery_inputs": 2,
+        "draws": 5192,
+        "inputs": 649,
+        "typed": 4799,
+        "typed_repeats": 4023
+      },
+      "ledger": "at8/sft64.jsonl"
+    },
+    "at8/sft706": {
+      "budget": 8,
+      "expected": {
+        "discoveries": 4,
+        "discovery_inputs": 4,
+        "draws": 5192,
+        "inputs": 649,
+        "typed": 4146,
+        "typed_repeats": 2698
+      },
+      "ledger": "at8/sft706.jsonl"
+    },
+    "at8/uniform": {
+      "budget": 8,
+      "expected": {
+        "discoveries": 140,
+        "discovery_inputs": 129,
+        "draws": 5192,
+        "inputs": 649,
+        "typed": 5192,
+        "typed_repeats": 1907
+      },
+      "ledger": "at8/uniform.jsonl"
+    },
+    "at8/untuned": {
+      "budget": 8,
+      "expected": {
+        "discoveries": 47,
+        "discovery_inputs": 45,
+        "draws": 5192,
+        "inputs": 649,
+        "typed": 2467,
+        "typed_repeats": 783
+      },
+      "ledger": "at8/untuned.jsonl"
+    },
+    "at8/weight-edit": {
+      "budget": 8,
+      "expected": {
+        "discoveries": 56,
+        "discovery_inputs": 49,
+        "draws": 5192,
+        "inputs": 649,
+        "typed": 3464,
+        "typed_repeats": 1217
+      },
+      "ledger": "at8/weight-edit.jsonl"
+    },
+    "bm25-ablation/always_root": {
+      "budget": 32,
+      "expected": {
+        "discoveries": 357,
+        "discovery_inputs": 253,
+        "draws": 20720,
+        "inputs": 649,
+        "outside_menu": 125,
+        "typed": 19257,
+        "typed_repeats": 10343
+      },
+      "inputs_limit": 649,
+      "ledger": "bm25-ablation/always_root.jsonl"
+    },
+    "bm25-ablation/hybrid": {
+      "budget": 32,
+      "expected": {
+        "discoveries": 571,
+        "discovery_inputs": 253,
+        "draws": 20720,
+        "inputs": 649,
+        "outside_menu": 358,
+        "typed": 19257,
+        "typed_repeats": 9771
+      },
+      "inputs_limit": 649,
+      "ledger": "bm25-ablation/hybrid.jsonl"
+    },
+    "plain-hybrid/always_root": {
+      "budget": 32,
+      "expected": {
+        "discoveries": 275,
+        "discovery_inputs": 215,
+        "draws": 20720,
+        "inputs": 649,
+        "outside_menu": 57,
+        "typed": 19129,
+        "typed_repeats": 10381
+      },
+      "inputs_limit": 649,
+      "ledger": "plain-hybrid/always_root.jsonl"
+    },
+    "plain-hybrid/hybrid": {
+      "budget": 32,
+      "expected": {
+        "discoveries": 394,
+        "discovery_inputs": 215,
+        "draws": 20720,
+        "inputs": 649,
+        "outside_menu": 182,
+        "typed": 19129,
+        "typed_repeats": 10163
+      },
+      "inputs_limit": 649,
+      "ledger": "plain-hybrid/hybrid.jsonl"
+    },
+    "rag-pilot-parent/always_root": {
+      "budget": 32,
+      "expected": {
+        "discoveries": 35,
+        "discovery_inputs": 26,
+        "draws": 2048,
+        "inputs": 64,
+        "outside_menu": 12,
+        "typed": 1906,
+        "typed_repeats": 984
+      },
+      "inputs_limit": 64,
+      "ledger": "rag-pilot-parent/always_root.jsonl"
+    },
+    "rag-pilot-parent/hybrid": {
+      "budget": 32,
+      "expected": {
+        "discoveries": 64,
+        "discovery_inputs": 26,
+        "draws": 2048,
+        "inputs": 64,
+        "outside_menu": 42,
+        "typed": 1906,
+        "typed_repeats": 916
+      },
+      "inputs_limit": 64,
+      "ledger": "rag-pilot-parent/hybrid.jsonl"
+    },
+    "rag-pilot-updated/always_root": {
+      "budget": 32,
+      "expected": {
+        "discoveries": 34,
+        "discovery_inputs": 25,
+        "draws": 2048,
+        "inputs": 64,
+        "outside_menu": 11,
+        "typed": 1903,
+        "typed_repeats": 982
+      },
+      "inputs_limit": 64,
+      "ledger": "rag-pilot-updated/always_root.jsonl"
+    },
+    "rag-pilot-updated/hybrid": {
+      "budget": 32,
+      "expected": {
+        "discoveries": 58,
+        "discovery_inputs": 25,
+        "draws": 2048,
+        "inputs": 64,
+        "outside_menu": 36,
+        "typed": 1903,
+        "typed_repeats": 930
+      },
+      "inputs_limit": 64,
+      "ledger": "rag-pilot-updated/hybrid.jsonl"
+    },
+    "retrieval/bm25": {
+      "budget": 32,
+      "empty_menu_ledger": "retrieval/bm25-empty.jsonl",
+      "expected": {
+        "discoveries": 571,
+        "discovery_inputs": 253,
+        "draws": 20768,
+        "inputs": 649,
+        "outside_menu": 358,
+        "typed": 19277,
+        "typed_repeats": 9783
+      },
+      "full_budget": true,
+      "ledger": "bm25-ablation/hybrid.jsonl"
+    },
+    "retrieval/changed-fragment": {
+      "budget": 32,
+      "empty_menu_ledger": "retrieval/changed-fragment-empty.jsonl",
+      "expected": {
+        "discoveries": 542,
+        "discovery_inputs": 252,
+        "draws": 20768,
+        "inputs": 649,
+        "outside_menu": 333,
+        "typed": 19200,
+        "typed_repeats": 9735
+      },
+      "full_budget": true,
+      "ledger": "retrieval/changed-fragment.jsonl"
+    },
+    "retrieval/cross-predicate-yield": {
+      "budget": 32,
+      "empty_menu_ledger": "retrieval/cross-predicate-yield-empty.jsonl",
+      "expected": {
+        "discoveries": 527,
+        "discovery_inputs": 238,
+        "draws": 20768,
+        "inputs": 649,
+        "outside_menu": 309,
+        "typed": 19219,
+        "typed_repeats": 9907
+      },
+      "full_budget": true,
+      "ledger": "retrieval/cross-predicate-yield.jsonl"
+    },
+    "retrieval/original-bm25": {
+      "budget": 32,
+      "empty_menu_ledger": "retrieval/original-bm25-empty.jsonl",
+      "expected": {
+        "discoveries": 559,
+        "discovery_inputs": 253,
+        "draws": 20768,
+        "inputs": 649,
+        "outside_menu": 346,
+        "typed": 19272,
+        "typed_repeats": 9807
+      },
+      "full_budget": true,
+      "ledger": "retrieval/original-bm25.jsonl"
+    },
+    "retrieval/own-pivot-yield": {
+      "budget": 32,
+      "empty_menu_ledger": "retrieval/own-pivot-yield-empty.jsonl",
+      "expected": {
+        "discoveries": 504,
+        "discovery_inputs": 243,
+        "draws": 20768,
+        "inputs": 649,
+        "outside_menu": 289,
+        "typed": 19347,
+        "typed_repeats": 9886
+      },
+      "full_budget": true,
+      "ledger": "retrieval/own-pivot-yield.jsonl"
+    }
+  },
+  "files": {
+    "at32/direct.jsonl": {
+      "bytes": 20729053,
+      "sha256": "cc4f02fa3401f78fc27176d625c13a6c8bf54b05e81b24edb02d6e2534a52530",
+      "source_path": "scored/direct/draws.jsonl",
+      "source_run": "acgn-qwen35-found-exclusion-at32-FvPHHYik"
+    },
+    "at32/feedback.jsonl": {
+      "bytes": 20759820,
+      "sha256": "86b28be3372312133786e25e7ed56c2e1f1e4d7080036a49a67c31df2a11f3a0",
+      "source_path": "scored/feedback/draws.jsonl",
+      "source_run": "acgn-qwen35-found-exclusion-at32-FvPHHYik"
+    },
+    "at32/uniform10.jsonl": {
+      "bytes": 18061445,
+      "sha256": "237a62307db5363d2b91dc7ee59994c9d4044778e3faa8126131bee9b9719d8f",
+      "source_path": "scored/uniform10/draws.jsonl",
+      "source_run": "acgn-qwen35-found-exclusion-at32-FvPHHYik"
+    },
+    "at32/uniform32.jsonl": {
+      "bytes": 20129499,
+      "sha256": "d5b94f57a6fa9f83fcdc1e11860093c66ceabcefadf69807e042ccc195008de7",
+      "source_path": "scored/uniform32/draws.jsonl",
+      "source_run": "acgn-qwen35-found-exclusion-at32-FvPHHYik"
+    },
+    "at8/direct706.jsonl": {
+      "bytes": 5086338,
+      "sha256": "d202c0d9578edda2b5d66fe85cbd5f4fc134833285cf76f8bcef768c0526d1d2",
+      "source_path": "scored/direct/draws.jsonl",
+      "source_run": "acgn-qwen35-matched-sft-rlvr-MvFOcyMN"
+    },
+    "at8/feedback-ablation.jsonl": {
+      "bytes": 5080598,
+      "sha256": "a19ccc27fed3a22b4969313512c211f702c3f863d02aec8880809660a63736ec",
+      "source_path": "scored/feedback/draws.jsonl",
+      "source_run": "acgn-qwen35-feedback-ablation-U39Pm1CU"
+    },
+    "at8/fullrank-control.jsonl": {
+      "bytes": 5084992,
+      "sha256": "46426fae7d9a8fbc36d0e3c4293849cc24a5f0a5aa4d547f1ea55608065ee2e9",
+      "source_path": "scored/fullrank_control/draws.jsonl",
+      "source_run": "acgn-qwen35-direct-weight-edit-O753BxQZ"
+    },
+    "at8/sft64.jsonl": {
+      "bytes": 6064061,
+      "sha256": "c61fc9d4b3a056e7eb557e0aa44b936615f7c719ff4912f5076b1ab34ca7b438",
+      "source_path": "scored/sft_rlvr/draws.jsonl",
+      "source_run": "acgn-qwen35-full-rlvr-EevWAk10"
+    },
+    "at8/sft706.jsonl": {
+      "bytes": 5639400,
+      "sha256": "395206a3a107748bf6536ea21772451eeb79d1130096b6ff8c464f2ff4712180",
+      "source_path": "scored/sft_rlvr/draws.jsonl",
+      "source_run": "acgn-qwen35-matched-sft-rlvr-MvFOcyMN"
+    },
+    "at8/uniform.jsonl": {
+      "bytes": 6401007,
+      "sha256": "3462a62bb7a6ef0f5c2e6d1b5bc0abe35e21dcd0a3e39ed96b7e775fc5f30f8c",
+      "source_path": "scored/uniform/draws.jsonl",
+      "source_run": "acgn-qwen35-matched-sft-rlvr-MvFOcyMN"
+    },
+    "at8/untuned.jsonl": {
+      "bytes": 4236930,
+      "sha256": "1e523b7c261fa7ee38672c6ab32a279b00f1b780f561d120c48698dfa2cb0d73",
+      "source_path": "scored/untuned/draws.jsonl",
+      "source_run": "acgn-qwen35-matched-sft-rlvr-MvFOcyMN"
+    },
+    "at8/weight-edit.jsonl": {
+      "bytes": 4988945,
+      "sha256": "fdc986ba0d4b98867530cfab43b4d6dc85a5a5d1f86f0436c5d9cb7deaff2d42",
+      "source_path": "scored/edited/draws.jsonl",
+      "source_run": "acgn-qwen35-direct-weight-edit-O753BxQZ"
+    },
+    "bm25-ablation/always_root.jsonl": {
+      "bytes": 31794766,
+      "sha256": "cab1c18692e7e3f8f0e83ccfa520251b3827654fd36632a02a8898ef46143c5e",
+      "source_path": "heldout/current-search/always_root/draws.jsonl",
+      "source_run": "acgn-qwen35-transfer-yield-tq5LbiCy"
+    },
+    "bm25-ablation/hybrid.jsonl": {
+      "bytes": 32273932,
+      "sha256": "f77a0601441e442e534c4089e2e874808b8c3fff49bb82bf206b7bbcbffc9c9c",
+      "source_path": "heldout/current-search/hybrid/draws.jsonl",
+      "source_run": "acgn-qwen35-transfer-yield-tq5LbiCy"
+    },
+    "inputs.jsonl": {
+      "bytes": 234008,
+      "sha256": "4b6f5125798f05734041c1e9f92b6c2c525d5886b78ec936fd7855e7f2c5a4f7",
+      "source_path": "evidence/heldout-schedule.jsonl",
+      "source_run": "acgn-qwen35-matched-sft-rlvr-MvFOcyMN"
+    },
+    "menus.jsonl": {
+      "bytes": 2833920,
+      "sha256": "a95b5a30840dcac98da6bdb15ce78fe69068388b26b19c015fc378960da6b862",
+      "source_path": "evidence/mutation-menu.jsonl",
+      "source_run": "acgn-qwen35-found-exclusion-at32-FvPHHYik"
+    },
+    "plain-hybrid/always_root.jsonl": {
+      "bytes": 31458648,
+      "sha256": "bb801e39d11cad039916ba7e8bc2e214d369a35b51a2f99eff3f847ec9d79a7a",
+      "source_path": "heldout/replay649/always_root/draws.jsonl",
+      "source_run": "acgn-qwen35-hybrid-rag-XyQzfENj"
+    },
+    "plain-hybrid/hybrid.jsonl": {
+      "bytes": 31536448,
+      "sha256": "03602af0d86c57550bc5ba236db5e5da0282e66e1103e3fd85637abdccc79e4c",
+      "source_path": "heldout/replay649/hybrid/draws.jsonl",
+      "source_run": "acgn-qwen35-hybrid-rag-XyQzfENj"
+    },
+    "rag-pilot-parent/always_root.jsonl": {
+      "bytes": 3166818,
+      "sha256": "8c944637d16e70810088f12b3a7095f1b0849cac8c8b3cd8cd16b7aefcb901de",
+      "source_path": "heldout/pilot-parent/always_root/draws.jsonl",
+      "source_run": "acgn-qwen35-hybrid-rag-XyQzfENj"
+    },
+    "rag-pilot-parent/hybrid.jsonl": {
+      "bytes": 3229837,
+      "sha256": "585e58ffdb244194f3c8812b3bacdbcf1f353c493c3dc9e1e87adf0fc5afb98c",
+      "source_path": "heldout/pilot-parent/hybrid/draws.jsonl",
+      "source_run": "acgn-qwen35-hybrid-rag-XyQzfENj"
+    },
+    "rag-pilot-updated/always_root.jsonl": {
+      "bytes": 3169122,
+      "sha256": "396987ac1f5e261ad3dd89f7a69a312b18f7a9cfe11759118637b5aa0b0d1c9d",
+      "source_path": "heldout/pilot-updated/always_root/draws.jsonl",
+      "source_run": "acgn-qwen35-hybrid-rag-XyQzfENj"
+    },
+    "rag-pilot-updated/hybrid.jsonl": {
+      "bytes": 3215894,
+      "sha256": "6f5d6c5a187c79ac522eff28f88f1da4a8662ec8e415c02322a1650727689104",
+      "source_path": "heldout/pilot-updated/hybrid/draws.jsonl",
+      "source_run": "acgn-qwen35-hybrid-rag-XyQzfENj"
+    },
+    "references.json": {
+      "bytes": 225217,
+      "sha256": "bc19819eb682e9345c8393dbd2446dadc4966e84f27fbf4adf96de3cdaf7849c",
+      "source_path": "scored/direct/references.json",
+      "source_run": "acgn-qwen35-found-exclusion-at32-FvPHHYik"
+    },
+    "retrieval/bm25-empty.jsonl": {
+      "bytes": 58398,
+      "sha256": "f16bcd16c22fff59648dffab4ed0118517bd441d994adf43ba1ed57ad5df1f0c",
+      "source_path": "heldout/current-empty/verdicts.jsonl",
+      "source_run": "acgn-qwen35-transfer-yield-tq5LbiCy"
+    },
+    "retrieval/changed-fragment-empty.jsonl": {
+      "bytes": 59622,
+      "sha256": "d7042ebb4bf847726528e79a0c678100b740800ab107898e09a0248728bfb663",
+      "source_path": "heldout/new-empty/verdicts.jsonl",
+      "source_run": "acgn-qwen35-retriever-comparison-NcQoIMH6"
+    },
+    "retrieval/changed-fragment.jsonl": {
+      "bytes": 32238680,
+      "sha256": "91737911ea36273e8ada858ea4765a5e17066ccbc344694b84616d83927bae4f",
+      "source_path": "heldout/new-search/hybrid/draws.jsonl",
+      "source_run": "acgn-qwen35-retriever-comparison-NcQoIMH6"
+    },
+    "retrieval/cross-predicate-yield-empty.jsonl": {
+      "bytes": 61367,
+      "sha256": "50279f859f51c469e36bdd816bc58b0ac53965e7215983a3a7f9338e24346dae",
+      "source_path": "heldout/new-empty/verdicts.jsonl",
+      "source_run": "acgn-qwen35-transfer-yield-tq5LbiCy"
+    },
+    "retrieval/cross-predicate-yield.jsonl": {
+      "bytes": 32109950,
+      "sha256": "0bb3acff484d0bd92def1bc74925ba15717142cbb4e32dcb8f92942c115db8d3",
+      "source_path": "heldout/new-search/hybrid/draws.jsonl",
+      "source_run": "acgn-qwen35-transfer-yield-tq5LbiCy"
+    },
+    "retrieval/original-bm25-empty.jsonl": {
+      "bytes": 59622,
+      "sha256": "d7042ebb4bf847726528e79a0c678100b740800ab107898e09a0248728bfb663",
+      "source_path": "heldout/current-empty/verdicts.jsonl",
+      "source_run": "acgn-qwen35-retriever-comparison-NcQoIMH6"
+    },
+    "retrieval/original-bm25.jsonl": {
+      "bytes": 32248339,
+      "sha256": "4dd444ad8975bdbb35e51c6ae32546a9301919059c0b2fc1c4a7befd306645e5",
+      "source_path": "heldout/current-search/hybrid/draws.jsonl",
+      "source_run": "acgn-qwen35-retriever-comparison-NcQoIMH6"
+    },
+    "retrieval/own-pivot-yield-empty.jsonl": {
+      "bytes": 56428,
+      "sha256": "34cf062fe4aa48a426e6ac56eb54348450957869c67c87cc0ee724f318e39b27",
+      "source_path": "heldout/yield-empty/verdicts.jsonl",
+      "source_run": "acgn-qwen35-transfer-yield-tq5LbiCy"
+    },
+    "retrieval/own-pivot-yield.jsonl": {
+      "bytes": 32142847,
+      "sha256": "7e54c4a1ec993286c0536735c23454ce7329ca0883f2fa4f26d1df9cb9a0b267",
+      "source_path": "heldout/yield-search/hybrid/draws.jsonl",
+      "source_run": "acgn-qwen35-transfer-yield-tq5LbiCy"
+    },
+    "transfer-labels.jsonl": {
+      "bytes": 1177559,
+      "sha256": "9516ff48e6284c2c2802a9fec52406d3a9a4608f816de90c83ef7281c77d02f8",
+      "source_path": "training/transfer-yields.jsonl",
+      "source_run": "acgn-qwen35-transfer-yield-tq5LbiCy"
+    }
+  },
+  "format": 1,
+  "historical_reports": {
+    "acgn-qwen35-direct-weight-edit-O753BxQZ/scored/edited/summary.json": "4568a6ae74885aa7faccddfe3c984ab40c78d7ebf3cadbed8f77e53a88a179d3",
+    "acgn-qwen35-direct-weight-edit-O753BxQZ/scored/fullrank_control/summary.json": "1c43a1de658dde125be809161cd2eed08db8a8016e6475a10558d62615ee21d4",
+    "acgn-qwen35-feedback-ablation-U39Pm1CU/scored/feedback/summary.json": "19cdd7a4c1805cceec788fab7378e07cdcf6d5ac383d50689cbf17989ecc07ee",
+    "acgn-qwen35-found-exclusion-at32-FvPHHYik/evidence/comparison.json": "c3b46703eb53e6da5d330bee509d5ff060ff0b0e29934cb48ff44aceae4caca7",
+    "acgn-qwen35-full-rlvr-EevWAk10/scored/sft_rlvr/summary.json": "80f28f5454c3617bd3286e9b74e9ad53e5b5fd52f3180dd223999f1f174bded9",
+    "acgn-qwen35-hybrid-rag-XyQzfENj/heldout/pilot-parent/comparison.json": "4041b54bf1247d2828e8a83d9fe6b5fa5f9b6170ce628d157b5f0024d3dac78f",
+    "acgn-qwen35-hybrid-rag-XyQzfENj/heldout/pilot-updated/comparison.json": "b81f8df548580fae51b808d03cfa916fb183626618eff38e28d848b7050523c0",
+    "acgn-qwen35-hybrid-rag-XyQzfENj/heldout/replay649/comparison.json": "7e793bc1f527f3b0f7280d2cfe42a8a41da88c74188219d14bb4fdb01715a2f2",
+    "acgn-qwen35-matched-sft-rlvr-MvFOcyMN/scored/direct/summary.json": "c381c0d1dd7829651bda849a16da41d03771179743f497fcd39db8dd2e01839f",
+    "acgn-qwen35-matched-sft-rlvr-MvFOcyMN/scored/sft_rlvr/summary.json": "4c4d5951041b174a04ce4b812c9d2d4de98f6371ece191af3fc46a8efdcfd070",
+    "acgn-qwen35-matched-sft-rlvr-MvFOcyMN/scored/uniform/summary.json": "f371155ee160c0adbcb11f9c644ba981b5c848f522c16e37a62c7bb0f01d8d94",
+    "acgn-qwen35-matched-sft-rlvr-MvFOcyMN/scored/untuned/summary.json": "2488597deee909232f4bf5d8ffcbce6d895b082db20b4ac068c55a15c3390392",
+    "acgn-qwen35-retriever-comparison-NcQoIMH6/evidence/comparison.json": "bb16593a959f526a149e8722e97e3c3f0b52c2ea84d94e16599d8e39ed69aabe",
+    "acgn-qwen35-transfer-yield-tq5LbiCy/evidence/results.json": "41f22124d3f145601d2aea33728a461c526907b482cccf61bef12573b09f856f",
+    "acgn-qwen35-transfer-yield-tq5LbiCy/heldout/current-search/comparison.json": "9d24bad0dfaa313a4e9578cb3b2b6b11d71c205230bc7949c40b199905ab2e19"
+  },
+  "model_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "release_commit": "9551f35d0f011ef1ac2c6382eaf32574d1322ff8",
+  "seed": 7493
+}
