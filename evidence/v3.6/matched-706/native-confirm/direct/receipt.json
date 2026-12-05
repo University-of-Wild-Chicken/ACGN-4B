@@ -1,0 +1,31 @@
+{
+  "acgn": "444c4079f8b67f2d4940ed660662fef755d70487",
+  "arm": "direct",
+  "artifact_commit": "347e6604fe48621a99f03c521b2dd07a4214544f",
+  "candidate_scope": "All credited surfaces, accepted surfaces without affirmative canonical equality, and every CanDis exception",
+  "canonical_unknown_distinct_semantic_nonteacher_unconfirmed": 0,
+  "canonical_unknown_draws": 1,
+  "canonical_unknown_pairs": [],
+  "canonical_unknown_surfaces": 1,
+  "checked_input_surfaces": 78,
+  "complete": true,
+  "confirmed_distinct": 62,
+  "confirmed_inputs": 52,
+  "corpus_sha256": "110bd2044eb592165fe67b586e5ca8e089b3cafb4a93870e117d11533b64d2f9",
+  "details_sha256": "7e08a55367d883eae4e63dc690df84ba152c5814e430cf49e28ebbab73ca5dd8",
+  "discovery_ledger_sha256": "b937e29eadac5f3fea6c3d87f0c3834919f2017d85637b9c08a472cee6b8e009",
+  "draw_ledger_sha256": "2b76e50f33e72f288517da95ccfc00dd5f011484ee6eed4d3e157dd883f51207",
+  "draws": 5192,
+  "fresh_native_workers": true,
+  "inputs": 649,
+  "normalization_unknown_distinct_semantic_nonteacher_unconfirmed": 0,
+  "normalization_unknown_pairs": [],
+  "outcomes_by_distinct_surface": {
+    "confirmed": 67,
+    "normalized_input": 11
+  },
+  "schedule_sha256": "4b6f5125798f05734041c1e9f92b6c2c525d5886b78ec936fd7855e7f2c5a4f7",
+  "selected_raw_draws": 93,
+  "source_sha256": "a28d181f0a2f83b343c9015cfbf875eba4557f240dc3502c076de74e08ea7f61",
+  "verifier_build_sha256": "cc72dc7590ac5e57321b3c33e78296898facbedee31ed39e4d547740ab9e5751"
+}

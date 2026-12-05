@@ -1,0 +1,63 @@
+{
+  "experiment": "frozen-v3.6-matched-706",
+  "artifact_commit": "347e6604fe48621a99f03c521b2dd07a4214544f",
+  "acgn": {
+    "url": "https://github.com/AlexandervonWu/ACGN.git",
+    "tag": "v3.6",
+    "tag_object": "5628736dd5ee5b990e9b881acfc5bd6c07e9edb5",
+    "commit": "444c4079f8b67f2d4940ed660662fef755d70487"
+  },
+  "qwen_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "seed": 7493,
+  "arms": [
+    "untuned",
+    "direct",
+    "sft_rlvr",
+    "uniform"
+  ],
+  "sft": {
+    "steps": 256,
+    "examples": 1024,
+    "learning_rate": 0.0001
+  },
+  "rlvr": {
+    "paths": [
+      "direct",
+      "sft_rlvr"
+    ],
+    "updates_per_path": 706,
+    "samples_per_update": 8,
+    "learning_rate": 1e-06,
+    "temperature": 0.8
+  },
+  "evaluation": {
+    "inputs": 649,
+    "draws_per_input": 8,
+    "draws_per_arm": 5192,
+    "independent_histories": true,
+    "typed_repeat_rate": "Within-input repeated normalized typed outputs / all typed outputs",
+    "discovery": "Distinct input and normalized candidate, outside input and teachers, determinate outside CanDis, Rewarder 1, no SAT counterexample and nonvacuity at scopes 3,4,5"
+  },
+  "sha256": {
+    "rl/equality_explorer/qlora_train.py": "80e6ad4f07b3a0d583d89b1632184048346beafe61ee1f1ce327268ea54add9e",
+    "rl/equality_explorer/qlora_oracle.py": "16f141033f172295e613a90585104c247da88938f4ced9953937fe08bb1e8810",
+    "rl/equality_explorer/train_mined.py": "4a536b5ccfaa708daddfa5d4dde12ff2b4318e55159aad75b47128f6ab9506b4",
+    "rl/equality_explorer/conservative_normalization.py": "cb2cb478eebe2062ad71f15974faedead83be2289660b057bd67b92873241330",
+    "scripts/replicate.py": "b3ab670650e5dd50946db464f84b5d50c11cb5d10c15b25bf7e5fc04a65951f0",
+    "build/verifier/build.json": "cc72dc7590ac5e57321b3c33e78296898facbedee31ed39e4d547740ab9e5751",
+    "build/normalizer/build.json": "1fce281ea9e621d6ed6cea7e06c00614dae745f05972200e2abf0bf455fe5256",
+    "replication/qwen3.5-4b.json": "dec07a514468e6ba55cbef7a4ca9de89cc05d54ed0c6c417b3dae374184c6f56",
+    "schedules/train.jsonl": "ec24e019bb44f47019557559bbb9784c6ca30761ac37ff11f57078cdb4a1dccf",
+    "schedules/heldout.jsonl": "4b6f5125798f05734041c1e9f92b6c2c525d5886b78ec936fd7855e7f2c5a4f7",
+    "cohort/dataset/examples.jsonl": "110bd2044eb592165fe67b586e5ca8e089b3cafb4a93870e117d11533b64d2f9",
+    "cohort/blind/selected-reward-exclusions.jsonl": "1f97ead5af7c07c0aca719a24eb0a01934a64f39c8e2445103c0cafd4a34a463",
+    "recipe.json": "2d5a91fd73d304d3f7dcb973e251e06ac0b67db39e373267de5febd3da234fff"
+  },
+  "device": "NVIDIA GeForce RTX 5080, 595.99.02",
+  "packages": {
+    "bitsandbytes": "0.50.2",
+    "peft": "0.20.0",
+    "torch": "2.11.0",
+    "transformers": "5.5.0"
+  }
+}

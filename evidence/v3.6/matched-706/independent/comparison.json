@@ -1,0 +1,60 @@
+{
+  "arms": {
+    "uniform": {
+      "draws": 5192,
+      "typed": 5192,
+      "typed_repeats": 1907,
+      "typed_repeat_rate": 0.36729583975346686,
+      "discovery_inputs": 129,
+      "distinct_verified": 140,
+      "candidates_for_uncertainty_audit": 0
+    },
+    "untuned": {
+      "draws": 5192,
+      "typed": 2467,
+      "typed_repeats": 783,
+      "typed_repeat_rate": 0.31738954195379004,
+      "discovery_inputs": 45,
+      "distinct_verified": 47,
+      "candidates_for_uncertainty_audit": 0
+    },
+    "direct": {
+      "draws": 5192,
+      "typed": 3548,
+      "typed_repeats": 1267,
+      "typed_repeat_rate": 0.3571025930101466,
+      "discovery_inputs": 52,
+      "distinct_verified": 62,
+      "candidates_for_uncertainty_audit": 0
+    },
+    "sft_rlvr": {
+      "draws": 5192,
+      "typed": 4123,
+      "typed_repeats": 3084,
+      "typed_repeat_rate": 0.7479990298326461,
+      "discovery_inputs": 11,
+      "distinct_verified": 11,
+      "candidates_for_uncertainty_audit": 0
+    }
+  },
+  "training": {
+    "direct": {
+      "updates": 706,
+      "draws": 5648,
+      "typed": 3197,
+      "novelty": 81
+    },
+    "sft_rlvr": {
+      "updates": 706,
+      "draws": 5648,
+      "typed": 4231,
+      "novelty": 9
+    }
+  },
+  "sft_parent": "47913641ace6229d45143e08f00982b2d21324061f4211409b33090b958abae4",
+  "matched_training_inputs": 706,
+  "matched_heldout_inputs": 649,
+  "acgn_commit": "444c4079f8b67f2d4940ed660662fef755d70487",
+  "seed": 7493,
+  "programme_sha256": "31228224da24678982b204c607fdbc2836e6324e6e38878b87fa8c8a8be7f4cf"
+}

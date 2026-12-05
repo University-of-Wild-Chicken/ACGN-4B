@@ -4,9 +4,17 @@ ACGN-4B tests whether a local Qwen3.5-4B model can propose equivalent Alloy pred
 
 The exporter masks declarations and binders using 128 signature names, 128 field names, and 256 bound-variable names. The 4B model reads these names with its native tokenizer.
 
-Fresh experiments use the annotated ACGN **v3.6** release at commit `444c4079f8b67f2d4940ed660662fef755d70487`. The retained experiments used `9551f35d0f011ef1ac2c6382eaf32574d1322ff8`. Each has its own evidence and instructions. [Dependency lock](deps/acgn.json) · [Historical results](docs/results.md) · [v3.6 checks](evidence/v3.6)
+Fresh experiments use the annotated ACGN **v3.6** release at commit `444c4079f8b67f2d4940ed660662fef755d70487`. The original experiments used `9551f35d0f011ef1ac2c6382eaf32574d1322ff8`. [Dependency lock](deps/acgn.json) · [Historical results](docs/results.md) · [v3.6 checks](evidence/v3.6)
 
-## Reproduce the reported results on CPU
+## Frozen v3.6 results
+
+With eight attempts on each of 649 held-out predicates, uniform mutation found 140 distinct verified nonteacher rewrites outside CanDis, direct RLVR found 62, untuned Qwen found 47, and SFT+RLVR found 11. The two RLVR paths completed 706 updates on the same inputs with the same rewards. Typed repeat rates were 36.73%, 35.71%, 31.74%, and 74.80%, respectively. The following CPU command recounts the fresh run from its archived draws. [Evidence and replay instructions](evidence/v3.6/matched-706/README.md)
+
+```bash
+python3 evidence/v3.6/matched-706/recount.py
+```
+
+## Replay the original experiments on CPU
 
 From the repository root, run the following with Python 3.8 or later. It reads the compressed ledgers included in Git and checks their contents against the original digest and reported counts.
 

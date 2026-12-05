@@ -1,0 +1,16 @@
+{
+  "train": {
+    "inputs": 706,
+    "distinct_teacher_pairs": 725,
+    "ordered_source_teacher_sha256": "4f8e5411e47ae7d48b9991ffd2ec8e097c2c6a8c4c2c688bbc0baaebb8cb4283"
+  },
+  "heldout": {
+    "inputs": 649,
+    "distinct_teacher_pairs": 693,
+    "ordered_source_teacher_sha256": "ac1d13b7a268532d1e25cb28d4cfff0b478ed78d562a523b61106b3ff2b7108e"
+  },
+  "acgn": "444c4079f8b67f2d4940ed660662fef755d70487",
+  "artifact": "347e6604fe48621a99f03c521b2dd07a4214544f",
+  "protocol_sha256": "d0f5149da961efda4781d7fcdb60c3a0f92ff13d42af28409ad44975659238a3",
+  "auditor_sha256": "b5cd4a158a025efd7c040b7ace371e43e800786de6b9f7146620d03be49c01ab"
+}

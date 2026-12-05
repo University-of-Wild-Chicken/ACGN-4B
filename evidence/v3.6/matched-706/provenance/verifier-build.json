@@ -1,0 +1,37 @@
+{
+  "build": {
+    "acgn": {
+      "commit": "444c4079f8b67f2d4940ed660662fef755d70487",
+      "tag": "v3.6",
+      "tag_object": "5628736dd5ee5b990e9b881acfc5bd6c07e9edb5",
+      "url": "https://github.com/AlexandervonWu/ACGN.git"
+    },
+    "format": 1,
+    "inputs_sha256": {
+      "rl/equality_explorer/EqualityVerifier.java": "db66787e14cc6a3cade741b7c0d4f4a74a466222e4fcd74fdd37bf07c25d8737",
+      "rl/equality_explorer/FormulaShape.java": "8533b9f1f4e33e30517649cb50cd0a22a9c007bd9ce81270778fe461cece418b",
+      "rl/equality_explorer/RewriteNormalizer.java": "6074283434024be7eb700e1cab705b16e8032a5ef626393ce92239e4d24920e0",
+      "rl/equality_explorer/SemanticVerifier.java": "67dcd4e137ed272b7c08cc4fcd03aa9306a1ec3d07ec5b637ba4b28f3ebbced3",
+      "rl/equality_explorer/TransferCheck.java": "16fc30aa944d7d692287f26dfd77b848d6cebc785da2e27fe4820424e3a49c81",
+      "rl/equality_explorer/build_normalizer.sh": "bd710e2bc443e502427a2910e6c6037eee77bc64cad6b8293252fcf7347d7b85",
+      "rl/equality_explorer/build_verifier.sh": "9611db2231d0fd22b134a83ecd1294008b4a792dfbfb2419b46ae3c602ff47ef",
+      "rl/equality_explorer/normalizer_runtime.py": "16b4d5ee3c7986d41cc838fb9f133d03b34479892d45c44303d299d79d0db2be",
+      "rl/equality_explorer/rewrite_normalizer.py": "a4cd1d34b46355de058c32b181577351d40d192858944ab826b434f468eb6aab",
+      "scripts/verifier_build.sh": "11b5a19b965de6f58de3cf62bd72165c5df64511ffb83edb5f4ddb2bb4515507"
+    },
+    "normalizer_classes": {
+      "files": 3,
+      "sha256": "46a053a65de88e39eaf7d80eef12977e495c235e542e3d3270d9f91a14713a9f"
+    },
+    "normalizer_manifest_sha256": "1fce281ea9e621d6ed6cea7e06c00614dae745f05972200e2abf0bf455fe5256",
+    "semantic_classes": {
+      "files": 1,
+      "sha256": "ecde46c4314a21efddef22b2ad76db894b9f22ad28561890315da2e2f8590b26"
+    },
+    "verifier_classes": {
+      "files": 1632,
+      "sha256": "b7d6708b68a33952dba646c03da7c6013dc99fa6e50f5d8363c1b803af736166"
+    }
+  },
+  "javac": "javac 17.0.21.1"
+}

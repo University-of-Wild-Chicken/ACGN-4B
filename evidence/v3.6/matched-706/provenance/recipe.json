@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "seed": 7493,
+  "sft_steps": 256,
+  "rlvr_steps": 706,
+  "heldout_inputs": 649,
+  "draws_per_input": 8,
+  "input_manifest_sha256": "b961942fcc8276277a275386607f5631a199f27dbd0a3d2c11eb2f169b7b5291",
+  "base_receipt_sha256": "dec07a514468e6ba55cbef7a4ca9de89cc05d54ed0c6c417b3dae374184c6f56",
+  "acgn_commit": "444c4079f8b67f2d4940ed660662fef755d70487"
+}

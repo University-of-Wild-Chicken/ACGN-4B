@@ -1,0 +1,128 @@
+{
+  "method": "Paired nonparametric percentile bootstrap with replacement over whole inputs, resampling all arms and all eight draws together. Discovery totals are the sum of per-input distinct discoveries with multiplicity for sampled inputs. Intervals quantify sensitivity to the mix of observed inputs. They do not measure training-seed or repeated-decoding variance, and do not adjust for multiple comparisons.",
+  "inputs": 649,
+  "resamples": 20000,
+  "seed": 7493,
+  "arms": [
+    "untuned",
+    "direct",
+    "sft_rlvr",
+    "uniform"
+  ],
+  "ledger_sha256": {
+    "untuned": "d7b2ab62ff51983f22329f3789dedac55f4a9a6504674fbc438ca68d9bc08bec",
+    "direct": "2b76e50f33e72f288517da95ccfc00dd5f011484ee6eed4d3e157dd883f51207",
+    "sft_rlvr": "e9109abcf4220113d9b1fcc91c2823b4876263bd3606163791c7a5e890d1aec8",
+    "uniform": "63dfd555a364317e3ec256f708c1f229adbb70a331456024f0c4979aa5cde4d9"
+  },
+  "pairs": {
+    "untuned_minus_direct": {
+      "typed_repeat_percentage_point_difference": {
+        "observed": -3.971305105635654,
+        "percentile_95": [
+          -6.000120697523852,
+          -1.9658090284724214
+        ],
+        "finite_resamples": 20000
+      },
+      "discoveries_difference_at_fixed_cohort_size": {
+        "observed": -15.0,
+        "percentile_95": [
+          -30.0,
+          -2.0
+        ],
+        "finite_resamples": 20000
+      }
+    },
+    "untuned_minus_sft_rlvr": {
+      "typed_repeat_percentage_point_difference": {
+        "observed": -43.06094878788561,
+        "percentile_95": [
+          -45.49328600368511,
+          -40.66072845908568
+        ],
+        "finite_resamples": 20000
+      },
+      "discoveries_difference_at_fixed_cohort_size": {
+        "observed": 36.0,
+        "percentile_95": [
+          22.0,
+          51.0
+        ],
+        "finite_resamples": 20000
+      }
+    },
+    "untuned_minus_uniform": {
+      "typed_repeat_percentage_point_difference": {
+        "observed": -4.99062977996768,
+        "percentile_95": [
+          -7.220757304977751,
+          -2.7815996825655915
+        ],
+        "finite_resamples": 20000
+      },
+      "discoveries_difference_at_fixed_cohort_size": {
+        "observed": -93.0,
+        "percentile_95": [
+          -119.0,
+          -67.0
+        ],
+        "finite_resamples": 20000
+      }
+    },
+    "direct_minus_sft_rlvr": {
+      "typed_repeat_percentage_point_difference": {
+        "observed": -39.08964368224996,
+        "percentile_95": [
+          -41.548744938115725,
+          -36.61383602453737
+        ],
+        "finite_resamples": 20000
+      },
+      "discoveries_difference_at_fixed_cohort_size": {
+        "observed": 51.0,
+        "percentile_95": [
+          34.0,
+          70.0
+        ],
+        "finite_resamples": 20000
+      }
+    },
+    "direct_minus_uniform": {
+      "typed_repeat_percentage_point_difference": {
+        "observed": -1.019324674332026,
+        "percentile_95": [
+          -3.187478520429507,
+          1.117491766017708
+        ],
+        "finite_resamples": 20000
+      },
+      "discoveries_difference_at_fixed_cohort_size": {
+        "observed": -78.0,
+        "percentile_95": [
+          -107.0,
+          -49.0
+        ],
+        "finite_resamples": 20000
+      }
+    },
+    "sft_rlvr_minus_uniform": {
+      "typed_repeat_percentage_point_difference": {
+        "observed": 38.07031900791793,
+        "percentile_95": [
+          36.17767878266367,
+          39.962782275720855
+        ],
+        "finite_resamples": 20000
+      },
+      "discoveries_difference_at_fixed_cohort_size": {
+        "observed": -129.0,
+        "percentile_95": [
+          -152.0,
+          -106.0
+        ],
+        "finite_resamples": 20000
+      }
+    }
+  }
+}

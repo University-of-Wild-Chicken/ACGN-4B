@@ -29,6 +29,8 @@ python scripts/replicate.py all --work "$WORK"
 
 The command checks the train/test schedules and all blind reward exclusions, runs SFT and both RLVR branches, generates the three neural held-out ledgers, and scores all four arms. It writes `comparison.json` under the work directory. The output reports typed repeat rate (repeated normalized typed completions divided by all typed completions) and distinct verified nonteacher input/rewrite pairs outside CanDis. Individual proposals and native solver evidence are in `scored/<arm>/draws.jsonl` and `scored/<arm>/discoveries.jsonl`.
 
+The completed v3.6 run includes the 20,768 held-out draws and both training trajectories. Recount it with `python3 evidence/v3.6/matched-706/recount.py` from the repository root. [Matched run and native replay instructions](../evidence/v3.6/matched-706/README.md)
+
 For a short integration run, use a separate directory and a verified existing snapshot:
 
 ```bash

@@ -1,0 +1,20 @@
+{
+  "arm": "untuned",
+  "inputs": 649,
+  "draws": 5192,
+  "typed": 2467,
+  "typed_repeats": 783,
+  "accepted": 296,
+  "typed_repeat_rate": 0.31738954195379004,
+  "discovery_inputs": 45,
+  "distinct_verified": 47,
+  "candidates_for_uncertainty_audit": 0,
+  "unresolved_candidate_keys": [],
+  "uncertainty": {},
+  "pair_set_sha256": "88add0f6a84c19b47f1cb05591dec56a2a77992b684d206c01fdc157a6e44072",
+  "ledger_sha256": "d7b2ab62ff51983f22329f3789dedac55f4a9a6504674fbc438ca68d9bc08bec",
+  "native_candidate_checks": 4675,
+  "acgn_commit": "444c4079f8b67f2d4940ed660662fef755d70487",
+  "seed": 7493,
+  "programme_sha256": "31228224da24678982b204c607fdbc2836e6324e6e38878b87fa8c8a8be7f4cf"
+}

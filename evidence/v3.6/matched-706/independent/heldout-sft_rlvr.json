@@ -1,0 +1,20 @@
+{
+  "arm": "sft_rlvr",
+  "inputs": 649,
+  "draws": 5192,
+  "typed": 4123,
+  "typed_repeats": 3084,
+  "accepted": 3284,
+  "typed_repeat_rate": 0.7479990298326461,
+  "discovery_inputs": 11,
+  "distinct_verified": 11,
+  "candidates_for_uncertainty_audit": 0,
+  "unresolved_candidate_keys": [],
+  "uncertainty": {},
+  "pair_set_sha256": "dc4acf1fa91623a56ffcb8f95ccd244e09a3af4e4a1e2f3be60e289fc75b0cb2",
+  "ledger_sha256": "e9109abcf4220113d9b1fcc91c2823b4876263bd3606163791c7a5e890d1aec8",
+  "native_candidate_checks": 1850,
+  "acgn_commit": "444c4079f8b67f2d4940ed660662fef755d70487",
+  "seed": 7493,
+  "programme_sha256": "31228224da24678982b204c607fdbc2836e6324e6e38878b87fa8c8a8be7f4cf"
+}

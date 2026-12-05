@@ -1,0 +1,21 @@
+{
+  "arm": "direct",
+  "inputs": 706,
+  "nonzero_updates": 706,
+  "draws": 5648,
+  "verified": 414,
+  "untyped": 2451,
+  "typed": 3197,
+  "typed_repeats": 1055,
+  "discoveries": 81,
+  "updates": 706,
+  "base_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "parent_adapter_sha256": null,
+  "adapter_sha256": "1a49fdb4ded8118b7e8204d3706a4ea320f114a087d2512d8e93fd9794af0539",
+  "ledger_sha256": "8aabffcf050a68d25d5d95e3c7e2c80c02c57f9b98af95279aecfe5f3be95cc2",
+  "terminal_repeat_scale": 0.5,
+  "native_candidate_checks": 4887,
+  "acgn_commit": "444c4079f8b67f2d4940ed660662fef755d70487",
+  "seed": 7493,
+  "programme_sha256": "31228224da24678982b204c607fdbc2836e6324e6e38878b87fa8c8a8be7f4cf"
+}

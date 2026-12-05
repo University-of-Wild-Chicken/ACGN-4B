@@ -1,0 +1,21 @@
+{
+  "arm": "sft_rlvr",
+  "inputs": 706,
+  "nonzero_updates": 706,
+  "draws": 5648,
+  "verified": 3893,
+  "untyped": 1417,
+  "typed": 4231,
+  "typed_repeats": 3346,
+  "discoveries": 9,
+  "updates": 706,
+  "base_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "parent_adapter_sha256": "47913641ace6229d45143e08f00982b2d21324061f4211409b33090b958abae4",
+  "adapter_sha256": "a0ebdaee836edea92086aa39cc413316d8e4937ba223bba6a4bd9cb883a7ab68",
+  "ledger_sha256": "c5cf4a6ca6fe1e9c40a96acaed287cdf756994a8ad197976c7a666baceacf2bd",
+  "terminal_repeat_scale": 1.875,
+  "native_candidate_checks": 1532,
+  "acgn_commit": "444c4079f8b67f2d4940ed660662fef755d70487",
+  "seed": 7493,
+  "programme_sha256": "31228224da24678982b204c607fdbc2836e6324e6e38878b87fa8c8a8be7f4cf"
+}

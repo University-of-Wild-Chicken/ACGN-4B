@@ -1,0 +1,41 @@
+{
+  "acgn_commit": "444c4079f8b67f2d4940ed660662fef755d70487",
+  "inputs": 649,
+  "seed": 7493,
+  "cohort_sha256": "6251065cd026853dcb6b51ee0f63fc5273fc50de4f1d4d50b6ed26d8f067a173",
+  "normalizer_sha256": "1fce281ea9e621d6ed6cea7e06c00614dae745f05972200e2abf0bf455fe5256",
+  "arms": {
+    "untuned": {
+      "draws": 5192,
+      "typed": 2467,
+      "typed_repeats": 783,
+      "typed_repeat_rate": 0.31738954195379004,
+      "discoveries": 47,
+      "discovery_inputs": 45
+    },
+    "direct": {
+      "draws": 5192,
+      "typed": 3548,
+      "typed_repeats": 1267,
+      "typed_repeat_rate": 0.3571025930101466,
+      "discoveries": 62,
+      "discovery_inputs": 52
+    },
+    "sft_rlvr": {
+      "draws": 5192,
+      "typed": 4123,
+      "typed_repeats": 3084,
+      "typed_repeat_rate": 0.7479990298326461,
+      "discoveries": 11,
+      "discovery_inputs": 11
+    },
+    "uniform": {
+      "draws": 5192,
+      "typed": 5192,
+      "typed_repeats": 1907,
+      "typed_repeat_rate": 0.36729583975346686,
+      "discoveries": 140,
+      "discovery_inputs": 129
+    }
+  }
+}

@@ -54,7 +54,7 @@ The final retrieval comparison used the same frozen direct-RLVR parent, the same
 
 Each of 887 examples received four training trials on other inputs. The included trial ledger contains the normalized children credited in each trial. The replay finds 1,007 distinct-per-trial child credits over 3,548 trials, 3,083 trials without a usable pivot, and 527 examples with zero credit. The original changed-fragment comparison also has its own matched pair of archived trajectories (`retrieval/original-bm25` and `retrieval/changed-fragment`). Its BM25 reference scored 559 on that run.
 
-A counted discovery identifies an input and a normalized output. The counts concern these specific draws and finite scopes. Independent seeds, universal laws, and fresh v3.6 training outcomes require additional experiments.
+A counted discovery identifies an input and a normalized output. The counts concern these specific draws and finite scopes. The fresh four-arm experiment trained both 706-update paths on frozen v3.6 and recorded a new held-out evaluation at one seed. [Full v3.6 run](../evidence/v3.6/matched-706/README.md)
 
 ## Exact historical adapter weights
 
