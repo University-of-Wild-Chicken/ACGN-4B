@@ -1,0 +1,18 @@
+{
+  "complete": true,
+  "stage": "rl",
+  "updates": 706,
+  "draws": 5648,
+  "discoveries": 86,
+  "typed": 3227,
+  "verified": 420,
+  "ledger_sha256": "3dc102e23b295d0b2d0f93c949b04ce110644203f583f99aa99ee7d514bc6b51",
+  "adapter_sha256": "ee282c11cdfc25420556f0990dfc24b0bbbe8a39fb7040988954f10f332373b6",
+  "adapter_config_sha256": "473230a69302dc636bca4795789aaccdd475d27819aa97edf1cd661b23e1a841",
+  "base_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "trainer_sha256": "b7f4c04060672cb80ecef728fa8ece433f0802a74ac19653d0d7e32b353f6f79",
+  "base_receipt_sha256": "dec07a514468e6ba55cbef7a4ca9de89cc05d54ed0c6c417b3dae374184c6f56",
+  "source_run": "acgn-qwen35-full-rlvr-EevWAk10",
+  "source_member": "training/direct/training.jsonl",
+  "source_report_sha256": "cb1afe1911e1be1428588fd6f917b8609082c6ac71632c854b6924efe62724d9"
+}

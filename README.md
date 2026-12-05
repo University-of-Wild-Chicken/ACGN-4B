@@ -1,6 +1,6 @@
 # ACGN-4B
 
-ACGN-4B tests whether a local Qwen3.5-4B model can propose equivalent Alloy predicates that give uniform mutation search better starting points. It includes the masked Alloy4Fun corpus, train/test schedules, QLoRA and RLVR training code, three retrieval policies, and proposal-level evidence for the reported comparisons.
+ACGN-4B tests whether a local Qwen3.5-4B model can propose equivalent Alloy predicates that give uniform mutation search better starting points. It includes the masked Alloy4Fun corpus, train/test schedules, both 706-update training trajectories, QLoRA and RLVR training code, three retrieval policies, and proposal-level evidence for the reported comparisons.
 
 The exporter masks declarations and binders using 128 signature names, 128 field names, and 256 bound-variable names. The 4B model reads these names with its native tokenizer.
 

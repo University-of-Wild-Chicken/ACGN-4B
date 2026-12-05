@@ -25,6 +25,16 @@ python scripts/hybrid.py recorded --work "$WORK" --output "$OUT" --inputs 2
 
 Read `$OUT/recorded/comparison.json` for the hybrid, the original-predicate control, and uniform mutation. The two-input check yielded 2, 1 and 0 distinct discoveries, respectively. Choose a new output directory for a different cohort. Omitting `--inputs` selects all 649 predicates. This replay measures the archived model's proposals under the frozen v3.6 verifier. It does not regenerate those proposals with new weights. [Two-input result](../evidence/v3.6/hybrid-two-inputs.json)
 
+## Rebuild the bank from archived training proposals on v3.6
+
+The two full historical RLVR training trajectories are included. A CPU reader checks every update against the sealed input schedule, reconstructs training novelty counts, and verifies the decompressed bytes against the original ledger SHA-256. To rebuild the initial bank with these archived direct-model candidates and fresh v3.6 verdicts, run the following in the training Python environment. This stage uses no model weights.
+
+```bash
+python scripts/training_ledger.py direct706
+python scripts/training_ledger.py sft706
+python scripts/hybrid.py recorded-bank --work "$WORK" --output "$PWD/runs/bank-from-recorded"
+```
+
 ## Train and compare the fresh hybrid
 
 First complete the [four-arm replication](replication.md) in `$WORK`. The commands below use its direct 706-update adapter and training ledger. The default model location is `$WORK/base`. If using an existing local snapshot, supply `--base /path/to/snapshot` on stages that use it. Use a fresh output directory.

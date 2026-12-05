@@ -41,7 +41,7 @@ def shared_widths(base, schedule, selections, destination):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("stage", choices=["uniform", "recorded", "bank", "pilot", "labels", "compare"])
+    parser.add_argument("stage", choices=["uniform", "recorded", "bank", "recorded-bank", "pilot", "labels", "compare"])
     parser.add_argument("--work", required=True, type=Path, help="prepared four-arm workspace")
     parser.add_argument("--output", required=True, type=Path, help="separate directory for this hybrid run")
     parser.add_argument("--base", type=Path, help="verified local base snapshot (default WORK/base)")
@@ -77,6 +77,15 @@ def main():
     native = ["--classes",CLASSES,"--release",RELEASE,"--normalizer-runtime",RUNTIME,
               "--semantic-classes",SEMANTIC]
 
+    if args.stage in {"recorded", "compare"}:
+        menu_receipt = json.loads(menu.with_suffix(".build.json").read_bytes())
+        required = {"complete": True, "menu_sha256": digest(menu),
+                    "schedule_sha256": digest(schedule), "normalizer_sha256": digest(NORMALIZER/"build.json"),
+                    "builder_sha256": digest(ROOT/"rl/equality_explorer/prepare_mutation_menus.py")}
+        if (any(menu_receipt.get(k) != v for k, v in required.items())
+                or any("unresolved_menu" not in row for row in jsonl(menu))):
+            raise ValueError("Original mutation menus do not match this run's inputs and normalizer")
+
     def score(middle, folder):
         run("hybrid_mutation", *NATIVE, "--output", folder, "--schedule", schedule,
             "--root-index", menu, "--uniform-draws", uniform, "--model-draws", middle,
@@ -93,10 +102,15 @@ def main():
     elif args.stage == "recorded":
         materialize(staged, ["bm25-middle.jsonl"])
         score(staged/"bm25-middle.jsonl", out/"recorded")
-    elif args.stage == "bank":
+    elif args.stage in {"bank", "recorded-bank"}:
+        training = parent.parent
+        if args.stage == "recorded-bank":
+            from training_ledger import load
+            training = staged / "historical-direct706"
+            load("direct706", training)
         materialize(staged, ["train-schedule.jsonl"])
         run("build_rewrite_bank", *native, "--normalizer", NORMALIZER, "--cohort", work/"cohort",
-            "--training", parent.parent, "--pilot-train", pilot_queries, "--output", bank)
+            "--training", training, "--pilot-train", pilot_queries, "--output", bank)
     elif args.stage == "pilot":
         retrieval = out / "pilot-retrieval.jsonl"
         retrieve("bm25", bank, pilot_queries, retrieval, out)
