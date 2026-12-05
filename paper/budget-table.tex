@@ -1,0 +1,16 @@
+\begin{table*}[t]
+\caption{Verified discoveries at five cumulative draw budgets. Each cell reports distinct input/rewrite pairs followed by inputs with at least one discovery, out of 649. The budget includes every model completion and mutation proposal.}
+\label{tab:budgets}
+\centering
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Method & @1 & @4 & @8 & @16 & @32 \\
+\midrule
+Uniform mutation & 21 / 21 & 82 / 79 & 139 / 129 & 200 / 167 & 252 / 197 \\
+Direct RLVR & 11 / 11 & 32 / 30 & 62 / 52 & 106 / 78 & 170 / 118 \\
+Model then original & 11 / 11 & 32 / 30 & 62 / 52 & 188 / 150 & 273 / 209 \\
+Model then pivots & 11 / 11 & 32 / 30 & 62 / 52 & 236 / 150 & 378 / 209 \\
+Rolling expansion & 11 / 11 & 79 / 71 & 166 / 132 & 253 / 174 & 410 / 218 \\
+\bottomrule
+\end{tabular*}
+\end{table*}

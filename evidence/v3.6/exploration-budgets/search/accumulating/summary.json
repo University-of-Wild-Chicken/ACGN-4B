@@ -1,0 +1,26 @@
+{
+  "complete": true,
+  "inputs": 649,
+  "hits": 218,
+  "draws": 20768,
+  "discoveries": 410,
+  "promoted": 190,
+  "typed": 19124,
+  "typed_repeats": 10136,
+  "stages": {
+    "model": 5192,
+    "root": 14754,
+    "pivot": 774,
+    "empty_identity": 48
+  },
+  "promoted_by_depth": {
+    "1": 55,
+    "2": 66,
+    "3": 46,
+    "4": 18,
+    "5": 5
+  },
+  "draws_sha256": "66021d77b3d15720feef7091883c34c1b75a24bb26f322cd61dc87913d7ecb62",
+  "menus_sha256": "d808abe229d5365905c40fecc55a58e6d21efa477150484b143c577766e67e3a",
+  "protocol_sha256": "e953c61cbe801d15688f4df37aa083e45522390f0040a55091db6803f5dfd6a8"
+}

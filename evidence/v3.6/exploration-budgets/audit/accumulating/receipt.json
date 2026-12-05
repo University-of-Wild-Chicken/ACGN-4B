@@ -1,0 +1,16 @@
+{
+  "acgn_commit": "444c4079f8b67f2d4940ed660662fef755d70487",
+  "arm": "accumulating",
+  "complete": true,
+  "coverage": {
+    "covered_by_original_native_replay": 11184,
+    "rejected": 239,
+    "verified": 81
+  },
+  "draw_bytes_sha256": "66021d77b3d15720feef7091883c34c1b75a24bb26f322cd61dc87913d7ecb62",
+  "dynamic_menus_sha256": "aebc05c0b4083eda9bf05605d2939de11e9e4251c868ea9342dd043f2ea0c112",
+  "native_sha256": "5723c04dd11d6df719a17d652247cb8dd5536296e13e0137e71c9de7d1fba057",
+  "normalizer_build_sha256": "1fce281ea9e621d6ed6cea7e06c00614dae745f05972200e2abf0bf455fe5256",
+  "original_native_sha256": "e14cc2c458db132bdeb76549cb5ce014e1048dbbad9ca65636eab05b5855a820",
+  "verifier_build_sha256": "cc72dc7590ac5e57321b3c33e78296898facbedee31ed39e4d547740ab9e5751"
+}

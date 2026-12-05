@@ -1,0 +1,46 @@
+{
+  "complete": true,
+  "inputs": 649,
+  "cutoffs": {
+    "1": {
+      "draws": 649,
+      "discoveries": 11,
+      "typed": 462,
+      "typed_repeats": 0,
+      "hits": 11
+    },
+    "4": {
+      "draws": 2596,
+      "discoveries": 32,
+      "typed": 1778,
+      "typed_repeats": 398,
+      "hits": 30
+    },
+    "8": {
+      "draws": 5192,
+      "discoveries": 62,
+      "typed": 3548,
+      "typed_repeats": 1267,
+      "hits": 52
+    },
+    "16": {
+      "draws": 10384,
+      "discoveries": 106,
+      "typed": 7130,
+      "typed_repeats": 3441,
+      "hits": 78
+    },
+    "32": {
+      "draws": 20768,
+      "discoveries": 170,
+      "typed": 14349,
+      "typed_repeats": 8559,
+      "hits": 118
+    }
+  },
+  "unresolved_additional_pairs": 0,
+  "references_sha256": "bc19819eb682e9345c8393dbd2446dadc4966e84f27fbf4adf96de3cdaf7849c",
+  "generation_sha256": "c1beaf42aa252c20a95b0e75e75170da6a15affc4a70c33f7c0104cc1148b6fc",
+  "draws_sha256": "bbe6aab2697f7b5b251869b2397eab038fc25e72cd3f180df86cb5d3e2489046",
+  "protocol_sha256": "773bdc1a6498b38eca618695ae76d498c220ee3c8c415536a9cb91aeea2aaada"
+}

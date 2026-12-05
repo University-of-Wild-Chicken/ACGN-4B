@@ -1,0 +1,85 @@
+{
+  "acgn_commit": "444c4079f8b67f2d4940ed660662fef755d70487",
+  "by_origin": {
+    "alloy4fun": {
+      "arms": {
+        "always_root": {
+          "continuation_discoveries_on_pivot_inputs": 3,
+          "discoveries": 84,
+          "draws": 9696,
+          "hit_inputs": 69,
+          "hit_rate": 0.22772277227722773
+        },
+        "hybrid": {
+          "continuation_discoveries_on_pivot_inputs": 15,
+          "discoveries": 96,
+          "draws": 9696,
+          "hit_inputs": 69,
+          "hit_rate": 0.22772277227722773
+        },
+        "uniform": {
+          "continuation_discoveries_on_pivot_inputs": 3,
+          "discoveries": 88,
+          "draws": 9696,
+          "hit_inputs": 72,
+          "hit_rate": 0.2376237623762376
+        }
+      },
+      "children_outside_root": 15,
+      "eligible_pivots": 7,
+      "fixed_minus_paired_original": 12,
+      "inputs": 303,
+      "inputs_with_children": 6,
+      "pivot_children": 15,
+      "pivot_inputs": 6,
+      "pivot_mutation_draws": 144,
+      "pivot_share": 0.12727272727272726,
+      "productive_pivots": 7
+    },
+    "synthetic": {
+      "arms": {
+        "always_root": {
+          "continuation_discoveries_on_pivot_inputs": 16,
+          "discoveries": 189,
+          "draws": 11072,
+          "hit_inputs": 140,
+          "hit_rate": 0.4046242774566474
+        },
+        "hybrid": {
+          "continuation_discoveries_on_pivot_inputs": 109,
+          "discoveries": 282,
+          "draws": 11072,
+          "hit_inputs": 140,
+          "hit_rate": 0.4046242774566474
+        },
+        "uniform": {
+          "continuation_discoveries_on_pivot_inputs": 14,
+          "discoveries": 164,
+          "draws": 11072,
+          "hit_inputs": 125,
+          "hit_rate": 0.36127167630057805
+        }
+      },
+      "children_outside_root": 108,
+      "eligible_pivots": 48,
+      "fixed_minus_paired_original": 93,
+      "inputs": 346,
+      "inputs_with_children": 37,
+      "pivot_children": 109,
+      "pivot_inputs": 40,
+      "pivot_mutation_draws": 960,
+      "pivot_share": 0.8727272727272727,
+      "productive_pivots": 43
+    }
+  },
+  "draws_per_input": 32,
+  "eligible_pivots": 55,
+  "seed": 7493,
+  "source_sha256": {
+    "always_root": "fde9196d5edfe48483f7bacd8abda13f1e1737b741471b132407db2bb6c8d322",
+    "heldout_schedule": "4b6f5125798f05734041c1e9f92b6c2c525d5886b78ec936fd7855e7f2c5a4f7",
+    "hybrid": "feaed61e47579f350caeef203663210af49065d3618cd88ec8664f7d58e72ea0",
+    "per_pivot": "9ccf4b48e0eb97aabe7da94d82ef119740b2f7a7caa98055c0978171c7e18f7f",
+    "uniform": "7d44a4ac763273fd88f4304478438259ed60927aab8641b707c9e11162b1898a"
+  }
+}

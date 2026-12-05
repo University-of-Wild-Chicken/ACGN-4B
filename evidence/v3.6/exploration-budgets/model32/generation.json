@@ -1,0 +1,19 @@
+{
+  "complete": true,
+  "inputs": 649,
+  "charged_draws": 20768,
+  "independent_extension_seeds": 15576,
+  "prefix_group_seeds": 649,
+  "seed_collisions": 0,
+  "identical_eight_output_blocks": [],
+  "runtime": {
+    "bitsandbytes": "0.50.2",
+    "peft": "0.20.0",
+    "torch": "2.11.0",
+    "transformers": "5.5.0"
+  },
+  "device": "NVIDIA GeForce RTX 5080",
+  "peak_cuda_bytes": 5664813056,
+  "protocol_sha256": "773bdc1a6498b38eca618695ae76d498c220ee3c8c415536a9cb91aeea2aaada",
+  "ledger_sha256": "c1beaf42aa252c20a95b0e75e75170da6a15affc4a70c33f7c0104cc1148b6fc"
+}

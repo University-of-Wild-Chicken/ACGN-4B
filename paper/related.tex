@@ -1,0 +1,50 @@
+\section{Related work}
+\label{sec:related}
+
+\paragraph{Generating Alloy expressions.}
+RexGen enumerates relational expressions and removes equivalent alternatives
+to keep a small set of representatives for synthesis and repair. Its dynamic
+pruning asks the Alloy Analyzer whether two expressions can differ within a
+scope. Wang et al.\ compared pruning methods on twelve Alloy models, varying
+the expression-size bound from four to seven and allowing arities up to
+three~\cite{wang2018rexgen}. Our search starts from a given predicate and
+retains several syntactic forms with the same bounded behavior. The
+distinction matters because two such forms can expose different sites to a
+one-step mutation operator. Barros et al.\ also use mutations on Alloy4Fun
+formulas. They augment paths through historical student submissions to suggest
+a next step toward a correct solution~\cite{barros2024hints}. Here the input
+already supplies the behavior that every accepted proposal must preserve.
+
+\paragraph{Finding and guiding equalities.}
+Equality saturation accumulates expressions related by rewrite rules and
+delays selection until extraction~\cite{tate2009equality,willsey2021egg}.
+Ruler uses an e-graph during rule inference to discard terms and candidate
+rules already explained by the growing rule set~\cite{nandi2021ruler}.
+Guided equality saturation breaks a search into stages using intermediate
+terms or partial term descriptions called sketches~\cite{koehler2024guided}.
+MCTS-GEB uses Monte Carlo tree search to choose rewrite actions during
+e-graph construction~\cite{he2023mcts}. Our unit of discovery is a concrete
+input and rewrite in a fixed declaration context. Evidence from several
+finite scopes supports that pair. Generalizing it into a rule applicable
+under substitution would require a further argument.
+
+\paragraph{Language models as search guides.}
+LGuess learns how to score terms from comparisons made by a language model.
+It selects a term already present in an e-graph and starts the next round of
+equality saturation there~\cite{peng2025lguess}. ASPEN lets a
+model propose datapath rewrite rules and accompanying Z3 checks, then uses
+the accepted rules in RTL optimization~\cite{zhang2025aspen}. EggMind uses
+a language model to synthesize strategies for scheduling groups of existing
+rewrites~\cite{yin2026eggmind}. ChopChop uses an e-graph to constrain
+decoding in its equivalent-refactoring task~\cite{nagy2026chopchop}. Our
+model generates a predicate before verification, which permits a direct test
+of whether the original mutation menu contains its normalized form.
+
+\paragraph{Reusing successful proposals.}
+In SQL, E$^3$-Rewrite combines reinforcement learning with retrieval of
+successful rewrites and adds new effective rewrites to its demonstration
+pool. Its performance reward measures query execution time~\cite{xu2026e3}.
+Our experiment asks what an accepted proposal contributes to the next
+search on the same input. A paired control reuses the model draws and resumes
+mutation at the original predicate, isolating the effect of the new starting
+point. A separate uniform arm spends the full draw budget on mutation.

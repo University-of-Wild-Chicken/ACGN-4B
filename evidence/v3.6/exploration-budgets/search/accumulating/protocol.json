@@ -1,0 +1,26 @@
+{
+  "acgn_commit": "444c4079f8b67f2d4940ed660662fef755d70487",
+  "seed": 7493,
+  "input_count": 649,
+  "budget": 32,
+  "model_slots": [
+    1,
+    2,
+    9,
+    10,
+    17,
+    18,
+    25,
+    26
+  ],
+  "adapter_sha256": "1a49fdb4ded8118b7e8204d3706a4ea320f114a087d2512d8e93fd9794af0539",
+  "generated_sha256": "80bc3cd146768cf2347411423276851f21ab6466cabe830e808f309a15a15cac",
+  "menu_sha256": "26d0de661e2838c2a7af55ccec50d89ab75ff8deaf9b726f47d557a83a3c8b04",
+  "schedule_sha256": "4b6f5125798f05734041c1e9f92b6c2c525d5886b78ec936fd7855e7f2c5a4f7",
+  "reference_sha256": "bc19819eb682e9345c8393dbd2446dadc4966e84f27fbf4adf96de3cdaf7849c",
+  "source_sha256": "7e5ec5c6a8c036286bcdf89de4ae66a8ccf7f986077010b829c0c2db4491ff06",
+  "select_mutation_module_sha256": "dfffe21649fcbe62de8438854ba8c73b2246a4b8c8b3c44cdb0eac8a69b28f4d",
+  "parent_policy": "Promote each first verified outside-root model proposal or pivot child, in draw order, and cycle over eligible menus.",
+  "empty_menu": "Submit original predicate as a charged identity fallback",
+  "mutation_stream": "stable_seed(seed, 'pivot-search32-v1', input_key, slot, normalized_parent)"
+}

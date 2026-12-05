@@ -1,0 +1,84 @@
+\documentclass[sigconf,anonymous,nonacm]{acmart}
+\settopmatter{printfolios=true}
+\title{Learning New Starting Points for Bounded Equivalence Search in Alloy}
+\author{Anonymous Author(s)}
+\renewcommand{\shortauthors}{Anonymous Author(s)}
+\emergencystretch=1em
+\hypersetup{pdfauthor={Anonymous Author(s)},pdftitle={Learning New Starting Points for Bounded Equivalence Search in Alloy}}
+\begin{document}
+
+\begin{abstract}
+A local language model can underperform uniform mutation as an Alloy rewrite generator and still improve mutation search. On 649 held-out predicates, 55 of 58 rewrites found by the model alone in an initial eight-draw comparison were absent from the full one-step mutation menu. At 32 draws per input, direct generation by the four-billion-parameter model found 170 distinct verified rewrites and uniform mutation found 252. A hybrid that spent eight draws on the model and 24 mutating from its verified proposals found 378. Continuing from the original predicates after the same model draws found 273. Changing the starting point therefore added 105 rewrites while reaching the same 209 inputs. A rolling policy that interleaved model draws with mutation and promoted verified descendants found 410 rewrites on 218 inputs. Every discovery passed bounded equivalence checks at three Alloy scopes, differed from known teacher answers, and remained unrecognized by the frozen canonicalizer. The largest gain from one-time pivoting came from synthetic inputs.
+\end{abstract}
+\keywords{Alloy, relational logic, equivalence checking, mutation search, reinforcement learning with verifiable rewards}
+\maketitle
+
+\section{Introduction}
+For sets \(A,B,C\), the condition \(A-(A\cap C)\subseteq B\) can be rewritten as \(A-B\subseteq C\). Both require \(A\subseteq B\cup C\). A one-site mutation can replace a test for inclusion with a test for an empty difference. In this example, however, the input's mutation menu contains no edit that exchanges \(B\) and \(C\) while changing the left operand. A language model proposed exactly this change on a held-out Alloy predicate. Once the model supplied the new expression, an ordinary mutation produced \((A-B)-C=\varnothing\). Both discoveries passed verification against the original predicate.
+
+Equality saturation applies equational rules to accumulate equivalent representations of a term~\cite{tate2009equality,willsey2021egg}. Its reach depends on the rules available and the resources spent applying them. For relational specifications, a complementary question is whether a search procedure can discover further equivalent formulations under declared signatures, fields and binding constraints. A correct rewrite in one declaration context can depend on those constraints. We therefore record each discovery together with its original input and check it in that context.
+
+We ask three questions. How often does a model find a rewrite outside the \emph{entire} one-step neighborhood of the input? When the model does, how many additional verified rewrites can mutation find from that starting point? Finally, how do discovery count and input coverage change as the proposal budget grows? We compare uniform mutation, direct generation by a locally trained four-billion-parameter model, and two schedules that combine them. A separate control holds the model proposals fixed and changes only the origin of subsequent mutations.
+
+\section{Searching for verified rewrites}
+\paragraph{Inputs.}
+Each query consists of Alloy declarations \(\Gamma\) and a Boolean source predicate \(p\)~\cite{jackson2002alloy}. The held-out set contains 649 inputs from the \texttt{lts} and \texttt{trash} problem families. Of these, 303 derive from Alloy4Fun submissions and 346 are synthetic variants. Alloy4Fun provides a source of relational specifications written by people~\cite{macedo2020alloy4fun}. Synthetic examples combine predicates with guards or Boolean operators and rename identifiers. Training uses separate problem families. The exporter masks names within each example using slots for 128 signatures, 128 fields and 256 bound variables. The model sees the declarations and the masked predicate, using its own subword tokenizer.
+
+\paragraph{What counts as a discovery.}
+Let \(N_\Gamma(q)\) denote the normalized key of candidate \(q\) and \(T_p\) the set of normalized known teacher answers for \(p\). The normalizer strips redundant conjuncts and carrier intersections before comparison. A discovery adds a new pair \((p,N_\Gamma(q))\) to that method's per-input history. The candidate must parse, type-check, differ after normalization from both \(p\) and every answer in \(T_p\), and receive correctness credit from the ACGN Rewarder. CanDis v3.6 must return different canonical forms for \(p\) and \(q\), with no matching command rule. Indeterminate membership cannot establish novelty.
+
+The Pardinus/Kodkod backend reduces the relational checks to SAT~\cite{torlak2007kodkod,macedo2022pardinus}. With SAT4J we ask whether \(\Gamma\land(p\mathbin{\mathrm{xor}}q)\) has a satisfying assignment. At scopes 3, 4 and 5, the verifier requires this query to be unsatisfiable and requires satisfying instances for both truth values of \(p\) in the declared context. These witness checks exclude inconsistent contexts and predicates that are always true or always false within a tested bound. The integer bitwidth is 3 at scope 3 and 4 for the two larger scopes. Every child is checked against \(p\) directly, even when its parent is several mutations away. A discovery is a bounded, context-specific equivalence. Establishing an unconditional rewrite rule would require generalization and further proof.
+
+\paragraph{The mutation menu.}
+The symbolic generator visits the whole expression and nested parenthesized spans. For a selected site, it proposes fixed edits such as quantifier duality, inclusion-to-difference, operand reversal or a Boolean connective change. Some edits can introduce counterexamples. Uniform search samples eligible surface spellings with replacement and removes every spelling of a normalized rewrite once that rewrite is verified. The full eligible menu includes all edit sites under the fixed 512-position context and 32-token replacement limits. For the menu-membership question, we also enumerate candidates before either size limit. A normalized menu match counts as reachable even when the model used a different spelling.
+
+\paragraph{Local model and rewards.}
+We adapt the text decoder of Qwen3.5-4B~\cite{qwen2026qwen35} with rank-16 low-rank adapters, using a four-bit NF4 base and BF16 computation on one RTX 5080 GPU~\cite{hu2022lora,dettmers2023qlora}. Direct reinforcement learning with verifiable rewards (RLVR) starts from the untuned model. Uniform mutation identified 706 training inputs with verified rewrites during corpus preparation. The training prompts omit those witnesses. Each update samples eight completions for one input at temperature 0.8, up to 96 generated subword tokens. The optimizer uses group return-to-go, a moving baseline and a learning rate of \(10^{-6}\).
+
+The native scorer awards 0.1 for syntax and an additional point for accepted correctness. On the training scope of 3, the first verified, normalized nonteacher rewrite outside CanDis earns two additional points. Repeated well-typed outputs incur a cost that increases with recurrence and adapts to the group's repeat rate. Every malformed or unresolved output incurs the same fixed charge of one regardless of prior occurrence. Training completed 706 updates with 5,648 sampled outputs. At evaluation, the weights are fixed.
+
+\section{Experiments}
+\paragraph{Finding candidates for expansion.}
+In the initial eight-draw comparison, direct RLVR found 62 rewrites, untuned Qwen found 47, and an SFT-initialized model given the same 706 RLVR updates found 11. Uniform mutation in that screening run found 140 using a menu capped at ten proposals before eligibility filtering. Just four discoveries were shared by direct RLVR and that uniform sample. Absence from eight draws does not establish absence from the full menu. We checked every direct discovery against the full menu for its original input, comparing normalized keys. The subsequent budget comparison uses full menus throughout.
+
+\paragraph{Five policies on the same inputs.}
+\emph{Uniform} spends every draw at the original mutation menu. \emph{Direct RLVR} spends every draw on an open model completion. Its first eight completions per input are those of the screening run. The remaining 24 are fresh samples from the same checkpoint and decoder configuration, with independent per-input, per-ordinal random streams. Repeated or malformed model outputs consume a draw.
+
+\emph{Model then original} spends eight draws on the model and the remaining 24 at the original menu. \emph{Model then pivots} receives exactly the same eight outputs. A verified model discovery outside the full original menu becomes a pivot. The search rotates through eligible pivots and samples one mutation from the chosen parent at each step. If no pivot can supply a mutation, the search falls back to the original menu. A pivot need not be absent from any sampled baseline to qualify. Computation of this decision uses only the current input, its already observed model draws, and its original menu.
+
+\emph{Rolling expansion} uses four rounds of two model proposals followed by six mutations. It consumes the same eight model outputs in the same order as the other model-assisted policies. A verified out-of-menu model discovery adds a parent immediately. A verified child reached from a parent also joins the queue when it is new and outside the original menu. Later draws can therefore reach grandchildren and deeper descendants. Only a successful verification against the original source can expand the queue. The model continues to receive the original prompt, while the symbolic sampler adapts to the growing set of parents. Rolling expansion changes both the timing of model draws and the promotion of mutation children.
+
+\paragraph{Budget and outcomes.}
+Each policy receives 32 slots on each of 649 inputs for a total of 20,768 slots. At each specified prefix we count distinct input/rewrite pairs and the number of inputs with a discovery. \(\mathrm{Hit}@k\) divides the latter by 649. A typed repeat is a well-typed output with a normalized key seen before for that input. The denominator for its rate is all well-typed draws. Each arm starts with empty histories. Identical parent, slot and input select the same random stream for mutation. If every eligible menu is empty, the search submits the unchanged input and charges the slot. Two original menus were empty. Removing those two inputs leaves the one-time pivot, original-only and uniform discovery totals unchanged. We count model and mutation proposals at equal unit cost. Wall time, inference cost and the number of SAT calls can differ.
+
+\section{Results}
+\subsection{Membership in the original mutation menu}
+Among the 58 direct-only rewrites, 55 fell outside the full one-step menu. These 55 came from 46 inputs. The other three matched a menu spelling after normalization. All four discoveries shared by the direct and uniform samples were also inside the menu. Across the cohort, the eligible menus contained 9,195 surface options. Removing the size limits yielded a further 745 candidates and changed none of the 58 classifications. Exhaustive membership here concerns one application of this particular mutation operator.
+
+\subsection{Discovery yield and coverage}
+\input{budget-table}
+\input{budget-results}
+
+The paired continuation isolates the effect of changing the mutation parent. Both arms spent 5,192 slots on the model prefix and obtained the same 62 discoveries. On the 46 inputs that admitted a pivot, 1,104 subsequent mutations produced 124 distinct verified children. Spending the same 1,104 slots at the original inputs produced 19. Fifty of the 55 pivots produced a child, and 123 of the 124 children lay outside the full original menu. Exactly one child appeared in the 32-draw uniform search. Pivoting increased the number of rewrites on inputs already reached. Its input-hit set was identical to that of the paired original-only control.
+
+A paired bootstrap resampling complete held-out inputs gives a 95\% percentile interval of \(+71\) to \(+142\) for the 105-rewrite advantage of one-time pivoting over original-only continuation. Relative to pure uniform mutation, the 126-rewrite difference has an interval of \(+78\) to \(+178\). The corresponding gain in inputs reached was 12, with an interval from \(-1\) to \(+25\). The yield advantage is clearer than the coverage advantage in this sample. These 20,000 resamples keep all draws and methods together for each selected input and condition on the observed model and search seed.
+
+The gain over original-only continuation was present in both parts of the corpus, but concentrated in the synthetic variants. On the 303 Alloy4Fun-derived inputs, one-time pivoting found 96 rewrites against 84 for the control. Only six of these inputs supplied a pivot. Their seven pivots produced 15 children, while the same slots at the original inputs produced three rewrites. On the 346 synthetic inputs, pivoting found 282 against 189. Synthetic inputs thus account for 93 of the 105 additional rewrites. The two held-out families also limit interpretation of the input-level bootstrap as a measure of generalization to other problem families.
+
+\section{Scope and limitations}
+The results suggest a specific division of work. A model can spend several draws repeating a valid answer or producing ill-typed text, yet occasionally change the structure of a predicate enough to expose a productive mutation neighborhood. The paired continuation measures the downstream value of those changes without giving the hybrid extra draws. It does not establish which training reward caused an individual structural change.
+
+The depth of a successful chain also needs interpretation. One synthetic source has the form \((\exists x\in S.\ x\in T)\lor(S\ne\varnothing)\). The model replaced \(T\) by another set. A nonempty \(S\) already makes the second disjunct true, and an empty \(S\) makes the existential false for either choice of \(T\). Subsequent mutations exchanged disjuncts and changed quantifiers inside that branch. The chain reached depth five and passed the verifier at every step. Several syntactic discoveries thus reflect a single reason that the predicate's truth value is preserved.
+
+Each count is attached to an original input. Algebraically similar inputs may contribute separate discoveries. Searches use one checkpoint for the budget curves, one sampling seed, two held-out problem families and a mixture of human-derived and synthetic inputs. The choice to investigate pivots followed inspection of the eight-draw sample on these inputs. The report is exploratory, and independent seeds and families would strengthen a general performance claim.
+
+The search stops at a finite budget and stores members of contextual equivalence classes. Congruence closure and convergence to a fixed point are outside the measured procedure. Using a discovery as an e-graph rule in another schema would require checking its assumptions there.
+
+\input{related}
+
+\section{Conclusion}
+The local model alone found 170 rewrites in the full budget. Used as a source of starting points, it helped a rolling mutation search find 410. Holding the model proposals fixed, one-time pivoting yielded 105 more bounded rewrites than continuing at the original predicates, with identical input coverage. Measuring the verified descendants of a proposal captures a contribution that the standalone model's discovery count misses.
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+\end{document}
