@@ -36,7 +36,7 @@ python scripts/hybrid.py recorded-bank --work "$WORK" --output "$PWD/runs/bank-f
 python scripts/audit_training_bank.py --work "$WORK" --bank "$PWD/runs/bank-from-recorded"
 ```
 
-The clean-clone build admitted 740 distinct pairs on 567 training inputs. All 740 matched the historical initial bank. The audit found no overlap with the 848 excluded input keys or held-out groups. [v3.6 training-bank receipt](../evidence/v3.6/training-bank.json)
+The clean-clone build admitted 740 distinct pairs on 567 training inputs. All 740 matched the historical initial bank. The audit found no overlap with the 848 excluded input keys or held-out groups. [v3.6 training-bank receipt](../evidence/v3.6/training-bank.json) · [Compressed verified bank](../evidence/v3.6/initial-bank.jsonl.gz)
 
 ## Train and compare the fresh hybrid
 
