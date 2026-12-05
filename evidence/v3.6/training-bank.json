@@ -1,0 +1,73 @@
+{
+  "kind": "initial-training-bank-archived-proposals-fresh-verification",
+  "artifact_source_commit": "66f249e4237865ba35de514224236155188b4aa6",
+  "acgn_commit": "444c4079f8b67f2d4940ed660662fef755d70487",
+  "proposal_intake": {
+    "historical_training_run": "acgn-qwen35-full-rlvr-EevWAk10",
+    "training_acgn_commit": "9551f35d0f011ef1ac2c6382eaf32574d1322ff8",
+    "base_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "adapter_sha256": "ee282c11cdfc25420556f0990dfc24b0bbbe8a39fb7040988954f10f332373b6",
+    "ledger_sha256": "3dc102e23b295d0b2d0f93c949b04ce110644203f583f99aa99ee7d514bc6b51",
+    "updates": 706,
+    "draws": 5648,
+    "selection": "First normalized nonteacher discoveries in the historical direct-RLVR ledger, plus seeded mutation of eligible training predicates."
+  },
+  "build_report": {
+    "complete": true,
+    "index_sha256": "6410ff7310dc7f99178762775b011fd6c5779574b732384624eb1d7034a1c449",
+    "dataset_sha256": "110bd2044eb592165fe67b586e5ca8e089b3cafb4a93870e117d11533b64d2f9",
+    "selected_sha256": "3d7fc2ab0eec2a48f290ed65c2d8443714c685a88a4af78d41ce0ef32fd70219",
+    "training_ledger_sha256": "3dc102e23b295d0b2d0f93c949b04ce110644203f583f99aa99ee7d514bc6b51",
+    "direct_adapter_sha256": "ee282c11cdfc25420556f0990dfc24b0bbbe8a39fb7040988954f10f332373b6",
+    "pilot_train_sha256": "567594ffbb31179cf36fce8191dee4e4603c537f3da2280d19df94bb439d7120",
+    "embargo_sha256": "f5db989d8c16449748dec63990ffd7c217a20661ab4933808c81f9a4fa5741a0",
+    "normalizer_build_sha256": "1fce281ea9e621d6ed6cea7e06c00614dae745f05972200e2abf0bf455fe5256",
+    "normalizer_runtime_sha256": "16b4d5ee3c7986d41cc838fb9f133d03b34479892d45c44303d299d79d0db2be",
+    "strict_class_sha256": "e82ba6bfd83d183af272bd0d6ea34fe0eef0a67250b65393a9ad52aa88ae3a02",
+    "semantic_class_sha256": "46054ba5c22f433a939a8d2a4ad67b5870841e7a82ccdee7e566355b3c1e39af",
+    "transfer_source_sha256": "16fc30aa944d7d692287f26dfd77b848d6cebc785da2e27fe4820424e3a49c81",
+    "builder_sha256": "54dffe8e2c9470a4f195b4ebf361a043d93155f85eee809cb639440b80af0406",
+    "retrieval_sha256": "12483f9499bbb5f70dfb9ca44c6bf097564df5cdb8103694e67a920f78471d90",
+    "entries": 740,
+    "inputs": 567,
+    "group_count": 66,
+    "outside_menu": 66,
+    "selected_inputs": 706,
+    "heldout_keys": 649,
+    "prior_reserve_keys": 133,
+    "ambiguous_group_keys": 20,
+    "ambiguous_selected_entries_removed": 4,
+    "pilot_train_keys": 48,
+    "by_source": {
+      "direct_rlvr": 67,
+      "seeded_mutation": 673
+    },
+    "decisions": {
+      "scope3_or_candis": 2288,
+      "verified": 744,
+      "alternative_spelling_of_verified_pair": 32,
+      "input_teacher_or_unresolved": 5
+    },
+    "counts": {
+      "searched_inputs": 569,
+      "fresh_scope3_pairs": 3069
+    }
+  },
+  "audit": {
+    "complete": true,
+    "rows_checked": 740,
+    "distinct_training_inputs": 567,
+    "excluded_key_counts": {
+      "nontrain": 649,
+      "pilot_train": 48,
+      "prior_reserve": 133,
+      "ambiguous_group": 20
+    },
+    "distinct_excluded_keys": 848,
+    "bank_inputs_in_excluded_keys": 0,
+    "heldout_group_overlaps": 0,
+    "historical_pair_intersection": 740,
+    "v36_only": 0,
+    "historical_only": 0
+  }
+}

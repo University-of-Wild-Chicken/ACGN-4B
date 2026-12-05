@@ -33,7 +33,10 @@ The two full historical RLVR training trajectories are included. A CPU reader ch
 python scripts/training_ledger.py direct706
 python scripts/training_ledger.py sft706
 python scripts/hybrid.py recorded-bank --work "$WORK" --output "$PWD/runs/bank-from-recorded"
+python scripts/audit_training_bank.py --work "$WORK" --bank "$PWD/runs/bank-from-recorded"
 ```
+
+The clean-clone build admitted 740 distinct pairs on 567 training inputs. All 740 matched the historical initial bank. The audit found no overlap with the 848 excluded input keys or held-out groups. [v3.6 training-bank receipt](../evidence/v3.6/training-bank.json)
 
 ## Train and compare the fresh hybrid
 
