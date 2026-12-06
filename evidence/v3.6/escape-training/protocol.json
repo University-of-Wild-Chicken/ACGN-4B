@@ -1,0 +1,51 @@
+{
+  "acgn_commit": "444c4079f8b67f2d4940ed660662fef755d70487",
+  "common_base_receipt_sha256": "dec07a514468e6ba55cbef7a4ca9de89cc05d54ed0c6c417b3dae374184c6f56",
+  "device": "NVIDIA GeForce RTX 5080",
+  "escape_adapter_files": {
+    "adapter/adapter_config.json": "473230a69302dc636bca4795789aaccdd475d27819aa97edf1cd661b23e1a841",
+    "adapter/adapter_model.safetensors": "0e67048d14170dd48a4f0c39da3e6a093d50fb0dc08d77d7bcaa3b4ae87ddafe",
+    "report.json": "5746aa70eb0b52c78f1117e88bbc7cbd5ee0c46be9d457639f5faba6d11c04ad"
+  },
+  "frozen_heldout_count": 649,
+  "matched_settings": {
+    "kl_beta": 0.02,
+    "lr": 1e-06,
+    "max_length": 2048,
+    "max_new_tokens": 96,
+    "rank": 16,
+    "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "samples": 8,
+    "seed": 7493,
+    "stage": "rl",
+    "steps": 706,
+    "temperature": 0.8
+  },
+  "normalizer_build_sha256": "1fce281ea9e621d6ed6cea7e06c00614dae745f05972200e2abf0bf455fe5256",
+  "reference_adapter_sha256": "72441ebdd86a1587fb0714dc29090f9b6fd5f358b8ff7535fa1d798499cde91f",
+  "reference_device": "NVIDIA GeForce RTX 5080",
+  "rule": "If the native CanDis mismatch, distinct canonical digests and empty command rules are explicit, keep the native correctness point. Otherwise assign zero. Every other training component is unchanged.",
+  "software": {
+    "bitsandbytes": "0.50.2",
+    "peft": "0.20.0",
+    "torch": "2.11.0",
+    "transformers": "5.5.0"
+  },
+  "source_sha256": {
+    "rl/equality_explorer/EqualityVerifier.java": "db66787e14cc6a3cade741b7c0d4f4a74a466222e4fcd74fdd37bf07c25d8737",
+    "rl/equality_explorer/RewriteNormalizer.java": "6074283434024be7eb700e1cab705b16e8032a5ef626393ce92239e4d24920e0",
+    "rl/equality_explorer/SemanticVerifier.java": "67dcd4e137ed272b7c08cc4fcd03aa9306a1ec3d07ec5b637ba4b28f3ebbced3",
+    "rl/equality_explorer/conservative_normalization.py": "cb2cb478eebe2062ad71f15974faedead83be2289660b057bd67b92873241330",
+    "rl/equality_explorer/open_novelty.py": "f244a7042d8a6cbe6b3d294462ce9ce3bd5edb02667553a162b1a763a64212eb",
+    "rl/equality_explorer/qlora_oracle.py": "16f141033f172295e613a90585104c247da88938f4ced9953937fe08bb1e8810",
+    "rl/equality_explorer/qlora_train.py": "80e6ad4f07b3a0d583d89b1632184048346beafe61ee1f1ce327268ea54add9e",
+    "rl/equality_explorer/score_exclusion.py": "65ead3472ea7aa70de16f74e50915b24359be68d2dab96e07332b17b8417c40a",
+    "rl/equality_explorer/train_mined.py": "4a536b5ccfaa708daddfa5d4dde12ff2b4318e55159aad75b47128f6ab9506b4",
+    "scripts/archive_escape_training.py": "94a22e5dc8829f9756c5e3b90036fa5dcc93281bfc8d4aba5f336c39540489d4",
+    "scripts/audit_escape_training.py": "0bf8db49411ddfd4b4bd9d6db274da0a28e7556f3fc7c7b70d060d3f276b26fb",
+    "scripts/replicate.py": "b3ab670650e5dd50946db464f84b5d50c11cb5d10c15b25bf7e5fc04a65951f0",
+    "scripts/symmetric_rlvr.py": "10dd5a11541b9d0fdef68e1e12f4f8660fcfda58ff3cbd0a321bc7d8a54fe59c"
+  },
+  "training_scope": 3,
+  "verifier_build_sha256": "cc72dc7590ac5e57321b3c33e78296898facbedee31ed39e4d547740ab9e5751"
+}

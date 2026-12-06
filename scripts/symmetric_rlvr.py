@@ -18,7 +18,20 @@ from rl.equality_explorer.qlora_oracle import TrainingOracle, training_records
 from scripts import replicate
 
 
-def share_group_credit(scores):
+def escape_correctness(verdict, score):
+    """Return bounded correctness credit only for explicit nonmembership in CanDis."""
+    if not score["strict_accepted"]:
+        return 0., "unverified"
+    if score["novelty_eligible"]:
+        # This is the native scope-3/SAT/Rewarder and canonical mismatch gate,
+        # before the independent normalized input, teacher and repeat exclusions.
+        return float(verdict["correctness_reward"]), "outside_candis"
+    if verdict.get("canonical_equal") is True or verdict.get("command_rules"):
+        return 0., "recognized_by_candis"
+    return 0., "unknown_membership"
+
+
+def share_group_credit(scores, correctness_policy="all-verified"):
     """Pool only normalized typed repeats and eligible novelty within one input."""
     typed = defaultdict(list)
     for draw in scores:
@@ -42,19 +55,23 @@ def share_group_credit(scores):
             s["novelty_decision"] = "shared_new_key" if novelty else "previously_rewarded_key"
     for draw in scores:
         score = draw["training_reward"]
+        if correctness_policy == "candis-escape":
+            score["correctness_reward"], score["correctness_gate"] = escape_correctness(draw["verification"], score)
+        elif correctness_policy != "all-verified":
+            raise ValueError(f"Unknown correctness policy: {correctness_policy}")
         score["reward"] = math.fsum(score[k] for k in (
             "syntax_reward", "correctness_reward", "untyped_reward", "repeat_reward", "novelty_reward"))
         draw["reward"] = score["reward"]
     return scores
 
 
-def score_group(oracle, row, texts):
+def score_group(oracle, row, texts, correctness_policy="all-verified"):
     # The original oracle owns all parsed/typed/SAT checks and the next-group
     # controller. Make its state transitions deterministic for a given multiset.
     order = sorted(range(len(texts)), key=texts.__getitem__)
     canonical_scores, controller = oracle.score_group(row, [texts[i] for i in order])
     restored = [None] * len(texts)
-    for index, score in zip(order, share_group_credit(canonical_scores), strict=True):
+    for index, score in zip(order, share_group_credit(canonical_scores, correctness_policy), strict=True):
         restored[index] = score
     return restored, controller
 
@@ -166,7 +183,7 @@ def train(args):
             prompt = qwen.prompt_tokens(tokenizer, row)
             seed = qwen.stable_seed(args.seed, "qlora-rlvr", i, row["id"])
             texts, tokens, stopped, _ = qwen.sample(model, tokenizer, prompt, args, seed, record_probs=False)
-            scores, controller = score_group(oracle, row, texts)
+            scores, controller = score_group(oracle, row, texts, args.correctness_policy)
             rewards = [s["reward"] for s in scores]
             advantages = rloo(rewards)
             model.train()
@@ -216,6 +233,9 @@ def main():
     cli.add_argument("--max-length", type=int, default=2048)
     cli.add_argument("--seed", type=int, default=7493)
     cli.add_argument("--checkpoint-every", type=int, default=16)
+    cli.add_argument("--correctness-policy", choices=("candis-escape", "all-verified"),
+                     default="candis-escape", help="Gate correctness on an explicit CanDis mismatch (default), "
+                     "or reproduce the earlier reward for every verified equivalence.")
     cli.add_argument("--resume", action="store_true")
     args = cli.parse_args()
     if args.samples < 2 or min(args.rank,args.max_length,args.max_new_tokens,args.checkpoint_every,args.steps)<1:

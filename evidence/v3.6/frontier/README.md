@@ -34,10 +34,10 @@ for arm in symbolic-single symbolic-multi; do
 done
 for condition in open frontier; do
   python scripts/frontier_model.py --work "$WORK/inputs" --base "$BASE" --adapter "$DIRECT_ADAPTER" \
-    --condition "$condition" --output "$WORK/bm25-$condition"
+    --condition "$condition" --exclusion discoveries --output "$WORK/bm25-$condition"
 done
 python scripts/frontier_model.py --work "$WORK/inputs" --base "$BASE" --adapter "$RLOO_ADAPTER" \
-  --condition frontier --output "$WORK/bm25-frontier-rloo"
+  --condition frontier --exclusion discoveries --output "$WORK/bm25-frontier-rloo"
 ```
 
 [Matched feedback and bank construction](../../../docs/hybrid.md) · [Group-credit trainer and direct model evaluation](../../../docs/symmetric-rlvr.md).

@@ -1,0 +1,2760 @@
+{
+  "arms": {
+    "residual-escape-all": {
+      "combined": {
+        "all": {
+          "discoveries": 1487,
+          "hit_inputs": 273,
+          "inputs": 649,
+          "neural_discoveries": 97,
+          "off_menu_inputs": 254,
+          "off_menu_neural": 88,
+          "outside_full_menu": 1235
+        },
+        "alloy4fun": {
+          "discoveries": 697,
+          "hit_inputs": 112,
+          "inputs": 303,
+          "neural_discoveries": 60,
+          "off_menu_inputs": 105,
+          "off_menu_neural": 54,
+          "outside_full_menu": 609
+        },
+        "synthetic": {
+          "discoveries": 790,
+          "hit_inputs": 161,
+          "inputs": 346,
+          "neural_discoveries": 37,
+          "off_menu_inputs": 149,
+          "off_menu_neural": 34,
+          "outside_full_menu": 626
+        }
+      },
+      "combined_concentration": {
+        "eligible_parents": 303,
+        "inputs_by_positive_yield": {
+          "1": 22,
+          "2": 30,
+          "3": 28,
+          "4": 38,
+          "5": 41,
+          "6": 32,
+          "7": 30,
+          "8": 15,
+          "9": 10,
+          "10": 6,
+          "11": 6,
+          "12": 1,
+          "13": 3,
+          "14": 3,
+          "15": 1,
+          "16": 3,
+          "17": 2,
+          "18": 2
+        },
+        "largest_single_input_yield": 18,
+        "largest_single_parent_yield": 35,
+        "parents_by_yield": {
+          "0": 126,
+          "1": 11,
+          "2": 15,
+          "3": 9,
+          "4": 19,
+          "5": 13,
+          "6": 11,
+          "7": 11,
+          "8": 10,
+          "9": 14,
+          "10": 11,
+          "11": 6,
+          "12": 6,
+          "13": 7,
+          "14": 11,
+          "15": 3,
+          "16": 5,
+          "17": 5,
+          "18": 4,
+          "21": 1,
+          "22": 3,
+          "32": 1,
+          "35": 1
+        },
+        "parents_reached": 177
+      },
+      "combined_costs": {
+        "allocated_slots": 41536,
+        "discoveries": 1487,
+        "gpu_s": 2724.415030456543,
+        "inputs_hit": 273,
+        "sat_calls": 142891,
+        "wall_s": 3572.203110413
+      },
+      "costs": {
+        "batched_generation_steps": 51503,
+        "decoder_batches": 672,
+        "executed": 6633,
+        "gpu_stream_seconds": 2720.3273007201956,
+        "inclusive_gpu_seconds": 2724.415030456543,
+        "inclusive_wall_seconds": 2901.4927134799946,
+        "reserved_gpu_seconds": 2896.3093805549943,
+        "rewarder_sat_calls": 17084,
+        "sat_calls": 34970,
+        "slots": 20768,
+        "wall_seconds": 2891.1453859519934
+      },
+      "draws_sha256": "9e4737f4114bbc8d6c991fd4898ff2f55d8e7448059132f074f2c2247a191b95",
+      "full_root_sensitivity": {
+        "neural_draws_on_still_empty": 4776,
+        "on_still_empty": {
+          "all": {
+            "discoveries": 365,
+            "hit_inputs": 55,
+            "inputs": 406,
+            "neural_discoveries": 84,
+            "off_menu_inputs": 55,
+            "off_menu_neural": 84,
+            "outside_full_menu": 365
+          },
+          "alloy4fun": {
+            "discoveries": 267,
+            "hit_inputs": 34,
+            "inputs": 216,
+            "neural_discoveries": 54,
+            "off_menu_inputs": 34,
+            "off_menu_neural": 54,
+            "outside_full_menu": 267
+          },
+          "synthetic": {
+            "discoveries": 98,
+            "hit_inputs": 21,
+            "inputs": 190,
+            "neural_discoveries": 30,
+            "off_menu_inputs": 21,
+            "off_menu_neural": 30,
+            "outside_full_menu": 98
+          }
+        },
+        "shared_inputs": 10,
+        "shared_pairs": 9,
+        "union_on_primary_residual": {
+          "all": {
+            "discoveries": 448,
+            "hit_inputs": 90,
+            "inputs": 441,
+            "neural_discoveries": 97,
+            "off_menu_inputs": 65,
+            "off_menu_neural": 88,
+            "outside_full_menu": 413
+          },
+          "alloy4fun": {
+            "discoveries": 315,
+            "hit_inputs": 49,
+            "inputs": 231,
+            "neural_discoveries": 60,
+            "off_menu_inputs": 40,
+            "off_menu_neural": 54,
+            "outside_full_menu": 300
+          },
+          "synthetic": {
+            "discoveries": 133,
+            "hit_inputs": 41,
+            "inputs": 210,
+            "neural_discoveries": 37,
+            "off_menu_inputs": 25,
+            "off_menu_neural": 34,
+            "outside_full_menu": 113
+          }
+        }
+      },
+      "prefixes": {
+        "1": {
+          "body_tokens": 13917,
+          "evaluated": 441,
+          "exact_neural_body_repeats": 0,
+          "exact_typed_repeats": 0,
+          "exact_untyped_repeats": 0,
+          "generated_tokens": 14350,
+          "model_discoveries": 12,
+          "model_draws": 441,
+          "model_horizon_completions": 8,
+          "model_typed": 361,
+          "outcome": {
+            "all": {
+              "discoveries": 12,
+              "hit_inputs": 12,
+              "inputs": 441,
+              "neural_discoveries": 12,
+              "off_menu_inputs": 10,
+              "off_menu_neural": 10,
+              "outside_full_menu": 10
+            },
+            "alloy4fun": {
+              "discoveries": 10,
+              "hit_inputs": 10,
+              "inputs": 231,
+              "neural_discoveries": 10,
+              "off_menu_inputs": 8,
+              "off_menu_neural": 8,
+              "outside_full_menu": 8
+            },
+            "synthetic": {
+              "discoveries": 2,
+              "hit_inputs": 2,
+              "inputs": 210,
+              "neural_discoveries": 2,
+              "off_menu_inputs": 2,
+              "off_menu_neural": 2,
+              "outside_full_menu": 2
+            }
+          },
+          "repeated_neural_text": 0,
+          "same_text_new_tokenization": 0,
+          "slots": 441,
+          "typed_normalized_repeats": 90,
+          "typed_repeat_new_body": 90
+        },
+        "4": {
+          "body_tokens": 60482,
+          "evaluated": 2077,
+          "exact_neural_body_repeats": 0,
+          "exact_typed_repeats": 0,
+          "exact_untyped_repeats": 0,
+          "generated_tokens": 62180,
+          "model_discoveries": 37,
+          "model_draws": 1764,
+          "model_horizon_completions": 66,
+          "model_typed": 1286,
+          "outcome": {
+            "all": {
+              "discoveries": 107,
+              "hit_inputs": 33,
+              "inputs": 441,
+              "neural_discoveries": 37,
+              "off_menu_inputs": 33,
+              "off_menu_neural": 33,
+              "outside_full_menu": 103
+            },
+            "alloy4fun": {
+              "discoveries": 83,
+              "hit_inputs": 25,
+              "inputs": 231,
+              "neural_discoveries": 27,
+              "off_menu_inputs": 25,
+              "off_menu_neural": 23,
+              "outside_full_menu": 79
+            },
+            "synthetic": {
+              "discoveries": 24,
+              "hit_inputs": 8,
+              "inputs": 210,
+              "neural_discoveries": 10,
+              "off_menu_inputs": 8,
+              "off_menu_neural": 10,
+              "outside_full_menu": 24
+            }
+          },
+          "repeated_neural_text": 79,
+          "same_text_new_tokenization": 79,
+          "slots": 7056,
+          "typed_normalized_repeats": 415,
+          "typed_repeat_new_body": 415
+        },
+        "8": {
+          "body_tokens": 129664,
+          "evaluated": 4348,
+          "exact_neural_body_repeats": 0,
+          "exact_typed_repeats": 0,
+          "exact_untyped_repeats": 0,
+          "generated_tokens": 133004,
+          "model_discoveries": 68,
+          "model_draws": 3528,
+          "model_horizon_completions": 188,
+          "model_typed": 2341,
+          "outcome": {
+            "all": {
+              "discoveries": 262,
+              "hit_inputs": 49,
+              "inputs": 441,
+              "neural_discoveries": 68,
+              "off_menu_inputs": 49,
+              "off_menu_neural": 63,
+              "outside_full_menu": 257
+            },
+            "alloy4fun": {
+              "discoveries": 197,
+              "hit_inputs": 32,
+              "inputs": 231,
+              "neural_discoveries": 45,
+              "off_menu_inputs": 32,
+              "off_menu_neural": 41,
+              "outside_full_menu": 193
+            },
+            "synthetic": {
+              "discoveries": 65,
+              "hit_inputs": 17,
+              "inputs": 210,
+              "neural_discoveries": 23,
+              "off_menu_inputs": 17,
+              "off_menu_neural": 22,
+              "outside_full_menu": 64
+            }
+          },
+          "repeated_neural_text": 196,
+          "same_text_new_tokenization": 196,
+          "slots": 14112,
+          "typed_normalized_repeats": 805,
+          "typed_repeat_new_body": 805
+        },
+        "11": {
+          "body_tokens": 184477,
+          "evaluated": 6152,
+          "exact_neural_body_repeats": 0,
+          "exact_typed_repeats": 0,
+          "exact_untyped_repeats": 0,
+          "generated_tokens": 189026,
+          "model_discoveries": 88,
+          "model_draws": 4851,
+          "model_horizon_completions": 302,
+          "model_typed": 3092,
+          "outcome": {
+            "all": {
+              "discoveries": 390,
+              "hit_inputs": 60,
+              "inputs": 441,
+              "neural_discoveries": 88,
+              "off_menu_inputs": 59,
+              "off_menu_neural": 79,
+              "outside_full_menu": 381
+            },
+            "alloy4fun": {
+              "discoveries": 291,
+              "hit_inputs": 39,
+              "inputs": 231,
+              "neural_discoveries": 58,
+              "off_menu_inputs": 38,
+              "off_menu_neural": 52,
+              "outside_full_menu": 285
+            },
+            "synthetic": {
+              "discoveries": 99,
+              "hit_inputs": 21,
+              "inputs": 210,
+              "neural_discoveries": 30,
+              "off_menu_inputs": 21,
+              "off_menu_neural": 27,
+              "outside_full_menu": 96
+            }
+          },
+          "repeated_neural_text": 285,
+          "same_text_new_tokenization": 285,
+          "slots": 19404,
+          "typed_normalized_repeats": 1117,
+          "typed_repeat_new_body": 1117
+        },
+        "12": {
+          "body_tokens": 198746,
+          "evaluated": 6633,
+          "exact_neural_body_repeats": 0,
+          "exact_typed_repeats": 0,
+          "exact_untyped_repeats": 0,
+          "generated_tokens": 203609,
+          "model_discoveries": 97,
+          "model_draws": 5192,
+          "model_horizon_completions": 329,
+          "model_typed": 3269,
+          "outcome": {
+            "all": {
+              "discoveries": 422,
+              "hit_inputs": 65,
+              "inputs": 441,
+              "neural_discoveries": 97,
+              "off_menu_inputs": 65,
+              "off_menu_neural": 88,
+              "outside_full_menu": 413
+            },
+            "alloy4fun": {
+              "discoveries": 306,
+              "hit_inputs": 40,
+              "inputs": 231,
+              "neural_discoveries": 60,
+              "off_menu_inputs": 40,
+              "off_menu_neural": 54,
+              "outside_full_menu": 300
+            },
+            "synthetic": {
+              "discoveries": 116,
+              "hit_inputs": 25,
+              "inputs": 210,
+              "neural_discoveries": 37,
+              "off_menu_inputs": 25,
+              "off_menu_neural": 34,
+              "outside_full_menu": 113
+            }
+          },
+          "repeated_neural_text": 310,
+          "same_text_new_tokenization": 310,
+          "slots": 20768,
+          "typed_normalized_repeats": 1185,
+          "typed_repeat_new_body": 1185
+        }
+      },
+      "protocol_sha256": "309ab4cdc6e3d2f8f7ac0f8afa9461db9471ea6c61f4bfcc71fd78f2bd7b2ea8",
+      "repeats": {
+        "all": {
+          "body_tokens": 198746,
+          "exact_neural_body_repeats": 0,
+          "exact_typed_repeats": 0,
+          "exact_untyped_repeats": 0,
+          "generated_tokens": 203609,
+          "model_discoveries": 97,
+          "model_draws": 5192,
+          "model_horizon_completions": 329,
+          "model_typed": 3269,
+          "repeated_neural_text": 310,
+          "same_text_new_tokenization": 310,
+          "typed_normalized_repeats": 1185,
+          "typed_repeat_new_body": 1185
+        },
+        "alloy4fun": {
+          "body_tokens": 87085,
+          "exact_neural_body_repeats": 0,
+          "exact_typed_repeats": 0,
+          "exact_untyped_repeats": 0,
+          "generated_tokens": 89682,
+          "model_discoveries": 60,
+          "model_draws": 2722,
+          "model_horizon_completions": 125,
+          "model_typed": 1724,
+          "repeated_neural_text": 148,
+          "same_text_new_tokenization": 148,
+          "typed_normalized_repeats": 578,
+          "typed_repeat_new_body": 578
+        },
+        "synthetic": {
+          "body_tokens": 111661,
+          "exact_neural_body_repeats": 0,
+          "exact_typed_repeats": 0,
+          "exact_untyped_repeats": 0,
+          "generated_tokens": 113927,
+          "model_discoveries": 37,
+          "model_draws": 2470,
+          "model_horizon_completions": 204,
+          "model_typed": 1545,
+          "repeated_neural_text": 162,
+          "same_text_new_tokenization": 162,
+          "typed_normalized_repeats": 607,
+          "typed_repeat_new_body": 607
+        }
+      },
+      "residual": {
+        "all": {
+          "discoveries": 422,
+          "hit_inputs": 65,
+          "inputs": 441,
+          "neural_discoveries": 97,
+          "off_menu_inputs": 65,
+          "off_menu_neural": 88,
+          "outside_full_menu": 413
+        },
+        "alloy4fun": {
+          "discoveries": 306,
+          "hit_inputs": 40,
+          "inputs": 231,
+          "neural_discoveries": 60,
+          "off_menu_inputs": 40,
+          "off_menu_neural": 54,
+          "outside_full_menu": 300
+        },
+        "synthetic": {
+          "discoveries": 116,
+          "hit_inputs": 25,
+          "inputs": 210,
+          "neural_discoveries": 37,
+          "off_menu_inputs": 25,
+          "off_menu_neural": 34,
+          "outside_full_menu": 113
+        }
+      },
+      "residual_concentration": {
+        "eligible_parents": 244,
+        "inputs_by_positive_yield": {
+          "1": 5,
+          "2": 9,
+          "3": 5,
+          "4": 6,
+          "5": 7,
+          "6": 5,
+          "7": 8,
+          "8": 3,
+          "9": 4,
+          "10": 2,
+          "11": 3,
+          "13": 1,
+          "14": 2,
+          "16": 2,
+          "17": 1,
+          "18": 2
+        },
+        "largest_single_input_yield": 18,
+        "largest_single_parent_yield": 22,
+        "parents_by_yield": {
+          "0": 186,
+          "1": 4,
+          "2": 8,
+          "3": 4,
+          "4": 6,
+          "5": 4,
+          "6": 3,
+          "7": 6,
+          "8": 4,
+          "9": 4,
+          "11": 5,
+          "13": 1,
+          "14": 2,
+          "15": 1,
+          "16": 2,
+          "17": 1,
+          "18": 2,
+          "22": 1
+        },
+        "parents_reached": 58
+      },
+      "slot_prefixes": {
+        "1": {
+          "evaluated": 441,
+          "neural_draws": 441,
+          "outcome": {
+            "all": {
+              "discoveries": 12,
+              "hit_inputs": 12,
+              "inputs": 441,
+              "neural_discoveries": 12,
+              "off_menu_inputs": 10,
+              "off_menu_neural": 10,
+              "outside_full_menu": 10
+            },
+            "alloy4fun": {
+              "discoveries": 10,
+              "hit_inputs": 10,
+              "inputs": 231,
+              "neural_discoveries": 10,
+              "off_menu_inputs": 8,
+              "off_menu_neural": 8,
+              "outside_full_menu": 8
+            },
+            "synthetic": {
+              "discoveries": 2,
+              "hit_inputs": 2,
+              "inputs": 210,
+              "neural_discoveries": 2,
+              "off_menu_inputs": 2,
+              "off_menu_neural": 2,
+              "outside_full_menu": 2
+            }
+          },
+          "slots": 441
+        },
+        "4": {
+          "evaluated": 924,
+          "neural_draws": 882,
+          "outcome": {
+            "all": {
+              "discoveries": 34,
+              "hit_inputs": 21,
+              "inputs": 441,
+              "neural_discoveries": 22,
+              "off_menu_inputs": 20,
+              "off_menu_neural": 18,
+              "outside_full_menu": 30
+            },
+            "alloy4fun": {
+              "discoveries": 26,
+              "hit_inputs": 16,
+              "inputs": 231,
+              "neural_discoveries": 17,
+              "off_menu_inputs": 15,
+              "off_menu_neural": 13,
+              "outside_full_menu": 22
+            },
+            "synthetic": {
+              "discoveries": 8,
+              "hit_inputs": 5,
+              "inputs": 210,
+              "neural_discoveries": 5,
+              "off_menu_inputs": 5,
+              "off_menu_neural": 5,
+              "outside_full_menu": 8
+            }
+          },
+          "slots": 1764
+        },
+        "8": {
+          "evaluated": 1008,
+          "neural_draws": 882,
+          "outcome": {
+            "all": {
+              "discoveries": 53,
+              "hit_inputs": 21,
+              "inputs": 441,
+              "neural_discoveries": 22,
+              "off_menu_inputs": 21,
+              "off_menu_neural": 18,
+              "outside_full_menu": 49
+            },
+            "alloy4fun": {
+              "discoveries": 41,
+              "hit_inputs": 16,
+              "inputs": 231,
+              "neural_discoveries": 17,
+              "off_menu_inputs": 16,
+              "off_menu_neural": 13,
+              "outside_full_menu": 37
+            },
+            "synthetic": {
+              "discoveries": 12,
+              "hit_inputs": 5,
+              "inputs": 210,
+              "neural_discoveries": 5,
+              "off_menu_inputs": 5,
+              "off_menu_neural": 5,
+              "outside_full_menu": 12
+            }
+          },
+          "slots": 3528
+        },
+        "16": {
+          "evaluated": 2077,
+          "neural_draws": 1764,
+          "outcome": {
+            "all": {
+              "discoveries": 107,
+              "hit_inputs": 33,
+              "inputs": 441,
+              "neural_discoveries": 37,
+              "off_menu_inputs": 33,
+              "off_menu_neural": 33,
+              "outside_full_menu": 103
+            },
+            "alloy4fun": {
+              "discoveries": 83,
+              "hit_inputs": 25,
+              "inputs": 231,
+              "neural_discoveries": 27,
+              "off_menu_inputs": 25,
+              "off_menu_neural": 23,
+              "outside_full_menu": 79
+            },
+            "synthetic": {
+              "discoveries": 24,
+              "hit_inputs": 8,
+              "inputs": 210,
+              "neural_discoveries": 10,
+              "off_menu_inputs": 8,
+              "off_menu_neural": 10,
+              "outside_full_menu": 24
+            }
+          },
+          "slots": 7056
+        },
+        "32": {
+          "evaluated": 4348,
+          "neural_draws": 3528,
+          "outcome": {
+            "all": {
+              "discoveries": 262,
+              "hit_inputs": 49,
+              "inputs": 441,
+              "neural_discoveries": 68,
+              "off_menu_inputs": 49,
+              "off_menu_neural": 63,
+              "outside_full_menu": 257
+            },
+            "alloy4fun": {
+              "discoveries": 197,
+              "hit_inputs": 32,
+              "inputs": 231,
+              "neural_discoveries": 45,
+              "off_menu_inputs": 32,
+              "off_menu_neural": 41,
+              "outside_full_menu": 193
+            },
+            "synthetic": {
+              "discoveries": 65,
+              "hit_inputs": 17,
+              "inputs": 210,
+              "neural_discoveries": 23,
+              "off_menu_inputs": 17,
+              "off_menu_neural": 22,
+              "outside_full_menu": 64
+            }
+          },
+          "slots": 14112
+        },
+        "44": {
+          "evaluated": 6152,
+          "neural_draws": 4851,
+          "outcome": {
+            "all": {
+              "discoveries": 390,
+              "hit_inputs": 60,
+              "inputs": 441,
+              "neural_discoveries": 88,
+              "off_menu_inputs": 59,
+              "off_menu_neural": 79,
+              "outside_full_menu": 381
+            },
+            "alloy4fun": {
+              "discoveries": 291,
+              "hit_inputs": 39,
+              "inputs": 231,
+              "neural_discoveries": 58,
+              "off_menu_inputs": 38,
+              "off_menu_neural": 52,
+              "outside_full_menu": 285
+            },
+            "synthetic": {
+              "discoveries": 99,
+              "hit_inputs": 21,
+              "inputs": 210,
+              "neural_discoveries": 30,
+              "off_menu_inputs": 21,
+              "off_menu_neural": 27,
+              "outside_full_menu": 96
+            }
+          },
+          "slots": 19404
+        },
+        "48": {
+          "evaluated": 6633,
+          "neural_draws": 5192,
+          "outcome": {
+            "all": {
+              "discoveries": 422,
+              "hit_inputs": 65,
+              "inputs": 441,
+              "neural_discoveries": 97,
+              "off_menu_inputs": 65,
+              "off_menu_neural": 88,
+              "outside_full_menu": 413
+            },
+            "alloy4fun": {
+              "discoveries": 306,
+              "hit_inputs": 40,
+              "inputs": 231,
+              "neural_discoveries": 60,
+              "off_menu_inputs": 40,
+              "off_menu_neural": 54,
+              "outside_full_menu": 300
+            },
+            "synthetic": {
+              "discoveries": 116,
+              "hit_inputs": 25,
+              "inputs": 210,
+              "neural_discoveries": 37,
+              "off_menu_inputs": 25,
+              "off_menu_neural": 34,
+              "outside_full_menu": 113
+            }
+          },
+          "slots": 20768
+        }
+      }
+    },
+    "residual-rloo-all": {
+      "combined": {
+        "all": {
+          "discoveries": 1402,
+          "hit_inputs": 267,
+          "inputs": 649,
+          "neural_discoveries": 87,
+          "off_menu_inputs": 247,
+          "off_menu_neural": 79,
+          "outside_full_menu": 1151
+        },
+        "alloy4fun": {
+          "discoveries": 617,
+          "hit_inputs": 108,
+          "inputs": 303,
+          "neural_discoveries": 57,
+          "off_menu_inputs": 100,
+          "off_menu_neural": 52,
+          "outside_full_menu": 530
+        },
+        "synthetic": {
+          "discoveries": 785,
+          "hit_inputs": 159,
+          "inputs": 346,
+          "neural_discoveries": 30,
+          "off_menu_inputs": 147,
+          "off_menu_neural": 27,
+          "outside_full_menu": 621
+        }
+      },
+      "combined_concentration": {
+        "eligible_parents": 303,
+        "inputs_by_positive_yield": {
+          "1": 21,
+          "2": 32,
+          "3": 31,
+          "4": 35,
+          "5": 39,
+          "6": 33,
+          "7": 25,
+          "8": 19,
+          "9": 7,
+          "10": 9,
+          "11": 5,
+          "12": 1,
+          "13": 4,
+          "14": 2,
+          "15": 1,
+          "16": 2,
+          "17": 1
+        },
+        "largest_single_input_yield": 17,
+        "largest_single_parent_yield": 35,
+        "parents_by_yield": {
+          "0": 134,
+          "1": 10,
+          "2": 11,
+          "3": 12,
+          "4": 15,
+          "5": 12,
+          "6": 13,
+          "7": 13,
+          "8": 10,
+          "9": 12,
+          "10": 13,
+          "11": 5,
+          "12": 8,
+          "13": 9,
+          "14": 7,
+          "15": 2,
+          "16": 5,
+          "17": 3,
+          "18": 5,
+          "21": 1,
+          "22": 1,
+          "32": 1,
+          "35": 1
+        },
+        "parents_reached": 169
+      },
+      "combined_costs": {
+        "allocated_slots": 41536,
+        "discoveries": 1402,
+        "gpu_s": 2646.1870671386714,
+        "inputs_hit": 267,
+        "sat_calls": 140494,
+        "wall_s": 3498.0272062280055
+      },
+      "costs": {
+        "batched_generation_steps": 51631,
+        "decoder_batches": 672,
+        "executed": 6435,
+        "gpu_stream_seconds": 2642.2783708496,
+        "inclusive_gpu_seconds": 2646.1870671386714,
+        "inclusive_wall_seconds": 2827.316809295,
+        "reserved_gpu_seconds": 2810.194344891999,
+        "rewarder_sat_calls": 16023,
+        "sat_calls": 32573,
+        "slots": 20768,
+        "wall_seconds": 2805.068125858998
+      },
+      "draws_sha256": "4094ddd37fec0341285e097cfc714ea169757a219e471ba4e829cd29c7fdb64c",
+      "full_root_sensitivity": {
+        "neural_draws_on_still_empty": 4776,
+        "on_still_empty": {
+          "all": {
+            "discoveries": 299,
+            "hit_inputs": 49,
+            "inputs": 406,
+            "neural_discoveries": 75,
+            "off_menu_inputs": 49,
+            "off_menu_neural": 75,
+            "outside_full_menu": 299
+          },
+          "alloy4fun": {
+            "discoveries": 209,
+            "hit_inputs": 31,
+            "inputs": 216,
+            "neural_discoveries": 52,
+            "off_menu_inputs": 31,
+            "off_menu_neural": 52,
+            "outside_full_menu": 209
+          },
+          "synthetic": {
+            "discoveries": 90,
+            "hit_inputs": 18,
+            "inputs": 190,
+            "neural_discoveries": 23,
+            "off_menu_inputs": 18,
+            "off_menu_neural": 23,
+            "outside_full_menu": 90
+          }
+        },
+        "shared_inputs": 10,
+        "shared_pairs": 8,
+        "union_on_primary_residual": {
+          "all": {
+            "discoveries": 364,
+            "hit_inputs": 84,
+            "inputs": 441,
+            "neural_discoveries": 87,
+            "off_menu_inputs": 58,
+            "off_menu_neural": 79,
+            "outside_full_menu": 329
+          },
+          "alloy4fun": {
+            "discoveries": 236,
+            "hit_inputs": 46,
+            "inputs": 231,
+            "neural_discoveries": 57,
+            "off_menu_inputs": 35,
+            "off_menu_neural": 52,
+            "outside_full_menu": 221
+          },
+          "synthetic": {
+            "discoveries": 128,
+            "hit_inputs": 38,
+            "inputs": 210,
+            "neural_discoveries": 30,
+            "off_menu_inputs": 23,
+            "off_menu_neural": 27,
+            "outside_full_menu": 108
+          }
+        }
+      },
+      "prefixes": {
+        "1": {
+          "body_tokens": 13766,
+          "evaluated": 441,
+          "exact_neural_body_repeats": 0,
+          "exact_typed_repeats": 0,
+          "exact_untyped_repeats": 0,
+          "generated_tokens": 14202,
+          "model_discoveries": 12,
+          "model_draws": 441,
+          "model_horizon_completions": 5,
+          "model_typed": 366,
+          "outcome": {
+            "all": {
+              "discoveries": 12,
+              "hit_inputs": 12,
+              "inputs": 441,
+              "neural_discoveries": 12,
+              "off_menu_inputs": 11,
+              "off_menu_neural": 11,
+              "outside_full_menu": 11
+            },
+            "alloy4fun": {
+              "discoveries": 9,
+              "hit_inputs": 9,
+              "inputs": 231,
+              "neural_discoveries": 9,
+              "off_menu_inputs": 8,
+              "off_menu_neural": 8,
+              "outside_full_menu": 8
+            },
+            "synthetic": {
+              "discoveries": 3,
+              "hit_inputs": 3,
+              "inputs": 210,
+              "neural_discoveries": 3,
+              "off_menu_inputs": 3,
+              "off_menu_neural": 3,
+              "outside_full_menu": 3
+            }
+          },
+          "repeated_neural_text": 0,
+          "same_text_new_tokenization": 0,
+          "slots": 441,
+          "typed_normalized_repeats": 94,
+          "typed_repeat_new_body": 94
+        },
+        "4": {
+          "body_tokens": 59662,
+          "evaluated": 2023,
+          "exact_neural_body_repeats": 0,
+          "exact_typed_repeats": 0,
+          "exact_untyped_repeats": 0,
+          "generated_tokens": 61374,
+          "model_discoveries": 29,
+          "model_draws": 1764,
+          "model_horizon_completions": 52,
+          "model_typed": 1314,
+          "outcome": {
+            "all": {
+              "discoveries": 82,
+              "hit_inputs": 27,
+              "inputs": 441,
+              "neural_discoveries": 29,
+              "off_menu_inputs": 27,
+              "off_menu_neural": 26,
+              "outside_full_menu": 79
+            },
+            "alloy4fun": {
+              "discoveries": 59,
+              "hit_inputs": 18,
+              "inputs": 231,
+              "neural_discoveries": 19,
+              "off_menu_inputs": 18,
+              "off_menu_neural": 16,
+              "outside_full_menu": 56
+            },
+            "synthetic": {
+              "discoveries": 23,
+              "hit_inputs": 9,
+              "inputs": 210,
+              "neural_discoveries": 10,
+              "off_menu_inputs": 9,
+              "off_menu_neural": 10,
+              "outside_full_menu": 23
+            }
+          },
+          "repeated_neural_text": 107,
+          "same_text_new_tokenization": 107,
+          "slots": 7056,
+          "typed_normalized_repeats": 461,
+          "typed_repeat_new_body": 461
+        },
+        "8": {
+          "body_tokens": 129395,
+          "evaluated": 4231,
+          "exact_neural_body_repeats": 0,
+          "exact_typed_repeats": 0,
+          "exact_untyped_repeats": 0,
+          "generated_tokens": 132748,
+          "model_discoveries": 58,
+          "model_draws": 3528,
+          "model_horizon_completions": 175,
+          "model_typed": 2356,
+          "outcome": {
+            "all": {
+              "discoveries": 204,
+              "hit_inputs": 42,
+              "inputs": 441,
+              "neural_discoveries": 58,
+              "off_menu_inputs": 42,
+              "off_menu_neural": 53,
+              "outside_full_menu": 199
+            },
+            "alloy4fun": {
+              "discoveries": 139,
+              "hit_inputs": 24,
+              "inputs": 231,
+              "neural_discoveries": 38,
+              "off_menu_inputs": 24,
+              "off_menu_neural": 35,
+              "outside_full_menu": 136
+            },
+            "synthetic": {
+              "discoveries": 65,
+              "hit_inputs": 18,
+              "inputs": 210,
+              "neural_discoveries": 20,
+              "off_menu_inputs": 18,
+              "off_menu_neural": 18,
+              "outside_full_menu": 63
+            }
+          },
+          "repeated_neural_text": 249,
+          "same_text_new_tokenization": 249,
+          "slots": 14112,
+          "typed_normalized_repeats": 865,
+          "typed_repeat_new_body": 865
+        },
+        "11": {
+          "body_tokens": 185300,
+          "evaluated": 5973,
+          "exact_neural_body_repeats": 0,
+          "exact_typed_repeats": 0,
+          "exact_untyped_repeats": 0,
+          "generated_tokens": 189849,
+          "model_discoveries": 80,
+          "model_draws": 4851,
+          "model_horizon_completions": 302,
+          "model_typed": 3087,
+          "outcome": {
+            "all": {
+              "discoveries": 310,
+              "hit_inputs": 55,
+              "inputs": 441,
+              "neural_discoveries": 80,
+              "off_menu_inputs": 55,
+              "off_menu_neural": 73,
+              "outside_full_menu": 303
+            },
+            "alloy4fun": {
+              "discoveries": 211,
+              "hit_inputs": 35,
+              "inputs": 231,
+              "neural_discoveries": 54,
+              "off_menu_inputs": 35,
+              "off_menu_neural": 50,
+              "outside_full_menu": 207
+            },
+            "synthetic": {
+              "discoveries": 99,
+              "hit_inputs": 20,
+              "inputs": 210,
+              "neural_discoveries": 26,
+              "off_menu_inputs": 20,
+              "off_menu_neural": 23,
+              "outside_full_menu": 96
+            }
+          },
+          "repeated_neural_text": 343,
+          "same_text_new_tokenization": 343,
+          "slots": 19404,
+          "typed_normalized_repeats": 1168,
+          "typed_repeat_new_body": 1168
+        },
+        "12": {
+          "body_tokens": 199754,
+          "evaluated": 6435,
+          "exact_neural_body_repeats": 0,
+          "exact_typed_repeats": 0,
+          "exact_untyped_repeats": 0,
+          "generated_tokens": 204609,
+          "model_discoveries": 87,
+          "model_draws": 5192,
+          "model_horizon_completions": 337,
+          "model_typed": 3257,
+          "outcome": {
+            "all": {
+              "discoveries": 337,
+              "hit_inputs": 59,
+              "inputs": 441,
+              "neural_discoveries": 87,
+              "off_menu_inputs": 58,
+              "off_menu_neural": 79,
+              "outside_full_menu": 329
+            },
+            "alloy4fun": {
+              "discoveries": 226,
+              "hit_inputs": 36,
+              "inputs": 231,
+              "neural_discoveries": 57,
+              "off_menu_inputs": 35,
+              "off_menu_neural": 52,
+              "outside_full_menu": 221
+            },
+            "synthetic": {
+              "discoveries": 111,
+              "hit_inputs": 23,
+              "inputs": 210,
+              "neural_discoveries": 30,
+              "off_menu_inputs": 23,
+              "off_menu_neural": 27,
+              "outside_full_menu": 108
+            }
+          },
+          "repeated_neural_text": 374,
+          "same_text_new_tokenization": 374,
+          "slots": 20768,
+          "typed_normalized_repeats": 1233,
+          "typed_repeat_new_body": 1233
+        }
+      },
+      "protocol_sha256": "1dcff2e272ccd621268f49ff99f6114e9f5d4aab14afd11e3f1019439ac2049c",
+      "repeats": {
+        "all": {
+          "body_tokens": 199754,
+          "exact_neural_body_repeats": 0,
+          "exact_typed_repeats": 0,
+          "exact_untyped_repeats": 0,
+          "generated_tokens": 204609,
+          "model_discoveries": 87,
+          "model_draws": 5192,
+          "model_horizon_completions": 337,
+          "model_typed": 3257,
+          "repeated_neural_text": 374,
+          "same_text_new_tokenization": 374,
+          "typed_normalized_repeats": 1233,
+          "typed_repeat_new_body": 1233
+        },
+        "alloy4fun": {
+          "body_tokens": 88133,
+          "exact_neural_body_repeats": 0,
+          "exact_typed_repeats": 0,
+          "exact_untyped_repeats": 0,
+          "generated_tokens": 90719,
+          "model_discoveries": 57,
+          "model_draws": 2722,
+          "model_horizon_completions": 136,
+          "model_typed": 1688,
+          "repeated_neural_text": 177,
+          "same_text_new_tokenization": 177,
+          "typed_normalized_repeats": 583,
+          "typed_repeat_new_body": 583
+        },
+        "synthetic": {
+          "body_tokens": 111621,
+          "exact_neural_body_repeats": 0,
+          "exact_typed_repeats": 0,
+          "exact_untyped_repeats": 0,
+          "generated_tokens": 113890,
+          "model_discoveries": 30,
+          "model_draws": 2470,
+          "model_horizon_completions": 201,
+          "model_typed": 1569,
+          "repeated_neural_text": 197,
+          "same_text_new_tokenization": 197,
+          "typed_normalized_repeats": 650,
+          "typed_repeat_new_body": 650
+        }
+      },
+      "residual": {
+        "all": {
+          "discoveries": 337,
+          "hit_inputs": 59,
+          "inputs": 441,
+          "neural_discoveries": 87,
+          "off_menu_inputs": 58,
+          "off_menu_neural": 79,
+          "outside_full_menu": 329
+        },
+        "alloy4fun": {
+          "discoveries": 226,
+          "hit_inputs": 36,
+          "inputs": 231,
+          "neural_discoveries": 57,
+          "off_menu_inputs": 35,
+          "off_menu_neural": 52,
+          "outside_full_menu": 221
+        },
+        "synthetic": {
+          "discoveries": 111,
+          "hit_inputs": 23,
+          "inputs": 210,
+          "neural_discoveries": 30,
+          "off_menu_inputs": 23,
+          "off_menu_neural": 27,
+          "outside_full_menu": 108
+        }
+      },
+      "residual_concentration": {
+        "eligible_parents": 244,
+        "inputs_by_positive_yield": {
+          "1": 4,
+          "2": 11,
+          "3": 8,
+          "4": 3,
+          "5": 5,
+          "6": 6,
+          "7": 3,
+          "8": 7,
+          "9": 1,
+          "10": 5,
+          "11": 2,
+          "13": 2,
+          "14": 1,
+          "16": 1
+        },
+        "largest_single_input_yield": 16,
+        "largest_single_parent_yield": 18,
+        "parents_by_yield": {
+          "0": 193,
+          "1": 4,
+          "2": 6,
+          "3": 8,
+          "4": 3,
+          "5": 3,
+          "6": 5,
+          "7": 2,
+          "8": 5,
+          "9": 1,
+          "10": 4,
+          "11": 2,
+          "12": 1,
+          "13": 2,
+          "14": 2,
+          "15": 1,
+          "16": 1,
+          "18": 1
+        },
+        "parents_reached": 51
+      },
+      "slot_prefixes": {
+        "1": {
+          "evaluated": 441,
+          "neural_draws": 441,
+          "outcome": {
+            "all": {
+              "discoveries": 12,
+              "hit_inputs": 12,
+              "inputs": 441,
+              "neural_discoveries": 12,
+              "off_menu_inputs": 11,
+              "off_menu_neural": 11,
+              "outside_full_menu": 11
+            },
+            "alloy4fun": {
+              "discoveries": 9,
+              "hit_inputs": 9,
+              "inputs": 231,
+              "neural_discoveries": 9,
+              "off_menu_inputs": 8,
+              "off_menu_neural": 8,
+              "outside_full_menu": 8
+            },
+            "synthetic": {
+              "discoveries": 3,
+              "hit_inputs": 3,
+              "inputs": 210,
+              "neural_discoveries": 3,
+              "off_menu_inputs": 3,
+              "off_menu_neural": 3,
+              "outside_full_menu": 3
+            }
+          },
+          "slots": 441
+        },
+        "4": {
+          "evaluated": 916,
+          "neural_draws": 882,
+          "outcome": {
+            "all": {
+              "discoveries": 23,
+              "hit_inputs": 17,
+              "inputs": 441,
+              "neural_discoveries": 17,
+              "off_menu_inputs": 16,
+              "off_menu_neural": 16,
+              "outside_full_menu": 22
+            },
+            "alloy4fun": {
+              "discoveries": 16,
+              "hit_inputs": 12,
+              "inputs": 231,
+              "neural_discoveries": 12,
+              "off_menu_inputs": 11,
+              "off_menu_neural": 11,
+              "outside_full_menu": 15
+            },
+            "synthetic": {
+              "discoveries": 7,
+              "hit_inputs": 5,
+              "inputs": 210,
+              "neural_discoveries": 5,
+              "off_menu_inputs": 5,
+              "off_menu_neural": 5,
+              "outside_full_menu": 7
+            }
+          },
+          "slots": 1764
+        },
+        "8": {
+          "evaluated": 984,
+          "neural_draws": 882,
+          "outcome": {
+            "all": {
+              "discoveries": 37,
+              "hit_inputs": 17,
+              "inputs": 441,
+              "neural_discoveries": 17,
+              "off_menu_inputs": 17,
+              "off_menu_neural": 16,
+              "outside_full_menu": 36
+            },
+            "alloy4fun": {
+              "discoveries": 27,
+              "hit_inputs": 12,
+              "inputs": 231,
+              "neural_discoveries": 12,
+              "off_menu_inputs": 12,
+              "off_menu_neural": 11,
+              "outside_full_menu": 26
+            },
+            "synthetic": {
+              "discoveries": 10,
+              "hit_inputs": 5,
+              "inputs": 210,
+              "neural_discoveries": 5,
+              "off_menu_inputs": 5,
+              "off_menu_neural": 5,
+              "outside_full_menu": 10
+            }
+          },
+          "slots": 3528
+        },
+        "16": {
+          "evaluated": 2023,
+          "neural_draws": 1764,
+          "outcome": {
+            "all": {
+              "discoveries": 82,
+              "hit_inputs": 27,
+              "inputs": 441,
+              "neural_discoveries": 29,
+              "off_menu_inputs": 27,
+              "off_menu_neural": 26,
+              "outside_full_menu": 79
+            },
+            "alloy4fun": {
+              "discoveries": 59,
+              "hit_inputs": 18,
+              "inputs": 231,
+              "neural_discoveries": 19,
+              "off_menu_inputs": 18,
+              "off_menu_neural": 16,
+              "outside_full_menu": 56
+            },
+            "synthetic": {
+              "discoveries": 23,
+              "hit_inputs": 9,
+              "inputs": 210,
+              "neural_discoveries": 10,
+              "off_menu_inputs": 9,
+              "off_menu_neural": 10,
+              "outside_full_menu": 23
+            }
+          },
+          "slots": 7056
+        },
+        "32": {
+          "evaluated": 4231,
+          "neural_draws": 3528,
+          "outcome": {
+            "all": {
+              "discoveries": 204,
+              "hit_inputs": 42,
+              "inputs": 441,
+              "neural_discoveries": 58,
+              "off_menu_inputs": 42,
+              "off_menu_neural": 53,
+              "outside_full_menu": 199
+            },
+            "alloy4fun": {
+              "discoveries": 139,
+              "hit_inputs": 24,
+              "inputs": 231,
+              "neural_discoveries": 38,
+              "off_menu_inputs": 24,
+              "off_menu_neural": 35,
+              "outside_full_menu": 136
+            },
+            "synthetic": {
+              "discoveries": 65,
+              "hit_inputs": 18,
+              "inputs": 210,
+              "neural_discoveries": 20,
+              "off_menu_inputs": 18,
+              "off_menu_neural": 18,
+              "outside_full_menu": 63
+            }
+          },
+          "slots": 14112
+        },
+        "44": {
+          "evaluated": 5973,
+          "neural_draws": 4851,
+          "outcome": {
+            "all": {
+              "discoveries": 310,
+              "hit_inputs": 55,
+              "inputs": 441,
+              "neural_discoveries": 80,
+              "off_menu_inputs": 55,
+              "off_menu_neural": 73,
+              "outside_full_menu": 303
+            },
+            "alloy4fun": {
+              "discoveries": 211,
+              "hit_inputs": 35,
+              "inputs": 231,
+              "neural_discoveries": 54,
+              "off_menu_inputs": 35,
+              "off_menu_neural": 50,
+              "outside_full_menu": 207
+            },
+            "synthetic": {
+              "discoveries": 99,
+              "hit_inputs": 20,
+              "inputs": 210,
+              "neural_discoveries": 26,
+              "off_menu_inputs": 20,
+              "off_menu_neural": 23,
+              "outside_full_menu": 96
+            }
+          },
+          "slots": 19404
+        },
+        "48": {
+          "evaluated": 6435,
+          "neural_draws": 5192,
+          "outcome": {
+            "all": {
+              "discoveries": 337,
+              "hit_inputs": 59,
+              "inputs": 441,
+              "neural_discoveries": 87,
+              "off_menu_inputs": 58,
+              "off_menu_neural": 79,
+              "outside_full_menu": 329
+            },
+            "alloy4fun": {
+              "discoveries": 226,
+              "hit_inputs": 36,
+              "inputs": 231,
+              "neural_discoveries": 57,
+              "off_menu_inputs": 35,
+              "off_menu_neural": 52,
+              "outside_full_menu": 221
+            },
+            "synthetic": {
+              "discoveries": 111,
+              "hit_inputs": 23,
+              "inputs": 210,
+              "neural_discoveries": 30,
+              "off_menu_inputs": 23,
+              "off_menu_neural": 27,
+              "outside_full_menu": 108
+            }
+          },
+          "slots": 20768
+        }
+      }
+    },
+    "residual-rloo-discoveries": {
+      "combined": {
+        "all": {
+          "discoveries": 1390,
+          "hit_inputs": 265,
+          "inputs": 649,
+          "neural_discoveries": 80,
+          "off_menu_inputs": 245,
+          "off_menu_neural": 72,
+          "outside_full_menu": 1139
+        },
+        "alloy4fun": {
+          "discoveries": 607,
+          "hit_inputs": 107,
+          "inputs": 303,
+          "neural_discoveries": 51,
+          "off_menu_inputs": 99,
+          "off_menu_neural": 46,
+          "outside_full_menu": 520
+        },
+        "synthetic": {
+          "discoveries": 783,
+          "hit_inputs": 158,
+          "inputs": 346,
+          "neural_discoveries": 29,
+          "off_menu_inputs": 146,
+          "off_menu_neural": 26,
+          "outside_full_menu": 619
+        }
+      },
+      "combined_concentration": {
+        "eligible_parents": 303,
+        "inputs_by_positive_yield": {
+          "1": 21,
+          "2": 32,
+          "3": 31,
+          "4": 35,
+          "5": 38,
+          "6": 32,
+          "7": 25,
+          "8": 19,
+          "9": 7,
+          "10": 9,
+          "11": 5,
+          "12": 2,
+          "13": 3,
+          "14": 1,
+          "15": 3,
+          "16": 1,
+          "17": 1
+        },
+        "largest_single_input_yield": 17,
+        "largest_single_parent_yield": 35,
+        "parents_by_yield": {
+          "0": 135,
+          "1": 10,
+          "2": 12,
+          "3": 12,
+          "4": 16,
+          "5": 11,
+          "6": 11,
+          "7": 13,
+          "8": 10,
+          "9": 12,
+          "10": 13,
+          "11": 5,
+          "12": 8,
+          "13": 8,
+          "14": 7,
+          "15": 3,
+          "16": 6,
+          "17": 3,
+          "18": 4,
+          "21": 1,
+          "22": 1,
+          "31": 1,
+          "35": 1
+        },
+        "parents_reached": 168
+      },
+      "combined_costs": {
+        "allocated_slots": 41536,
+        "discoveries": 1390,
+        "gpu_s": 2177.1758410644534,
+        "inputs_hit": 265,
+        "sat_calls": 137930,
+        "wall_s": 3008.5725940860066
+      },
+      "costs": {
+        "batched_generation_steps": 42511,
+        "decoder_batches": 672,
+        "executed": 6393,
+        "gpu_stream_seconds": 2155.8691477050816,
+        "inclusive_gpu_seconds": 2177.1758410644534,
+        "inclusive_wall_seconds": 2337.862197153001,
+        "reserved_gpu_seconds": 2315.658049317004,
+        "rewarder_sat_calls": 14802,
+        "sat_calls": 30009,
+        "slots": 20768,
+        "wall_seconds": 2292.8520361339974
+      },
+      "draws_sha256": "238a0e731223579fd2f546506539ada4b32e08f2330be4d62e46496c57ced27a",
+      "full_root_sensitivity": {
+        "neural_draws_on_still_empty": 4776,
+        "on_still_empty": {
+          "all": {
+            "discoveries": 287,
+            "hit_inputs": 47,
+            "inputs": 406,
+            "neural_discoveries": 68,
+            "off_menu_inputs": 47,
+            "off_menu_neural": 68,
+            "outside_full_menu": 287
+          },
+          "alloy4fun": {
+            "discoveries": 199,
+            "hit_inputs": 30,
+            "inputs": 216,
+            "neural_discoveries": 46,
+            "off_menu_inputs": 30,
+            "off_menu_neural": 46,
+            "outside_full_menu": 199
+          },
+          "synthetic": {
+            "discoveries": 88,
+            "hit_inputs": 17,
+            "inputs": 190,
+            "neural_discoveries": 22,
+            "off_menu_inputs": 17,
+            "off_menu_neural": 22,
+            "outside_full_menu": 88
+          }
+        },
+        "shared_inputs": 10,
+        "shared_pairs": 8,
+        "union_on_primary_residual": {
+          "all": {
+            "discoveries": 352,
+            "hit_inputs": 82,
+            "inputs": 441,
+            "neural_discoveries": 80,
+            "off_menu_inputs": 56,
+            "off_menu_neural": 72,
+            "outside_full_menu": 317
+          },
+          "alloy4fun": {
+            "discoveries": 226,
+            "hit_inputs": 45,
+            "inputs": 231,
+            "neural_discoveries": 51,
+            "off_menu_inputs": 34,
+            "off_menu_neural": 46,
+            "outside_full_menu": 211
+          },
+          "synthetic": {
+            "discoveries": 126,
+            "hit_inputs": 37,
+            "inputs": 210,
+            "neural_discoveries": 29,
+            "off_menu_inputs": 22,
+            "off_menu_neural": 26,
+            "outside_full_menu": 106
+          }
+        }
+      },
+      "prefixes": {
+        "1": {
+          "body_tokens": 13766,
+          "evaluated": 441,
+          "exact_neural_body_repeats": 0,
+          "exact_typed_repeats": 0,
+          "exact_untyped_repeats": 0,
+          "generated_tokens": 14202,
+          "model_discoveries": 12,
+          "model_draws": 441,
+          "model_horizon_completions": 5,
+          "model_typed": 366,
+          "outcome": {
+            "all": {
+              "discoveries": 12,
+              "hit_inputs": 12,
+              "inputs": 441,
+              "neural_discoveries": 12,
+              "off_menu_inputs": 11,
+              "off_menu_neural": 11,
+              "outside_full_menu": 11
+            },
+            "alloy4fun": {
+              "discoveries": 9,
+              "hit_inputs": 9,
+              "inputs": 231,
+              "neural_discoveries": 9,
+              "off_menu_inputs": 8,
+              "off_menu_neural": 8,
+              "outside_full_menu": 8
+            },
+            "synthetic": {
+              "discoveries": 3,
+              "hit_inputs": 3,
+              "inputs": 210,
+              "neural_discoveries": 3,
+              "off_menu_inputs": 3,
+              "off_menu_neural": 3,
+              "outside_full_menu": 3
+            }
+          },
+          "repeated_neural_text": 0,
+          "same_text_new_tokenization": 0,
+          "slots": 441,
+          "typed_normalized_repeats": 94,
+          "typed_repeat_new_body": 94
+        },
+        "4": {
+          "body_tokens": 55780,
+          "evaluated": 2017,
+          "exact_neural_body_repeats": 290,
+          "exact_typed_repeats": 280,
+          "exact_untyped_repeats": 10,
+          "generated_tokens": 57516,
+          "model_discoveries": 28,
+          "model_draws": 1764,
+          "model_horizon_completions": 28,
+          "model_typed": 1449,
+          "outcome": {
+            "all": {
+              "discoveries": 80,
+              "hit_inputs": 26,
+              "inputs": 441,
+              "neural_discoveries": 28,
+              "off_menu_inputs": 26,
+              "off_menu_neural": 25,
+              "outside_full_menu": 77
+            },
+            "alloy4fun": {
+              "discoveries": 57,
+              "hit_inputs": 17,
+              "inputs": 231,
+              "neural_discoveries": 18,
+              "off_menu_inputs": 17,
+              "off_menu_neural": 15,
+              "outside_full_menu": 54
+            },
+            "synthetic": {
+              "discoveries": 23,
+              "hit_inputs": 9,
+              "inputs": 210,
+              "neural_discoveries": 10,
+              "off_menu_inputs": 9,
+              "off_menu_neural": 10,
+              "outside_full_menu": 23
+            }
+          },
+          "repeated_neural_text": 292,
+          "same_text_new_tokenization": 2,
+          "slots": 7056,
+          "typed_normalized_repeats": 631,
+          "typed_repeat_new_body": 351
+        },
+        "8": {
+          "body_tokens": 111477,
+          "evaluated": 4213,
+          "exact_neural_body_repeats": 936,
+          "exact_typed_repeats": 898,
+          "exact_untyped_repeats": 38,
+          "generated_tokens": 114949,
+          "model_discoveries": 55,
+          "model_draws": 3528,
+          "model_horizon_completions": 56,
+          "model_typed": 2899,
+          "outcome": {
+            "all": {
+              "discoveries": 198,
+              "hit_inputs": 41,
+              "inputs": 441,
+              "neural_discoveries": 55,
+              "off_menu_inputs": 41,
+              "off_menu_neural": 50,
+              "outside_full_menu": 193
+            },
+            "alloy4fun": {
+              "discoveries": 133,
+              "hit_inputs": 23,
+              "inputs": 231,
+              "neural_discoveries": 35,
+              "off_menu_inputs": 23,
+              "off_menu_neural": 32,
+              "outside_full_menu": 130
+            },
+            "synthetic": {
+              "discoveries": 65,
+              "hit_inputs": 18,
+              "inputs": 210,
+              "neural_discoveries": 20,
+              "off_menu_inputs": 18,
+              "off_menu_neural": 18,
+              "outside_full_menu": 63
+            }
+          },
+          "repeated_neural_text": 942,
+          "same_text_new_tokenization": 6,
+          "slots": 14112,
+          "typed_normalized_repeats": 1532,
+          "typed_repeat_new_body": 634
+        },
+        "11": {
+          "body_tokens": 153612,
+          "evaluated": 5940,
+          "exact_neural_body_repeats": 1473,
+          "exact_typed_repeats": 1405,
+          "exact_untyped_repeats": 68,
+          "generated_tokens": 158384,
+          "model_discoveries": 75,
+          "model_draws": 4851,
+          "model_horizon_completions": 79,
+          "model_typed": 3970,
+          "outcome": {
+            "all": {
+              "discoveries": 302,
+              "hit_inputs": 54,
+              "inputs": 441,
+              "neural_discoveries": 75,
+              "off_menu_inputs": 54,
+              "off_menu_neural": 68,
+              "outside_full_menu": 295
+            },
+            "alloy4fun": {
+              "discoveries": 203,
+              "hit_inputs": 34,
+              "inputs": 231,
+              "neural_discoveries": 49,
+              "off_menu_inputs": 34,
+              "off_menu_neural": 45,
+              "outside_full_menu": 199
+            },
+            "synthetic": {
+              "discoveries": 99,
+              "hit_inputs": 20,
+              "inputs": 210,
+              "neural_discoveries": 26,
+              "off_menu_inputs": 20,
+              "off_menu_neural": 23,
+              "outside_full_menu": 96
+            }
+          },
+          "repeated_neural_text": 1484,
+          "same_text_new_tokenization": 11,
+          "slots": 19404,
+          "typed_normalized_repeats": 2252,
+          "typed_repeat_new_body": 847
+        },
+        "12": {
+          "body_tokens": 164148,
+          "evaluated": 6393,
+          "exact_neural_body_repeats": 1637,
+          "exact_typed_repeats": 1561,
+          "exact_untyped_repeats": 76,
+          "generated_tokens": 169254,
+          "model_discoveries": 80,
+          "model_draws": 5192,
+          "model_horizon_completions": 86,
+          "model_typed": 4252,
+          "outcome": {
+            "all": {
+              "discoveries": 325,
+              "hit_inputs": 57,
+              "inputs": 441,
+              "neural_discoveries": 80,
+              "off_menu_inputs": 56,
+              "off_menu_neural": 72,
+              "outside_full_menu": 317
+            },
+            "alloy4fun": {
+              "discoveries": 216,
+              "hit_inputs": 35,
+              "inputs": 231,
+              "neural_discoveries": 51,
+              "off_menu_inputs": 34,
+              "off_menu_neural": 46,
+              "outside_full_menu": 211
+            },
+            "synthetic": {
+              "discoveries": 109,
+              "hit_inputs": 22,
+              "inputs": 210,
+              "neural_discoveries": 29,
+              "off_menu_inputs": 22,
+              "off_menu_neural": 26,
+              "outside_full_menu": 106
+            }
+          },
+          "repeated_neural_text": 1648,
+          "same_text_new_tokenization": 11,
+          "slots": 20768,
+          "typed_normalized_repeats": 2450,
+          "typed_repeat_new_body": 889
+        }
+      },
+      "protocol_sha256": "18a47d27e74fe3fcf72811dba6a5ddd29394c62d478a8172544c931c2a8596b3",
+      "repeats": {
+        "all": {
+          "body_tokens": 164148,
+          "exact_neural_body_repeats": 1637,
+          "exact_typed_repeats": 1561,
+          "exact_untyped_repeats": 76,
+          "generated_tokens": 169254,
+          "model_discoveries": 80,
+          "model_draws": 5192,
+          "model_horizon_completions": 86,
+          "model_typed": 4252,
+          "repeated_neural_text": 1648,
+          "same_text_new_tokenization": 11,
+          "typed_normalized_repeats": 2450,
+          "typed_repeat_new_body": 889
+        },
+        "alloy4fun": {
+          "body_tokens": 67144,
+          "exact_neural_body_repeats": 962,
+          "exact_typed_repeats": 937,
+          "exact_untyped_repeats": 25,
+          "generated_tokens": 69856,
+          "model_discoveries": 51,
+          "model_draws": 2722,
+          "model_horizon_completions": 10,
+          "model_typed": 2292,
+          "repeated_neural_text": 968,
+          "same_text_new_tokenization": 6,
+          "typed_normalized_repeats": 1351,
+          "typed_repeat_new_body": 414
+        },
+        "synthetic": {
+          "body_tokens": 97004,
+          "exact_neural_body_repeats": 675,
+          "exact_typed_repeats": 624,
+          "exact_untyped_repeats": 51,
+          "generated_tokens": 99398,
+          "model_discoveries": 29,
+          "model_draws": 2470,
+          "model_horizon_completions": 76,
+          "model_typed": 1960,
+          "repeated_neural_text": 680,
+          "same_text_new_tokenization": 5,
+          "typed_normalized_repeats": 1099,
+          "typed_repeat_new_body": 475
+        }
+      },
+      "residual": {
+        "all": {
+          "discoveries": 325,
+          "hit_inputs": 57,
+          "inputs": 441,
+          "neural_discoveries": 80,
+          "off_menu_inputs": 56,
+          "off_menu_neural": 72,
+          "outside_full_menu": 317
+        },
+        "alloy4fun": {
+          "discoveries": 216,
+          "hit_inputs": 35,
+          "inputs": 231,
+          "neural_discoveries": 51,
+          "off_menu_inputs": 34,
+          "off_menu_neural": 46,
+          "outside_full_menu": 211
+        },
+        "synthetic": {
+          "discoveries": 109,
+          "hit_inputs": 22,
+          "inputs": 210,
+          "neural_discoveries": 29,
+          "off_menu_inputs": 22,
+          "off_menu_neural": 26,
+          "outside_full_menu": 106
+        }
+      },
+      "residual_concentration": {
+        "eligible_parents": 244,
+        "inputs_by_positive_yield": {
+          "1": 4,
+          "2": 11,
+          "3": 8,
+          "4": 3,
+          "5": 4,
+          "6": 5,
+          "7": 3,
+          "8": 7,
+          "9": 1,
+          "10": 5,
+          "11": 2,
+          "12": 1,
+          "13": 1,
+          "15": 2
+        },
+        "largest_single_input_yield": 15,
+        "largest_single_parent_yield": 18,
+        "parents_by_yield": {
+          "0": 194,
+          "1": 4,
+          "2": 7,
+          "3": 8,
+          "4": 4,
+          "5": 2,
+          "6": 3,
+          "7": 2,
+          "8": 5,
+          "9": 1,
+          "10": 4,
+          "11": 2,
+          "12": 2,
+          "13": 1,
+          "14": 1,
+          "15": 3,
+          "18": 1
+        },
+        "parents_reached": 50
+      },
+      "slot_prefixes": {
+        "1": {
+          "evaluated": 441,
+          "neural_draws": 441,
+          "outcome": {
+            "all": {
+              "discoveries": 12,
+              "hit_inputs": 12,
+              "inputs": 441,
+              "neural_discoveries": 12,
+              "off_menu_inputs": 11,
+              "off_menu_neural": 11,
+              "outside_full_menu": 11
+            },
+            "alloy4fun": {
+              "discoveries": 9,
+              "hit_inputs": 9,
+              "inputs": 231,
+              "neural_discoveries": 9,
+              "off_menu_inputs": 8,
+              "off_menu_neural": 8,
+              "outside_full_menu": 8
+            },
+            "synthetic": {
+              "discoveries": 3,
+              "hit_inputs": 3,
+              "inputs": 210,
+              "neural_discoveries": 3,
+              "off_menu_inputs": 3,
+              "off_menu_neural": 3,
+              "outside_full_menu": 3
+            }
+          },
+          "slots": 441
+        },
+        "4": {
+          "evaluated": 916,
+          "neural_draws": 882,
+          "outcome": {
+            "all": {
+              "discoveries": 23,
+              "hit_inputs": 17,
+              "inputs": 441,
+              "neural_discoveries": 17,
+              "off_menu_inputs": 16,
+              "off_menu_neural": 16,
+              "outside_full_menu": 22
+            },
+            "alloy4fun": {
+              "discoveries": 16,
+              "hit_inputs": 12,
+              "inputs": 231,
+              "neural_discoveries": 12,
+              "off_menu_inputs": 11,
+              "off_menu_neural": 11,
+              "outside_full_menu": 15
+            },
+            "synthetic": {
+              "discoveries": 7,
+              "hit_inputs": 5,
+              "inputs": 210,
+              "neural_discoveries": 5,
+              "off_menu_inputs": 5,
+              "off_menu_neural": 5,
+              "outside_full_menu": 7
+            }
+          },
+          "slots": 1764
+        },
+        "8": {
+          "evaluated": 984,
+          "neural_draws": 882,
+          "outcome": {
+            "all": {
+              "discoveries": 37,
+              "hit_inputs": 17,
+              "inputs": 441,
+              "neural_discoveries": 17,
+              "off_menu_inputs": 17,
+              "off_menu_neural": 16,
+              "outside_full_menu": 36
+            },
+            "alloy4fun": {
+              "discoveries": 27,
+              "hit_inputs": 12,
+              "inputs": 231,
+              "neural_discoveries": 12,
+              "off_menu_inputs": 12,
+              "off_menu_neural": 11,
+              "outside_full_menu": 26
+            },
+            "synthetic": {
+              "discoveries": 10,
+              "hit_inputs": 5,
+              "inputs": 210,
+              "neural_discoveries": 5,
+              "off_menu_inputs": 5,
+              "off_menu_neural": 5,
+              "outside_full_menu": 10
+            }
+          },
+          "slots": 3528
+        },
+        "16": {
+          "evaluated": 2017,
+          "neural_draws": 1764,
+          "outcome": {
+            "all": {
+              "discoveries": 80,
+              "hit_inputs": 26,
+              "inputs": 441,
+              "neural_discoveries": 28,
+              "off_menu_inputs": 26,
+              "off_menu_neural": 25,
+              "outside_full_menu": 77
+            },
+            "alloy4fun": {
+              "discoveries": 57,
+              "hit_inputs": 17,
+              "inputs": 231,
+              "neural_discoveries": 18,
+              "off_menu_inputs": 17,
+              "off_menu_neural": 15,
+              "outside_full_menu": 54
+            },
+            "synthetic": {
+              "discoveries": 23,
+              "hit_inputs": 9,
+              "inputs": 210,
+              "neural_discoveries": 10,
+              "off_menu_inputs": 9,
+              "off_menu_neural": 10,
+              "outside_full_menu": 23
+            }
+          },
+          "slots": 7056
+        },
+        "32": {
+          "evaluated": 4213,
+          "neural_draws": 3528,
+          "outcome": {
+            "all": {
+              "discoveries": 198,
+              "hit_inputs": 41,
+              "inputs": 441,
+              "neural_discoveries": 55,
+              "off_menu_inputs": 41,
+              "off_menu_neural": 50,
+              "outside_full_menu": 193
+            },
+            "alloy4fun": {
+              "discoveries": 133,
+              "hit_inputs": 23,
+              "inputs": 231,
+              "neural_discoveries": 35,
+              "off_menu_inputs": 23,
+              "off_menu_neural": 32,
+              "outside_full_menu": 130
+            },
+            "synthetic": {
+              "discoveries": 65,
+              "hit_inputs": 18,
+              "inputs": 210,
+              "neural_discoveries": 20,
+              "off_menu_inputs": 18,
+              "off_menu_neural": 18,
+              "outside_full_menu": 63
+            }
+          },
+          "slots": 14112
+        },
+        "44": {
+          "evaluated": 5940,
+          "neural_draws": 4851,
+          "outcome": {
+            "all": {
+              "discoveries": 302,
+              "hit_inputs": 54,
+              "inputs": 441,
+              "neural_discoveries": 75,
+              "off_menu_inputs": 54,
+              "off_menu_neural": 68,
+              "outside_full_menu": 295
+            },
+            "alloy4fun": {
+              "discoveries": 203,
+              "hit_inputs": 34,
+              "inputs": 231,
+              "neural_discoveries": 49,
+              "off_menu_inputs": 34,
+              "off_menu_neural": 45,
+              "outside_full_menu": 199
+            },
+            "synthetic": {
+              "discoveries": 99,
+              "hit_inputs": 20,
+              "inputs": 210,
+              "neural_discoveries": 26,
+              "off_menu_inputs": 20,
+              "off_menu_neural": 23,
+              "outside_full_menu": 96
+            }
+          },
+          "slots": 19404
+        },
+        "48": {
+          "evaluated": 6393,
+          "neural_draws": 5192,
+          "outcome": {
+            "all": {
+              "discoveries": 325,
+              "hit_inputs": 57,
+              "inputs": 441,
+              "neural_discoveries": 80,
+              "off_menu_inputs": 56,
+              "off_menu_neural": 72,
+              "outside_full_menu": 317
+            },
+            "alloy4fun": {
+              "discoveries": 216,
+              "hit_inputs": 35,
+              "inputs": 231,
+              "neural_discoveries": 51,
+              "off_menu_inputs": 34,
+              "off_menu_neural": 46,
+              "outside_full_menu": 211
+            },
+            "synthetic": {
+              "discoveries": 109,
+              "hit_inputs": 22,
+              "inputs": 210,
+              "neural_discoveries": 29,
+              "off_menu_inputs": 22,
+              "off_menu_neural": 26,
+              "outside_full_menu": 106
+            }
+          },
+          "slots": 20768
+        }
+      }
+    }
+  },
+  "commit": "444c4079f8b67f2d4940ed660662fef755d70487",
+  "comparisons": {
+    "residual-escape-all minus cpu-plus-bm25-frontier-rloo": {
+      "paired_counts": {
+        "all": {
+          "inputs": {
+            "left_only": 7,
+            "right_only": 32,
+            "shared": 241
+          },
+          "pairs": {
+            "left_only": 545,
+            "right_only": 336,
+            "shared": 1151
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 4,
+            "right_only": 20,
+            "shared": 92
+          },
+          "pairs": {
+            "left_only": 211,
+            "right_only": 244,
+            "shared": 453
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 3,
+            "right_only": 12,
+            "shared": 149
+          },
+          "pairs": {
+            "left_only": 334,
+            "right_only": 92,
+            "shared": 698
+          }
+        }
+      },
+      "parent_paired_interval": {
+        "hit_inputs_delta": 25,
+        "hit_inputs_interval95": [
+          13,
+          37
+        ],
+        "rewrites_delta": -209,
+        "rewrites_interval95": [
+          -347,
+          -71
+        ]
+      }
+    },
+    "residual-escape-all minus residual-rloo-all": {
+      "paired_counts": {
+        "all": {
+          "inputs": {
+            "left_only": 11,
+            "right_only": 17,
+            "shared": 256
+          },
+          "pairs": {
+            "left_only": 151,
+            "right_only": 236,
+            "shared": 1251
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 7,
+            "right_only": 11,
+            "shared": 101
+          },
+          "pairs": {
+            "left_only": 103,
+            "right_only": 183,
+            "shared": 514
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 4,
+            "right_only": 6,
+            "shared": 155
+          },
+          "pairs": {
+            "left_only": 48,
+            "right_only": 53,
+            "shared": 737
+          }
+        }
+      },
+      "parent_paired_interval": {
+        "hit_inputs_delta": 6,
+        "hit_inputs_interval95": [
+          -4,
+          16
+        ],
+        "rewrites_delta": 85,
+        "rewrites_interval95": [
+          11,
+          160
+        ]
+      }
+    },
+    "residual-rloo-all minus residual-rloo-discoveries": {
+      "paired_counts": {
+        "all": {
+          "inputs": {
+            "left_only": 1,
+            "right_only": 3,
+            "shared": 264
+          },
+          "pairs": {
+            "left_only": 15,
+            "right_only": 27,
+            "shared": 1375
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 1,
+            "right_only": 2,
+            "shared": 106
+          },
+          "pairs": {
+            "left_only": 15,
+            "right_only": 25,
+            "shared": 592
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 1,
+            "shared": 158
+          },
+          "pairs": {
+            "left_only": 0,
+            "right_only": 2,
+            "shared": 783
+          }
+        }
+      },
+      "parent_paired_interval": {
+        "hit_inputs_delta": 2,
+        "hit_inputs_interval95": [
+          -2,
+          6
+        ],
+        "rewrites_delta": 12,
+        "rewrites_interval95": [
+          -3,
+          31
+        ]
+      }
+    },
+    "residual-rloo-discoveries minus cpu-plus-bm25-frontier-rloo": {
+      "paired_counts": {
+        "all": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 17,
+            "shared": 248
+          },
+          "pairs": {
+            "left_only": 522,
+            "right_only": 216,
+            "shared": 1174
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 11,
+            "shared": 96
+          },
+          "pairs": {
+            "left_only": 199,
+            "right_only": 142,
+            "shared": 465
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 6,
+            "shared": 152
+          },
+          "pairs": {
+            "left_only": 323,
+            "right_only": 74,
+            "shared": 709
+          }
+        }
+      },
+      "parent_paired_interval": {
+        "hit_inputs_delta": 17,
+        "hit_inputs_interval95": [
+          9,
+          26
+        ],
+        "rewrites_delta": -306,
+        "rewrites_interval95": [
+          -426,
+          -190
+        ]
+      }
+    }
+  },
+  "cpu": {
+    "draws_sha256": "56308f7734df95279b258b33a2899cdb2ba84ccb07b7a7f803451e7fd392491e",
+    "exhausted_capped_root_inputs": 441,
+    "sat_calls": 107921,
+    "totals": {
+      "all": {
+        "discoveries": 1065,
+        "hit_inputs": 208,
+        "inputs": 649,
+        "neural_discoveries": 0,
+        "off_menu_inputs": 189,
+        "off_menu_neural": 0,
+        "outside_full_menu": 822
+      },
+      "alloy4fun": {
+        "discoveries": 391,
+        "hit_inputs": 72,
+        "inputs": 303,
+        "neural_discoveries": 0,
+        "off_menu_inputs": 65,
+        "off_menu_neural": 0,
+        "outside_full_menu": 309
+      },
+      "synthetic": {
+        "discoveries": 674,
+        "hit_inputs": 136,
+        "inputs": 346,
+        "neural_discoveries": 0,
+        "off_menu_inputs": 124,
+        "off_menu_neural": 0,
+        "outside_full_menu": 513
+      }
+    },
+    "wall_seconds": 670.7103969330055
+  },
+  "full_root_sensitivity": {
+    "costs": {
+      "alloy_commands": 1521,
+      "inclusive_native_wall_s": 32.47859407099895,
+      "rewarder_alloy_commands": 222,
+      "rewarder_sat_calls": 966,
+      "sat_calls": 2104,
+      "scoring_wall_s": 31.335195560997818,
+      "selection_and_provenance_wall_s": 0.27659539799788035,
+      "through_native_ledger_wall_s": 32.86022783000226
+    },
+    "definition": "The unrestricted one-step scan is a separate CPU control. All three registered continuations used the original 441-input allocation. Outcomes on the 406 full-menu zero-hit inputs use only their actual draws.",
+    "summary_sha256": "2deb271e8b170c45982b9a66cb921b0512b33e3a520673f8bf80888983293474",
+    "totals": {
+      "all": {
+        "discoveries": 35,
+        "hit_inputs": 35,
+        "inputs": 441,
+        "neural_discoveries": 0,
+        "off_menu_inputs": 0,
+        "off_menu_neural": 0,
+        "outside_full_menu": 0
+      },
+      "alloy4fun": {
+        "discoveries": 15,
+        "hit_inputs": 15,
+        "inputs": 231,
+        "neural_discoveries": 0,
+        "off_menu_inputs": 0,
+        "off_menu_neural": 0,
+        "outside_full_menu": 0
+      },
+      "synthetic": {
+        "discoveries": 20,
+        "hit_inputs": 20,
+        "inputs": 210,
+        "neural_discoveries": 0,
+        "off_menu_inputs": 0,
+        "off_menu_neural": 0,
+        "outside_full_menu": 0
+      }
+    },
+    "verified_sha256": "00042a82a1288871c4ad140dacf3d7edd41d79fea2e8b8813b83fc0183990ea7"
+  },
+  "historical_unions": {
+    "cpu-plus-bm25-frontier": {
+      "additional_mutation_slots": 15576,
+      "additional_neural_draws": 5192,
+      "combined": {
+        "all": {
+          "discoveries": 1728,
+          "hit_inputs": 251,
+          "inputs": 649,
+          "neural_discoveries": 157,
+          "off_menu_inputs": 237,
+          "off_menu_neural": 113,
+          "outside_full_menu": 1457
+        },
+        "alloy4fun": {
+          "discoveries": 720,
+          "hit_inputs": 106,
+          "inputs": 303,
+          "neural_discoveries": 81,
+          "off_menu_inputs": 101,
+          "off_menu_neural": 63,
+          "outside_full_menu": 630
+        },
+        "synthetic": {
+          "discoveries": 1008,
+          "hit_inputs": 145,
+          "inputs": 346,
+          "neural_discoveries": 76,
+          "off_menu_inputs": 136,
+          "off_menu_neural": 50,
+          "outside_full_menu": 827
+        }
+      },
+      "draws_sha256": "fff6927fd3c0fad35e5b784873469fa0f2d2f2480b1cb1fbf14c8ff4fd78eca1",
+      "on_full_root_residual": {
+        "all": {
+          "discoveries": 212,
+          "hit_inputs": 37,
+          "inputs": 406,
+          "neural_discoveries": 53,
+          "off_menu_inputs": 37,
+          "off_menu_neural": 53,
+          "outside_full_menu": 212
+        },
+        "alloy4fun": {
+          "discoveries": 174,
+          "hit_inputs": 29,
+          "inputs": 216,
+          "neural_discoveries": 42,
+          "off_menu_inputs": 29,
+          "off_menu_neural": 42,
+          "outside_full_menu": 174
+        },
+        "synthetic": {
+          "discoveries": 38,
+          "hit_inputs": 8,
+          "inputs": 190,
+          "neural_discoveries": 11,
+          "off_menu_inputs": 8,
+          "off_menu_neural": 11,
+          "outside_full_menu": 38
+        }
+      },
+      "on_residual": {
+        "all": {
+          "discoveries": 254,
+          "hit_inputs": 43,
+          "inputs": 441,
+          "neural_discoveries": 60,
+          "off_menu_inputs": 43,
+          "off_menu_neural": 55,
+          "outside_full_menu": 249
+        },
+        "alloy4fun": {
+          "discoveries": 211,
+          "hit_inputs": 34,
+          "inputs": 231,
+          "neural_discoveries": 47,
+          "off_menu_inputs": 34,
+          "off_menu_neural": 42,
+          "outside_full_menu": 206
+        },
+        "synthetic": {
+          "discoveries": 43,
+          "hit_inputs": 9,
+          "inputs": 210,
+          "neural_discoveries": 13,
+          "off_menu_inputs": 9,
+          "off_menu_neural": 13,
+          "outside_full_menu": 43
+        }
+      }
+    },
+    "cpu-plus-bm25-frontier-rloo": {
+      "additional_mutation_slots": 15576,
+      "additional_neural_draws": 5192,
+      "combined": {
+        "all": {
+          "discoveries": 1696,
+          "hit_inputs": 248,
+          "inputs": 649,
+          "neural_discoveries": 167,
+          "off_menu_inputs": 235,
+          "off_menu_neural": 124,
+          "outside_full_menu": 1431
+        },
+        "alloy4fun": {
+          "discoveries": 664,
+          "hit_inputs": 96,
+          "inputs": 303,
+          "neural_discoveries": 75,
+          "off_menu_inputs": 91,
+          "off_menu_neural": 57,
+          "outside_full_menu": 576
+        },
+        "synthetic": {
+          "discoveries": 1032,
+          "hit_inputs": 152,
+          "inputs": 346,
+          "neural_discoveries": 92,
+          "off_menu_inputs": 144,
+          "off_menu_neural": 67,
+          "outside_full_menu": 855
+        }
+      },
+      "draws_sha256": "6f1a5b3a08e43a125083b72d933268f6ba217ed73d921a7c889ae285a78ceb5b",
+      "on_full_root_residual": {
+        "all": {
+          "discoveries": 159,
+          "hit_inputs": 35,
+          "inputs": 406,
+          "neural_discoveries": 48,
+          "off_menu_inputs": 35,
+          "off_menu_neural": 48,
+          "outside_full_menu": 159
+        },
+        "alloy4fun": {
+          "discoveries": 115,
+          "hit_inputs": 21,
+          "inputs": 216,
+          "neural_discoveries": 31,
+          "off_menu_inputs": 21,
+          "off_menu_neural": 31,
+          "outside_full_menu": 115
+        },
+        "synthetic": {
+          "discoveries": 44,
+          "hit_inputs": 14,
+          "inputs": 190,
+          "neural_discoveries": 17,
+          "off_menu_inputs": 14,
+          "off_menu_neural": 17,
+          "outside_full_menu": 44
+        }
+      },
+      "on_residual": {
+        "all": {
+          "discoveries": 175,
+          "hit_inputs": 40,
+          "inputs": 441,
+          "neural_discoveries": 53,
+          "off_menu_inputs": 40,
+          "off_menu_neural": 49,
+          "outside_full_menu": 171
+        },
+        "alloy4fun": {
+          "discoveries": 127,
+          "hit_inputs": 24,
+          "inputs": 231,
+          "neural_discoveries": 34,
+          "off_menu_inputs": 24,
+          "off_menu_neural": 31,
+          "outside_full_menu": 124
+        },
+        "synthetic": {
+          "discoveries": 48,
+          "hit_inputs": 16,
+          "inputs": 210,
+          "neural_discoveries": 19,
+          "off_menu_inputs": 16,
+          "off_menu_neural": 18,
+          "outside_full_menu": 47
+        }
+      }
+    }
+  },
+  "original_rloo_changed_token_sequences": 1655,
+  "proof": {
+    "borderline": [],
+    "proof_sha256": "dea37a0baae8f5da0466237e1c4dcd19f3843261eb8957492cb6fce8436f0ac3",
+    "verified_surfaces": 1700
+  },
+  "schedule_sha256": "4b6f5125798f05734041c1e9f92b6c2c525d5886b78ec936fd7855e7f2c5a4f7"
+}

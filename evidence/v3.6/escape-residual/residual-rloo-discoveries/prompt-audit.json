@@ -1,0 +1,11 @@
+{
+  "complete": true,
+  "arm": "residual-rloo-discoveries",
+  "cpu_draws_sha256": "56308f7734df95279b258b33a2899cdb2ba84ccb07b7a7f803451e7fd392491e",
+  "draws_sha256": "238a0e731223579fd2f546506539ada4b32e08f2330be4d62e46496c57ced27a",
+  "neural_draws": 5192,
+  "repeated_bodies": 1637,
+  "conditioned": 355,
+  "decoded_batches": 672,
+  "decode_gpu_s": 2155.8691477050784
+}

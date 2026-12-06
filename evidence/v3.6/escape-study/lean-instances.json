@@ -1,0 +1,179 @@
+{
+  "families": {
+    "changeAbsorbedDisjunct": {
+      "human_off_menu_pairs": 0,
+      "human_parent_clusters": 1,
+      "hybrid_only_pairs": 5,
+      "inputs": 1,
+      "pairs": 5
+    },
+    "differenceExchange": {
+      "human_off_menu_pairs": 1,
+      "human_parent_clusters": 1,
+      "hybrid_only_pairs": 1,
+      "inputs": 1,
+      "pairs": 1
+    },
+    "disjointAsPointwiseExclusion": {
+      "human_off_menu_pairs": 0,
+      "human_parent_clusters": 0,
+      "hybrid_only_pairs": 0,
+      "inputs": 0,
+      "pairs": 0
+    },
+    "equalityAsInclusions": {
+      "human_off_menu_pairs": 0,
+      "human_parent_clusters": 7,
+      "hybrid_only_pairs": 7,
+      "inputs": 7,
+      "pairs": 7
+    },
+    "existsAbsorbedByNonempty": {
+      "human_off_menu_pairs": 0,
+      "human_parent_clusters": 0,
+      "hybrid_only_pairs": 0,
+      "inputs": 0,
+      "pairs": 0
+    },
+    "implicationAsDisjunction": {
+      "human_off_menu_pairs": 0,
+      "human_parent_clusters": 0,
+      "hybrid_only_pairs": 0,
+      "inputs": 0,
+      "pairs": 0
+    },
+    "inclusionAsEmptyDifference": {
+      "human_off_menu_pairs": 0,
+      "human_parent_clusters": 0,
+      "hybrid_only_pairs": 0,
+      "inputs": 0,
+      "pairs": 0
+    },
+    "nonemptyGuardOnUniversal": {
+      "human_off_menu_pairs": 0,
+      "human_parent_clusters": 3,
+      "hybrid_only_pairs": 3,
+      "inputs": 3,
+      "pairs": 3
+    },
+    "universalAsNoCounterexample": {
+      "human_off_menu_pairs": 0,
+      "human_parent_clusters": 2,
+      "hybrid_only_pairs": 2,
+      "inputs": 2,
+      "pairs": 2
+    }
+  },
+  "matches": [
+    {
+      "child_path": [],
+      "pair_id": "023b7cfa2217985efd7d0575ce57a6fdddee9041b22eb1cff5826eb5041e822f/2cf504824d608dde5edd4977fa6d7e3893e4bf9b77a9e3826bc640f7ca9b83ce",
+      "theorem": "nonemptyGuardOnUniversal"
+    },
+    {
+      "child_path": [],
+      "pair_id": "05542711dceda6b0fdf1a9335a8d3fa350b909c60b32546a28253e531bc8daa3/12d8744d00d425ac23286343813d67c52284177541d96b604d158bf5634f32f3",
+      "theorem": "changeAbsorbedDisjunct"
+    },
+    {
+      "child_path": [],
+      "pair_id": "05542711dceda6b0fdf1a9335a8d3fa350b909c60b32546a28253e531bc8daa3/4949cae85bdfc56c357b68b9dc365e67255b5d539e32cd473c2ff76a13f75343",
+      "theorem": "changeAbsorbedDisjunct"
+    },
+    {
+      "child_path": [],
+      "pair_id": "05542711dceda6b0fdf1a9335a8d3fa350b909c60b32546a28253e531bc8daa3/6b1e52d69d238260b1b5a4ecaea0326aff1f1c635ac38493acf9c22fb7a850f7",
+      "theorem": "changeAbsorbedDisjunct"
+    },
+    {
+      "child_path": [],
+      "pair_id": "05542711dceda6b0fdf1a9335a8d3fa350b909c60b32546a28253e531bc8daa3/d7d8fe4b058f5fd4ccc637b931fb7439784c2b8954e7483f78c21c3e0deb918e",
+      "theorem": "changeAbsorbedDisjunct"
+    },
+    {
+      "child_path": [],
+      "pair_id": "05542711dceda6b0fdf1a9335a8d3fa350b909c60b32546a28253e531bc8daa3/edbf6843f0deab48cf9db357e1ff0993a16c956b9ba05d77ffc761bdc6e9d883",
+      "theorem": "changeAbsorbedDisjunct"
+    },
+    {
+      "child_path": [],
+      "pair_id": "18fdb7c6d86978825868097cd153ff83a737e59c0d3a0a1ac3fbed61605fa4eb/ea3c15ab4657577c1fadfa90e0f86444603f74d4ef7c2698d64a09553f6b6d2b",
+      "theorem": "equalityAsInclusions"
+    },
+    {
+      "child_path": [
+        2,
+        2,
+        2
+      ],
+      "pair_id": "1e72919c0bbad990be1a0bf4f965fbc8829ebaa7b410c3bf1aa6ec5daa17c296/184daab36c479225838c0bccbb606105642f1a3733a44097d4731fa5350f2f02",
+      "theorem": "equalityAsInclusions"
+    },
+    {
+      "child_path": [],
+      "pair_id": "2de32d2b53b5cb42d28d88fe9df381bc0809c68218b0698df1fe38c47345e755/d2c0250a82fd747e5b54dbcafc7ecfdd2629cc05a4b9bee68ef8df33fa2921c6",
+      "theorem": "nonemptyGuardOnUniversal"
+    },
+    {
+      "child_path": [
+        1
+      ],
+      "pair_id": "45263ca42a541903ef35dc7cec39ee202a7bf6641bbec8d41f19d68c97f132fb/a83182b69b60caee030c1e9236cee050f1e38f35eb3c94943689bac58b534af8",
+      "theorem": "universalAsNoCounterexample"
+    },
+    {
+      "child_path": [],
+      "pair_id": "453e5b2caf4836180669a542cfb98ce0226912cca650b736b14594557f950904/40d065481e05380638e523cf6cf136d33aa883f657bee9453ce0e628b60bd488",
+      "theorem": "differenceExchange"
+    },
+    {
+      "child_path": [],
+      "pair_id": "7514105c19b93b521f699748a31a05661a0a9630377e0d28fa9f0471eb97d981/8de709dbcbcefe43f5ef5089fef0f7b6416546791327b92bf98ead9ee93d4fcb",
+      "theorem": "equalityAsInclusions"
+    },
+    {
+      "child_path": [],
+      "pair_id": "940ee838f6aba41441aa8f6cbca91348ccff2250af1125d472ba15dd4fdd2987/4056976dcd257494c7ce04fab8b3af1f379fc6d43b97b6da371af81b13b836a1",
+      "theorem": "equalityAsInclusions"
+    },
+    {
+      "child_path": [],
+      "pair_id": "9b9edc5f0ede3a79e62ca59e8be776b492c7815524a5966fc55b91ad4ca3f551/8aa0baa171ed7d7562f8af95a78576014f156d346479c1db36e3938fa6ef3a99",
+      "theorem": "nonemptyGuardOnUniversal"
+    },
+    {
+      "child_path": [],
+      "pair_id": "ab9ceb63279732aaa8d98fd8739fa388e092fd9c8e500fe2815f47cec1881f1b/f4fb3bf6b69ed2572cc4af000fba7f3d6f11816109137a901cc95ac1e36a3351",
+      "theorem": "equalityAsInclusions"
+    },
+    {
+      "child_path": [
+        1
+      ],
+      "pair_id": "d8c070784c7fb88a68cad27afa7451b4a59ecfe8e8f7ae580b6e9f626e36bb86/bacde689cc336f9f9c7e31de89e187147feca62aecd849360ef5623d53d1595d",
+      "theorem": "universalAsNoCounterexample"
+    },
+    {
+      "child_path": [
+        1,
+        2,
+        2
+      ],
+      "pair_id": "de045bcee67311a97ace7afa6e351ff01d278338369f08c3f050ea8303227df1/decf48628097c1194ee33f1b37e99f89d3b428861bbd1442614182a185d0356c",
+      "theorem": "equalityAsInclusions"
+    },
+    {
+      "child_path": [],
+      "pair_id": "fee4464896a45ca37e822703c3cf0238909917aedadb28fbb5f55efa929eacfa/9e25120275ed666e3e7bc46832d427c5136d07f0589d9c0746d0ae9278f0f065",
+      "theorem": "equalityAsInclusions"
+    }
+  ],
+  "theorems_sha256": "2426fbaa409001253d7c79165f00e2069934e69e3da9f54c786d3ab7fda3a9a4",
+  "totals": {
+    "human_off_menu_pairs": 1,
+    "human_parent_clusters": 14,
+    "hybrid_only_pairs": 18,
+    "inputs": 14,
+    "pairs": 18
+  }
+}

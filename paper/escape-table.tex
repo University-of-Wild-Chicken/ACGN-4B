@@ -1,0 +1,9 @@
+\begin{table*}[t]\centering\small
+\caption{Each continuation receives 5,192 model draws on the 441 inputs missed by the registered CPU policy. A typed repeat has a previously evaluated normalized key. The final two columns count inputs without a verified rewrite in the full one-step menu.}
+\label{tab:escape-residual}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+Continuation & Exact repeats & Typed repeat rate & New rewrites & Hit / 441 & Hit / 406 & Human hit / 216 \\ \midrule
+RLOO, discoveries blocked & 1637 & 57.6\% & 325 & 57 & 47 & 30 \\
+RLOO, all samples blocked & 0 & 37.9\% & 337 & 59 & 49 & 31 \\
+Escape RLOO, all samples blocked & 0 & 36.2\% & 422 & 65 & 55 & 34 \\
+\bottomrule\end{tabular}\end{table*}

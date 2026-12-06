@@ -8,9 +8,31 @@ For reward $r_i$ in a group of size $G$, the advantage is $r_i-\frac{1}{G-1}\sum
 
 The comparison measures the joint change in within-group credit and KL regularization. At inference the learned adapter stays fixed.
 
+Fresh RLVR runs use `--correctness-policy candis-escape`. This policy keeps all five reward components and changes when bounded correctness earns its point. A SAT- and Rewarder-accepted candidate earns the point only if CanDis returns unequal canonical forms with distinct digests and an empty command-rule list. A recognized equivalence or a candidate with unknown CanDis membership receives zero correctness credit. The verifier's raw acceptance and correctness fields stay in the ledger beside the applied training components. Normalized input, teacher, and recurrence exclusions continue to govern the separate novelty bonus. In particular, a normalized copy that meets the native escape check can earn correctness and zero novelty. [Escape training evidence](../evidence/v3.6/escape-training/README.md)
+
 ## Reproduce the training and held-out evaluation
 
 Follow the GPU installation and verifier setup in the [replication guide](replication.md). Run the commands below from the repository root in that environment. The replication input preparer publishes files using hard links and the evaluation workspace links to the learned adapter. Choose a writable filesystem supporting those links for the work directory. The base can reside on read-only media.
+
+### Fresh CanDis-escape training
+
+This command starts a fresh adapter on the pinned base and replays the sealed training schedule once. The 706 inputs comprise 279 human predicates and 427 generated predicates. Each input has a stable sampling seed. The auditor compares all 5,648 training completions with fresh native solver verdicts and reconstructs the applied group rewards.
+
+```bash
+WORK="$PWD/runs/escape-training"
+BASE="$WORK/base"
+python scripts/replicate.py model --download --work "$WORK" --base "$BASE"
+export OMP_NUM_THREADS=1 TOKENIZERS_PARALLELISM=false HF_HUB_OFFLINE=1 PYTHONHASHSEED=7493
+python scripts/symmetric_rlvr.py --work "$WORK/inputs" --base "$BASE" --output "$WORK/training" \
+  --correctness-policy candis-escape --steps 706 --samples 8 --rank 16 --lr 1e-6 \
+  --kl-beta 0.02 --temperature 0.8 --max-new-tokens 96 --max-length 2048 --seed 7493
+python scripts/audit_escape_training.py --work "$WORK/inputs" --native \
+  --training "$WORK/training" --output "$WORK/escape-native.json"
+```
+
+The escape study includes a comparison with the earlier model on its archived training draws and a measured comparison from both trained checkpoints on the CPU search residual. [Training evidence](../evidence/v3.6/escape-training/README.md) · [Residual search](escape-search.md)
+
+### Earlier all-verified policy and its held-out evaluation
 
 ```bash
 WORK="$PWD/runs/symmetric"
@@ -18,7 +40,7 @@ BASE="$WORK/base"
 python scripts/replicate.py model --download --work "$WORK" --base "$BASE"
 python -m unittest discover -s scripts/tests -p 'test_symmetric*.py'
 OMP_NUM_THREADS=1 TOKENIZERS_PARALLELISM=false python scripts/symmetric_rlvr.py \
-  --work "$WORK/inputs" --base "$BASE" --output "$WORK/training"
+  --work "$WORK/inputs" --base "$BASE" --output "$WORK/training" --correctness-policy all-verified
 python scripts/symmetric_evaluate.py generate --trained "$WORK/training" \
   --base "$BASE" --work "$WORK/evaluation"
 python scripts/symmetric_evaluate.py score --trained "$WORK/training" --work "$WORK/evaluation"

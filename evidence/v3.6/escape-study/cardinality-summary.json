@@ -1,0 +1,151 @@
+{
+  "arms": {
+    "residual-escape-all": {
+      "after_removing_observed_counterexamples": {
+        "all": {
+          "inputs": 63,
+          "rewrites": 386
+        },
+        "alloy4fun": {
+          "inputs": 39,
+          "rewrites": 278
+        },
+        "synthetic": {
+          "inputs": 24,
+          "rewrites": 108
+        }
+      },
+      "by_scope_bitwidth": {
+        "16/4": {
+          "counterexample": 36,
+          "no_counterexample": 22
+        },
+        "8/3": {
+          "counterexample": 36,
+          "no_counterexample": 22
+        },
+        "8/4": {
+          "counterexample": 3,
+          "no_counterexample": 55
+        }
+      },
+      "counterexamples": 36,
+      "inconclusive": 0,
+      "on_406_after_removing_observed_counterexamples": {
+        "all": {
+          "inputs": 53,
+          "rewrites": 329
+        },
+        "alloy4fun": {
+          "inputs": 33,
+          "rewrites": 239
+        },
+        "synthetic": {
+          "inputs": 20,
+          "rewrites": 90
+        }
+      },
+      "outside_selection": 364,
+      "registered": 422
+    },
+    "residual-rloo-all": {
+      "after_removing_observed_counterexamples": {
+        "all": {
+          "inputs": 58,
+          "rewrites": 314
+        },
+        "alloy4fun": {
+          "inputs": 35,
+          "rewrites": 203
+        },
+        "synthetic": {
+          "inputs": 23,
+          "rewrites": 111
+        }
+      },
+      "by_scope_bitwidth": {
+        "16/4": {
+          "counterexample": 23,
+          "no_counterexample": 3
+        },
+        "8/3": {
+          "counterexample": 23,
+          "no_counterexample": 3
+        },
+        "8/4": {
+          "no_counterexample": 26
+        }
+      },
+      "counterexamples": 23,
+      "inconclusive": 0,
+      "on_406_after_removing_observed_counterexamples": {
+        "all": {
+          "inputs": 48,
+          "rewrites": 276
+        },
+        "alloy4fun": {
+          "inputs": 30,
+          "rewrites": 186
+        },
+        "synthetic": {
+          "inputs": 18,
+          "rewrites": 90
+        }
+      },
+      "outside_selection": 311,
+      "registered": 337
+    },
+    "residual-rloo-discoveries": {
+      "after_removing_observed_counterexamples": {
+        "all": {
+          "inputs": 56,
+          "rewrites": 300
+        },
+        "alloy4fun": {
+          "inputs": 34,
+          "rewrites": 191
+        },
+        "synthetic": {
+          "inputs": 22,
+          "rewrites": 109
+        }
+      },
+      "by_scope_bitwidth": {
+        "16/4": {
+          "counterexample": 25,
+          "no_counterexample": 3
+        },
+        "8/3": {
+          "counterexample": 25,
+          "no_counterexample": 3
+        },
+        "8/4": {
+          "no_counterexample": 28
+        }
+      },
+      "counterexamples": 25,
+      "inconclusive": 0,
+      "on_406_after_removing_observed_counterexamples": {
+        "all": {
+          "inputs": 46,
+          "rewrites": 262
+        },
+        "alloy4fun": {
+          "inputs": 29,
+          "rewrites": 174
+        },
+        "synthetic": {
+          "inputs": 17,
+          "rewrites": 88
+        }
+      },
+      "outside_selection": 297,
+      "registered": 325
+    }
+  },
+  "discovery_proof_sha256": "dea37a0baae8f5da0466237e1c4dcd19f3843261eb8957492cb6fce8436f0ac3",
+  "distinct_surfaces": 635,
+  "selection": "Every credited residual discovery containing a cardinality operator in either endpoint. Stress queries keep the original declarations. Other registered discoveries were outside this probe.",
+  "stress_sha256": "f52ad1be102e3be62ff6caecd0d8c5552ead0e855ac38f7bb407ab4c33196fc1",
+  "tested_surfaces": 89
+}

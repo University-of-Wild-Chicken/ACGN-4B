@@ -1,0 +1,653 @@
+{
+  "acgn": "444c4079f8b67f2d4940ed660662fef755d70487",
+  "context": "sig S0 {}\nsig S1 in S0 {}\nsig S2 in S0 {}\nsig S3 in S0 {}\n",
+  "interpretation": "CanDis verdicts are for these generic overlapping-subset signatures and exact surfaces. Nine Lean theorems require no multiplicity assumptions. The tenth requires lone S1 and some S2, and generalizes to arbitrary sets of tuples.",
+  "lean_axioms": [
+    "'EscapeLaws.differenceExchange' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'EscapeLaws.equalityAsInclusions' does not depend on any axioms",
+    "'EscapeLaws.inclusionAsEmptyDifference' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'EscapeLaws.disjointAsPointwiseExclusion' does not depend on any axioms",
+    "'EscapeLaws.existsAbsorbedByNonempty' does not depend on any axioms",
+    "'EscapeLaws.changeAbsorbedDisjunct' does not depend on any axioms",
+    "'EscapeLaws.nonemptyGuardOnUniversal' does not depend on any axioms",
+    "'EscapeLaws.implicationAsDisjunction' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'EscapeLaws.universalAsNoCounterexample' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'EscapeLaws.equalityFromLoneAndSome' does not depend on any axioms"
+  ],
+  "lean_version": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "probes": {
+    "changeAbsorbedDisjunct": {
+      "candidate": "(some V0 : S1 | V0 in S3) or some S1",
+      "context": "sig S0 {}\nsig S1 in S0 {}\nsig S2 in S0 {}\nsig S3 in S0 {}\n",
+      "isolated_candis": "escaped",
+      "scope3": {
+        "accepted": true,
+        "bitwidth": 3,
+        "candidate_ast_sha256": "48de1f8f188ba093ee67bc330ce166871b834c3a861aba94ef151b2f58a4eb19",
+        "candidate_canonical": "999e6a1b643ee1c4f74e733768ae3b21f13cbfa2c99d41af6213a65f977ce6c2",
+        "canonical_equal": false,
+        "carrier_bounds": {
+          "Int": 8,
+          "seq/Int": 3,
+          "this/S0": 3
+        },
+        "command_rules": [],
+        "correctness_reward": 1,
+        "counterexample": false,
+        "id": 6,
+        "maxseq": 3,
+        "negative_sat": true,
+        "pipeline": "canonical-alloy-pipeline-v42-guarded-image-membership",
+        "positive_sat": true,
+        "reward": 1.1,
+        "rewarder_score": 1,
+        "scope": 3,
+        "solver": "sat4j",
+        "source_ast_sha256": "9d0b73b0c542b55409e8393ac346031aa1274e25f367f90d694b3c04089b4727",
+        "source_canonical": "fcf8323610b6bbee5b010f2c36679e78ae4be0096e9cd29210e9e19249988f79",
+        "status": "BOUNDED_EQUIVALENT",
+        "syntax_reward": 0.1,
+        "typed": true
+      },
+      "scopes4_5": [
+        {
+          "bitwidth": 4,
+          "counterexample": false,
+          "maxseq": 4,
+          "negative_sat": true,
+          "positive_sat": true,
+          "scope": 4,
+          "solver": "sat4j",
+          "status": "BOUNDED_EQUIVALENT"
+        },
+        {
+          "bitwidth": 4,
+          "counterexample": false,
+          "maxseq": 5,
+          "negative_sat": true,
+          "positive_sat": true,
+          "scope": 5,
+          "solver": "sat4j",
+          "status": "BOUNDED_EQUIVALENT"
+        }
+      ],
+      "source": "(some V0 : S1 | V0 in S2) or some S1"
+    },
+    "differenceExchange": {
+      "candidate": "(S1 - S2) in S3",
+      "context": "sig S0 {}\nsig S1 in S0 {}\nsig S2 in S0 {}\nsig S3 in S0 {}\n",
+      "isolated_candis": "escaped",
+      "scope3": {
+        "accepted": true,
+        "bitwidth": 3,
+        "candidate_ast_sha256": "05ec039e3b90f798b639099664ec83e07eeb2d700f01b07e0da0c7aca71cb1f7",
+        "candidate_canonical": "256d552864db4684e2a6a116f8f5d2d9375f096d883274287dbe89ab27643ce0",
+        "canonical_equal": false,
+        "carrier_bounds": {
+          "Int": 8,
+          "seq/Int": 3,
+          "this/S0": 3
+        },
+        "command_rules": [],
+        "correctness_reward": 1,
+        "counterexample": false,
+        "id": 1,
+        "maxseq": 3,
+        "negative_sat": true,
+        "pipeline": "canonical-alloy-pipeline-v42-guarded-image-membership",
+        "positive_sat": true,
+        "reward": 1.1,
+        "rewarder_score": 1,
+        "scope": 3,
+        "solver": "sat4j",
+        "source_ast_sha256": "93cf66476f784cfc1138d21ab8ea904a64314dd0773390bf2f1e054b430ba5a7",
+        "source_canonical": "7c9597b567cd3b68685d8466b5a234c6604125e2dc63a39f7434ab34e9aebee5",
+        "status": "BOUNDED_EQUIVALENT",
+        "syntax_reward": 0.1,
+        "typed": true
+      },
+      "scopes4_5": [
+        {
+          "bitwidth": 4,
+          "counterexample": false,
+          "maxseq": 4,
+          "negative_sat": true,
+          "positive_sat": true,
+          "scope": 4,
+          "solver": "sat4j",
+          "status": "BOUNDED_EQUIVALENT"
+        },
+        {
+          "bitwidth": 4,
+          "counterexample": false,
+          "maxseq": 5,
+          "negative_sat": true,
+          "positive_sat": true,
+          "scope": 5,
+          "solver": "sat4j",
+          "status": "BOUNDED_EQUIVALENT"
+        }
+      ],
+      "source": "(S1 - S3) in S2"
+    },
+    "disjointAsPointwiseExclusion": {
+      "candidate": "all V0 : S1 | V0 not in S2",
+      "context": "sig S0 {}\nsig S1 in S0 {}\nsig S2 in S0 {}\nsig S3 in S0 {}\n",
+      "isolated_candis": "recognized",
+      "scope3": {
+        "accepted": true,
+        "bitwidth": 3,
+        "candidate_ast_sha256": "dfc5eda677d5bd4fae3e64b36a77e6923dd3cb658ce5491fd73692f95ecb63c8",
+        "candidate_canonical": "efe2109afe90b3faae986f597f2aed7f9729ae5bdcec9adf975b09fd6ae0b980",
+        "canonical_equal": true,
+        "carrier_bounds": {
+          "Int": 8,
+          "seq/Int": 3,
+          "this/S0": 3
+        },
+        "command_rules": [],
+        "correctness_reward": 1,
+        "counterexample": false,
+        "id": 4,
+        "maxseq": 3,
+        "negative_sat": true,
+        "pipeline": "canonical-alloy-pipeline-v42-guarded-image-membership",
+        "positive_sat": true,
+        "reward": 1.1,
+        "rewarder_score": 1,
+        "scope": 3,
+        "solver": "sat4j",
+        "source_ast_sha256": "1d096a999d03f6bc06634f076341c65d2f6faf4bdddef232104320f4c4c54c76",
+        "source_canonical": "efe2109afe90b3faae986f597f2aed7f9729ae5bdcec9adf975b09fd6ae0b980",
+        "status": "BOUNDED_EQUIVALENT",
+        "syntax_reward": 0.1,
+        "typed": true
+      },
+      "scopes4_5": [
+        {
+          "bitwidth": 4,
+          "counterexample": false,
+          "maxseq": 4,
+          "negative_sat": true,
+          "positive_sat": true,
+          "scope": 4,
+          "solver": "sat4j",
+          "status": "BOUNDED_EQUIVALENT"
+        },
+        {
+          "bitwidth": 4,
+          "counterexample": false,
+          "maxseq": 5,
+          "negative_sat": true,
+          "positive_sat": true,
+          "scope": 5,
+          "solver": "sat4j",
+          "status": "BOUNDED_EQUIVALENT"
+        }
+      ],
+      "source": "no (S1 & S2)"
+    },
+    "equalityAsInclusions": {
+      "candidate": "(S1 in S2) and (S2 in S1)",
+      "context": "sig S0 {}\nsig S1 in S0 {}\nsig S2 in S0 {}\nsig S3 in S0 {}\n",
+      "isolated_candis": "escaped",
+      "scope3": {
+        "accepted": true,
+        "bitwidth": 3,
+        "candidate_ast_sha256": "f7f972c65bfd07294fabd7831ec54c45c4dc948268b084a09eece36fc3b6bb09",
+        "candidate_canonical": "610ccb2abd9689b64c17700ec1844d9db75a7e7b0368ca5a76c26fe28cf6d41c",
+        "canonical_equal": false,
+        "carrier_bounds": {
+          "Int": 8,
+          "seq/Int": 3,
+          "this/S0": 3
+        },
+        "command_rules": [],
+        "correctness_reward": 1,
+        "counterexample": false,
+        "id": 2,
+        "maxseq": 3,
+        "negative_sat": true,
+        "pipeline": "canonical-alloy-pipeline-v42-guarded-image-membership",
+        "positive_sat": true,
+        "reward": 1.1,
+        "rewarder_score": 1,
+        "scope": 3,
+        "solver": "sat4j",
+        "source_ast_sha256": "dd7ff5732864a17a7920afd6d33a53ca53b251afecebf0b1aae3494c721658c7",
+        "source_canonical": "1ae1a3337078e7da534e4ece06a97511b52a7a8d8346152ce8c2cb6101ec3e0a",
+        "status": "BOUNDED_EQUIVALENT",
+        "syntax_reward": 0.1,
+        "typed": true
+      },
+      "scopes4_5": [
+        {
+          "bitwidth": 4,
+          "counterexample": false,
+          "maxseq": 4,
+          "negative_sat": true,
+          "positive_sat": true,
+          "scope": 4,
+          "solver": "sat4j",
+          "status": "BOUNDED_EQUIVALENT"
+        },
+        {
+          "bitwidth": 4,
+          "counterexample": false,
+          "maxseq": 5,
+          "negative_sat": true,
+          "positive_sat": true,
+          "scope": 5,
+          "solver": "sat4j",
+          "status": "BOUNDED_EQUIVALENT"
+        }
+      ],
+      "source": "S1 = S2"
+    },
+    "equalityFromLoneAndSome": {
+      "candidate": "S2 in S1",
+      "context": "sig S0 {}\nlone sig S1 in S0 {}\nsome sig S2 in S0 {}\nsig S3 in S0 {}\n",
+      "isolated_candis": "escaped",
+      "scope3": {
+        "accepted": true,
+        "bitwidth": 3,
+        "candidate_ast_sha256": "8499399f60d1a955b236de4478d2dc9b4ae11a7a0e7b48ae3142af331424c8ad",
+        "candidate_canonical": "38cf23da7f50eac778d83db143de42dac794e43d5c70a49b59fa8a48925128aa",
+        "canonical_equal": false,
+        "carrier_bounds": {
+          "Int": 8,
+          "seq/Int": 3,
+          "this/S0": 3
+        },
+        "command_rules": [],
+        "correctness_reward": 1,
+        "counterexample": false,
+        "id": 10,
+        "maxseq": 3,
+        "negative_sat": true,
+        "pipeline": "canonical-alloy-pipeline-v42-guarded-image-membership",
+        "positive_sat": true,
+        "reward": 1.1,
+        "rewarder_score": 1,
+        "scope": 3,
+        "solver": "sat4j",
+        "source_ast_sha256": "dd7ff5732864a17a7920afd6d33a53ca53b251afecebf0b1aae3494c721658c7",
+        "source_canonical": "1ae1a3337078e7da534e4ece06a97511b52a7a8d8346152ce8c2cb6101ec3e0a",
+        "status": "BOUNDED_EQUIVALENT",
+        "syntax_reward": 0.1,
+        "typed": true
+      },
+      "scopes4_5": [
+        {
+          "bitwidth": 4,
+          "counterexample": false,
+          "maxseq": 4,
+          "negative_sat": true,
+          "positive_sat": true,
+          "scope": 4,
+          "solver": "sat4j",
+          "status": "BOUNDED_EQUIVALENT"
+        },
+        {
+          "bitwidth": 4,
+          "counterexample": false,
+          "maxseq": 5,
+          "negative_sat": true,
+          "positive_sat": true,
+          "scope": 5,
+          "solver": "sat4j",
+          "status": "BOUNDED_EQUIVALENT"
+        }
+      ],
+      "source": "S1 = S2"
+    },
+    "existsAbsorbedByNonempty": {
+      "candidate": "some S1",
+      "context": "sig S0 {}\nsig S1 in S0 {}\nsig S2 in S0 {}\nsig S3 in S0 {}\n",
+      "isolated_candis": "escaped",
+      "scope3": {
+        "accepted": true,
+        "bitwidth": 3,
+        "candidate_ast_sha256": "f022b2029ec839eb358667927ae76bd50a0543a7a90a79f01e17e7066cbb038b",
+        "candidate_canonical": "fc3f09df69aace084920b0f5e5bb2200f71dee510847403fb312876559208394",
+        "canonical_equal": false,
+        "carrier_bounds": {
+          "Int": 8,
+          "seq/Int": 3,
+          "this/S0": 3
+        },
+        "command_rules": [],
+        "correctness_reward": 1,
+        "counterexample": false,
+        "id": 5,
+        "maxseq": 3,
+        "negative_sat": true,
+        "pipeline": "canonical-alloy-pipeline-v42-guarded-image-membership",
+        "positive_sat": true,
+        "reward": 1.1,
+        "rewarder_score": 1,
+        "scope": 3,
+        "solver": "sat4j",
+        "source_ast_sha256": "9d0b73b0c542b55409e8393ac346031aa1274e25f367f90d694b3c04089b4727",
+        "source_canonical": "fcf8323610b6bbee5b010f2c36679e78ae4be0096e9cd29210e9e19249988f79",
+        "status": "BOUNDED_EQUIVALENT",
+        "syntax_reward": 0.1,
+        "typed": true
+      },
+      "scopes4_5": [
+        {
+          "bitwidth": 4,
+          "counterexample": false,
+          "maxseq": 4,
+          "negative_sat": true,
+          "positive_sat": true,
+          "scope": 4,
+          "solver": "sat4j",
+          "status": "BOUNDED_EQUIVALENT"
+        },
+        {
+          "bitwidth": 4,
+          "counterexample": false,
+          "maxseq": 5,
+          "negative_sat": true,
+          "positive_sat": true,
+          "scope": 5,
+          "solver": "sat4j",
+          "status": "BOUNDED_EQUIVALENT"
+        }
+      ],
+      "source": "(some V0 : S1 | V0 in S2) or some S1"
+    },
+    "implicationAsDisjunction": {
+      "candidate": "(not (some S1)) or (some S2)",
+      "context": "sig S0 {}\nsig S1 in S0 {}\nsig S2 in S0 {}\nsig S3 in S0 {}\n",
+      "isolated_candis": "recognized",
+      "scope3": {
+        "accepted": true,
+        "bitwidth": 3,
+        "candidate_ast_sha256": "87c97836f0aae0e4f0021d087f6cdd5355e38083d0d17198dc4638324566dff2",
+        "candidate_canonical": "49b102585ede47909e807daf15ef7f50bbe4fe75b5f26b1527b00db60ccf1825",
+        "canonical_equal": true,
+        "carrier_bounds": {
+          "Int": 8,
+          "seq/Int": 3,
+          "this/S0": 3
+        },
+        "command_rules": [],
+        "correctness_reward": 1,
+        "counterexample": false,
+        "id": 8,
+        "maxseq": 3,
+        "negative_sat": true,
+        "pipeline": "canonical-alloy-pipeline-v42-guarded-image-membership",
+        "positive_sat": true,
+        "reward": 1.1,
+        "rewarder_score": 1,
+        "scope": 3,
+        "solver": "sat4j",
+        "source_ast_sha256": "a104387cf52fef5183b9c00b8a582a6ec06d72a48d5e3e60e913d393e0fb3c72",
+        "source_canonical": "49b102585ede47909e807daf15ef7f50bbe4fe75b5f26b1527b00db60ccf1825",
+        "status": "BOUNDED_EQUIVALENT",
+        "syntax_reward": 0.1,
+        "typed": true
+      },
+      "scopes4_5": [
+        {
+          "bitwidth": 4,
+          "counterexample": false,
+          "maxseq": 4,
+          "negative_sat": true,
+          "positive_sat": true,
+          "scope": 4,
+          "solver": "sat4j",
+          "status": "BOUNDED_EQUIVALENT"
+        },
+        {
+          "bitwidth": 4,
+          "counterexample": false,
+          "maxseq": 5,
+          "negative_sat": true,
+          "positive_sat": true,
+          "scope": 5,
+          "solver": "sat4j",
+          "status": "BOUNDED_EQUIVALENT"
+        }
+      ],
+      "source": "(some S1) implies (some S2)"
+    },
+    "inclusionAsEmptyDifference": {
+      "candidate": "no (S1 - S2)",
+      "context": "sig S0 {}\nsig S1 in S0 {}\nsig S2 in S0 {}\nsig S3 in S0 {}\n",
+      "isolated_candis": "recognized",
+      "scope3": {
+        "accepted": true,
+        "bitwidth": 3,
+        "candidate_ast_sha256": "2561865606d4c0c92ca4cd628b253e323409355c47b1ddda7db09cbce840a37d",
+        "candidate_canonical": "e49121ca23597f792afcbd7f85e0506f0825d27fd9331705271af43ee6a91bdc",
+        "canonical_equal": true,
+        "carrier_bounds": {
+          "Int": 8,
+          "seq/Int": 3,
+          "this/S0": 3
+        },
+        "command_rules": [],
+        "correctness_reward": 1,
+        "counterexample": false,
+        "id": 3,
+        "maxseq": 3,
+        "negative_sat": true,
+        "pipeline": "canonical-alloy-pipeline-v42-guarded-image-membership",
+        "positive_sat": true,
+        "reward": 1.1,
+        "rewarder_score": 1,
+        "scope": 3,
+        "solver": "sat4j",
+        "source_ast_sha256": "e29c0c634e05a69739bf78c2f337dbc32ba535e3e7fb3edffee3a22302353926",
+        "source_canonical": "e49121ca23597f792afcbd7f85e0506f0825d27fd9331705271af43ee6a91bdc",
+        "status": "BOUNDED_EQUIVALENT",
+        "syntax_reward": 0.1,
+        "typed": true
+      },
+      "scopes4_5": [
+        {
+          "bitwidth": 4,
+          "counterexample": false,
+          "maxseq": 4,
+          "negative_sat": true,
+          "positive_sat": true,
+          "scope": 4,
+          "solver": "sat4j",
+          "status": "BOUNDED_EQUIVALENT"
+        },
+        {
+          "bitwidth": 4,
+          "counterexample": false,
+          "maxseq": 5,
+          "negative_sat": true,
+          "positive_sat": true,
+          "scope": 5,
+          "solver": "sat4j",
+          "status": "BOUNDED_EQUIVALENT"
+        }
+      ],
+      "source": "S1 in S2"
+    },
+    "nonemptyGuardOnUniversal": {
+      "candidate": "all V0 : S1 | V0 in S2",
+      "context": "sig S0 {}\nsig S1 in S0 {}\nsig S2 in S0 {}\nsig S3 in S0 {}\n",
+      "isolated_candis": "escaped",
+      "scope3": {
+        "accepted": true,
+        "bitwidth": 3,
+        "candidate_ast_sha256": "e41c97139aa2d42f3da7ba906c93423d23037923dd8fe6c0807f83949b2e63dc",
+        "candidate_canonical": "e49121ca23597f792afcbd7f85e0506f0825d27fd9331705271af43ee6a91bdc",
+        "canonical_equal": false,
+        "carrier_bounds": {
+          "Int": 8,
+          "seq/Int": 3,
+          "this/S0": 3
+        },
+        "command_rules": [],
+        "correctness_reward": 1,
+        "counterexample": false,
+        "id": 7,
+        "maxseq": 3,
+        "negative_sat": true,
+        "pipeline": "canonical-alloy-pipeline-v42-guarded-image-membership",
+        "positive_sat": true,
+        "reward": 1.1,
+        "rewarder_score": 1,
+        "scope": 3,
+        "solver": "sat4j",
+        "source_ast_sha256": "0b4be14169d5bb37e0ef7d353db3a184e8c103e49f869fd537cddf207474c898",
+        "source_canonical": "3e2941170902b721263117beaa3185f23c3c5be443b5c6047b66ab644da0962f",
+        "status": "BOUNDED_EQUIVALENT",
+        "syntax_reward": 0.1,
+        "typed": true
+      },
+      "scopes4_5": [
+        {
+          "bitwidth": 4,
+          "counterexample": false,
+          "maxseq": 4,
+          "negative_sat": true,
+          "positive_sat": true,
+          "scope": 4,
+          "solver": "sat4j",
+          "status": "BOUNDED_EQUIVALENT"
+        },
+        {
+          "bitwidth": 4,
+          "counterexample": false,
+          "maxseq": 5,
+          "negative_sat": true,
+          "positive_sat": true,
+          "scope": 5,
+          "solver": "sat4j",
+          "status": "BOUNDED_EQUIVALENT"
+        }
+      ],
+      "source": "(some S1) implies (all V0 : S1 | V0 in S2)"
+    },
+    "universalAsNoCounterexample": {
+      "candidate": "no V0 : S1 | not (V0 in S2)",
+      "context": "sig S0 {}\nsig S1 in S0 {}\nsig S2 in S0 {}\nsig S3 in S0 {}\n",
+      "isolated_candis": "recognized",
+      "scope3": {
+        "accepted": true,
+        "bitwidth": 3,
+        "candidate_ast_sha256": "36d3d10ca3aba80c6f66edb3d013d6fe5223a09a53a8ba22966aaa5dd7a2a360",
+        "candidate_canonical": "e49121ca23597f792afcbd7f85e0506f0825d27fd9331705271af43ee6a91bdc",
+        "canonical_equal": true,
+        "carrier_bounds": {
+          "Int": 8,
+          "seq/Int": 3,
+          "this/S0": 3
+        },
+        "command_rules": [],
+        "correctness_reward": 1,
+        "counterexample": false,
+        "id": 9,
+        "maxseq": 3,
+        "negative_sat": true,
+        "pipeline": "canonical-alloy-pipeline-v42-guarded-image-membership",
+        "positive_sat": true,
+        "reward": 1.1,
+        "rewarder_score": 1,
+        "scope": 3,
+        "solver": "sat4j",
+        "source_ast_sha256": "e41c97139aa2d42f3da7ba906c93423d23037923dd8fe6c0807f83949b2e63dc",
+        "source_canonical": "e49121ca23597f792afcbd7f85e0506f0825d27fd9331705271af43ee6a91bdc",
+        "status": "BOUNDED_EQUIVALENT",
+        "syntax_reward": 0.1,
+        "typed": true
+      },
+      "scopes4_5": [
+        {
+          "bitwidth": 4,
+          "counterexample": false,
+          "maxseq": 4,
+          "negative_sat": true,
+          "positive_sat": true,
+          "scope": 4,
+          "solver": "sat4j",
+          "status": "BOUNDED_EQUIVALENT"
+        },
+        {
+          "bitwidth": 4,
+          "counterexample": false,
+          "maxseq": 5,
+          "negative_sat": true,
+          "positive_sat": true,
+          "scope": 5,
+          "solver": "sat4j",
+          "status": "BOUNDED_EQUIVALENT"
+        }
+      ],
+      "source": "all V0 : S1 | V0 in S2"
+    }
+  },
+  "proof_sha256": "2426fbaa409001253d7c79165f00e2069934e69e3da9f54c786d3ab7fda3a9a4",
+  "removed_multiplicity_assumptions": {
+    "S1": {
+      "context": "sig S0 {}\nsig S1 in S0 {}\nsome sig S2 in S0 {}\nsig S3 in S0 {}\n",
+      "counterexample": {
+        "assignments": {
+          "this/S0": [
+            [
+              "S0$0"
+            ],
+            [
+              "S0$1"
+            ]
+          ],
+          "this/S1": [
+            [
+              "S0$0"
+            ],
+            [
+              "S0$1"
+            ]
+          ],
+          "this/S2": [
+            [
+              "S0$1"
+            ]
+          ],
+          "this/S3": []
+        },
+        "bitwidth": 3,
+        "candidate": true,
+        "mismatch": true,
+        "scope": 3,
+        "solver": "sat4j",
+        "source": false
+      }
+    },
+    "S2": {
+      "context": "sig S0 {}\nlone sig S1 in S0 {}\nsig S2 in S0 {}\nsig S3 in S0 {}\n",
+      "counterexample": {
+        "assignments": {
+          "this/S0": [
+            [
+              "S0$0"
+            ]
+          ],
+          "this/S1": [
+            [
+              "S0$0"
+            ]
+          ],
+          "this/S2": [],
+          "this/S3": []
+        },
+        "bitwidth": 3,
+        "candidate": true,
+        "mismatch": true,
+        "scope": 3,
+        "solver": "sat4j",
+        "source": false
+      }
+    }
+  }
+}

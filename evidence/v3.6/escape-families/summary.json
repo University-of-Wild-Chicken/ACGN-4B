@@ -1,0 +1,311 @@
+{
+  "abstraction": {
+    "combined_greedy_cover": 565,
+    "statuses": {
+      "declaration_guarded_valid": {
+        "matched": {
+          "human_neural_pairs": 21,
+          "human_parents": 54,
+          "inputs": 59,
+          "pairs": 165
+        },
+        "matched_by_two_or_more_parents": {
+          "human_neural_pairs": 5,
+          "human_parents": 6,
+          "inputs": 6,
+          "pairs": 9
+        },
+        "total": 161,
+        "two_or_more_parents": 5
+      },
+      "unconditionally_valid": {
+        "matched": {
+          "human_neural_pairs": 37,
+          "human_parents": 117,
+          "inputs": 139,
+          "pairs": 453
+        },
+        "matched_by_two_or_more_parents": {
+          "human_neural_pairs": 4,
+          "human_parents": 41,
+          "inputs": 46,
+          "pairs": 80
+        },
+        "total": 407,
+        "two_or_more_parents": 33
+      }
+    }
+  },
+  "acgn_commit": "444c4079f8b67f2d4940ed660662fef755d70487",
+  "additional_guarded_reductions": {
+    "human_neural_pairs": 3,
+    "human_parents": 11,
+    "inputs": 11,
+    "pairs": 35
+  },
+  "anti_unifiers": {
+    "distinct_proposals": 574,
+    "hypothesis_groups": 4916,
+    "statuses": {
+      "declaration_guarded_valid": {
+        "matched": {
+          "human_neural_pairs": 5,
+          "human_parents": 6,
+          "inputs": 6,
+          "pairs": 9
+        },
+        "matched_by_two_or_more_parents": {
+          "human_neural_pairs": 5,
+          "human_parents": 6,
+          "inputs": 6,
+          "pairs": 9
+        },
+        "total": 4,
+        "two_or_more_parents": 4
+      },
+      "refuted_generalization": {
+        "matched": {
+          "human_neural_pairs": 27,
+          "human_parents": 134,
+          "inputs": 157,
+          "pairs": 439
+        },
+        "matched_by_two_or_more_parents": {
+          "human_neural_pairs": 27,
+          "human_parents": 134,
+          "inputs": 157,
+          "pairs": 439
+        },
+        "total": 342,
+        "two_or_more_parents": 342
+      },
+      "unconditionally_valid": {
+        "matched": {
+          "human_neural_pairs": 0,
+          "human_parents": 37,
+          "inputs": 41,
+          "pairs": 60
+        },
+        "matched_by_two_or_more_parents": {
+          "human_neural_pairs": 0,
+          "human_parents": 37,
+          "inputs": 41,
+          "pairs": 60
+        },
+        "total": 32,
+        "two_or_more_parents": 32
+      },
+      "unsupported_pattern": {
+        "matched": {
+          "human_neural_pairs": 18,
+          "human_parents": 108,
+          "inputs": 117,
+          "pairs": 342
+        },
+        "matched_by_two_or_more_parents": {
+          "human_neural_pairs": 18,
+          "human_parents": 108,
+          "inputs": 117,
+          "pairs": 342
+        },
+        "total": 196,
+        "two_or_more_parents": 196
+      }
+    },
+    "unconditional_greedy_cover": 27
+  },
+  "cohort_intersection": {
+    "human_neural_pairs": 60,
+    "human_parents": 44,
+    "inputs": 44,
+    "pairs": 60
+  },
+  "cohorts": {
+    "human_neural_off_menu": {
+      "categories": {
+        "counterexample_at_larger_scope": {
+          "human_neural_pairs": 4,
+          "human_parents": 2,
+          "inputs": 2,
+          "pairs": 4
+        },
+        "declaration_dependent": {
+          "human_neural_pairs": 20,
+          "human_parents": 18,
+          "inputs": 18,
+          "pairs": 20
+        },
+        "unconditional": {
+          "human_neural_pairs": 38,
+          "human_parents": 27,
+          "inputs": 27,
+          "pairs": 38
+        },
+        "unresolved": {
+          "human_neural_pairs": 1,
+          "human_parents": 1,
+          "inputs": 1,
+          "pairs": 1
+        }
+      },
+      "total": {
+        "human_neural_pairs": 63,
+        "human_parents": 45,
+        "inputs": 45,
+        "pairs": 63
+      }
+    },
+    "hybrid_only": {
+      "categories": {
+        "counterexample_at_larger_scope": {
+          "human_neural_pairs": 4,
+          "human_parents": 4,
+          "inputs": 4,
+          "pairs": 24
+        },
+        "declaration_dependent": {
+          "human_neural_pairs": 17,
+          "human_parents": 52,
+          "inputs": 56,
+          "pairs": 157
+        },
+        "declaration_dependent_bounded": {
+          "human_neural_pairs": 0,
+          "human_parents": 1,
+          "inputs": 1,
+          "pairs": 6
+        },
+        "unconditional": {
+          "human_neural_pairs": 38,
+          "human_parents": 112,
+          "inputs": 131,
+          "pairs": 404
+        },
+        "universe_cardinality_dependent": {
+          "human_neural_pairs": 0,
+          "human_parents": 2,
+          "inputs": 2,
+          "pairs": 4
+        },
+        "unresolved": {
+          "human_neural_pairs": 1,
+          "human_parents": 3,
+          "inputs": 4,
+          "pairs": 13
+        },
+        "vacuous_guard": {
+          "human_neural_pairs": 0,
+          "human_parents": 10,
+          "inputs": 10,
+          "pairs": 55
+        }
+      },
+      "total": {
+        "human_neural_pairs": 60,
+        "human_parents": 151,
+        "inputs": 184,
+        "pairs": 663
+      }
+    },
+    "union": {
+      "categories": {
+        "counterexample_at_larger_scope": {
+          "human_neural_pairs": 4,
+          "human_parents": 4,
+          "inputs": 4,
+          "pairs": 24
+        },
+        "declaration_dependent": {
+          "human_neural_pairs": 20,
+          "human_parents": 52,
+          "inputs": 57,
+          "pairs": 160
+        },
+        "declaration_dependent_bounded": {
+          "human_neural_pairs": 0,
+          "human_parents": 1,
+          "inputs": 1,
+          "pairs": 6
+        },
+        "unconditional": {
+          "human_neural_pairs": 38,
+          "human_parents": 112,
+          "inputs": 131,
+          "pairs": 404
+        },
+        "universe_cardinality_dependent": {
+          "human_neural_pairs": 0,
+          "human_parents": 2,
+          "inputs": 2,
+          "pairs": 4
+        },
+        "unresolved": {
+          "human_neural_pairs": 1,
+          "human_parents": 3,
+          "inputs": 4,
+          "pairs": 13
+        },
+        "vacuous_guard": {
+          "human_neural_pairs": 0,
+          "human_parents": 10,
+          "inputs": 10,
+          "pairs": 55
+        }
+      },
+      "total": {
+        "human_neural_pairs": 63,
+        "human_parents": 151,
+        "inputs": 185,
+        "pairs": 666
+      }
+    }
+  },
+  "parents_by_pairs": {
+    "1": 31,
+    "2": 21,
+    "3": 26,
+    "4": 14,
+    "5": 12,
+    "6": 9,
+    "7": 10,
+    "8": 9,
+    "9": 7,
+    "10": 2,
+    "11": 4,
+    "12": 3,
+    "13": 2,
+    "14": 1
+  },
+  "rlimit": 100000,
+  "source_sha256": {
+    "EscapeTerms.java": "038eb538f5318b0ecfcf692f3f2e7d8db68e2174afbfa18cd87605577753f350",
+    "abstraction.py": "872f21148c70a1ebf3277d0c612162387f7dd33eb91cc95fe6c9b6bb5c23cadb",
+    "classify.py": "a73e69a3770e28e8e062baf4caec86cb6e422746f1c7a4aea1581085382a9db5",
+    "cluster.py": "18070c2cce13bbcf0c6f324100c7f5eff32654dfa45f6477fb821e316ba78624",
+    "cohort.py": "558d4c1e313829c0040bf4b3047a8993e0ecdc977adb0b57e92c01f9a8e79649",
+    "logic.py": "383449682582f65c620228d2e82dd4c3641031cb8cc2fdfa26b5172d0815b384",
+    "report.py": "65fc8b2c833bad5ee24e629a0cc28d9195148127b6f73f883ec335f5bc91e35a",
+    "run.py": "269c0d426e729dff74042173e771bdd7b8364525fc7fe96166bbb35a59e30ef0",
+    "stress.py": "4729fec70e7506a17d2bc7f1b97958e16a46ad09f5238cf1a49fae1e752ed5a1"
+  },
+  "stress": {
+    "cardinality_scope16_width4": {
+      "sat": 24
+    },
+    "cardinality_scope8_width3": {
+      "sat": 24
+    },
+    "cardinality_scope8_width4": {
+      "sat": 3,
+      "unsat": 21
+    },
+    "closure_scope8_width4": {
+      "timeout": 1,
+      "unsat": 20
+    }
+  },
+  "stress_timeout_seconds": 30,
+  "structural_clusters": 358,
+  "unsat_obligations": 1299,
+  "z3_version": "4.15.4.0"
+}

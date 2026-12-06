@@ -1,0 +1,108 @@
+\section{What survives as a rule?}
+The frontier hybrid found 663 input--rewrite pairs absent from the matched
+multi-hop run. Its neural draws on human predicates also found 63 pairs
+outside the full root menu on 45 inputs. Sixty pairs occur in both cohorts.
+We studied their union of 666 pairs on 185 inputs from 151 original
+Alloy4Fun predicates.
+
+\paragraph{Declaration dependence.}
+We relaxed each signature to an arbitrary unary relation and each field to
+an arbitrary relation of the declared arity. For 404 pairs the disagreement was excluded by a first-order proof
+or an instantiation of a proved local schema. Another 55 pairs had a
+declaration-free proof in which both endpoints reduced to a common outer guard or its
+surviving operand. Nine descendants of one generated input, reaching depth
+five, all reduced to its nonemptiness test. In \((\exists x\in S.\ P(x))\lor (S\ne\varnothing)\), any witness to the first disjunct already satisfies the second. Declaration constraints
+explained a further 160 pairs. Each had a concrete counterexample after
+relaxation and an unbounded first-order proof with sufficient constraints
+restored. Six more had a counterexample after relaxation and only the
+original bounded evidence under their declarations. Four needed a minimum
+universe size supplied by Alloy's built-in integers. Thirteen remained
+unresolved. These counts describe pairs. Distinct pairs can instantiate
+the same law.
+
+The remaining 24 pairs all contained an explicit cardinality expression.
+Each had a SAT counterexample in its \emph{original} declarations at scope~8
+with three-bit integers and at scope~16 with four-bit integers. For example,
+an image with eight elements falsifies \texttt{no R} while its three-bit
+cardinality makes \texttt{\#R = 0} true. These 24 pairs came from just four
+human parents. Four of the 63 direct human off-menu pairs failed this
+stress test. Of the other 59, 38 had a declaration-free proof, 20 had a
+declaration-dependent proof, and one remained unresolved.
+
+\paragraph{Generalizing across predicates.}
+CanDis's structural anti-unifier fitted local edits observed on at least
+two human parents. We asked whether each generalization held for all
+substitutions of its shared, typed holes, tracking the bound variables
+available to each hole. Of 574 fitted patterns, 32 had a declaration-free
+first-order proof and covered 60 pairs on 37 human parents. Four others
+had sufficient declaration guards and covered nine pairs on six parents.
+The generalized equation admitted a countermodel for 342 patterns, and
+196 lacked a supported nontrivial equation. These are counts of exact
+oriented patterns within this search.
+
+A human neural proposal exchanged \(B\) and \(C\) in
+\((A-C)\subseteq B \iff (A-B)\subseteq C\). Both sides assert
+\(A\subseteq B\cup C\). Another family, observed on three independent
+inputs, replaces \(A=B\) by \(B\subseteq A\) when \(A\) has at most
+one tuple and \(B\) is nonempty. Lean proves both laws at arbitrary
+arity. Frozen CanDis misses both isolated spellings. Dropping either
+multiplicity premise admits a concrete Alloy counterexample. CanDis recognizes an isolated membership example of universal/no-counterexample
+duality. Two instances with different quantified bodies inside conjunctions
+escape it.
+
+\input{escape-table}
+
+\section{Neural search after symbolic exhaustion}
+The CPU screen ran all 32 symbolic slots on all 649 held-out predicates.
+Every one of its 441 zero-hit inputs exhausted the root menu admitted
+by the registered mutation policy. It fits the prompt and replacement
+within 512 tokens and limits replacements to 32 tokens. Removing these filters exposes
+additional candidates on some inputs. We kept their candidate histories and reallocated all
+5,192 neural probes to them. Each input received eleven probes, and a hash
+selected 341 to receive one additional probe. Each probe received three
+mutation slots. A full pipeline therefore used 41,536 allocated slots,
+including the shared CPU screen.
+
+As a separate CPU control, we removed those two length limits and tested
+all 271 fresh eligible keys plus three previously untested spellings of
+seen keys. It found 35 rewrites on 35 inputs in 32.86 seconds using
+2,104 SAT calls. Together the two CPU passes reached 243 inputs. The
+remaining 406 had no verified root rewrite from the full one-step
+generator. We report neural results on these inputs using the draws they
+actually received.
+
+We compared three continuations. The first used the published RLOO
+adapter and blocked only known discoveries. The second used the same
+weights and blocked each previously sampled token body on that input,
+including malformed outputs. The third used the second mask and an
+adapter trained from the pinned base on the same 706 groups. Its
+correctness point required explicit CanDis disagreement. Syntax, normalized
+novelty, repeat penalties and the KL coefficient followed the original
+symmetric training protocol. Rescoring the first model's 5,648 training
+draws with the new gate removed 443 of 609 correctness points.
+
+With the same weights, blocking all sampled token bodies eliminated
+1,637 exact repeats (Table~\ref{tab:escape-residual}). The replacement
+outputs were longer. Total generation grew from 169,254 to 204,609 tokens,
+and CUDA-stream time rose from 2,177 to 2,646 seconds. The mask gained
+12 rewrites and two inputs. With this mask fixed, the escape-trained
+adapter gained a further 85 rewrites on net. Ten came directly from the
+model and 75 from subsequent mutation. Human predicates accounted for
+80 of the additional pairs. Parent-cluster bootstrap intervals were
+$+11$ to $+160$ for the 85-rewrite difference and $-4$ to $+16$ for
+the six-input difference. The model reached 17 previously missed inputs
+and lost 11 reached by the matched control.
+
+All 1,700 credited input--surface pairs across the shared screen and three
+continuations passed independent native replay at their registered
+bounds. Larger-scope probes on every cardinality-bearing continuation
+discovery refuted 25, 23 and 36 rewrites in table order. Removing these
+observed counterexamples left 300, 314 and 386 rewrites, respectively.
+The complete registered escape-trained pipeline reached 273 of 649
+inputs with 1,487 rewrites, using 142,891 SAT calls and 2,724 CUDA-stream
+seconds in 59.5 minutes. The same CPU screen plus the separately measured
+all-input RLOO hybrid reached 248 inputs with 1,696 distinct rewrites.
+That archival union uses the same number of neural and mutation slots,
+with a fresh history in its hybrid branch. Concentrating probes on
+zero-hit predicates can broaden coverage while foregoing variants of
+predicates already solved.

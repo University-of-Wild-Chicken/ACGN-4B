@@ -1,0 +1,49 @@
+{
+  "alloy_commands": 69645,
+  "arm": "symbolic-multi",
+  "complete": true,
+  "discoveries": 1065,
+  "equal_per_slot": [
+    "id",
+    "input_key",
+    "ordinal",
+    "seed",
+    "stage",
+    "candidate",
+    "status",
+    "reason",
+    "typed",
+    "normalized_candidate",
+    "first_output",
+    "discovery",
+    "possible_discovery",
+    "parent_slot",
+    "parent_depth",
+    "parent_key",
+    "eligible_before_draw",
+    "promoted",
+    "outside_root_menu",
+    "sat_calls",
+    "alloy_commands",
+    "rewarder_sat_calls",
+    "rewarder_alloy_commands"
+  ],
+  "fresh_cpu_screen": {
+    "inclusive_wall_s": 670.7103969330055,
+    "ledger_sha256": "56308f7734df95279b258b33a2899cdb2ba84ccb07b7a7f803451e7fd392491e",
+    "wall_s": 668.8587136269998
+  },
+  "original_engine_sha256": "992b5ab8e5df847bf03185480f1cad87a2f3bb54ed174e741e77677ab9a0bc2d",
+  "published_exclusive": {
+    "inclusive_wall_s": 614.1615481809986,
+    "ledger_sha256": "28a38ef9d58cb5ea501a8679dbf408c9c66a367d0bb019bade9665f13f8eb9f6",
+    "wall_s": 612.7469260709986
+  },
+  "replay_engine_sha256": "992b5ab8e5df847bf03185480f1cad87a2f3bb54ed174e741e77677ab9a0bc2d",
+  "residual_inputs": 441,
+  "rewarder_alloy_commands": 9288,
+  "rewarder_sat_calls": 51158,
+  "sat_calls": 107921,
+  "slots": 20768,
+  "timing_context": "Fresh CPU screen ran concurrently with training, native checks and offline analysis. The archived comparison ran in a dedicated CPU window."
+}

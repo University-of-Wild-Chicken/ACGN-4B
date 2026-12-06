@@ -1,0 +1,15 @@
+{
+  "../frontier/feedback-audit.json": {
+    "counts": {
+      "frontier": 5192,
+      "open": 5192
+    },
+    "sha256": "8a37177fda85765373320c92ce0a3f3a0eec2b38cc3a7e264342461b7ccdae9f"
+  },
+  "../frontier/integrated-prompt-audit.json": {
+    "counts": {
+      "bm25-frontier-rloo": 5192
+    },
+    "sha256": "226a0f348a6605e5784b0244e720083d16b64b7cf8eca0523017f692a6d933bf"
+  }
+}

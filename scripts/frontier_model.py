@@ -41,7 +41,10 @@ def load_index(schedule):
 
 
 class FrontierPolicy:
-    def __init__(self, model, tokenizer, index, condition):
+    def __init__(self, model, tokenizer, index, condition, exclusion="discoveries"):
+        # Direct users of this class include the archived discovery-only prompt auditor.
+        if exclusion not in {"discoveries", "all-sampled"}:
+            raise ValueError("Unknown completion exclusion policy")
         self.model = model
         self.tokenizer = tokenizer
         self.index = index
@@ -49,6 +52,8 @@ class FrontierPolicy:
         self.open_prompts = {}
         self.bodies = {}
         self.spellings = {}
+        self.exclusion_policy = exclusion
+        self.sampled = {}
         self.batch_number = 0
         stops = model.generation_config.eos_token_id
         self.stops = {stops} if isinstance(stops, int) else set(stops or ())
@@ -97,15 +102,26 @@ class FrontierPolicy:
         return tuple(self.tokenizer.encode(text, add_special_tokens=False))
 
     def observe(self, draw):
-        normalized = draw["normalized_candidate"]
-        if normalized is None:
-            return
-        key, spelling = draw["input_key"], draw["candidate"]
-        self.spellings.setdefault((key, normalized), {}).setdefault(spelling, draw["ordinal"])
+        key = draw["input_key"]
         if draw["stage"] == "model":
             gen = draw["generation"]
             tokens = gen["token_ids"]
             body = tuple(tokens[:-1] if gen["stopped"] else tokens)
+            if self.exclusion_policy == "all-sampled":
+                if (gen["stopped"] and (not tokens or tokens[-1] not in self.stops)
+                        or not gen["stopped"] and len(body) != HORIZON
+                        or len(tokens) > HORIZON or any(token in self.stops for token in body)):
+                    raise ValueError("Invalid sampled token path or stopping condition")
+                sampled = self.sampled.setdefault(key, {})
+                if body in sampled:
+                    raise ValueError("Repeated a previously sampled token body")
+                sampled[body] = draw["ordinal"]
+        normalized = draw["normalized_candidate"]
+        if normalized is None:
+            return
+        spelling = draw["candidate"]
+        self.spellings.setdefault((key, normalized), {}).setdefault(spelling, draw["ordinal"])
+        if draw["stage"] == "model":
             self.bodies.setdefault((key, spelling), {}).setdefault(body, draw["ordinal"])
 
     def exclusion(self, key, history, *, with_receipt=False):
@@ -122,12 +138,18 @@ class FrontierPolicy:
                 if eligible:
                     maskable_keys.add(norm)
                 sources.append([norm, first_slot, sorted(sampled.values())])
+        extra = {}
+        if self.exclusion_policy == "all-sampled":
+            sampled = self.sampled.get(key, {})
+            extra = dict(sampled_source_slots=sorted(sampled.values()), extra_sampled_paths=len(sampled.keys() - paths))
+            paths.update(sampled)
         blocked = CompletionHistory(HORIZON)
         for path in paths:
             blocked.add(path)
         if with_receipt:
             return blocked, dict(mask_sources=sources, masked_keys=len(maskable_keys),
-                                 blocked_token_sequences=len(paths), blocked_tokens_sha256=prompt_digest(sorted(paths)))
+                                 blocked_token_sequences=len(paths), blocked_tokens_sha256=prompt_digest(sorted(paths)),
+                                 **extra)
         return blocked
 
     def generate(self, record, verified_history, chosen_parent, model_ordinal, slot):
@@ -166,7 +188,7 @@ class FrontierPolicy:
         for receipt, blocked, (tokens, stopped, candidate) in zip(receipts, banned, predictions, strict=True):
             body = tuple(tokens[:-1] if stopped else tokens)
             if blocked.contains(body):
-                raise ValueError("Qwen repeated a blocked discovery token sequence")
+                raise ValueError("Qwen repeated a blocked token sequence")
             receipt.update(candidate=candidate, token_ids=tokens, stopped=stopped, padded_width=padded_width,
                            batch_size=len(requests), batch_gpu_s=batch_gpu_s, batch_decoder_wall_s=decoder_wall_s,
                            gpu_s=batch_gpu_s / len(requests))
@@ -179,11 +201,15 @@ def main():
     cli.add_argument("--base", type=Path, required=True)
     cli.add_argument("--adapter", type=Path, required=True, help="Adapter with a completed training report")
     cli.add_argument("--condition", choices=["open", "frontier"], required=True)
+    cli.add_argument("--exclusion", choices=["all-sampled", "discoveries"], default="all-sampled",
+                     help="Mask every sampled token body, or replay the archived discovery-only policy")
+    cli.add_argument("--residual-screen", type=Path,
+                     help="Continue only inputs without a verified hit in a completed 32-slot symbolic-multi run")
     cli.add_argument("--output", type=Path, required=True)
-    cli.add_argument("--limit", type=int, default=649)
+    cli.add_argument("--limit", type=int, help="Optional smaller cohort for a smoke run")
     cli.add_argument("--batch-size", type=int, default=8)
     args = cli.parse_args()
-    if not 1 <= args.limit <= 649 or not 1 <= args.batch_size <= 649:
+    if (args.limit is not None and not 1 <= args.limit <= 649) or not 1 <= args.batch_size <= 649:
         cli.error("--limit and --batch-size must be between 1 and 649")
     if args.output.exists():
         cli.error("choose a fresh --output directory")
@@ -192,7 +218,12 @@ def main():
     from rl.equality_explorer import qlora_train
     started = time.monotonic()
     prepare(args.work)
-    index = load_index(list(jsonl(args.work / "schedules/heldout.jsonl")))
+    schedule = list(jsonl(args.work / "schedules/heldout.jsonl"))
+    screen = None
+    if args.residual_screen:
+        from residual_search import load_screen
+        screen = load_screen(args.residual_screen, schedule)
+    index = load_index(schedule)
     validate_model(args.base, download=False)
     adapter = read(args.adapter.parent / "report.json")
     revision = read(RECEIPT)["revision"]
@@ -205,7 +236,7 @@ def main():
     model.eval()
     gpu_end.record()
     gpu_end.synchronize()
-    policy = FrontierPolicy(model, tokenizer, index, args.condition == "frontier")
+    policy = FrontierPolicy(model, tokenizer, index, args.condition == "frontier", args.exclusion)
     metadata = dict(condition=args.condition, base_revision=revision, base_receipt_sha256=digest(RECEIPT),
                     adapter_sha256=adapter["adapter_sha256"], adapter_updates=adapter["updates"],
                     adapter_algorithm=adapter.get("algorithm", "historical sequential policy gradient"),
@@ -228,6 +259,13 @@ def main():
     arm = "bm25-" + args.condition
     if adapter.get("algorithm") == "RLOO":
         arm += "-rloo"
+    if args.exclusion == "all-sampled":
+        arm += "-all-sampled"
+    metadata.update(exclusion=args.exclusion, eos_ids=sorted(policy.stops),
+                    correctness_policy=adapter.get("settings", {}).get("correctness_policy", "verified"))
+    if screen is not None:
+        from residual_search import run_residual
+        return run_residual(args, policy, screen, metadata, PROCESS_STARTED)
     run(args.work, args.output, arm, model=policy, limit=args.limit,
         batch_size=args.batch_size, model_metadata=metadata, invocation_started=PROCESS_STARTED)
 

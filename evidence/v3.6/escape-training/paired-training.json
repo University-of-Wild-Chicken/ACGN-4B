@@ -1,0 +1,106 @@
+{
+  "first_group": {
+    "gated_gradient_norm": 24.476787567138672,
+    "gated_kl": 0.0,
+    "original_gradient_norm": 24.473007202148438,
+    "original_kl": 0.0,
+    "same_input_and_seed": true,
+    "same_sampled_tokens": true
+  },
+  "first_group_with_difference": {
+    "advantages": 2,
+    "gradient_norm": 1,
+    "loss": 2,
+    "replayed_logprob_sums": 2,
+    "rewards": 2,
+    "token_ids": 2
+  },
+  "fixed_draw_rloo_advantage_change_by_outcome": {
+    "escape": {
+      "escape_with_novelty": {
+        "decreases": 0,
+        "draws": 127,
+        "increases": 13,
+        "mean_change": 0.026996625421822268,
+        "newly_positive": 0,
+        "summed_change": 3.428571428571428
+      },
+      "escape_without_novelty": {
+        "decreases": 0,
+        "draws": 24,
+        "increases": 6,
+        "mean_change": 0.047619047619047616,
+        "newly_positive": 0,
+        "summed_change": 1.1428571428571428
+      },
+      "recognized": {
+        "decreases": 292,
+        "draws": 292,
+        "increases": 0,
+        "mean_change": -0.7201565557729945,
+        "newly_positive": 0,
+        "summed_change": -210.28571428571442
+      },
+      "typed_rejected": {
+        "decreases": 0,
+        "draws": 3682,
+        "increases": 653,
+        "mean_change": 0.0381780088461239,
+        "newly_positive": 165,
+        "summed_change": 140.57142857142819
+      },
+      "untyped": {
+        "decreases": 0,
+        "draws": 1523,
+        "increases": 284,
+        "mean_change": 0.04277272300909872,
+        "newly_positive": 0,
+        "summed_change": 65.14285714285735
+      }
+    },
+    "previous": {
+      "escape_with_novelty": {
+        "decreases": 0,
+        "draws": 145,
+        "increases": 35,
+        "mean_change": 0.055172413793103475,
+        "newly_positive": 0,
+        "summed_change": 8.000000000000004
+      },
+      "escape_without_novelty": {
+        "decreases": 0,
+        "draws": 21,
+        "increases": 5,
+        "mean_change": 0.06122448979591836,
+        "newly_positive": 0,
+        "summed_change": 1.2857142857142856
+      },
+      "recognized": {
+        "decreases": 427,
+        "draws": 443,
+        "increases": 0,
+        "mean_change": -0.683327958722991,
+        "newly_positive": 0,
+        "summed_change": -302.71428571428504
+      },
+      "typed_rejected": {
+        "decreases": 0,
+        "draws": 3484,
+        "increases": 918,
+        "mean_change": 0.0599885189437425,
+        "newly_positive": 249,
+        "summed_change": 208.99999999999886
+      },
+      "untyped": {
+        "decreases": 0,
+        "draws": 1555,
+        "increases": 367,
+        "mean_change": 0.054294901240238926,
+        "newly_positive": 0,
+        "summed_change": 84.42857142857153
+      }
+    }
+  },
+  "groups": 706,
+  "identical_sequences": 4321
+}

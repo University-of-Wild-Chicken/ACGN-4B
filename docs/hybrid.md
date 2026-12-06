@@ -8,11 +8,11 @@
 WORK="$PWD/runs/cohort"
 for condition in open frontier; do
   python scripts/frontier_model.py --work "$WORK" --base "$BASE" --adapter "$ADAPTER" \
-    --condition "$condition" --output "$PWD/runs/live-$condition" --batch-size 8
+    --condition "$condition" --exclusion discoveries --output "$PWD/runs/live-$condition" --batch-size 8
 done
 ```
 
-Set `BASE` to the pinned local Qwen snapshot and `ADAPTER` to the trained adapter folder beside its completed `report.json`. Each arm spends 32 slots per predicate, allocating model draws at slots 1, 2, 9, 10, 17, 18, 25 and 26. All other slots draw uniformly from distinct untested normalized mutation keys across reachable verified parents. The source remains the verification target throughout. Both decoders mask every previously observed spelling of a discovered normalized key, including its sampled token sequences. A new spelling can still be proposed by the model and consumes a slot even if the verifier maps it to a known key.
+Set `BASE` to the pinned local Qwen snapshot and `ADAPTER` to the trained adapter folder beside its completed `report.json`. Each arm spends 32 slots per predicate, allocating model draws at slots 1, 2, 9, 10, 17, 18, 25 and 26. All other slots draw uniformly from distinct untested normalized mutation keys across reachable verified parents. The source remains the verification target throughout. With the published discovery-only setting, both decoders mask every previously observed spelling of a discovered normalized key, including its sampled token sequences. A new spelling can still be proposed by the model and consumes a slot even if the verifier maps it to a known key.
 
 Independent predicates are batched at the same slot. Each predicate and neural ordinal has its own common random stream, and each batch uses the same left-padding width across conditions. A 144-token reserve for the frontier keeps the BM25 examples and the original predicate intact. Each model ledger row records the selected training examples, prompt hash, frontier parent and earlier slot, sample seed, output token IDs, and batch wall and CUDA-stream times. It also records the exact number and digest of blocked token sequences. Each entry in `mask_sources` gives the normalized discovery key, the first slot for an observed spelling, and the slots supplying distinct sampled token sequences for that spelling. Summing per-draw GPU seconds counts each batch once. CUDA-stream elapsed includes gaps between kernels. The protocol also records when GPU allocation began so the reserved interval can include idle time during verification. Cold startup is reported separately. To count how often conditioning changed the prompt and the output and to validate the matched random streams, run the paired ledger audit.
 
@@ -21,7 +21,9 @@ python scripts/frontier_feedback_audit.py --open "$PWD/runs/live-open" \
   --frontier "$PWD/runs/live-frontier" --tokenizer "$BASE" --output "$PWD/runs/live-feedback-audit.json"
 ```
 
-The integrated arm uses the same `--condition frontier` command with the completed 706-group RLOO adapter. Its receipt sets the arm ID to `bm25-frontier-rloo`.
+The current default also excludes every previously sampled neural token sequence for this input. [CPU-first experiment and mask semantics](../evidence/v3.6/escape-residual/README.md)
+
+The published integrated arm uses the same `--condition frontier` command with the completed 706-group RLOO adapter. Its receipt sets the arm ID to `bm25-frontier-rloo`.
 
 ## Direct-RLVR pivots on frozen v3.6
 

@@ -17,9 +17,13 @@ cd ACGN-4B
 python3 evidence/v3.6/matched-706/recount.py
 ```
 
-The clone includes the two measured inference adapters. For fresh generation or training, download the pinned Qwen base separately. [Setup and model download](docs/replication.md)
+The artifact includes the three measured inference adapters. For fresh generation or training, download the pinned Qwen base separately. [Setup and model download](docs/replication.md)
 
 ## Frontier search and group-credit RLVR
+
+The [CanDis escape study](docs/escape-search.md) groups historical hybrid discoveries into rule families, checks declaration dependence and integer overflow, and uses the local model only on predicates where the registered zero-GPU multi-hop search found no rewrite. [Rule-family catalog](evidence/v3.6/escape-families/results.md) · [CPU-first search protocol](evidence/v3.6/escape-residual/README.md) · [Lean proofs of representative laws](proofs/EscapeLaws.lean)
+
+On 441 zero-hit predicates at 5,192 model draws per arm, ordinary RLOO found 325 bounded rewrites, blocking all prior samples found 337, and retraining with the CanDis correctness gate found 422. A separate 33-second full-menu CPU pass solved 35 of those inputs. On the remaining 406, the same three arms reached 47, 49 and 55 predicates. [Results, repeat rates and costs](evidence/v3.6/escape-study/results.md) · [Full-menu CPU control](evidence/v3.6/escape-full-root/README.md)
 
 The current symbolic baseline draws without replacement from the union of the verified parents’ mutation menus. The rolling hybrid uses the same pool and can show a previously verified predicate to its next Qwen draw. Fresh training uses eight-way leave-one-out credit and a KL penalty to the frozen base. [Search, cost curves and native evidence](evidence/v3.6/frontier/README.md) · [Live BM25 policy](docs/hybrid.md) · [Training and evaluation commands](docs/symmetric-rlvr.md) · [Exact inference adapters](replication/adapters/README.md) · [Why human predicates yield fewer pivots](docs/human-pivots.md)
 
