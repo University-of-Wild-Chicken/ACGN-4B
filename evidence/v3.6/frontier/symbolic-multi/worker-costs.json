@@ -1,0 +1,30 @@
+{
+  "verified_total": true,
+  "workers": {
+    "explorer.RewriteNormalizer": {
+      "sat_calls": 17475,
+      "alloy_commands": 18477,
+      "rewarder_sat_calls": 0,
+      "rewarder_alloy_commands": 0
+    },
+    "explorer.EqualityVerifier": {
+      "sat_calls": 84725,
+      "alloy_commands": 44769,
+      "rewarder_sat_calls": 51146,
+      "rewarder_alloy_commands": 9288
+    },
+    "explorer.transfer.TransferCheck": {
+      "sat_calls": 5700,
+      "alloy_commands": 6390,
+      "rewarder_sat_calls": 0,
+      "rewarder_alloy_commands": 0
+    },
+    "explorer.SemanticVerifier": {
+      "sat_calls": 21,
+      "alloy_commands": 9,
+      "rewarder_sat_calls": 12,
+      "rewarder_alloy_commands": 0
+    }
+  },
+  "summary_draws_sha256": "9887a53da1e55647ea8c1b046db03fc0a3f1ad6479239632cb5b415826dd9902"
+}

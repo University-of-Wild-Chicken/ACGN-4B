@@ -1,0 +1,54 @@
+{
+  "completion_tokens": 256449,
+  "constant_reward_groups": 23,
+  "distinct_scope3_training_discoveries": 80,
+  "draws": 5648,
+  "first_group_kl": 0.0,
+  "groups": 706,
+  "max_abs_within_group_advantage_sum": 8.881784197001252e-16,
+  "nonzero_gradient_updates": 706,
+  "summed_training_group_seconds": 4981.908871912002,
+  "token_weighted_kl": 0.019245529838298255,
+  "windowed_kl": [
+    {
+      "first_group": 1,
+      "last_group": 100,
+      "token_weighted_kl": 0.0005220651568873872
+    },
+    {
+      "first_group": 101,
+      "last_group": 200,
+      "token_weighted_kl": 0.0026883559658253467
+    },
+    {
+      "first_group": 201,
+      "last_group": 300,
+      "token_weighted_kl": 0.009252349179335748
+    },
+    {
+      "first_group": 301,
+      "last_group": 400,
+      "token_weighted_kl": 0.019520116884733284
+    },
+    {
+      "first_group": 401,
+      "last_group": 500,
+      "token_weighted_kl": 0.027592002930826642
+    },
+    {
+      "first_group": 501,
+      "last_group": 600,
+      "token_weighted_kl": 0.03272354579950632
+    },
+    {
+      "first_group": 601,
+      "last_group": 700,
+      "token_weighted_kl": 0.03633663333411815
+    },
+    {
+      "first_group": 701,
+      "last_group": 706,
+      "token_weighted_kl": 0.03824694768930744
+    }
+  ]
+}

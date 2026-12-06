@@ -1,0 +1,112 @@
+{
+  "adapter_sha256": "1a49fdb4ded8118b7e8204d3706a4ea320f114a087d2512d8e93fd9794af0539",
+  "bank_sha256": "6410ff7310dc7f99178762775b011fd6c5779574b732384624eb1d7034a1c449",
+  "frontier": {
+    "conditioned_discoveries": 62,
+    "conditioned_draws": 1253,
+    "discoveries_with_conditioned_model_ancestry": 114,
+    "draws_with_available_pivot": 1259,
+    "inputs": 649,
+    "inputs_receiving_feedback": 243,
+    "inputs_with_any_discovery": 250,
+    "inputs_with_model_discovery": 118,
+    "inputs_with_model_discovery_outside_root": 89,
+    "model_discoveries": 157,
+    "model_discoveries_outside_root": 119,
+    "model_draws": 5192,
+    "mutation_discoveries_with_conditioned_model_ancestry": 52,
+    "origin": {
+      "alloy4fun": {
+        "conditioned_discoveries": 31,
+        "conditioned_draws": 549,
+        "discoveries_with_conditioned_model_ancestry": 59,
+        "draws_with_available_pivot": 549,
+        "inputs": 303,
+        "inputs_receiving_feedback": 102,
+        "inputs_with_any_discovery": 105,
+        "inputs_with_model_discovery": 60,
+        "inputs_with_model_discovery_outside_root": 50,
+        "model_discoveries": 81,
+        "model_discoveries_outside_root": 68,
+        "model_draws": 2424,
+        "mutation_discoveries_with_conditioned_model_ancestry": 28
+      },
+      "synthetic": {
+        "conditioned_discoveries": 31,
+        "conditioned_draws": 704,
+        "discoveries_with_conditioned_model_ancestry": 55,
+        "draws_with_available_pivot": 710,
+        "inputs": 346,
+        "inputs_receiving_feedback": 141,
+        "inputs_with_any_discovery": 145,
+        "inputs_with_model_discovery": 58,
+        "inputs_with_model_discovery_outside_root": 39,
+        "model_discoveries": 76,
+        "model_discoveries_outside_root": 51,
+        "model_draws": 2768,
+        "mutation_discoveries_with_conditioned_model_ancestry": 24
+      }
+    }
+  },
+  "open": {
+    "conditioned_discoveries": 0,
+    "conditioned_draws": 0,
+    "discoveries_with_conditioned_model_ancestry": 0,
+    "draws_with_available_pivot": 1259,
+    "inputs": 649,
+    "inputs_receiving_feedback": 0,
+    "inputs_with_any_discovery": 250,
+    "inputs_with_model_discovery": 110,
+    "inputs_with_model_discovery_outside_root": 79,
+    "model_discoveries": 133,
+    "model_discoveries_outside_root": 91,
+    "model_draws": 5192,
+    "mutation_discoveries_with_conditioned_model_ancestry": 0,
+    "origin": {
+      "alloy4fun": {
+        "conditioned_discoveries": 0,
+        "conditioned_draws": 0,
+        "discoveries_with_conditioned_model_ancestry": 0,
+        "draws_with_available_pivot": 549,
+        "inputs": 303,
+        "inputs_receiving_feedback": 0,
+        "inputs_with_any_discovery": 105,
+        "inputs_with_model_discovery": 53,
+        "inputs_with_model_discovery_outside_root": 41,
+        "model_discoveries": 65,
+        "model_discoveries_outside_root": 50,
+        "model_draws": 2424,
+        "mutation_discoveries_with_conditioned_model_ancestry": 0
+      },
+      "synthetic": {
+        "conditioned_discoveries": 0,
+        "conditioned_draws": 0,
+        "discoveries_with_conditioned_model_ancestry": 0,
+        "draws_with_available_pivot": 710,
+        "inputs": 346,
+        "inputs_receiving_feedback": 0,
+        "inputs_with_any_discovery": 145,
+        "inputs_with_model_discovery": 57,
+        "inputs_with_model_discovery_outside_root": 38,
+        "model_discoveries": 68,
+        "model_discoveries_outside_root": 41,
+        "model_draws": 2768,
+        "mutation_discoveries_with_conditioned_model_ancestry": 0
+      }
+    }
+  },
+  "paired": {
+    "changed_candidates_on_all_prompts": 1123,
+    "changed_candidates_on_changed_prompts": 1123,
+    "changed_prompts": 1253,
+    "inputs_hit_only_by_frontier": 0,
+    "inputs_hit_only_by_open": 0,
+    "inputs_with_different_first_hit_slot": 0,
+    "pre_feedback_mismatches": 0,
+    "pre_feedback_model_draws": 3939
+  },
+  "replayed_prompts_and_exclusions": {
+    "frontier": 5192,
+    "open": 5192
+  }
+}

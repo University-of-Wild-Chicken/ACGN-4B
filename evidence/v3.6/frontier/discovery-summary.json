@@ -1,0 +1,3932 @@
+{
+  "bootstrap": {
+    "estimand": "right minus left within observed families and seed, parent plus generated relatives resampled jointly",
+    "human_parent_clusters": 303,
+    "resamples": 10000,
+    "seed": 7493
+  },
+  "commit": "444c4079f8b67f2d4940ed660662fef755d70487",
+  "distinct_pairs": 2328,
+  "draw_sha256": {
+    "bm25-frontier": "fff6927fd3c0fad35e5b784873469fa0f2d2f2480b1cb1fbf14c8ff4fd78eca1",
+    "bm25-frontier-rloo": "6f1a5b3a08e43a125083b72d933268f6ba217ed73d921a7c889ae285a78ceb5b",
+    "bm25-open": "e5f1e0a6a0700533c5fff604161616a168308bded2141cf3dac95ec6e40facf1",
+    "symbolic-multi": "28a38ef9d58cb5ea501a8679dbf408c9c66a367d0bb019bade9665f13f8eb9f6",
+    "symbolic-single": "ca5b2053cf68a47db2fc849b92727b64aa01ad3160e1559752540d83d23a90a7"
+  },
+  "independent_proof_sha256": "5f032d09fd03a2b5c70402ea4dc6b008810c1a100c9a02d720fc06a9e607f52d",
+  "legacy_eight_draw_outside_raw_menu_vs_new_arms": {
+    "bm25-frontier": {
+      "8": {
+        "all": {
+          "inputs": {
+            "left_only": 35,
+            "right_only": 137,
+            "shared": 11
+          },
+          "pairs": {
+            "left_only": 52,
+            "right_only": 258,
+            "shared": 3
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 3,
+            "right_only": 65,
+            "shared": 3
+          },
+          "pairs": {
+            "left_only": 7,
+            "right_only": 133,
+            "shared": 0
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 32,
+            "right_only": 72,
+            "shared": 8
+          },
+          "pairs": {
+            "left_only": 45,
+            "right_only": 125,
+            "shared": 3
+          }
+        }
+      },
+      "32": {
+        "all": {
+          "inputs": {
+            "left_only": 22,
+            "right_only": 226,
+            "shared": 24
+          },
+          "pairs": {
+            "left_only": 51,
+            "right_only": 1106,
+            "shared": 4
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 3,
+            "right_only": 102,
+            "shared": 3
+          },
+          "pairs": {
+            "left_only": 7,
+            "right_only": 507,
+            "shared": 0
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 19,
+            "right_only": 124,
+            "shared": 21
+          },
+          "pairs": {
+            "left_only": 44,
+            "right_only": 599,
+            "shared": 4
+          }
+        }
+      }
+    },
+    "bm25-frontier-rloo": {
+      "8": {
+        "all": {
+          "inputs": {
+            "left_only": 35,
+            "right_only": 136,
+            "shared": 11
+          },
+          "pairs": {
+            "left_only": 50,
+            "right_only": 248,
+            "shared": 5
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 3,
+            "right_only": 61,
+            "shared": 3
+          },
+          "pairs": {
+            "left_only": 6,
+            "right_only": 115,
+            "shared": 1
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 32,
+            "right_only": 75,
+            "shared": 8
+          },
+          "pairs": {
+            "left_only": 44,
+            "right_only": 133,
+            "shared": 4
+          }
+        }
+      },
+      "32": {
+        "all": {
+          "inputs": {
+            "left_only": 20,
+            "right_only": 221,
+            "shared": 26
+          },
+          "pairs": {
+            "left_only": 48,
+            "right_only": 1078,
+            "shared": 7
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 3,
+            "right_only": 92,
+            "shared": 3
+          },
+          "pairs": {
+            "left_only": 6,
+            "right_only": 456,
+            "shared": 1
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 17,
+            "right_only": 129,
+            "shared": 23
+          },
+          "pairs": {
+            "left_only": 42,
+            "right_only": 622,
+            "shared": 6
+          }
+        }
+      }
+    },
+    "bm25-open": {
+      "8": {
+        "all": {
+          "inputs": {
+            "left_only": 35,
+            "right_only": 137,
+            "shared": 11
+          },
+          "pairs": {
+            "left_only": 52,
+            "right_only": 255,
+            "shared": 3
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 3,
+            "right_only": 65,
+            "shared": 3
+          },
+          "pairs": {
+            "left_only": 7,
+            "right_only": 131,
+            "shared": 0
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 32,
+            "right_only": 72,
+            "shared": 8
+          },
+          "pairs": {
+            "left_only": 45,
+            "right_only": 124,
+            "shared": 3
+          }
+        }
+      },
+      "32": {
+        "all": {
+          "inputs": {
+            "left_only": 22,
+            "right_only": 226,
+            "shared": 24
+          },
+          "pairs": {
+            "left_only": 50,
+            "right_only": 1081,
+            "shared": 5
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 3,
+            "right_only": 102,
+            "shared": 3
+          },
+          "pairs": {
+            "left_only": 7,
+            "right_only": 501,
+            "shared": 0
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 19,
+            "right_only": 124,
+            "shared": 21
+          },
+          "pairs": {
+            "left_only": 43,
+            "right_only": 580,
+            "shared": 5
+          }
+        }
+      }
+    },
+    "symbolic-multi": {
+      "8": {
+        "all": {
+          "inputs": {
+            "left_only": 36,
+            "right_only": 125,
+            "shared": 10
+          },
+          "pairs": {
+            "left_only": 55,
+            "right_only": 221,
+            "shared": 0
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 4,
+            "right_only": 52,
+            "shared": 2
+          },
+          "pairs": {
+            "left_only": 7,
+            "right_only": 97,
+            "shared": 0
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 32,
+            "right_only": 73,
+            "shared": 8
+          },
+          "pairs": {
+            "left_only": 48,
+            "right_only": 124,
+            "shared": 0
+          }
+        }
+      },
+      "32": {
+        "all": {
+          "inputs": {
+            "left_only": 26,
+            "right_only": 188,
+            "shared": 20
+          },
+          "pairs": {
+            "left_only": 55,
+            "right_only": 1065,
+            "shared": 0
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 4,
+            "right_only": 70,
+            "shared": 2
+          },
+          "pairs": {
+            "left_only": 7,
+            "right_only": 391,
+            "shared": 0
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 22,
+            "right_only": 118,
+            "shared": 18
+          },
+          "pairs": {
+            "left_only": 48,
+            "right_only": 674,
+            "shared": 0
+          }
+        }
+      }
+    },
+    "symbolic-single": {
+      "8": {
+        "all": {
+          "inputs": {
+            "left_only": 36,
+            "right_only": 125,
+            "shared": 10
+          },
+          "pairs": {
+            "left_only": 55,
+            "right_only": 159,
+            "shared": 0
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 4,
+            "right_only": 52,
+            "shared": 2
+          },
+          "pairs": {
+            "left_only": 7,
+            "right_only": 61,
+            "shared": 0
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 32,
+            "right_only": 73,
+            "shared": 8
+          },
+          "pairs": {
+            "left_only": 48,
+            "right_only": 98,
+            "shared": 0
+          }
+        }
+      },
+      "32": {
+        "all": {
+          "inputs": {
+            "left_only": 26,
+            "right_only": 188,
+            "shared": 20
+          },
+          "pairs": {
+            "left_only": 55,
+            "right_only": 282,
+            "shared": 0
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 4,
+            "right_only": 70,
+            "shared": 2
+          },
+          "pairs": {
+            "left_only": 7,
+            "right_only": 92,
+            "shared": 0
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 22,
+            "right_only": 118,
+            "shared": 18
+          },
+          "pairs": {
+            "left_only": 48,
+            "right_only": 190,
+            "shared": 0
+          }
+        }
+      }
+    }
+  },
+  "metrics": {
+    "bm25-frontier": {
+      "all": {
+        "1": {
+          "discoveries": 36,
+          "executed": 649,
+          "first_discovery_by_model": 36,
+          "first_discovery_by_off_menu_model": 17,
+          "inputs_outside_unrestricted_menu": 17,
+          "inputs_with_discovery": 36,
+          "inputs_with_model_pivot": 17,
+          "model_discoveries": 36,
+          "model_draws": 649,
+          "model_pivots": 17,
+          "model_typed": 471,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 17,
+          "repeats": 0,
+          "slots": 649,
+          "typed": 471,
+          "unresolved_draws": 0
+        },
+        "4": {
+          "discoveries": 116,
+          "executed": 2591,
+          "first_discovery_by_model": 60,
+          "first_discovery_by_off_menu_model": 31,
+          "inputs_outside_unrestricted_menu": 46,
+          "inputs_with_discovery": 88,
+          "inputs_with_model_pivot": 33,
+          "model_discoveries": 64,
+          "model_draws": 1298,
+          "model_pivots": 34,
+          "model_typed": 935,
+          "model_typed_repeats": 74,
+          "outside_unrestricted_menu": 56,
+          "repeats": 74,
+          "slots": 2596,
+          "typed": 2228,
+          "unresolved_draws": 0
+        },
+        "8": {
+          "discoveries": 261,
+          "executed": 5013,
+          "first_discovery_by_model": 60,
+          "first_discovery_by_off_menu_model": 31,
+          "inputs_outside_unrestricted_menu": 80,
+          "inputs_with_discovery": 148,
+          "inputs_with_model_pivot": 33,
+          "model_discoveries": 64,
+          "model_draws": 1298,
+          "model_pivots": 34,
+          "model_typed": 935,
+          "model_typed_repeats": 74,
+          "outside_unrestricted_menu": 134,
+          "repeats": 74,
+          "slots": 5192,
+          "typed": 4650,
+          "unresolved_draws": 0
+        },
+        "16": {
+          "discoveries": 530,
+          "executed": 9398,
+          "first_discovery_by_model": 80,
+          "first_discovery_by_off_menu_model": 44,
+          "inputs_outside_unrestricted_menu": 158,
+          "inputs_with_discovery": 213,
+          "inputs_with_model_pivot": 51,
+          "model_discoveries": 99,
+          "model_draws": 2596,
+          "model_pivots": 58,
+          "model_typed": 1887,
+          "model_typed_repeats": 433,
+          "outside_unrestricted_menu": 343,
+          "repeats": 433,
+          "slots": 10384,
+          "typed": 8689,
+          "unresolved_draws": 0
+        },
+        "32": {
+          "discoveries": 1110,
+          "executed": 15914,
+          "first_discovery_by_model": 95,
+          "first_discovery_by_off_menu_model": 57,
+          "inputs_outside_unrestricted_menu": 228,
+          "inputs_with_discovery": 250,
+          "inputs_with_model_pivot": 83,
+          "model_discoveries": 157,
+          "model_draws": 5192,
+          "model_pivots": 113,
+          "model_typed": 3771,
+          "model_typed_repeats": 1405,
+          "outside_unrestricted_menu": 884,
+          "repeats": 1405,
+          "slots": 20768,
+          "typed": 14493,
+          "unresolved_draws": 1
+        }
+      },
+      "alloy4fun": {
+        "1": {
+          "discoveries": 20,
+          "executed": 303,
+          "first_discovery_by_model": 20,
+          "first_discovery_by_off_menu_model": 10,
+          "inputs_outside_unrestricted_menu": 10,
+          "inputs_with_discovery": 20,
+          "inputs_with_model_pivot": 10,
+          "model_discoveries": 20,
+          "model_draws": 303,
+          "model_pivots": 10,
+          "model_typed": 237,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 10,
+          "repeats": 0,
+          "slots": 303,
+          "typed": 237,
+          "unresolved_draws": 0
+        },
+        "4": {
+          "discoveries": 66,
+          "executed": 1207,
+          "first_discovery_by_model": 30,
+          "first_discovery_by_off_menu_model": 16,
+          "inputs_outside_unrestricted_menu": 27,
+          "inputs_with_discovery": 48,
+          "inputs_with_model_pivot": 18,
+          "model_discoveries": 33,
+          "model_draws": 606,
+          "model_pivots": 19,
+          "model_typed": 462,
+          "model_typed_repeats": 43,
+          "outside_unrestricted_menu": 33,
+          "repeats": 43,
+          "slots": 1212,
+          "typed": 1063,
+          "unresolved_draws": 0
+        },
+        "8": {
+          "discoveries": 133,
+          "executed": 2249,
+          "first_discovery_by_model": 30,
+          "first_discovery_by_off_menu_model": 16,
+          "inputs_outside_unrestricted_menu": 46,
+          "inputs_with_discovery": 68,
+          "inputs_with_model_pivot": 18,
+          "model_discoveries": 33,
+          "model_draws": 606,
+          "model_pivots": 19,
+          "model_typed": 462,
+          "model_typed_repeats": 43,
+          "outside_unrestricted_menu": 79,
+          "repeats": 43,
+          "slots": 2424,
+          "typed": 2105,
+          "unresolved_draws": 0
+        },
+        "16": {
+          "discoveries": 258,
+          "executed": 4045,
+          "first_discovery_by_model": 41,
+          "first_discovery_by_off_menu_model": 24,
+          "inputs_outside_unrestricted_menu": 77,
+          "inputs_with_discovery": 92,
+          "inputs_with_model_pivot": 28,
+          "model_discoveries": 50,
+          "model_draws": 1212,
+          "model_pivots": 33,
+          "model_typed": 925,
+          "model_typed_repeats": 236,
+          "outside_unrestricted_menu": 187,
+          "repeats": 236,
+          "slots": 4848,
+          "typed": 3758,
+          "unresolved_draws": 0
+        },
+        "32": {
+          "discoveries": 507,
+          "executed": 6639,
+          "first_discovery_by_model": 50,
+          "first_discovery_by_off_menu_model": 32,
+          "inputs_outside_unrestricted_menu": 99,
+          "inputs_with_discovery": 105,
+          "inputs_with_model_pivot": 45,
+          "model_discoveries": 81,
+          "model_draws": 2424,
+          "model_pivots": 63,
+          "model_typed": 1817,
+          "model_typed_repeats": 713,
+          "outside_unrestricted_menu": 431,
+          "repeats": 713,
+          "slots": 9696,
+          "typed": 6032,
+          "unresolved_draws": 1
+        }
+      },
+      "synthetic": {
+        "1": {
+          "discoveries": 16,
+          "executed": 346,
+          "first_discovery_by_model": 16,
+          "first_discovery_by_off_menu_model": 7,
+          "inputs_outside_unrestricted_menu": 7,
+          "inputs_with_discovery": 16,
+          "inputs_with_model_pivot": 7,
+          "model_discoveries": 16,
+          "model_draws": 346,
+          "model_pivots": 7,
+          "model_typed": 234,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 7,
+          "repeats": 0,
+          "slots": 346,
+          "typed": 234,
+          "unresolved_draws": 0
+        },
+        "4": {
+          "discoveries": 50,
+          "executed": 1384,
+          "first_discovery_by_model": 30,
+          "first_discovery_by_off_menu_model": 15,
+          "inputs_outside_unrestricted_menu": 19,
+          "inputs_with_discovery": 40,
+          "inputs_with_model_pivot": 15,
+          "model_discoveries": 31,
+          "model_draws": 692,
+          "model_pivots": 15,
+          "model_typed": 473,
+          "model_typed_repeats": 31,
+          "outside_unrestricted_menu": 23,
+          "repeats": 31,
+          "slots": 1384,
+          "typed": 1165,
+          "unresolved_draws": 0
+        },
+        "8": {
+          "discoveries": 128,
+          "executed": 2764,
+          "first_discovery_by_model": 30,
+          "first_discovery_by_off_menu_model": 15,
+          "inputs_outside_unrestricted_menu": 34,
+          "inputs_with_discovery": 80,
+          "inputs_with_model_pivot": 15,
+          "model_discoveries": 31,
+          "model_draws": 692,
+          "model_pivots": 15,
+          "model_typed": 473,
+          "model_typed_repeats": 31,
+          "outside_unrestricted_menu": 55,
+          "repeats": 31,
+          "slots": 2768,
+          "typed": 2545,
+          "unresolved_draws": 0
+        },
+        "16": {
+          "discoveries": 272,
+          "executed": 5353,
+          "first_discovery_by_model": 39,
+          "first_discovery_by_off_menu_model": 20,
+          "inputs_outside_unrestricted_menu": 81,
+          "inputs_with_discovery": 121,
+          "inputs_with_model_pivot": 23,
+          "model_discoveries": 49,
+          "model_draws": 1384,
+          "model_pivots": 25,
+          "model_typed": 962,
+          "model_typed_repeats": 197,
+          "outside_unrestricted_menu": 156,
+          "repeats": 197,
+          "slots": 5536,
+          "typed": 4931,
+          "unresolved_draws": 0
+        },
+        "32": {
+          "discoveries": 603,
+          "executed": 9275,
+          "first_discovery_by_model": 45,
+          "first_discovery_by_off_menu_model": 25,
+          "inputs_outside_unrestricted_menu": 129,
+          "inputs_with_discovery": 145,
+          "inputs_with_model_pivot": 38,
+          "model_discoveries": 76,
+          "model_draws": 2768,
+          "model_pivots": 50,
+          "model_typed": 1954,
+          "model_typed_repeats": 692,
+          "outside_unrestricted_menu": 453,
+          "repeats": 692,
+          "slots": 11072,
+          "typed": 8461,
+          "unresolved_draws": 0
+        }
+      }
+    },
+    "bm25-frontier-rloo": {
+      "all": {
+        "1": {
+          "discoveries": 44,
+          "executed": 649,
+          "first_discovery_by_model": 44,
+          "first_discovery_by_off_menu_model": 24,
+          "inputs_outside_unrestricted_menu": 24,
+          "inputs_with_discovery": 44,
+          "inputs_with_model_pivot": 24,
+          "model_discoveries": 44,
+          "model_draws": 649,
+          "model_pivots": 24,
+          "model_typed": 529,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 24,
+          "repeats": 0,
+          "slots": 649,
+          "typed": 529,
+          "unresolved_draws": 0
+        },
+        "4": {
+          "discoveries": 123,
+          "executed": 2591,
+          "first_discovery_by_model": 61,
+          "first_discovery_by_off_menu_model": 32,
+          "inputs_outside_unrestricted_menu": 46,
+          "inputs_with_discovery": 92,
+          "inputs_with_model_pivot": 33,
+          "model_discoveries": 65,
+          "model_draws": 1298,
+          "model_pivots": 35,
+          "model_typed": 1055,
+          "model_typed_repeats": 111,
+          "outside_unrestricted_menu": 59,
+          "repeats": 111,
+          "slots": 2596,
+          "typed": 2348,
+          "unresolved_draws": 0
+        },
+        "8": {
+          "discoveries": 253,
+          "executed": 5000,
+          "first_discovery_by_model": 61,
+          "first_discovery_by_off_menu_model": 32,
+          "inputs_outside_unrestricted_menu": 78,
+          "inputs_with_discovery": 147,
+          "inputs_with_model_pivot": 33,
+          "model_discoveries": 65,
+          "model_draws": 1298,
+          "model_pivots": 35,
+          "model_typed": 1055,
+          "model_typed_repeats": 111,
+          "outside_unrestricted_menu": 129,
+          "repeats": 111,
+          "slots": 5192,
+          "typed": 4757,
+          "unresolved_draws": 0
+        },
+        "16": {
+          "discoveries": 528,
+          "executed": 9354,
+          "first_discovery_by_model": 77,
+          "first_discovery_by_off_menu_model": 40,
+          "inputs_outside_unrestricted_menu": 151,
+          "inputs_with_discovery": 210,
+          "inputs_with_model_pivot": 50,
+          "model_discoveries": 99,
+          "model_draws": 2596,
+          "model_pivots": 59,
+          "model_typed": 2106,
+          "model_typed_repeats": 567,
+          "outside_unrestricted_menu": 338,
+          "repeats": 567,
+          "slots": 10384,
+          "typed": 8864,
+          "unresolved_draws": 0
+        },
+        "32": {
+          "discoveries": 1085,
+          "executed": 15747,
+          "first_discovery_by_model": 92,
+          "first_discovery_by_off_menu_model": 53,
+          "inputs_outside_unrestricted_menu": 228,
+          "inputs_with_discovery": 247,
+          "inputs_with_model_pivot": 88,
+          "model_discoveries": 167,
+          "model_draws": 5192,
+          "model_pivots": 124,
+          "model_typed": 4218,
+          "model_typed_repeats": 1805,
+          "outside_unrestricted_menu": 855,
+          "repeats": 1805,
+          "slots": 20768,
+          "typed": 14773,
+          "unresolved_draws": 0
+        }
+      },
+      "alloy4fun": {
+        "1": {
+          "discoveries": 19,
+          "executed": 303,
+          "first_discovery_by_model": 19,
+          "first_discovery_by_off_menu_model": 11,
+          "inputs_outside_unrestricted_menu": 11,
+          "inputs_with_discovery": 19,
+          "inputs_with_model_pivot": 11,
+          "model_discoveries": 19,
+          "model_draws": 303,
+          "model_pivots": 11,
+          "model_typed": 259,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 11,
+          "repeats": 0,
+          "slots": 303,
+          "typed": 259,
+          "unresolved_draws": 0
+        },
+        "4": {
+          "discoveries": 58,
+          "executed": 1207,
+          "first_discovery_by_model": 26,
+          "first_discovery_by_off_menu_model": 15,
+          "inputs_outside_unrestricted_menu": 22,
+          "inputs_with_discovery": 44,
+          "inputs_with_model_pivot": 16,
+          "model_discoveries": 28,
+          "model_draws": 606,
+          "model_pivots": 16,
+          "model_typed": 509,
+          "model_typed_repeats": 63,
+          "outside_unrestricted_menu": 28,
+          "repeats": 63,
+          "slots": 1212,
+          "typed": 1110,
+          "unresolved_draws": 0
+        },
+        "8": {
+          "discoveries": 116,
+          "executed": 2237,
+          "first_discovery_by_model": 26,
+          "first_discovery_by_off_menu_model": 15,
+          "inputs_outside_unrestricted_menu": 41,
+          "inputs_with_discovery": 64,
+          "inputs_with_model_pivot": 16,
+          "model_discoveries": 28,
+          "model_draws": 606,
+          "model_pivots": 16,
+          "model_typed": 509,
+          "model_typed_repeats": 63,
+          "outside_unrestricted_menu": 64,
+          "repeats": 63,
+          "slots": 2424,
+          "typed": 2140,
+          "unresolved_draws": 0
+        },
+        "16": {
+          "discoveries": 231,
+          "executed": 4010,
+          "first_discovery_by_model": 33,
+          "first_discovery_by_off_menu_model": 18,
+          "inputs_outside_unrestricted_menu": 69,
+          "inputs_with_discovery": 84,
+          "inputs_with_model_pivot": 24,
+          "model_discoveries": 46,
+          "model_draws": 1212,
+          "model_pivots": 30,
+          "model_typed": 1021,
+          "model_typed_repeats": 307,
+          "outside_unrestricted_menu": 157,
+          "repeats": 307,
+          "slots": 4848,
+          "typed": 3819,
+          "unresolved_draws": 0
+        },
+        "32": {
+          "discoveries": 457,
+          "executed": 6462,
+          "first_discovery_by_model": 40,
+          "first_discovery_by_off_menu_model": 24,
+          "inputs_outside_unrestricted_menu": 90,
+          "inputs_with_discovery": 95,
+          "inputs_with_model_pivot": 38,
+          "model_discoveries": 75,
+          "model_draws": 2424,
+          "model_pivots": 57,
+          "model_typed": 2023,
+          "model_typed_repeats": 935,
+          "outside_unrestricted_menu": 376,
+          "repeats": 935,
+          "slots": 9696,
+          "typed": 6061,
+          "unresolved_draws": 0
+        }
+      },
+      "synthetic": {
+        "1": {
+          "discoveries": 25,
+          "executed": 346,
+          "first_discovery_by_model": 25,
+          "first_discovery_by_off_menu_model": 13,
+          "inputs_outside_unrestricted_menu": 13,
+          "inputs_with_discovery": 25,
+          "inputs_with_model_pivot": 13,
+          "model_discoveries": 25,
+          "model_draws": 346,
+          "model_pivots": 13,
+          "model_typed": 270,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 13,
+          "repeats": 0,
+          "slots": 346,
+          "typed": 270,
+          "unresolved_draws": 0
+        },
+        "4": {
+          "discoveries": 65,
+          "executed": 1384,
+          "first_discovery_by_model": 35,
+          "first_discovery_by_off_menu_model": 17,
+          "inputs_outside_unrestricted_menu": 24,
+          "inputs_with_discovery": 48,
+          "inputs_with_model_pivot": 17,
+          "model_discoveries": 37,
+          "model_draws": 692,
+          "model_pivots": 19,
+          "model_typed": 546,
+          "model_typed_repeats": 48,
+          "outside_unrestricted_menu": 31,
+          "repeats": 48,
+          "slots": 1384,
+          "typed": 1238,
+          "unresolved_draws": 0
+        },
+        "8": {
+          "discoveries": 137,
+          "executed": 2763,
+          "first_discovery_by_model": 35,
+          "first_discovery_by_off_menu_model": 17,
+          "inputs_outside_unrestricted_menu": 37,
+          "inputs_with_discovery": 83,
+          "inputs_with_model_pivot": 17,
+          "model_discoveries": 37,
+          "model_draws": 692,
+          "model_pivots": 19,
+          "model_typed": 546,
+          "model_typed_repeats": 48,
+          "outside_unrestricted_menu": 65,
+          "repeats": 48,
+          "slots": 2768,
+          "typed": 2617,
+          "unresolved_draws": 0
+        },
+        "16": {
+          "discoveries": 297,
+          "executed": 5344,
+          "first_discovery_by_model": 44,
+          "first_discovery_by_off_menu_model": 22,
+          "inputs_outside_unrestricted_menu": 82,
+          "inputs_with_discovery": 126,
+          "inputs_with_model_pivot": 26,
+          "model_discoveries": 53,
+          "model_draws": 1384,
+          "model_pivots": 29,
+          "model_typed": 1085,
+          "model_typed_repeats": 260,
+          "outside_unrestricted_menu": 181,
+          "repeats": 260,
+          "slots": 5536,
+          "typed": 5045,
+          "unresolved_draws": 0
+        },
+        "32": {
+          "discoveries": 628,
+          "executed": 9285,
+          "first_discovery_by_model": 52,
+          "first_discovery_by_off_menu_model": 29,
+          "inputs_outside_unrestricted_menu": 138,
+          "inputs_with_discovery": 152,
+          "inputs_with_model_pivot": 50,
+          "model_discoveries": 92,
+          "model_draws": 2768,
+          "model_pivots": 67,
+          "model_typed": 2195,
+          "model_typed_repeats": 870,
+          "outside_unrestricted_menu": 479,
+          "repeats": 870,
+          "slots": 11072,
+          "typed": 8712,
+          "unresolved_draws": 0
+        }
+      }
+    },
+    "bm25-open": {
+      "all": {
+        "1": {
+          "discoveries": 36,
+          "executed": 649,
+          "first_discovery_by_model": 36,
+          "first_discovery_by_off_menu_model": 17,
+          "inputs_outside_unrestricted_menu": 17,
+          "inputs_with_discovery": 36,
+          "inputs_with_model_pivot": 17,
+          "model_discoveries": 36,
+          "model_draws": 649,
+          "model_pivots": 17,
+          "model_typed": 471,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 17,
+          "repeats": 0,
+          "slots": 649,
+          "typed": 471,
+          "unresolved_draws": 0
+        },
+        "4": {
+          "discoveries": 114,
+          "executed": 2591,
+          "first_discovery_by_model": 60,
+          "first_discovery_by_off_menu_model": 31,
+          "inputs_outside_unrestricted_menu": 44,
+          "inputs_with_discovery": 88,
+          "inputs_with_model_pivot": 31,
+          "model_discoveries": 63,
+          "model_draws": 1298,
+          "model_pivots": 33,
+          "model_typed": 938,
+          "model_typed_repeats": 80,
+          "outside_unrestricted_menu": 54,
+          "repeats": 80,
+          "slots": 2596,
+          "typed": 2231,
+          "unresolved_draws": 0
+        },
+        "8": {
+          "discoveries": 258,
+          "executed": 5013,
+          "first_discovery_by_model": 60,
+          "first_discovery_by_off_menu_model": 31,
+          "inputs_outside_unrestricted_menu": 79,
+          "inputs_with_discovery": 148,
+          "inputs_with_model_pivot": 31,
+          "model_discoveries": 63,
+          "model_draws": 1298,
+          "model_pivots": 33,
+          "model_typed": 938,
+          "model_typed_repeats": 80,
+          "outside_unrestricted_menu": 133,
+          "repeats": 80,
+          "slots": 5192,
+          "typed": 4653,
+          "unresolved_draws": 0
+        },
+        "16": {
+          "discoveries": 530,
+          "executed": 9401,
+          "first_discovery_by_model": 80,
+          "first_discovery_by_off_menu_model": 44,
+          "inputs_outside_unrestricted_menu": 157,
+          "inputs_with_discovery": 213,
+          "inputs_with_model_pivot": 49,
+          "model_discoveries": 94,
+          "model_draws": 2596,
+          "model_pivots": 54,
+          "model_typed": 1866,
+          "model_typed_repeats": 443,
+          "outside_unrestricted_menu": 343,
+          "repeats": 443,
+          "slots": 10384,
+          "typed": 8671,
+          "unresolved_draws": 0
+        },
+        "32": {
+          "discoveries": 1086,
+          "executed": 15913,
+          "first_discovery_by_model": 95,
+          "first_discovery_by_off_menu_model": 57,
+          "inputs_outside_unrestricted_menu": 227,
+          "inputs_with_discovery": 250,
+          "inputs_with_model_pivot": 73,
+          "model_discoveries": 133,
+          "model_draws": 5192,
+          "model_pivots": 85,
+          "model_typed": 3705,
+          "model_typed_repeats": 1414,
+          "outside_unrestricted_menu": 856,
+          "repeats": 1414,
+          "slots": 20768,
+          "typed": 14426,
+          "unresolved_draws": 0
+        }
+      },
+      "alloy4fun": {
+        "1": {
+          "discoveries": 20,
+          "executed": 303,
+          "first_discovery_by_model": 20,
+          "first_discovery_by_off_menu_model": 10,
+          "inputs_outside_unrestricted_menu": 10,
+          "inputs_with_discovery": 20,
+          "inputs_with_model_pivot": 10,
+          "model_discoveries": 20,
+          "model_draws": 303,
+          "model_pivots": 10,
+          "model_typed": 237,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 10,
+          "repeats": 0,
+          "slots": 303,
+          "typed": 237,
+          "unresolved_draws": 0
+        },
+        "4": {
+          "discoveries": 64,
+          "executed": 1207,
+          "first_discovery_by_model": 30,
+          "first_discovery_by_off_menu_model": 16,
+          "inputs_outside_unrestricted_menu": 25,
+          "inputs_with_discovery": 48,
+          "inputs_with_model_pivot": 16,
+          "model_discoveries": 32,
+          "model_draws": 606,
+          "model_pivots": 18,
+          "model_typed": 465,
+          "model_typed_repeats": 46,
+          "outside_unrestricted_menu": 31,
+          "repeats": 46,
+          "slots": 1212,
+          "typed": 1066,
+          "unresolved_draws": 0
+        },
+        "8": {
+          "discoveries": 131,
+          "executed": 2249,
+          "first_discovery_by_model": 30,
+          "first_discovery_by_off_menu_model": 16,
+          "inputs_outside_unrestricted_menu": 45,
+          "inputs_with_discovery": 68,
+          "inputs_with_model_pivot": 16,
+          "model_discoveries": 32,
+          "model_draws": 606,
+          "model_pivots": 18,
+          "model_typed": 465,
+          "model_typed_repeats": 46,
+          "outside_unrestricted_menu": 77,
+          "repeats": 46,
+          "slots": 2424,
+          "typed": 2108,
+          "unresolved_draws": 0
+        },
+        "16": {
+          "discoveries": 256,
+          "executed": 4048,
+          "first_discovery_by_model": 41,
+          "first_discovery_by_off_menu_model": 24,
+          "inputs_outside_unrestricted_menu": 77,
+          "inputs_with_discovery": 92,
+          "inputs_with_model_pivot": 24,
+          "model_discoveries": 46,
+          "model_draws": 1212,
+          "model_pivots": 28,
+          "model_typed": 919,
+          "model_typed_repeats": 243,
+          "outside_unrestricted_menu": 184,
+          "repeats": 243,
+          "slots": 4848,
+          "typed": 3755,
+          "unresolved_draws": 0
+        },
+        "32": {
+          "discoveries": 501,
+          "executed": 6633,
+          "first_discovery_by_model": 50,
+          "first_discovery_by_off_menu_model": 32,
+          "inputs_outside_unrestricted_menu": 97,
+          "inputs_with_discovery": 105,
+          "inputs_with_model_pivot": 36,
+          "model_discoveries": 65,
+          "model_draws": 2424,
+          "model_pivots": 45,
+          "model_typed": 1799,
+          "model_typed_repeats": 717,
+          "outside_unrestricted_menu": 421,
+          "repeats": 717,
+          "slots": 9696,
+          "typed": 6008,
+          "unresolved_draws": 0
+        }
+      },
+      "synthetic": {
+        "1": {
+          "discoveries": 16,
+          "executed": 346,
+          "first_discovery_by_model": 16,
+          "first_discovery_by_off_menu_model": 7,
+          "inputs_outside_unrestricted_menu": 7,
+          "inputs_with_discovery": 16,
+          "inputs_with_model_pivot": 7,
+          "model_discoveries": 16,
+          "model_draws": 346,
+          "model_pivots": 7,
+          "model_typed": 234,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 7,
+          "repeats": 0,
+          "slots": 346,
+          "typed": 234,
+          "unresolved_draws": 0
+        },
+        "4": {
+          "discoveries": 50,
+          "executed": 1384,
+          "first_discovery_by_model": 30,
+          "first_discovery_by_off_menu_model": 15,
+          "inputs_outside_unrestricted_menu": 19,
+          "inputs_with_discovery": 40,
+          "inputs_with_model_pivot": 15,
+          "model_discoveries": 31,
+          "model_draws": 692,
+          "model_pivots": 15,
+          "model_typed": 473,
+          "model_typed_repeats": 34,
+          "outside_unrestricted_menu": 23,
+          "repeats": 34,
+          "slots": 1384,
+          "typed": 1165,
+          "unresolved_draws": 0
+        },
+        "8": {
+          "discoveries": 127,
+          "executed": 2764,
+          "first_discovery_by_model": 30,
+          "first_discovery_by_off_menu_model": 15,
+          "inputs_outside_unrestricted_menu": 34,
+          "inputs_with_discovery": 80,
+          "inputs_with_model_pivot": 15,
+          "model_discoveries": 31,
+          "model_draws": 692,
+          "model_pivots": 15,
+          "model_typed": 473,
+          "model_typed_repeats": 34,
+          "outside_unrestricted_menu": 56,
+          "repeats": 34,
+          "slots": 2768,
+          "typed": 2545,
+          "unresolved_draws": 0
+        },
+        "16": {
+          "discoveries": 274,
+          "executed": 5353,
+          "first_discovery_by_model": 39,
+          "first_discovery_by_off_menu_model": 20,
+          "inputs_outside_unrestricted_menu": 80,
+          "inputs_with_discovery": 121,
+          "inputs_with_model_pivot": 25,
+          "model_discoveries": 48,
+          "model_draws": 1384,
+          "model_pivots": 26,
+          "model_typed": 947,
+          "model_typed_repeats": 200,
+          "outside_unrestricted_menu": 159,
+          "repeats": 200,
+          "slots": 5536,
+          "typed": 4916,
+          "unresolved_draws": 0
+        },
+        "32": {
+          "discoveries": 585,
+          "executed": 9280,
+          "first_discovery_by_model": 45,
+          "first_discovery_by_off_menu_model": 25,
+          "inputs_outside_unrestricted_menu": 130,
+          "inputs_with_discovery": 145,
+          "inputs_with_model_pivot": 37,
+          "model_discoveries": 68,
+          "model_draws": 2768,
+          "model_pivots": 40,
+          "model_typed": 1906,
+          "model_typed_repeats": 697,
+          "outside_unrestricted_menu": 435,
+          "repeats": 697,
+          "slots": 11072,
+          "typed": 8418,
+          "unresolved_draws": 0
+        }
+      }
+    },
+    "symbolic-multi": {
+      "all": {
+        "1": {
+          "discoveries": 20,
+          "executed": 647,
+          "first_discovery_by_model": 0,
+          "first_discovery_by_off_menu_model": 0,
+          "inputs_outside_unrestricted_menu": 0,
+          "inputs_with_discovery": 20,
+          "inputs_with_model_pivot": 0,
+          "model_discoveries": 0,
+          "model_draws": 0,
+          "model_pivots": 0,
+          "model_typed": 0,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 0,
+          "repeats": 0,
+          "slots": 649,
+          "typed": 647,
+          "unresolved_draws": 0
+        },
+        "4": {
+          "discoveries": 106,
+          "executed": 2572,
+          "first_discovery_by_model": 0,
+          "first_discovery_by_off_menu_model": 0,
+          "inputs_outside_unrestricted_menu": 19,
+          "inputs_with_discovery": 84,
+          "inputs_with_model_pivot": 0,
+          "model_discoveries": 0,
+          "model_draws": 0,
+          "model_pivots": 0,
+          "model_typed": 0,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 19,
+          "repeats": 0,
+          "slots": 2596,
+          "typed": 2572,
+          "unresolved_draws": 0
+        },
+        "8": {
+          "discoveries": 221,
+          "executed": 4839,
+          "first_discovery_by_model": 0,
+          "first_discovery_by_off_menu_model": 0,
+          "inputs_outside_unrestricted_menu": 55,
+          "inputs_with_discovery": 135,
+          "inputs_with_model_pivot": 0,
+          "model_discoveries": 0,
+          "model_draws": 0,
+          "model_pivots": 0,
+          "model_typed": 0,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 78,
+          "repeats": 0,
+          "slots": 5192,
+          "typed": 4839,
+          "unresolved_draws": 0
+        },
+        "16": {
+          "discoveries": 491,
+          "executed": 8332,
+          "first_discovery_by_model": 0,
+          "first_discovery_by_off_menu_model": 0,
+          "inputs_outside_unrestricted_menu": 131,
+          "inputs_with_discovery": 191,
+          "inputs_with_model_pivot": 0,
+          "model_discoveries": 0,
+          "model_draws": 0,
+          "model_pivots": 0,
+          "model_typed": 0,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 275,
+          "repeats": 0,
+          "slots": 10384,
+          "typed": 8332,
+          "unresolved_draws": 0
+        },
+        "32": {
+          "discoveries": 1065,
+          "executed": 11858,
+          "first_discovery_by_model": 0,
+          "first_discovery_by_off_menu_model": 0,
+          "inputs_outside_unrestricted_menu": 189,
+          "inputs_with_discovery": 208,
+          "inputs_with_model_pivot": 0,
+          "model_discoveries": 0,
+          "model_draws": 0,
+          "model_pivots": 0,
+          "model_typed": 0,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 822,
+          "repeats": 0,
+          "slots": 20768,
+          "typed": 11858,
+          "unresolved_draws": 0
+        }
+      },
+      "alloy4fun": {
+        "1": {
+          "discoveries": 10,
+          "executed": 301,
+          "first_discovery_by_model": 0,
+          "first_discovery_by_off_menu_model": 0,
+          "inputs_outside_unrestricted_menu": 0,
+          "inputs_with_discovery": 10,
+          "inputs_with_model_pivot": 0,
+          "model_discoveries": 0,
+          "model_draws": 0,
+          "model_pivots": 0,
+          "model_typed": 0,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 0,
+          "repeats": 0,
+          "slots": 303,
+          "typed": 301,
+          "unresolved_draws": 0
+        },
+        "4": {
+          "discoveries": 58,
+          "executed": 1188,
+          "first_discovery_by_model": 0,
+          "first_discovery_by_off_menu_model": 0,
+          "inputs_outside_unrestricted_menu": 15,
+          "inputs_with_discovery": 42,
+          "inputs_with_model_pivot": 0,
+          "model_discoveries": 0,
+          "model_draws": 0,
+          "model_pivots": 0,
+          "model_typed": 0,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 15,
+          "repeats": 0,
+          "slots": 1212,
+          "typed": 1188,
+          "unresolved_draws": 0
+        },
+        "8": {
+          "discoveries": 97,
+          "executed": 2082,
+          "first_discovery_by_model": 0,
+          "first_discovery_by_off_menu_model": 0,
+          "inputs_outside_unrestricted_menu": 30,
+          "inputs_with_discovery": 54,
+          "inputs_with_model_pivot": 0,
+          "model_discoveries": 0,
+          "model_draws": 0,
+          "model_pivots": 0,
+          "model_typed": 0,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 42,
+          "repeats": 0,
+          "slots": 2424,
+          "typed": 2082,
+          "unresolved_draws": 0
+        },
+        "16": {
+          "discoveries": 188,
+          "executed": 3283,
+          "first_discovery_by_model": 0,
+          "first_discovery_by_off_menu_model": 0,
+          "inputs_outside_unrestricted_menu": 49,
+          "inputs_with_discovery": 70,
+          "inputs_with_model_pivot": 0,
+          "model_discoveries": 0,
+          "model_draws": 0,
+          "model_pivots": 0,
+          "model_typed": 0,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 111,
+          "repeats": 0,
+          "slots": 4848,
+          "typed": 3283,
+          "unresolved_draws": 0
+        },
+        "32": {
+          "discoveries": 391,
+          "executed": 4288,
+          "first_discovery_by_model": 0,
+          "first_discovery_by_off_menu_model": 0,
+          "inputs_outside_unrestricted_menu": 65,
+          "inputs_with_discovery": 72,
+          "inputs_with_model_pivot": 0,
+          "model_discoveries": 0,
+          "model_draws": 0,
+          "model_pivots": 0,
+          "model_typed": 0,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 309,
+          "repeats": 0,
+          "slots": 9696,
+          "typed": 4288,
+          "unresolved_draws": 0
+        }
+      },
+      "synthetic": {
+        "1": {
+          "discoveries": 10,
+          "executed": 346,
+          "first_discovery_by_model": 0,
+          "first_discovery_by_off_menu_model": 0,
+          "inputs_outside_unrestricted_menu": 0,
+          "inputs_with_discovery": 10,
+          "inputs_with_model_pivot": 0,
+          "model_discoveries": 0,
+          "model_draws": 0,
+          "model_pivots": 0,
+          "model_typed": 0,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 0,
+          "repeats": 0,
+          "slots": 346,
+          "typed": 346,
+          "unresolved_draws": 0
+        },
+        "4": {
+          "discoveries": 48,
+          "executed": 1384,
+          "first_discovery_by_model": 0,
+          "first_discovery_by_off_menu_model": 0,
+          "inputs_outside_unrestricted_menu": 4,
+          "inputs_with_discovery": 42,
+          "inputs_with_model_pivot": 0,
+          "model_discoveries": 0,
+          "model_draws": 0,
+          "model_pivots": 0,
+          "model_typed": 0,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 4,
+          "repeats": 0,
+          "slots": 1384,
+          "typed": 1384,
+          "unresolved_draws": 0
+        },
+        "8": {
+          "discoveries": 124,
+          "executed": 2757,
+          "first_discovery_by_model": 0,
+          "first_discovery_by_off_menu_model": 0,
+          "inputs_outside_unrestricted_menu": 25,
+          "inputs_with_discovery": 81,
+          "inputs_with_model_pivot": 0,
+          "model_discoveries": 0,
+          "model_draws": 0,
+          "model_pivots": 0,
+          "model_typed": 0,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 36,
+          "repeats": 0,
+          "slots": 2768,
+          "typed": 2757,
+          "unresolved_draws": 0
+        },
+        "16": {
+          "discoveries": 303,
+          "executed": 5049,
+          "first_discovery_by_model": 0,
+          "first_discovery_by_off_menu_model": 0,
+          "inputs_outside_unrestricted_menu": 82,
+          "inputs_with_discovery": 121,
+          "inputs_with_model_pivot": 0,
+          "model_discoveries": 0,
+          "model_draws": 0,
+          "model_pivots": 0,
+          "model_typed": 0,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 164,
+          "repeats": 0,
+          "slots": 5536,
+          "typed": 5049,
+          "unresolved_draws": 0
+        },
+        "32": {
+          "discoveries": 674,
+          "executed": 7570,
+          "first_discovery_by_model": 0,
+          "first_discovery_by_off_menu_model": 0,
+          "inputs_outside_unrestricted_menu": 124,
+          "inputs_with_discovery": 136,
+          "inputs_with_model_pivot": 0,
+          "model_discoveries": 0,
+          "model_draws": 0,
+          "model_pivots": 0,
+          "model_typed": 0,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 513,
+          "repeats": 0,
+          "slots": 11072,
+          "typed": 7570,
+          "unresolved_draws": 0
+        }
+      }
+    },
+    "symbolic-single": {
+      "all": {
+        "1": {
+          "discoveries": 20,
+          "executed": 647,
+          "first_discovery_by_model": 0,
+          "first_discovery_by_off_menu_model": 0,
+          "inputs_outside_unrestricted_menu": 0,
+          "inputs_with_discovery": 20,
+          "inputs_with_model_pivot": 0,
+          "model_discoveries": 0,
+          "model_draws": 0,
+          "model_pivots": 0,
+          "model_typed": 0,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 0,
+          "repeats": 0,
+          "slots": 649,
+          "typed": 647,
+          "unresolved_draws": 0
+        },
+        "4": {
+          "discoveries": 91,
+          "executed": 2545,
+          "first_discovery_by_model": 0,
+          "first_discovery_by_off_menu_model": 0,
+          "inputs_outside_unrestricted_menu": 0,
+          "inputs_with_discovery": 84,
+          "inputs_with_model_pivot": 0,
+          "model_discoveries": 0,
+          "model_draws": 0,
+          "model_pivots": 0,
+          "model_typed": 0,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 0,
+          "repeats": 0,
+          "slots": 2596,
+          "typed": 2545,
+          "unresolved_draws": 0
+        },
+        "8": {
+          "discoveries": 159,
+          "executed": 4727,
+          "first_discovery_by_model": 0,
+          "first_discovery_by_off_menu_model": 0,
+          "inputs_outside_unrestricted_menu": 0,
+          "inputs_with_discovery": 135,
+          "inputs_with_model_pivot": 0,
+          "model_discoveries": 0,
+          "model_draws": 0,
+          "model_pivots": 0,
+          "model_typed": 0,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 0,
+          "repeats": 0,
+          "slots": 5192,
+          "typed": 4727,
+          "unresolved_draws": 0
+        },
+        "16": {
+          "discoveries": 243,
+          "executed": 7727,
+          "first_discovery_by_model": 0,
+          "first_discovery_by_off_menu_model": 0,
+          "inputs_outside_unrestricted_menu": 0,
+          "inputs_with_discovery": 191,
+          "inputs_with_model_pivot": 0,
+          "model_discoveries": 0,
+          "model_draws": 0,
+          "model_pivots": 0,
+          "model_typed": 0,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 0,
+          "repeats": 0,
+          "slots": 10384,
+          "typed": 7727,
+          "unresolved_draws": 0
+        },
+        "32": {
+          "discoveries": 282,
+          "executed": 8887,
+          "first_discovery_by_model": 0,
+          "first_discovery_by_off_menu_model": 0,
+          "inputs_outside_unrestricted_menu": 0,
+          "inputs_with_discovery": 208,
+          "inputs_with_model_pivot": 0,
+          "model_discoveries": 0,
+          "model_draws": 0,
+          "model_pivots": 0,
+          "model_typed": 0,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 0,
+          "repeats": 0,
+          "slots": 20768,
+          "typed": 8887,
+          "unresolved_draws": 0
+        }
+      },
+      "alloy4fun": {
+        "1": {
+          "discoveries": 10,
+          "executed": 301,
+          "first_discovery_by_model": 0,
+          "first_discovery_by_off_menu_model": 0,
+          "inputs_outside_unrestricted_menu": 0,
+          "inputs_with_discovery": 10,
+          "inputs_with_model_pivot": 0,
+          "model_discoveries": 0,
+          "model_draws": 0,
+          "model_pivots": 0,
+          "model_typed": 0,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 0,
+          "repeats": 0,
+          "slots": 303,
+          "typed": 301,
+          "unresolved_draws": 0
+        },
+        "4": {
+          "discoveries": 44,
+          "executed": 1161,
+          "first_discovery_by_model": 0,
+          "first_discovery_by_off_menu_model": 0,
+          "inputs_outside_unrestricted_menu": 0,
+          "inputs_with_discovery": 42,
+          "inputs_with_model_pivot": 0,
+          "model_discoveries": 0,
+          "model_draws": 0,
+          "model_pivots": 0,
+          "model_typed": 0,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 0,
+          "repeats": 0,
+          "slots": 1212,
+          "typed": 1161,
+          "unresolved_draws": 0
+        },
+        "8": {
+          "discoveries": 61,
+          "executed": 1970,
+          "first_discovery_by_model": 0,
+          "first_discovery_by_off_menu_model": 0,
+          "inputs_outside_unrestricted_menu": 0,
+          "inputs_with_discovery": 54,
+          "inputs_with_model_pivot": 0,
+          "model_discoveries": 0,
+          "model_draws": 0,
+          "model_pivots": 0,
+          "model_typed": 0,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 0,
+          "repeats": 0,
+          "slots": 2424,
+          "typed": 1970,
+          "unresolved_draws": 0
+        },
+        "16": {
+          "discoveries": 84,
+          "executed": 2935,
+          "first_discovery_by_model": 0,
+          "first_discovery_by_off_menu_model": 0,
+          "inputs_outside_unrestricted_menu": 0,
+          "inputs_with_discovery": 70,
+          "inputs_with_model_pivot": 0,
+          "model_discoveries": 0,
+          "model_draws": 0,
+          "model_pivots": 0,
+          "model_typed": 0,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 0,
+          "repeats": 0,
+          "slots": 4848,
+          "typed": 2935,
+          "unresolved_draws": 0
+        },
+        "32": {
+          "discoveries": 92,
+          "executed": 3206,
+          "first_discovery_by_model": 0,
+          "first_discovery_by_off_menu_model": 0,
+          "inputs_outside_unrestricted_menu": 0,
+          "inputs_with_discovery": 72,
+          "inputs_with_model_pivot": 0,
+          "model_discoveries": 0,
+          "model_draws": 0,
+          "model_pivots": 0,
+          "model_typed": 0,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 0,
+          "repeats": 0,
+          "slots": 9696,
+          "typed": 3206,
+          "unresolved_draws": 0
+        }
+      },
+      "synthetic": {
+        "1": {
+          "discoveries": 10,
+          "executed": 346,
+          "first_discovery_by_model": 0,
+          "first_discovery_by_off_menu_model": 0,
+          "inputs_outside_unrestricted_menu": 0,
+          "inputs_with_discovery": 10,
+          "inputs_with_model_pivot": 0,
+          "model_discoveries": 0,
+          "model_draws": 0,
+          "model_pivots": 0,
+          "model_typed": 0,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 0,
+          "repeats": 0,
+          "slots": 346,
+          "typed": 346,
+          "unresolved_draws": 0
+        },
+        "4": {
+          "discoveries": 47,
+          "executed": 1384,
+          "first_discovery_by_model": 0,
+          "first_discovery_by_off_menu_model": 0,
+          "inputs_outside_unrestricted_menu": 0,
+          "inputs_with_discovery": 42,
+          "inputs_with_model_pivot": 0,
+          "model_discoveries": 0,
+          "model_draws": 0,
+          "model_pivots": 0,
+          "model_typed": 0,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 0,
+          "repeats": 0,
+          "slots": 1384,
+          "typed": 1384,
+          "unresolved_draws": 0
+        },
+        "8": {
+          "discoveries": 98,
+          "executed": 2757,
+          "first_discovery_by_model": 0,
+          "first_discovery_by_off_menu_model": 0,
+          "inputs_outside_unrestricted_menu": 0,
+          "inputs_with_discovery": 81,
+          "inputs_with_model_pivot": 0,
+          "model_discoveries": 0,
+          "model_draws": 0,
+          "model_pivots": 0,
+          "model_typed": 0,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 0,
+          "repeats": 0,
+          "slots": 2768,
+          "typed": 2757,
+          "unresolved_draws": 0
+        },
+        "16": {
+          "discoveries": 159,
+          "executed": 4792,
+          "first_discovery_by_model": 0,
+          "first_discovery_by_off_menu_model": 0,
+          "inputs_outside_unrestricted_menu": 0,
+          "inputs_with_discovery": 121,
+          "inputs_with_model_pivot": 0,
+          "model_discoveries": 0,
+          "model_draws": 0,
+          "model_pivots": 0,
+          "model_typed": 0,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 0,
+          "repeats": 0,
+          "slots": 5536,
+          "typed": 4792,
+          "unresolved_draws": 0
+        },
+        "32": {
+          "discoveries": 190,
+          "executed": 5681,
+          "first_discovery_by_model": 0,
+          "first_discovery_by_off_menu_model": 0,
+          "inputs_outside_unrestricted_menu": 0,
+          "inputs_with_discovery": 136,
+          "inputs_with_model_pivot": 0,
+          "model_discoveries": 0,
+          "model_draws": 0,
+          "model_pivots": 0,
+          "model_typed": 0,
+          "model_typed_repeats": 0,
+          "outside_unrestricted_menu": 0,
+          "repeats": 0,
+          "slots": 11072,
+          "typed": 5681,
+          "unresolved_draws": 0
+        }
+      }
+    }
+  },
+  "paired": {
+    "bm25-frontier / bm25-frontier-rloo": {
+      "1": {
+        "all": {
+          "inputs": {
+            "left_only": 15,
+            "right_only": 23,
+            "shared": 21
+          },
+          "pairs": {
+            "left_only": 16,
+            "right_only": 24,
+            "shared": 20
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 9,
+            "right_only": 8,
+            "shared": 11
+          },
+          "pairs": {
+            "left_only": 9,
+            "right_only": 8,
+            "shared": 11
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 6,
+            "right_only": 15,
+            "shared": 10
+          },
+          "pairs": {
+            "left_only": 7,
+            "right_only": 16,
+            "shared": 9
+          }
+        }
+      },
+      "4": {
+        "all": {
+          "inputs": {
+            "left_only": 17,
+            "right_only": 21,
+            "shared": 71
+          },
+          "pairs": {
+            "left_only": 37,
+            "right_only": 44,
+            "shared": 79
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 11,
+            "right_only": 7,
+            "shared": 37
+          },
+          "pairs": {
+            "left_only": 24,
+            "right_only": 16,
+            "shared": 42
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 6,
+            "right_only": 14,
+            "shared": 34
+          },
+          "pairs": {
+            "left_only": 13,
+            "right_only": 28,
+            "shared": 37
+          }
+        }
+      },
+      "8": {
+        "all": {
+          "inputs": {
+            "left_only": 18,
+            "right_only": 17,
+            "shared": 130
+          },
+          "pairs": {
+            "left_only": 76,
+            "right_only": 68,
+            "shared": 185
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 12,
+            "right_only": 8,
+            "shared": 56
+          },
+          "pairs": {
+            "left_only": 42,
+            "right_only": 25,
+            "shared": 91
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 6,
+            "right_only": 9,
+            "shared": 74
+          },
+          "pairs": {
+            "left_only": 34,
+            "right_only": 43,
+            "shared": 94
+          }
+        }
+      },
+      "16": {
+        "all": {
+          "inputs": {
+            "left_only": 18,
+            "right_only": 15,
+            "shared": 195
+          },
+          "pairs": {
+            "left_only": 189,
+            "right_only": 187,
+            "shared": 341
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 14,
+            "right_only": 6,
+            "shared": 78
+          },
+          "pairs": {
+            "left_only": 107,
+            "right_only": 80,
+            "shared": 151
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 4,
+            "right_only": 9,
+            "shared": 117
+          },
+          "pairs": {
+            "left_only": 82,
+            "right_only": 107,
+            "shared": 190
+          }
+        }
+      },
+      "32": {
+        "all": {
+          "inputs": {
+            "left_only": 20,
+            "right_only": 17,
+            "shared": 230
+          },
+          "pairs": {
+            "left_only": 510,
+            "right_only": 485,
+            "shared": 600
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 18,
+            "right_only": 8,
+            "shared": 87
+          },
+          "pairs": {
+            "left_only": 267,
+            "right_only": 217,
+            "shared": 240
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 2,
+            "right_only": 9,
+            "shared": 143
+          },
+          "pairs": {
+            "left_only": 243,
+            "right_only": 268,
+            "shared": 360
+          }
+        }
+      }
+    },
+    "bm25-open / bm25-frontier": {
+      "1": {
+        "all": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 36
+          },
+          "pairs": {
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 36
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 20
+          },
+          "pairs": {
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 20
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 16
+          },
+          "pairs": {
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 16
+          }
+        }
+      },
+      "4": {
+        "all": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 88
+          },
+          "pairs": {
+            "left_only": 4,
+            "right_only": 6,
+            "shared": 110
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 48
+          },
+          "pairs": {
+            "left_only": 3,
+            "right_only": 5,
+            "shared": 61
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 40
+          },
+          "pairs": {
+            "left_only": 1,
+            "right_only": 1,
+            "shared": 49
+          }
+        }
+      },
+      "8": {
+        "all": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 148
+          },
+          "pairs": {
+            "left_only": 7,
+            "right_only": 10,
+            "shared": 251
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 68
+          },
+          "pairs": {
+            "left_only": 5,
+            "right_only": 7,
+            "shared": 126
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 80
+          },
+          "pairs": {
+            "left_only": 2,
+            "right_only": 3,
+            "shared": 125
+          }
+        }
+      },
+      "16": {
+        "all": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 213
+          },
+          "pairs": {
+            "left_only": 63,
+            "right_only": 63,
+            "shared": 467
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 92
+          },
+          "pairs": {
+            "left_only": 31,
+            "right_only": 33,
+            "shared": 225
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 121
+          },
+          "pairs": {
+            "left_only": 32,
+            "right_only": 30,
+            "shared": 242
+          }
+        }
+      },
+      "32": {
+        "all": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 250
+          },
+          "pairs": {
+            "left_only": 261,
+            "right_only": 285,
+            "shared": 825
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 105
+          },
+          "pairs": {
+            "left_only": 123,
+            "right_only": 129,
+            "shared": 378
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 145
+          },
+          "pairs": {
+            "left_only": 138,
+            "right_only": 156,
+            "shared": 447
+          }
+        }
+      }
+    },
+    "bm25-open / bm25-frontier-rloo": {
+      "1": {
+        "all": {
+          "inputs": {
+            "left_only": 15,
+            "right_only": 23,
+            "shared": 21
+          },
+          "pairs": {
+            "left_only": 16,
+            "right_only": 24,
+            "shared": 20
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 9,
+            "right_only": 8,
+            "shared": 11
+          },
+          "pairs": {
+            "left_only": 9,
+            "right_only": 8,
+            "shared": 11
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 6,
+            "right_only": 15,
+            "shared": 10
+          },
+          "pairs": {
+            "left_only": 7,
+            "right_only": 16,
+            "shared": 9
+          }
+        }
+      },
+      "4": {
+        "all": {
+          "inputs": {
+            "left_only": 17,
+            "right_only": 21,
+            "shared": 71
+          },
+          "pairs": {
+            "left_only": 36,
+            "right_only": 45,
+            "shared": 78
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 11,
+            "right_only": 7,
+            "shared": 37
+          },
+          "pairs": {
+            "left_only": 23,
+            "right_only": 17,
+            "shared": 41
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 6,
+            "right_only": 14,
+            "shared": 34
+          },
+          "pairs": {
+            "left_only": 13,
+            "right_only": 28,
+            "shared": 37
+          }
+        }
+      },
+      "8": {
+        "all": {
+          "inputs": {
+            "left_only": 18,
+            "right_only": 17,
+            "shared": 130
+          },
+          "pairs": {
+            "left_only": 78,
+            "right_only": 73,
+            "shared": 180
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 12,
+            "right_only": 8,
+            "shared": 56
+          },
+          "pairs": {
+            "left_only": 43,
+            "right_only": 28,
+            "shared": 88
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 6,
+            "right_only": 9,
+            "shared": 74
+          },
+          "pairs": {
+            "left_only": 35,
+            "right_only": 45,
+            "shared": 92
+          }
+        }
+      },
+      "16": {
+        "all": {
+          "inputs": {
+            "left_only": 18,
+            "right_only": 15,
+            "shared": 195
+          },
+          "pairs": {
+            "left_only": 193,
+            "right_only": 191,
+            "shared": 337
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 14,
+            "right_only": 6,
+            "shared": 78
+          },
+          "pairs": {
+            "left_only": 107,
+            "right_only": 82,
+            "shared": 149
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 4,
+            "right_only": 9,
+            "shared": 117
+          },
+          "pairs": {
+            "left_only": 86,
+            "right_only": 109,
+            "shared": 188
+          }
+        }
+      },
+      "32": {
+        "all": {
+          "inputs": {
+            "left_only": 20,
+            "right_only": 17,
+            "shared": 230
+          },
+          "pairs": {
+            "left_only": 501,
+            "right_only": 500,
+            "shared": 585
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 18,
+            "right_only": 8,
+            "shared": 87
+          },
+          "pairs": {
+            "left_only": 260,
+            "right_only": 216,
+            "shared": 241
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 2,
+            "right_only": 9,
+            "shared": 143
+          },
+          "pairs": {
+            "left_only": 241,
+            "right_only": 284,
+            "shared": 344
+          }
+        }
+      }
+    },
+    "symbolic-multi / bm25-frontier": {
+      "1": {
+        "all": {
+          "inputs": {
+            "left_only": 17,
+            "right_only": 33,
+            "shared": 3
+          },
+          "pairs": {
+            "left_only": 17,
+            "right_only": 33,
+            "shared": 3
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 9,
+            "right_only": 19,
+            "shared": 1
+          },
+          "pairs": {
+            "left_only": 9,
+            "right_only": 19,
+            "shared": 1
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 8,
+            "right_only": 14,
+            "shared": 2
+          },
+          "pairs": {
+            "left_only": 8,
+            "right_only": 14,
+            "shared": 2
+          }
+        }
+      },
+      "4": {
+        "all": {
+          "inputs": {
+            "left_only": 48,
+            "right_only": 52,
+            "shared": 36
+          },
+          "pairs": {
+            "left_only": 72,
+            "right_only": 82,
+            "shared": 34
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 20,
+            "right_only": 26,
+            "shared": 22
+          },
+          "pairs": {
+            "left_only": 33,
+            "right_only": 41,
+            "shared": 25
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 28,
+            "right_only": 26,
+            "shared": 14
+          },
+          "pairs": {
+            "left_only": 39,
+            "right_only": 41,
+            "shared": 9
+          }
+        }
+      },
+      "8": {
+        "all": {
+          "inputs": {
+            "left_only": 33,
+            "right_only": 46,
+            "shared": 102
+          },
+          "pairs": {
+            "left_only": 112,
+            "right_only": 152,
+            "shared": 109
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 8,
+            "right_only": 22,
+            "shared": 46
+          },
+          "pairs": {
+            "left_only": 34,
+            "right_only": 70,
+            "shared": 63
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 25,
+            "right_only": 24,
+            "shared": 56
+          },
+          "pairs": {
+            "left_only": 78,
+            "right_only": 82,
+            "shared": 46
+          }
+        }
+      },
+      "16": {
+        "all": {
+          "inputs": {
+            "left_only": 21,
+            "right_only": 43,
+            "shared": 170
+          },
+          "pairs": {
+            "left_only": 249,
+            "right_only": 288,
+            "shared": 242
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 5,
+            "right_only": 27,
+            "shared": 65
+          },
+          "pairs": {
+            "left_only": 76,
+            "right_only": 146,
+            "shared": 112
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 16,
+            "right_only": 16,
+            "shared": 105
+          },
+          "pairs": {
+            "left_only": 173,
+            "right_only": 142,
+            "shared": 130
+          }
+        }
+      },
+      "32": {
+        "all": {
+          "inputs": {
+            "left_only": 1,
+            "right_only": 43,
+            "shared": 207
+          },
+          "pairs": {
+            "left_only": 618,
+            "right_only": 663,
+            "shared": 447
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 1,
+            "right_only": 34,
+            "shared": 71
+          },
+          "pairs": {
+            "left_only": 213,
+            "right_only": 329,
+            "shared": 178
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 9,
+            "shared": 136
+          },
+          "pairs": {
+            "left_only": 405,
+            "right_only": 334,
+            "shared": 269
+          }
+        }
+      }
+    },
+    "symbolic-multi / bm25-frontier-rloo": {
+      "1": {
+        "all": {
+          "inputs": {
+            "left_only": 18,
+            "right_only": 42,
+            "shared": 2
+          },
+          "pairs": {
+            "left_only": 19,
+            "right_only": 43,
+            "shared": 1
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 9,
+            "right_only": 18,
+            "shared": 1
+          },
+          "pairs": {
+            "left_only": 10,
+            "right_only": 19,
+            "shared": 0
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 9,
+            "right_only": 24,
+            "shared": 1
+          },
+          "pairs": {
+            "left_only": 9,
+            "right_only": 24,
+            "shared": 1
+          }
+        }
+      },
+      "4": {
+        "all": {
+          "inputs": {
+            "left_only": 47,
+            "right_only": 55,
+            "shared": 37
+          },
+          "pairs": {
+            "left_only": 71,
+            "right_only": 88,
+            "shared": 35
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 20,
+            "right_only": 22,
+            "shared": 22
+          },
+          "pairs": {
+            "left_only": 36,
+            "right_only": 36,
+            "shared": 22
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 27,
+            "right_only": 33,
+            "shared": 15
+          },
+          "pairs": {
+            "left_only": 35,
+            "right_only": 52,
+            "shared": 13
+          }
+        }
+      },
+      "8": {
+        "all": {
+          "inputs": {
+            "left_only": 33,
+            "right_only": 45,
+            "shared": 102
+          },
+          "pairs": {
+            "left_only": 115,
+            "right_only": 147,
+            "shared": 106
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 9,
+            "right_only": 19,
+            "shared": 45
+          },
+          "pairs": {
+            "left_only": 37,
+            "right_only": 56,
+            "shared": 60
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 24,
+            "right_only": 26,
+            "shared": 57
+          },
+          "pairs": {
+            "left_only": 78,
+            "right_only": 91,
+            "shared": 46
+          }
+        }
+      },
+      "16": {
+        "all": {
+          "inputs": {
+            "left_only": 19,
+            "right_only": 38,
+            "shared": 172
+          },
+          "pairs": {
+            "left_only": 250,
+            "right_only": 287,
+            "shared": 241
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 5,
+            "right_only": 19,
+            "shared": 65
+          },
+          "pairs": {
+            "left_only": 74,
+            "right_only": 117,
+            "shared": 114
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 14,
+            "right_only": 19,
+            "shared": 107
+          },
+          "pairs": {
+            "left_only": 176,
+            "right_only": 170,
+            "shared": 127
+          }
+        }
+      },
+      "32": {
+        "all": {
+          "inputs": {
+            "left_only": 1,
+            "right_only": 40,
+            "shared": 207
+          },
+          "pairs": {
+            "left_only": 611,
+            "right_only": 631,
+            "shared": 454
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 1,
+            "right_only": 24,
+            "shared": 71
+          },
+          "pairs": {
+            "left_only": 207,
+            "right_only": 273,
+            "shared": 184
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 16,
+            "shared": 136
+          },
+          "pairs": {
+            "left_only": 404,
+            "right_only": 358,
+            "shared": 270
+          }
+        }
+      }
+    },
+    "symbolic-multi / bm25-open": {
+      "1": {
+        "all": {
+          "inputs": {
+            "left_only": 17,
+            "right_only": 33,
+            "shared": 3
+          },
+          "pairs": {
+            "left_only": 17,
+            "right_only": 33,
+            "shared": 3
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 9,
+            "right_only": 19,
+            "shared": 1
+          },
+          "pairs": {
+            "left_only": 9,
+            "right_only": 19,
+            "shared": 1
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 8,
+            "right_only": 14,
+            "shared": 2
+          },
+          "pairs": {
+            "left_only": 8,
+            "right_only": 14,
+            "shared": 2
+          }
+        }
+      },
+      "4": {
+        "all": {
+          "inputs": {
+            "left_only": 48,
+            "right_only": 52,
+            "shared": 36
+          },
+          "pairs": {
+            "left_only": 72,
+            "right_only": 80,
+            "shared": 34
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 20,
+            "right_only": 26,
+            "shared": 22
+          },
+          "pairs": {
+            "left_only": 33,
+            "right_only": 39,
+            "shared": 25
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 28,
+            "right_only": 26,
+            "shared": 14
+          },
+          "pairs": {
+            "left_only": 39,
+            "right_only": 41,
+            "shared": 9
+          }
+        }
+      },
+      "8": {
+        "all": {
+          "inputs": {
+            "left_only": 33,
+            "right_only": 46,
+            "shared": 102
+          },
+          "pairs": {
+            "left_only": 116,
+            "right_only": 153,
+            "shared": 105
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 8,
+            "right_only": 22,
+            "shared": 46
+          },
+          "pairs": {
+            "left_only": 35,
+            "right_only": 69,
+            "shared": 62
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 25,
+            "right_only": 24,
+            "shared": 56
+          },
+          "pairs": {
+            "left_only": 81,
+            "right_only": 84,
+            "shared": 43
+          }
+        }
+      },
+      "16": {
+        "all": {
+          "inputs": {
+            "left_only": 21,
+            "right_only": 43,
+            "shared": 170
+          },
+          "pairs": {
+            "left_only": 252,
+            "right_only": 291,
+            "shared": 239
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 5,
+            "right_only": 27,
+            "shared": 65
+          },
+          "pairs": {
+            "left_only": 75,
+            "right_only": 143,
+            "shared": 113
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 16,
+            "right_only": 16,
+            "shared": 105
+          },
+          "pairs": {
+            "left_only": 177,
+            "right_only": 148,
+            "shared": 126
+          }
+        }
+      },
+      "32": {
+        "all": {
+          "inputs": {
+            "left_only": 1,
+            "right_only": 43,
+            "shared": 207
+          },
+          "pairs": {
+            "left_only": 627,
+            "right_only": 648,
+            "shared": 438
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 1,
+            "right_only": 34,
+            "shared": 71
+          },
+          "pairs": {
+            "left_only": 212,
+            "right_only": 322,
+            "shared": 179
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 9,
+            "shared": 136
+          },
+          "pairs": {
+            "left_only": 415,
+            "right_only": 326,
+            "shared": 259
+          }
+        }
+      }
+    },
+    "symbolic-single / bm25-frontier": {
+      "1": {
+        "all": {
+          "inputs": {
+            "left_only": 17,
+            "right_only": 33,
+            "shared": 3
+          },
+          "pairs": {
+            "left_only": 17,
+            "right_only": 33,
+            "shared": 3
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 9,
+            "right_only": 19,
+            "shared": 1
+          },
+          "pairs": {
+            "left_only": 9,
+            "right_only": 19,
+            "shared": 1
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 8,
+            "right_only": 14,
+            "shared": 2
+          },
+          "pairs": {
+            "left_only": 8,
+            "right_only": 14,
+            "shared": 2
+          }
+        }
+      },
+      "4": {
+        "all": {
+          "inputs": {
+            "left_only": 48,
+            "right_only": 52,
+            "shared": 36
+          },
+          "pairs": {
+            "left_only": 60,
+            "right_only": 85,
+            "shared": 31
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 20,
+            "right_only": 26,
+            "shared": 22
+          },
+          "pairs": {
+            "left_only": 22,
+            "right_only": 44,
+            "shared": 22
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 28,
+            "right_only": 26,
+            "shared": 14
+          },
+          "pairs": {
+            "left_only": 38,
+            "right_only": 41,
+            "shared": 9
+          }
+        }
+      },
+      "8": {
+        "all": {
+          "inputs": {
+            "left_only": 33,
+            "right_only": 46,
+            "shared": 102
+          },
+          "pairs": {
+            "left_only": 67,
+            "right_only": 169,
+            "shared": 92
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 8,
+            "right_only": 22,
+            "shared": 46
+          },
+          "pairs": {
+            "left_only": 16,
+            "right_only": 88,
+            "shared": 45
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 25,
+            "right_only": 24,
+            "shared": 56
+          },
+          "pairs": {
+            "left_only": 51,
+            "right_only": 81,
+            "shared": 47
+          }
+        }
+      },
+      "16": {
+        "all": {
+          "inputs": {
+            "left_only": 21,
+            "right_only": 43,
+            "shared": 170
+          },
+          "pairs": {
+            "left_only": 74,
+            "right_only": 361,
+            "shared": 169
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 5,
+            "right_only": 27,
+            "shared": 65
+          },
+          "pairs": {
+            "left_only": 19,
+            "right_only": 193,
+            "shared": 65
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 16,
+            "right_only": 16,
+            "shared": 105
+          },
+          "pairs": {
+            "left_only": 55,
+            "right_only": 168,
+            "shared": 104
+          }
+        }
+      },
+      "32": {
+        "all": {
+          "inputs": {
+            "left_only": 1,
+            "right_only": 43,
+            "shared": 207
+          },
+          "pairs": {
+            "left_only": 62,
+            "right_only": 890,
+            "shared": 220
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 1,
+            "right_only": 34,
+            "shared": 71
+          },
+          "pairs": {
+            "left_only": 21,
+            "right_only": 436,
+            "shared": 71
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 9,
+            "shared": 136
+          },
+          "pairs": {
+            "left_only": 41,
+            "right_only": 454,
+            "shared": 149
+          }
+        }
+      }
+    },
+    "symbolic-single / bm25-frontier-rloo": {
+      "1": {
+        "all": {
+          "inputs": {
+            "left_only": 18,
+            "right_only": 42,
+            "shared": 2
+          },
+          "pairs": {
+            "left_only": 19,
+            "right_only": 43,
+            "shared": 1
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 9,
+            "right_only": 18,
+            "shared": 1
+          },
+          "pairs": {
+            "left_only": 10,
+            "right_only": 19,
+            "shared": 0
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 9,
+            "right_only": 24,
+            "shared": 1
+          },
+          "pairs": {
+            "left_only": 9,
+            "right_only": 24,
+            "shared": 1
+          }
+        }
+      },
+      "4": {
+        "all": {
+          "inputs": {
+            "left_only": 47,
+            "right_only": 55,
+            "shared": 37
+          },
+          "pairs": {
+            "left_only": 59,
+            "right_only": 91,
+            "shared": 32
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 20,
+            "right_only": 22,
+            "shared": 22
+          },
+          "pairs": {
+            "left_only": 24,
+            "right_only": 38,
+            "shared": 20
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 27,
+            "right_only": 33,
+            "shared": 15
+          },
+          "pairs": {
+            "left_only": 35,
+            "right_only": 53,
+            "shared": 12
+          }
+        }
+      },
+      "8": {
+        "all": {
+          "inputs": {
+            "left_only": 33,
+            "right_only": 45,
+            "shared": 102
+          },
+          "pairs": {
+            "left_only": 70,
+            "right_only": 164,
+            "shared": 89
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 9,
+            "right_only": 19,
+            "shared": 45
+          },
+          "pairs": {
+            "left_only": 18,
+            "right_only": 73,
+            "shared": 43
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 24,
+            "right_only": 26,
+            "shared": 57
+          },
+          "pairs": {
+            "left_only": 52,
+            "right_only": 91,
+            "shared": 46
+          }
+        }
+      },
+      "16": {
+        "all": {
+          "inputs": {
+            "left_only": 19,
+            "right_only": 38,
+            "shared": 172
+          },
+          "pairs": {
+            "left_only": 72,
+            "right_only": 357,
+            "shared": 171
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 5,
+            "right_only": 19,
+            "shared": 65
+          },
+          "pairs": {
+            "left_only": 16,
+            "right_only": 163,
+            "shared": 68
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 14,
+            "right_only": 19,
+            "shared": 107
+          },
+          "pairs": {
+            "left_only": 56,
+            "right_only": 194,
+            "shared": 103
+          }
+        }
+      },
+      "32": {
+        "all": {
+          "inputs": {
+            "left_only": 1,
+            "right_only": 40,
+            "shared": 207
+          },
+          "pairs": {
+            "left_only": 57,
+            "right_only": 860,
+            "shared": 225
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 1,
+            "right_only": 24,
+            "shared": 71
+          },
+          "pairs": {
+            "left_only": 14,
+            "right_only": 379,
+            "shared": 78
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 16,
+            "shared": 136
+          },
+          "pairs": {
+            "left_only": 43,
+            "right_only": 481,
+            "shared": 147
+          }
+        }
+      }
+    },
+    "symbolic-single / bm25-open": {
+      "1": {
+        "all": {
+          "inputs": {
+            "left_only": 17,
+            "right_only": 33,
+            "shared": 3
+          },
+          "pairs": {
+            "left_only": 17,
+            "right_only": 33,
+            "shared": 3
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 9,
+            "right_only": 19,
+            "shared": 1
+          },
+          "pairs": {
+            "left_only": 9,
+            "right_only": 19,
+            "shared": 1
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 8,
+            "right_only": 14,
+            "shared": 2
+          },
+          "pairs": {
+            "left_only": 8,
+            "right_only": 14,
+            "shared": 2
+          }
+        }
+      },
+      "4": {
+        "all": {
+          "inputs": {
+            "left_only": 48,
+            "right_only": 52,
+            "shared": 36
+          },
+          "pairs": {
+            "left_only": 60,
+            "right_only": 83,
+            "shared": 31
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 20,
+            "right_only": 26,
+            "shared": 22
+          },
+          "pairs": {
+            "left_only": 22,
+            "right_only": 42,
+            "shared": 22
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 28,
+            "right_only": 26,
+            "shared": 14
+          },
+          "pairs": {
+            "left_only": 38,
+            "right_only": 41,
+            "shared": 9
+          }
+        }
+      },
+      "8": {
+        "all": {
+          "inputs": {
+            "left_only": 33,
+            "right_only": 46,
+            "shared": 102
+          },
+          "pairs": {
+            "left_only": 70,
+            "right_only": 169,
+            "shared": 89
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 8,
+            "right_only": 22,
+            "shared": 46
+          },
+          "pairs": {
+            "left_only": 16,
+            "right_only": 86,
+            "shared": 45
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 25,
+            "right_only": 24,
+            "shared": 56
+          },
+          "pairs": {
+            "left_only": 54,
+            "right_only": 83,
+            "shared": 44
+          }
+        }
+      },
+      "16": {
+        "all": {
+          "inputs": {
+            "left_only": 21,
+            "right_only": 43,
+            "shared": 170
+          },
+          "pairs": {
+            "left_only": 73,
+            "right_only": 360,
+            "shared": 170
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 5,
+            "right_only": 27,
+            "shared": 65
+          },
+          "pairs": {
+            "left_only": 18,
+            "right_only": 190,
+            "shared": 66
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 16,
+            "right_only": 16,
+            "shared": 105
+          },
+          "pairs": {
+            "left_only": 55,
+            "right_only": 170,
+            "shared": 104
+          }
+        }
+      },
+      "32": {
+        "all": {
+          "inputs": {
+            "left_only": 1,
+            "right_only": 43,
+            "shared": 207
+          },
+          "pairs": {
+            "left_only": 58,
+            "right_only": 862,
+            "shared": 224
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 1,
+            "right_only": 34,
+            "shared": 71
+          },
+          "pairs": {
+            "left_only": 17,
+            "right_only": 426,
+            "shared": 75
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 9,
+            "shared": 136
+          },
+          "pairs": {
+            "left_only": 41,
+            "right_only": 436,
+            "shared": 149
+          }
+        }
+      }
+    },
+    "symbolic-single / symbolic-multi": {
+      "1": {
+        "all": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 20
+          },
+          "pairs": {
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 20
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 10
+          },
+          "pairs": {
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 10
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 10
+          },
+          "pairs": {
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 10
+          }
+        }
+      },
+      "4": {
+        "all": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 84
+          },
+          "pairs": {
+            "left_only": 4,
+            "right_only": 19,
+            "shared": 87
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 42
+          },
+          "pairs": {
+            "left_only": 1,
+            "right_only": 15,
+            "shared": 43
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 42
+          },
+          "pairs": {
+            "left_only": 3,
+            "right_only": 4,
+            "shared": 44
+          }
+        }
+      },
+      "8": {
+        "all": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 135
+          },
+          "pairs": {
+            "left_only": 19,
+            "right_only": 81,
+            "shared": 140
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 54
+          },
+          "pairs": {
+            "left_only": 6,
+            "right_only": 42,
+            "shared": 55
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 81
+          },
+          "pairs": {
+            "left_only": 13,
+            "right_only": 39,
+            "shared": 85
+          }
+        }
+      },
+      "16": {
+        "all": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 191
+          },
+          "pairs": {
+            "left_only": 30,
+            "right_only": 278,
+            "shared": 213
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 70
+          },
+          "pairs": {
+            "left_only": 8,
+            "right_only": 112,
+            "shared": 76
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 121
+          },
+          "pairs": {
+            "left_only": 22,
+            "right_only": 166,
+            "shared": 137
+          }
+        }
+      },
+      "32": {
+        "all": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 208
+          },
+          "pairs": {
+            "left_only": 40,
+            "right_only": 823,
+            "shared": 242
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 72
+          },
+          "pairs": {
+            "left_only": 10,
+            "right_only": 309,
+            "shared": 82
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 136
+          },
+          "pairs": {
+            "left_only": 30,
+            "right_only": 514,
+            "shared": 160
+          }
+        }
+      }
+    }
+  },
+  "paired_at32_intervals": {
+    "bm25-frontier minus bm25-open": {
+      "hit_inputs_delta": 0,
+      "hit_inputs_interval95": [
+        0,
+        0
+      ],
+      "rewrites_delta": 24,
+      "rewrites_interval95": [
+        -17,
+        64
+      ]
+    },
+    "bm25-frontier minus symbolic-multi": {
+      "hit_inputs_delta": 42,
+      "hit_inputs_interval95": [
+        30,
+        55
+      ],
+      "rewrites_delta": 45,
+      "rewrites_interval95": [
+        -69,
+        162
+      ]
+    },
+    "bm25-frontier minus symbolic-single": {
+      "hit_inputs_delta": 42,
+      "hit_inputs_interval95": [
+        30,
+        55
+      ],
+      "rewrites_delta": 828,
+      "rewrites_interval95": [
+        700,
+        963
+      ]
+    },
+    "bm25-frontier-rloo minus bm25-frontier": {
+      "hit_inputs_delta": -3,
+      "hit_inputs_interval95": [
+        -15,
+        9
+      ],
+      "rewrites_delta": -25,
+      "rewrites_interval95": [
+        -118,
+        64
+      ]
+    },
+    "bm25-frontier-rloo minus bm25-open": {
+      "hit_inputs_delta": -3,
+      "hit_inputs_interval95": [
+        -15,
+        9
+      ],
+      "rewrites_delta": -1,
+      "rewrites_interval95": [
+        -94,
+        89
+      ]
+    },
+    "bm25-frontier-rloo minus symbolic-multi": {
+      "hit_inputs_delta": 39,
+      "hit_inputs_interval95": [
+        26,
+        52
+      ],
+      "rewrites_delta": 20,
+      "rewrites_interval95": [
+        -83,
+        122
+      ]
+    },
+    "bm25-frontier-rloo minus symbolic-single": {
+      "hit_inputs_delta": 39,
+      "hit_inputs_interval95": [
+        26,
+        52
+      ],
+      "rewrites_delta": 803,
+      "rewrites_interval95": [
+        671,
+        939
+      ]
+    },
+    "bm25-open minus symbolic-multi": {
+      "hit_inputs_delta": 42,
+      "hit_inputs_interval95": [
+        30,
+        55
+      ],
+      "rewrites_delta": 21,
+      "rewrites_interval95": [
+        -89,
+        135
+      ]
+    },
+    "bm25-open minus symbolic-single": {
+      "hit_inputs_delta": 42,
+      "hit_inputs_interval95": [
+        30,
+        55
+      ],
+      "rewrites_delta": 804,
+      "rewrites_interval95": [
+        683,
+        932
+      ]
+    },
+    "symbolic-multi minus symbolic-single": {
+      "hit_inputs_delta": 0,
+      "hit_inputs_interval95": [
+        0,
+        0
+      ],
+      "rewrites_delta": 783,
+      "rewrites_interval95": [
+        643,
+        934
+      ]
+    }
+  },
+  "schedule_sha256": "4b6f5125798f05734041c1e9f92b6c2c525d5886b78ec936fd7855e7f2c5a4f7",
+  "unique_positive_surfaces": 2521,
+  "unique_unresolved_surfaces": 1,
+  "unresolved_replays": [
+    {
+      "candidate": "( ( ( S0 . iden ) ) = ( ( ( F0 . S0 ) . S2 ) ) ) or ( ( F0 . S0 ) . S2 ) = S0 . iden",
+      "independent_outcome": "unresolved",
+      "input_key": "b6b9f09c26424a051a3b7cd8b7939e5ea62c94582ea6db746094f33710fd0308",
+      "normalized_candidate": "c71364575f7652a46ce7f4f0e4cc52d2b885cc2f0af1865b2e85aa9f9d0cac0a"
+    }
+  ]
+}

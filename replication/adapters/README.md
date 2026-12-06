@@ -1,0 +1,14 @@
+# Inference checkpoints for the frontier experiment
+
+Both inference adapters use the [pinned Qwen3.5-4B base](../qwen3.5-4b.json). The PEFT parameters contain 21.23 million trainable values in rank-16 adapters. The base model is acquired separately using the artifact model receipt. The generation scripts verify the adapter weights, adapter configuration and base receipt before inference.
+
+| Adapter directory | Training | SHA-256 of adapter_model.safetensors |
+| --- | --- | --- |
+| `ordered/adapter` | Original direct RLVR, 706 updates | `1a49fdb4ded8118b7e8204d3706a4ea320f114a087d2512d8e93fd9794af0539` |
+| `rloo/adapter` | Symmetric direct RLVR with KL, 706 updates | `72441ebdd86a1587fb0714dc29090f9b6fd5f358b8ff7535fa1d798499cde91f` |
+
+Use the exact adapter directory for `--adapter` and the explicit local Qwen snapshot for `--base`. Each parent directory includes the training report consumed by the evaluator. The original reports record the measurement host's model path as provenance. Supplying `--base` selects the local model files on the replay machine.
+
+The public frontier runner loaded each copy and completed a 32-slot search on one input. The receipt records its protocol digest alongside the full-run weight and configuration checks. [Inference smoke receipt](receipt.json)
+
+The symmetric trajectory resumed from update 688. The saved ledger and optimizer state establish one completed run. Eight of 72 token sequences from its discarded nine-group tail changed when those groups were regenerated. Shipping the exact adapters allows downstream comparisons to start with the recorded weights. Sampling and elapsed time can still vary by hardware and runtime.

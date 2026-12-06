@@ -45,10 +45,14 @@ def main():
     parser.add_argument("--work", required=True, type=Path, help="prepared four-arm workspace")
     parser.add_argument("--output", required=True, type=Path, help="separate directory for this hybrid run")
     parser.add_argument("--base", type=Path, help="verified local base snapshot (default WORK/base)")
+    parser.add_argument("--historical-rankers", action="store_true",
+                        help="reproduce the original intrinsic and transfer-yield ranking comparison")
     parser.add_argument("--inputs", type=int, default=649, help="held-out schedule prefix, 1 to 649")
     args = parser.parse_args()
     if not 1 <= args.inputs <= 649:
         parser.error("choose 1 to 649 held-out inputs")
+    if args.stage == "labels" and not args.historical_rankers:
+        parser.error("labels belongs to the historical comparison; use --historical-rankers for that reproduction")
     work, out = args.work.resolve(), args.output.resolve()
     prepare(work)
     out.mkdir(parents=True, exist_ok=True)
@@ -127,7 +131,9 @@ def main():
         run("run_transfer_measurement", "all", "--recipe-dir", ROOT/"replication/transfer",
             "--output", out/"transfer", "--data", data, "--bank", expanded, "--embargo", embargo, *model, *NATIVE)
     elif args.stage == "compare":
-        arms = {"bm25":out, "intrinsic":out/"intrinsic", "transfer":out/"transfer/training"}
+        arms = {"bm25": out}
+        if args.historical_rankers:
+            arms.update(intrinsic=out/"intrinsic", transfer=out/"transfer/training")
         selections = {}
         for arm, labels in arms.items():
             selections[arm] = out/(arm+"-selections.jsonl")

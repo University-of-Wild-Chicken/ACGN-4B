@@ -1,0 +1,54 @@
+{
+  "adapter_sha256": "72441ebdd86a1587fb0714dc29090f9b6fd5f358b8ff7535fa1d798499cde91f",
+  "arm": "bm25-frontier-rloo",
+  "frontier": {
+    "conditioned_discoveries": 74,
+    "conditioned_draws": 1241,
+    "discoveries_with_conditioned_model_ancestry": 157,
+    "draws_with_available_pivot": 1248,
+    "inputs": 649,
+    "inputs_receiving_feedback": 237,
+    "inputs_with_any_discovery": 247,
+    "inputs_with_model_discovery": 118,
+    "inputs_with_model_discovery_outside_root": 93,
+    "model_discoveries": 167,
+    "model_discoveries_outside_root": 129,
+    "model_draws": 5192,
+    "mutation_discoveries_with_conditioned_model_ancestry": 83,
+    "origin": {
+      "alloy4fun": {
+        "conditioned_discoveries": 35,
+        "conditioned_draws": 504,
+        "discoveries_with_conditioned_model_ancestry": 77,
+        "draws_with_available_pivot": 504,
+        "inputs": 303,
+        "inputs_receiving_feedback": 92,
+        "inputs_with_any_discovery": 95,
+        "inputs_with_model_discovery": 51,
+        "inputs_with_model_discovery_outside_root": 41,
+        "model_discoveries": 75,
+        "model_discoveries_outside_root": 60,
+        "model_draws": 2424,
+        "mutation_discoveries_with_conditioned_model_ancestry": 42
+      },
+      "synthetic": {
+        "conditioned_discoveries": 39,
+        "conditioned_draws": 737,
+        "discoveries_with_conditioned_model_ancestry": 80,
+        "draws_with_available_pivot": 744,
+        "inputs": 346,
+        "inputs_receiving_feedback": 145,
+        "inputs_with_any_discovery": 152,
+        "inputs_with_model_discovery": 67,
+        "inputs_with_model_discovery_outside_root": 52,
+        "model_discoveries": 92,
+        "model_discoveries_outside_root": 69,
+        "model_draws": 2768,
+        "mutation_discoveries_with_conditioned_model_ancestry": 41
+      }
+    }
+  },
+  "replayed_prompts_and_exclusions": {
+    "bm25-frontier-rloo": 5192
+  }
+}

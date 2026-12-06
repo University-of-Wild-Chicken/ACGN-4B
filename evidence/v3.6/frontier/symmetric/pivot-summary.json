@@ -1,0 +1,496 @@
+{
+  "arm": "direct",
+  "budgets": "649 held-out inputs x 8 draws",
+  "by_origin": {
+    "alloy4fun": {
+      "draws": 2424,
+      "inputs": 303,
+      "outside_eligible_inputs": 7,
+      "outside_eligible_pairs": 7,
+      "outside_raw_inputs": 7,
+      "outside_raw_pairs": 7,
+      "typed": 2126,
+      "typed_rate": 0.8770627062706271,
+      "typed_repeat_rate": 0.5738476011288806,
+      "typed_repeats": 1220,
+      "verified_inputs": 9,
+      "verified_pairs": 9
+    },
+    "synthetic": {
+      "draws": 2768,
+      "inputs": 346,
+      "outside_eligible_inputs": 30,
+      "outside_eligible_pairs": 34,
+      "outside_raw_inputs": 30,
+      "outside_raw_pairs": 34,
+      "typed": 2395,
+      "typed_rate": 0.8652456647398844,
+      "typed_repeat_rate": 0.4751565762004175,
+      "typed_repeats": 1138,
+      "verified_inputs": 30,
+      "verified_pairs": 35
+    }
+  },
+  "hashes": {
+    "discoveries": "d21604106a52b62bef47f2e0ca4677a06b88612c8623495afe6d12c48369b0d8",
+    "draws": "f5e03d50f00ef94d224923ae11027b18e74ebcba0f78bf1d39ebced8ba2e5b54"
+  },
+  "normalized_menu_sha256": "26d0de661e2838c2a7af55ccec50d89ab75ff8deaf9b726f47d557a83a3c8b04",
+  "pairs": [
+    {
+      "candidate": "((some S9) implies ((S9 - S2) in S109))",
+      "first_draw": 1,
+      "id": "a96192b7ef67c53b8ea294ae",
+      "input_key": "5bbea54c1a9c11a2717abce5dd4d30af971cf0d64011288e083ca54f04dba578",
+      "normalized_candidate": "93dd19ad4f8601aef8900ed0ce6c2cbd69434a08229173834cae165ffb6309be",
+      "origin": "synthetic",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "((no ((S89 . F11) & S104)) and (all V163 : (S89 . F11) | (V163 !in S104)))",
+      "first_draw": 7,
+      "id": "f5e0145cd03d90293e0b3fc7",
+      "input_key": "5d2f700319b3b69437535e78b71679fedc6180ee35b8c98197adf7e86ec54986",
+      "normalized_candidate": "28436a8e61deb743cc9c4fbf3646fa040b229e5bc63913dbf93284bcfb3d8bcd",
+      "origin": "synthetic",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "(all V0 : S1 | (no V1 : S0 | (V0 in V1)))",
+      "first_draw": 6,
+      "id": "5012a48900d8d5e60c271af3",
+      "input_key": "268c93475b5447dcb046d70304456534ba25e9a26b5bbd9a6b8afe4f51b08fa0",
+      "normalized_candidate": "dbddbbc3651a4004065ca7677bfb072331bb51e861142a2bae72e5edbd8d5428",
+      "origin": "alloy4fun",
+      "outside_eligible": false,
+      "outside_raw": false
+    },
+    {
+      "candidate": "((some S115) iff (V66 in S119) or V66 in S115)",
+      "first_draw": 3,
+      "id": "880377f5932bdb72fbaae8ed",
+      "input_key": "d6d2939718db534f1d940f7620e2622479da00bcf2992ca0eab42752396b04a0",
+      "normalized_candidate": "8d2bcfc7f495db683e2b3611e4064abe8e5d4e6dd84f3dffc3ec62f79ee52cb8",
+      "origin": "synthetic",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "((some S74) implies (all V185 : S74 | (V185 !in S85)))",
+      "first_draw": 2,
+      "id": "974ed55bbdcabaa855f9134b",
+      "input_key": "d118e7f2ea89aa2fbffe3ce417187a4e59f4f7ddb8f1c0cce08d53a2be04b82b",
+      "normalized_candidate": "7bbf9bc358cdbf86da217f6a8407d8c844abbb5e95ee6c751d090bde0bf887a8",
+      "origin": "synthetic",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "(all V0 : S1 | ((V0 . F0) in S1))",
+      "first_draw": 8,
+      "id": "787303f0fdd0593d9c98c89a",
+      "input_key": "b7b97ba97056087ae74405368d83db50e4b39af0a91fe07300bdff0864fd2b86",
+      "normalized_candidate": "ce2144733c04579a705827d63815aa097d1d6f98bd0a62acde7f2c73d1fd5eb5",
+      "origin": "alloy4fun",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "(all V0 : (S0 - S1) | (V0 in S2))",
+      "first_draw": 1,
+      "id": "26f44256dc4101ba6c49819a",
+      "input_key": "e9b88951f16a2fa03eadbe05a585cf0cae7381fd1703951c631382f868275676",
+      "normalized_candidate": "29a88cb3618245f313e81a97fb4f10e1eb461838ff793764c5034e65b2532cb2",
+      "origin": "alloy4fun",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "((all V221 : S91 | (all V108 : S91 | (((V108 -> V221) in F32) => (V221 !in S8)))) iff (some S91))",
+      "first_draw": 2,
+      "id": "b7a9a152311c9d96a38b188c",
+      "input_key": "b968cd3cee37622d2ad11496b2557430b3390059197e5f833f9316f874d625aa",
+      "normalized_candidate": "52825f03484e6070dc27a44c1457ed569cfcff7b87d46ce101846f5e247a5d04",
+      "origin": "synthetic",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "((some S91) iff (all V221 : S91 | (all V108 : S91 | (((V108 -> V221) in F32) => (V221 !in S8)))))",
+      "first_draw": 5,
+      "id": "b7a9a152311c9d96a38b188c",
+      "input_key": "b968cd3cee37622d2ad11496b2557430b3390059197e5f833f9316f874d625aa",
+      "normalized_candidate": "d2acfda7d9845339b30e440449419acc4b96f3e9b5aa04b138f764fea083d880",
+      "origin": "synthetic",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "((some F68) implies (V148 in (F68 . V103)))",
+      "first_draw": 3,
+      "id": "28845675df6eb9cb0ce68235",
+      "input_key": "e4283bc2a391a6eed4d4672c7b50d2d90c5fc3ba6904ae43223212cebf487920",
+      "normalized_candidate": "ee761c0a7a7b05eb60e913c947aa022aafd9c4d010f43980105303f8a13b6823",
+      "origin": "synthetic",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "((some S40) implies ((some S127) implies (all V81 : S127 | ((V81 . (^ F124)) in S127))))",
+      "first_draw": 7,
+      "id": "0ff01710d547c6844e5dd1a2",
+      "input_key": "f067ce6ad98575184c64320174ff3578ce5f3d27e22daef24c45ab40b946be3b",
+      "normalized_candidate": "6149c7b816dba70317b4583c664eeb37504090c5f7e2a9b3018a587dda23ebee",
+      "origin": "synthetic",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "((some S73) implies (S64 = none))",
+      "first_draw": 1,
+      "id": "e15f2141c6b618f9bed8ebbe",
+      "input_key": "d5967d1b8cde09359bf0272d1f366967bcc14e078ab495c2ce1e6b2645fddc1b",
+      "normalized_candidate": "bcec728399bb440fc72b45689c60080370806f318ec0fba82ea5f02a98e10ec2",
+      "origin": "synthetic",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "((V134 !in S2) iff (some S19))",
+      "first_draw": 7,
+      "id": "acef546856be5d996fffc190",
+      "input_key": "efe1e1af759e206d1f848145b42a508f5e4b00683b9c6d3d6a41c55eb68292d6",
+      "normalized_candidate": "4401c748fe26df50e735ca92ccdbcb4d4f6d54a54efd057c4c51b245e7d7e533",
+      "origin": "synthetic",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "((some S19) iff (V134 !in S2))",
+      "first_draw": 8,
+      "id": "acef546856be5d996fffc190",
+      "input_key": "efe1e1af759e206d1f848145b42a508f5e4b00683b9c6d3d6a41c55eb68292d6",
+      "normalized_candidate": "668e4e487ce96aadd720a85387e9235945ad5e5f3d9371c7a450a68818c665a7",
+      "origin": "synthetic",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "(((V25 . F58) . S73) = ((S73 . F58) . S73)) iff (some V25)",
+      "first_draw": 7,
+      "id": "c3d624a79959b0260af56cef",
+      "input_key": "89da4bba5ff009503feb4f0050139d61edf26117ae9ea8b4a2fd02e45cae3074",
+      "normalized_candidate": "00bb081b7736a705406b5a97d9e592a4bf152d2932460fb7e439368a71b150d2",
+      "origin": "synthetic",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "((some S12) iff (no (F18 . S40)))",
+      "first_draw": 4,
+      "id": "9be692e807e016a76f8b4a32",
+      "input_key": "db5764c3d2ba9e9051ef00679b164ed244a9177b6c913ccb457f2bd091326b7d",
+      "normalized_candidate": "945cdbb831a6cf0a13df3b9b987a077dfe4c4008bfbce0dcbf01e9ab69b87f19",
+      "origin": "synthetic",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "(all V0 : S0 | ((V0 in S1) => ((V0 . F0) in S1)))",
+      "first_draw": 2,
+      "id": "e668f837f617a615ffb316d1",
+      "input_key": "657a0e2d3a8c19d9bc58fa3c4be47b14bd73790e17b298535fb21096e49a731c",
+      "normalized_candidate": "a6ddf878714599fc8578d192dba1c604474ee6e85667e379919e9eda5a7931ff",
+      "origin": "alloy4fun",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "((some S52) implies (all V117 : S52 | (some ((V117 . F94) . F94))))",
+      "first_draw": 3,
+      "id": "32a9203b30e56754a7ded686",
+      "input_key": "5ac505c02b022fecb7b0ab636689d7a2fe5488f4a8934752ffc1a47e1213dcd2",
+      "normalized_candidate": "740242e5bca470b85ee28ebb60c5a05ba15c744d62f810d00cecf3ae7e93f390",
+      "origin": "synthetic",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "(((V240 -> V32) in F63) or (some F63))",
+      "first_draw": 1,
+      "id": "2d5e5bb07bbacd295c34ad5c",
+      "input_key": "fe58230ae47219646d4d2810979516dc3d9f8195d9f2e7044ca707081a81c212",
+      "normalized_candidate": "442bb86938e7012b3fc57a61cfeb7cc09582e9886af3dea16bb20c734c13e281",
+      "origin": "synthetic",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "((some S51) implies (all V112 : S68 | ((V112 in S51) => (no (F70 . V112)))))",
+      "first_draw": 8,
+      "id": "e5c4ee0af43770b75b05b2c6",
+      "input_key": "f7273ed6357c586fa7cc57ca8e84291eac81ea8cb94593f468cbe66adb862a09",
+      "normalized_candidate": "f09ddddc92612c94e2ab9d00be71cf7a87c354e653443f802b156c7990dad283",
+      "origin": "synthetic",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "((some S58) implies (all V146 : S31 | ((V146 in S58) => (V146 !in S60))))",
+      "first_draw": 1,
+      "id": "a6d8706b747847d3397ba010",
+      "input_key": "00edc4b680ca9b1dfe6b130b65838af615570b6d097655bd71a13fe26e1b6be5",
+      "normalized_candidate": "c72a40d15a8fc1a6d24807085b6a852a1dd1f43b4d519e10560b91d674f27477",
+      "origin": "synthetic",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "(all V0 : S0 | (all V1 : S0 | (all V2 : S0 | ((((V2 -> V0) in F0) and (V2 in S1)) => (V0 in S1)))))",
+      "first_draw": 8,
+      "id": "81b1ff14828c91c7c0740702",
+      "input_key": "f6a1245b863d9f2fd15ebb812044668a8a849ec614fa71ceeda4bba02fb21ad3",
+      "normalized_candidate": "21cb6c0def9b22fdb0666ce48cc055d05fe793d149086cc7dcdd9c7c29e86482",
+      "origin": "alloy4fun",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "no (S15 - S44)",
+      "first_draw": 5,
+      "id": "82fe6d18f3afc80c15f7b121",
+      "input_key": "1e8e45f76272625fdae193d565e4601192c685a99991fa223d4d18459057c15b",
+      "normalized_candidate": "a6beb151888e486bd976d4fe44115181a574a289dd02807395a444a870d7653c",
+      "origin": "synthetic",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "((some V22 : S119 | (V22 in S53)) or (some S119))",
+      "first_draw": 2,
+      "id": "1e67d8c2a1773630778a2804",
+      "input_key": "05542711dceda6b0fdf1a9335a8d3fa350b909c60b32546a28253e531bc8daa3",
+      "normalized_candidate": "2129f6563acf17f1649f62676ea1bd75ea36e57d9366ab8add72d1f04de73fc6",
+      "origin": "synthetic",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "((some S25) implies ((V21 in S25) => ((V21 . F114) in S25)))",
+      "first_draw": 7,
+      "id": "5f531f8c83d2710254a385b7",
+      "input_key": "f81e4adc4acedd034f3295ffe3544434a377fcedea15688bf5c607e6f8ca36f2",
+      "normalized_candidate": "f3f16c2291d5f19c1bfb872b8d6a77e4ecfbb65b213cce4e8178c6ccd7689c5d",
+      "origin": "synthetic",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "((all V87 : S33 | (some V55, V177 : S62 | ((V87 -> V55) -> V177 in F84))) or (some S62))",
+      "first_draw": 5,
+      "id": "6c83144f63a89c0a64f0a836",
+      "input_key": "2a8757e608f7c57fe0977b27880adef5fe91fbb9e17a7809aaaf697238777d84",
+      "normalized_candidate": "8d896c6bc360dec1f1674bb4ceb5748aba71e5d155eb248d8df28988a2b0ba84",
+      "origin": "synthetic",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "((all V24 : S78 | (all V26 : S78 | ((V26 -> V24) !in F10))))",
+      "first_draw": 1,
+      "id": "050467aebddcefe08eed87c8",
+      "input_key": "c62e89eac23dd03e73c932f4134a1f71c67663818273e734a13853a39c1dd3fa",
+      "normalized_candidate": "b5a2ebce7b537784fa6e3fd71d6601bd494397c9c945a5b821775d74d57dc54d",
+      "origin": "synthetic",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "(all V24 : S78 | (all V26 : S78 | ((V24 -> V26) !in F10)))",
+      "first_draw": 5,
+      "id": "050467aebddcefe08eed87c8",
+      "input_key": "c62e89eac23dd03e73c932f4134a1f71c67663818273e734a13853a39c1dd3fa",
+      "normalized_candidate": "a7a32f2ab1ea2087ebf3220971792392a2335fc521871d82b4592a3c215d51e4",
+      "origin": "synthetic",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "((some V192, V144 : S18 | ((V144 -> V192) in F113)) iff (no S26))",
+      "first_draw": 2,
+      "id": "75c6e8ea2f5da0b221d56eb8",
+      "input_key": "2692d8214619ae116055f538c50bc606786934b9a19b4b3a41d68c6e0870fb4a",
+      "normalized_candidate": "4cfa7ca60137dec438a9507a978e2b8c2fd7eed5aa9025453a898b5ad3e976da",
+      "origin": "synthetic",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "((S0 - S1) in S2)",
+      "first_draw": 2,
+      "id": "e2bc979ccc11b697aeb627af",
+      "input_key": "bda124f650b289e66fd90007e0d7512a8cfc003cc3dfc50e23d8e8c45e735251",
+      "normalized_candidate": "40d065481e05380638e523cf6cf136d33aa883f657bee9453ce0e628b60bd488",
+      "origin": "alloy4fun",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "((some S123) implies (no (S17 & S123)))",
+      "first_draw": 5,
+      "id": "1f6f2f2271a018316006f46e",
+      "input_key": "f93ff8189cbde9d92099b0f50fff436c621edc35d0539354475e755aeb841116",
+      "normalized_candidate": "aeeef68cf0f36a6b085003d617c568f90ddc3e4a556bb3460c9673a3da658d72",
+      "origin": "synthetic",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "(all V220 : S15 | ((all V47 : S15 | (((V220 -> V47) in F13) => (V47 !in S66)))))",
+      "first_draw": 4,
+      "id": "160e914ed164182de50d8252",
+      "input_key": "023b7cfa2217985efd7d0575ce57a6fdddee9041b22eb1cff5826eb5041e822f",
+      "normalized_candidate": "3a3614475cec49977379aa565def524856df44454df4c1fe4c129f221b397e37",
+      "origin": "synthetic",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "((V122 in S35) => (! (V122 in S36))) and (some S53)",
+      "first_draw": 1,
+      "id": "d06354b7723b57370ee33dd6",
+      "input_key": "343c08bd27a9c4ae40b4e39918211b596f73de67383d367d5c0cb54c1f10ed01",
+      "normalized_candidate": "7dbae28dfeb561ea3dd9c9cca7df0fdc0a165c464391e2e18c67a4dbcb7ea962",
+      "origin": "synthetic",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "(((S35 in S36) => (! (V122 in S35))) and (some S53))",
+      "first_draw": 4,
+      "id": "d06354b7723b57370ee33dd6",
+      "input_key": "343c08bd27a9c4ae40b4e39918211b596f73de67383d367d5c0cb54c1f10ed01",
+      "normalized_candidate": "04e2a1efcba17c9d681792bdc59248b0a45a7b327beeb5a68deb3c5977560005",
+      "origin": "synthetic",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "((S0 - S1) in S2)",
+      "first_draw": 5,
+      "id": "afd6afd1b8656698ff9d3103",
+      "input_key": "453e5b2caf4836180669a542cfb98ce0226912cca650b736b14594557f950904",
+      "normalized_candidate": "40d065481e05380638e523cf6cf136d33aa883f657bee9453ce0e628b60bd488",
+      "origin": "alloy4fun",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "(V0 in V1)",
+      "first_draw": 2,
+      "id": "2e1199dfbc248733c389256b",
+      "input_key": "3ff7cb01534c71670fc8b2520e783eff8c680d4f630aa23c3a09fb1a8ea963d9",
+      "normalized_candidate": "87709835ffdd837f1c9552563e2b4804159c60ec075e3ccc18af29d6db22e330",
+      "origin": "alloy4fun",
+      "outside_eligible": false,
+      "outside_raw": false
+    },
+    {
+      "candidate": "((all V47 : S8 | (V47 in S8) and (V47 not in S31) and (V47 in S90)) or (some S31))",
+      "first_draw": 8,
+      "id": "58a2ced27d5f902844bfaf8c",
+      "input_key": "d239ec7fceb0994aaf5727077b18625b11cb840c141fc4aba9a64fb348f0e3af",
+      "normalized_candidate": "06ca953ee74e0fde5a998344b8f8ec239d8a64047509a1215cd9ea9431b43cb1",
+      "origin": "synthetic",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "(all V0 : S0 | (some (V0 . F0 . F0)))",
+      "first_draw": 8,
+      "id": "40bcc5f931e9527b13b4ff31",
+      "input_key": "2ff8a00c79e313c9052b39d133aa7376c9c0d818ed0db058a76609e43a913026",
+      "normalized_candidate": "5a25b06276a4184bd4a32eb734503e062534587b01f5ee801737b47f17b4e58c",
+      "origin": "alloy4fun",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "((some V47 : S4 | (no (V47 . F36))) iff (no S4))",
+      "first_draw": 7,
+      "id": "a2390036b45dfb7a610c2f05",
+      "input_key": "74db849c25bc1ef00036b57e253a271fb877f1d96e3a8168e630cfc3d36a68db",
+      "normalized_candidate": "1e5b61c0e681301f25c29f0f32754ada5a65fd08d3b9d5aefd25c8c4bd16a64d",
+      "origin": "synthetic",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "((some S53) implies (V1 in V135))",
+      "first_draw": 1,
+      "id": "706b74b24f13f4a03f45252e",
+      "input_key": "afd4d8a61672fb806b2350753fb588cd7c054841167b31c5fe10c517ddbffc3a",
+      "normalized_candidate": "3cb1997ead57f9d5892c574d40e2d99a816659307aa6bba70a3c5a2cd9236b30",
+      "origin": "synthetic",
+      "outside_eligible": false,
+      "outside_raw": false
+    },
+    {
+      "candidate": "((some S22) implies (V135 in V1))",
+      "first_draw": 7,
+      "id": "706b74b24f13f4a03f45252e",
+      "input_key": "afd4d8a61672fb806b2350753fb588cd7c054841167b31c5fe10c517ddbffc3a",
+      "normalized_candidate": "a002660608814aab461bcb5be86f19a850ff982bbe9e86eae771163dc2687d1e",
+      "origin": "synthetic",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "((some S68) implies (all V182 : S68 | (((V182 . F95) . S68) = ((S68 . F95) . S68))))",
+      "first_draw": 7,
+      "id": "cf44884a7b409981a74b52d9",
+      "input_key": "a3262ebd49bda4daa15a1c468d3045458e4f0e7b1dac02e86cbb1b7dd76fb174",
+      "normalized_candidate": "85772f4d55deb34d7ce13cfd83dfa072de6950362cb471e59ab05d8fb6d15824",
+      "origin": "synthetic",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "(((some (V99 . (V91 . F90))) => (some (V99 . (V241 . F90)))) iff (some S92))",
+      "first_draw": 6,
+      "id": "90138553ba28c4293a9b8e62",
+      "input_key": "ea5dd1fdfad8a6e05863086fbd44bdbe560c92ca84c3641e78cdedd0e38f3429",
+      "normalized_candidate": "42c1aa7a3ccba16d669e48bc14e38199dd57cc101e958ff53e6b151bc5d63874",
+      "origin": "synthetic",
+      "outside_eligible": true,
+      "outside_raw": true
+    },
+    {
+      "candidate": "(((some S65) iff (all V109 : S65 | (V109 in S125) and (S65 in S125))))",
+      "first_draw": 3,
+      "id": "61d6a8f7945e0e7d6f7e6521",
+      "input_key": "a0bb5f81e7bc083b9fdeb77f284e5c20f62fa96795c0514c7cea1dd8ef23a59e",
+      "normalized_candidate": "ea513fcb79683d7488ebb3823577780bbcfc827cb796ede9c60692f83a25c01b",
+      "origin": "synthetic",
+      "outside_eligible": true,
+      "outside_raw": true
+    }
+  ],
+  "raw_extra_sha256": "cee914eda05c4472f0db60ef2e04fbc52d71bce4538b6eace0dd1d7e84e9c431",
+  "total": {
+    "draws": 5192,
+    "inputs": 649,
+    "outside_eligible_inputs": 37,
+    "outside_eligible_pairs": 41,
+    "outside_raw_inputs": 37,
+    "outside_raw_pairs": 41,
+    "typed": 4521,
+    "typed_rate": 0.8707627118644068,
+    "typed_repeat_rate": 0.5215660252156602,
+    "typed_repeats": 2358,
+    "verified_inputs": 39,
+    "verified_pairs": 44
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "arm": "symbolic-single",
+  "cohort": 649,
+  "budget": 32,
+  "batch_size": 8,
+  "acgn": "444c4079f8b67f2d4940ed660662fef755d70487",
+  "schedule_sha256": "4b6f5125798f05734041c1e9f92b6c2c525d5886b78ec936fd7855e7f2c5a4f7",
+  "menu_sha256": "26d0de661e2838c2a7af55ccec50d89ab75ff8deaf9b726f47d557a83a3c8b04",
+  "references_sha256": "bc19819eb682e9345c8393dbd2446dadc4966e84f27fbf4adf96de3cdaf7849c",
+  "verifier_sha256": "cc72dc7590ac5e57321b3c33e78296898facbedee31ed39e4d547740ab9e5751",
+  "normalizer_sha256": "1fce281ea9e621d6ed6cea7e06c00614dae745f05972200e2abf0bf455fe5256",
+  "source_sha256": {
+    "frontier_search.py": "d1c7fe7f937f18fc0e84683ede4fb55774ee89649212ff4953877e0980ea39ae",
+    "frontier_meter.py": "30b70cf08556d26b775bd09741ff663ea59f51d41782a06b48524e8c07700aac",
+    "SatCounter.java": "0926ae95f61f360b3b2b6bde03b77a31e66813596f9e5023e430ec7c19416f69",
+    "CounterProbe.java": "b93c322df7003a7bbb38e08cd44d50e1c4cd359fce8a2b0a1a41e59bd0aae625"
+  },
+  "seed": 7493,
+  "model_metadata": null,
+  "model_slots": [],
+  "selection": "Uniform over distinct keys in union of active menus, first spelling/parent in insertion order; remove every earlier evaluated normalized key (untyped by stripped surface).",
+  "promotion": "Every discovery at scopes 3,4,5 against original, outside CanDis, source and teachers; single-hop never expands.",
+  "sat_calls": "Entries to SAT4J Solver.isSatisfiable(IVecInt,boolean) across all search JVMs, including retries, CanDis fallback, Rewarder, and normalization. Trivial translations can require zero backend entries.",
+  "alloy_commands": "Entries to TranslateAlloyToKodkod.execute_command including trivial solves; rewarder_* are nested subsets.",
+  "cost": "Online search from cold worker start, generation, root/child menus, verification, normalization and ledger handling; excludes compilation, sealed input loading and output finalization. Each batch generation is charged in full to global elapsed resources on completion and apportioned across its slots for @k totals."
+}

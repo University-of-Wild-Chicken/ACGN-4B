@@ -1,10 +1,33 @@
 # Retrieval and mutation from verified model proposals
 
+## Live frontier-conditioned model search
+
+`scripts/frontier_model.py` runs the same frozen Qwen adapter in two conditions. Both retrieve up to two verified BM25 demonstrations from the 740-pair v3.6 training bank. Each model draw uses the original predicate and declarations. In the frontier condition it also receives the most recent verified rewrite as a starting point. If that rewrite exceeds the reserved prompt space, earlier verified rewrites are tried in reverse discovery order. With no fitting pivot, both conditions use the original prompt. Held-out discoveries stay local to their input and arm.
+
+```bash
+WORK="$PWD/runs/cohort"
+for condition in open frontier; do
+  python scripts/frontier_model.py --work "$WORK" --base "$BASE" --adapter "$ADAPTER" \
+    --condition "$condition" --output "$PWD/runs/live-$condition" --batch-size 8
+done
+```
+
+Set `BASE` to the pinned local Qwen snapshot and `ADAPTER` to the trained adapter folder beside its completed `report.json`. Each arm spends 32 slots per predicate, allocating model draws at slots 1, 2, 9, 10, 17, 18, 25 and 26. All other slots draw uniformly from distinct untested normalized mutation keys across reachable verified parents. The source remains the verification target throughout. Both decoders mask every previously observed spelling of a discovered normalized key, including its sampled token sequences. A new spelling can still be proposed by the model and consumes a slot even if the verifier maps it to a known key.
+
+Independent predicates are batched at the same slot. Each predicate and neural ordinal has its own common random stream, and each batch uses the same left-padding width across conditions. A 144-token reserve for the frontier keeps the BM25 examples and the original predicate intact. Each model ledger row records the selected training examples, prompt hash, frontier parent and earlier slot, sample seed, output token IDs, and batch wall and CUDA-stream times. It also records the exact number and digest of blocked token sequences. Each entry in `mask_sources` gives the normalized discovery key, the first slot for an observed spelling, and the slots supplying distinct sampled token sequences for that spelling. Summing per-draw GPU seconds counts each batch once. CUDA-stream elapsed includes gaps between kernels. The protocol also records when GPU allocation began so the reserved interval can include idle time during verification. Cold startup is reported separately. To count how often conditioning changed the prompt and the output and to validate the matched random streams, run the paired ledger audit.
+
+```bash
+python scripts/frontier_feedback_audit.py --open "$PWD/runs/live-open" \
+  --frontier "$PWD/runs/live-frontier" --tokenizer "$BASE" --output "$PWD/runs/live-feedback-audit.json"
+```
+
+The integrated arm uses the same `--condition frontier` command with the completed 706-group RLOO adapter. Its receipt sets the arm ID to `bm25-frontier-rloo`.
+
 ## Direct-RLVR pivots on frozen v3.6
 
 In the 706-update replication, 55 of the 58 discoveries unique to the direct model’s eight-draw sample were outside the full one-step mutation menu. A follow-up spent eight model draws and 24 mutation draws per input. Mutating verified model pivots found 378 rewrites on 209 inputs. Always mutating the original after those same eight model draws found 273 on 209 inputs. Pure uniform mutation found 252 on 197 inputs. This experiment used the archived direct model outputs and no retrieval. [All 58 rewrites, draw accounting, and replay instructions](../evidence/v3.6/pivot-search-32/README.md)
 
-## Retrieval-assisted search
+## Earlier retrieval-assisted search
 
 The first eight slots draw from the original predicate's mutation menu. The next eight slots are model proposals with found-output exclusion. In the final sixteen slots the hybrid mutates verified model answers outside that original menu, cycling through eligible answers. When there is no usable answer, it mutates the original predicate. Each candidate is verified against the original predicate and declarations. The paired control shares the first sixteen proposals and spends its last sixteen slots at the original predicate.
 
@@ -44,14 +67,14 @@ python scripts/audit_training_bank.py --work "$WORK" --bank "$PWD/runs/bank-from
 
 The clean-clone build admitted 740 distinct pairs on 567 training inputs. All 740 matched the historical initial bank. The audit found no overlap with the 848 excluded input keys or held-out groups. [v3.6 training-bank receipt](../evidence/v3.6/training-bank.json) · [Compressed verified bank](../evidence/v3.6/initial-bank.jsonl.gz)
 
-## Train and compare the fresh hybrid
+## Reproduce the earlier retrieval-assisted training pilot
 
 First complete the [four-arm replication](replication.md) in `$WORK`. The commands below use its direct 706-update adapter and training ledger. The default model location is `$WORK/base`. If using an existing local snapshot, supply `--base /path/to/snapshot` on stages that use it. Use a fresh output directory.
 
 ```bash
 set -e
 OUT="$PWD/runs/hybrid-full"
-for stage in uniform bank pilot labels compare; do
+for stage in uniform bank pilot compare; do
   python scripts/hybrid.py "$stage" --work "$WORK" --output "$OUT"
 done
 ```
@@ -59,7 +82,6 @@ done
 1. **Uniform** creates the original mutation menus and an empty discovery history per input, then scores up to 32 draws each. Its first eight draws are shared across the hybrid arms.
 2. **Bank** verifies seeded mutations and candidates from the direct model's training ledger. It excludes held-out groups, ambiguous source groups, the training reserve and the pilot queries. The bank retains nonteacher pairs with explicit CanDis disagreement and supporting SAT evidence.
 3. **Pilot** retrieves training demonstrations for 48 training inputs, updates the direct adapter using verifier rewards, then expands the bank using fresh verified training discoveries and mutations from existing answers.
-4. **Labels** samples 16 mutations from each example and measures transfer on four other training predicates with the frozen direct parent. A target that yields no usable model rewrite contributes zero. The training labels are frozen before held-out selection.
-5. **Compare** supplies two retrieved examples to the same direct parent in all three arms. Per-input random seeds and left-padding widths are shared across arms. For an empty original mutation menu, the actual-draw comparison uses 32 open model draws starting from zero finds. The per-arm `*-search/comparison.json` files give the allocated-slot comparisons. The separate `retriever-comparison.json` gives the actual-draw comparison.
+4. **Compare** supplies BM25 examples to the direct parent. The optional historical ranking study can be reproduced by adding `--historical-rankers` to both the `labels` and `compare` stages. The historical `labels` stage measures intrinsic and transfer yield on training predicates. The current live policy uses BM25. For an empty original mutation menu, the actual-draw comparison uses 32 open model draws starting from zero finds. The per-arm `*-search/comparison.json` files give the allocated-slot comparisons. The separate `retriever-comparison.json` gives the actual-draw comparison.
 
 Changes in v3.6 verdicts or model proposals can change the bank, labels and final counts. The historical comparisons use the saved bank and policies. [Historical replay](results.md)

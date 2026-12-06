@@ -1,0 +1,10 @@
+{
+  "invocation_wall_seconds": 775.9859961189995,
+  "last_batch_to_evaluator_exit_s": 0.00026602199977787677,
+  "model_loading": {
+    "gpu_seconds": 3.44840966796875,
+    "wall_seconds": 3.5354744029991707
+  },
+  "post_generation_wall_s": 0.05207084599896916,
+  "pre_generation_wall_s": 9.304602135000096
+}

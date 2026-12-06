@@ -1,0 +1,51 @@
+{
+  "cause": "Training process exited with SIGTERM (143), with no Python traceback. Sender unknown.",
+  "committed_prefix_bytes": 9217247,
+  "committed_prefix_sha256_after_recovery": "1aaaa14ebd2c8bce828b70cd1955be753ae16c129d92ca7a93c0fe69fdf68c1d",
+  "complete": true,
+  "continued_controller_scale": 0.5,
+  "discarded_tail_replay_exact_matches": {
+    "advantages": 6,
+    "controller": 8,
+    "distinct_new_keys": 9,
+    "gradient_norm": 0,
+    "id": 9,
+    "input_key": 9,
+    "kl_sum": 1,
+    "loss": 1,
+    "rewards": 6,
+    "seed": 9,
+    "stopped": 9,
+    "token_ids": 4
+  },
+  "discarded_tail_sha256": "58f01e5198cad8f85a15a7d87cc9a470cca4ab25139db4125543b2a15f513c0a",
+  "evidence_scope": "The final 706-group trajectory contains only the restored prefix and replay continuation. The superseded nine groups are included separately to measure process-restart variability.",
+  "exclusively_new_inputs_after_step": 688,
+  "final_ledger_sha256": "c9ec1c2aade06e6715e0609e1f34771c4ff579a7f3e62069b9cf339bc641854c",
+  "last_atomic_checkpoint_step": 688,
+  "matching_draw_rewards": 58,
+  "matching_emitted_token_sequences": 64,
+  "optimizer_parameter_states": 256,
+  "planned_groups_after_recovery": 18,
+  "prefix_check": "Offset ended at a complete JSONL row; all scheduled identities, seeds, reward-controller state and counters reproduced the saved checkpoint. Prefix digest first computed at recovery.",
+  "prefix_sha256": "1aaaa14ebd2c8bce828b70cd1955be753ae16c129d92ca7a93c0fe69fdf68c1d",
+  "recovery_checkpoint_sha256": "17983e2f2d5f8038c0f4dbd86d0608c6f1d4dbf439878c9c7de3530181b65658",
+  "replayed_completions": 72,
+  "replayed_previously_logged_groups": 9,
+  "saved_counts": {
+    "discoveries": 73,
+    "draws": 5504,
+    "groups": 688,
+    "nonconstant_reward_groups": 666,
+    "tokens": 248949,
+    "typed": 3986,
+    "typed_repeats": 1618,
+    "updates": 688,
+    "verified": 583
+  },
+  "saved_lora_tensor_count": 256,
+  "saved_optimizer_step": [
+    688
+  ],
+  "stopped_after_logged_step": 697
+}

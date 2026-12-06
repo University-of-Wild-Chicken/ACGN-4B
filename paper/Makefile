@@ -2,7 +2,8 @@ TECTONIC ?= tectonic
 BUILDDIR ?= ../build/paper
 export SOURCE_DATE_EPOCH ?= 1796428800
 
-SOURCES = paper.tex related.tex references.bib budget-table.tex budget-results.tex
+FRONTIER_EVIDENCE = ../evidence/v3.6/frontier
+SOURCES = paper.tex related.tex references.bib budget-table.tex budget-results.tex frontier-table.tex frontier-costs.pdf
 
 .PHONY: all table archive
 all: paper.pdf
@@ -12,7 +13,13 @@ paper.pdf: $(SOURCES)
 	$(TECTONIC) -Z deterministic-mode $(TEXFLAGS) --keep-logs --outdir "$(BUILDDIR)" paper.tex
 	cp "$(BUILDDIR)/paper.pdf" "$@"
 
-table:
+frontier-table.tex: render_frontier.py $(FRONTIER_EVIDENCE)/cost-comparison.json
+	python3 render_frontier.py $(FRONTIER_EVIDENCE)/cost-comparison.json "$@"
+
+frontier-costs.pdf: $(FRONTIER_EVIDENCE)/cost-curves.pdf
+	cp "$<" "$@"
+
+table: frontier-table.tex
 	python3 render_table.py ../evidence/v3.6/exploration-budgets/tables/budget-table.json budget-table.tex
 
 archive: paper.pdf

@@ -1,0 +1,217 @@
+{
+  "experimental_arm": "direct, symmetric RLOO with exact per-token KL",
+  "experimental_draws_sha256": "f5e03d50f00ef94d224923ae11027b18e74ebcba0f78bf1d39ebced8ba2e5b54",
+  "historical_arm": "direct, ordered group return-to-go",
+  "historical_draws_sha256": "2b76e50f33e72f288517da95ccfc00dd5f011484ee6eed4d3e157dd883f51207",
+  "method": "Same 649 input IDs and seeds. 10,000 paired input bootstrap replicates; percentile intervals conditional on one run.",
+  "results": {
+    "all": {
+      "both_hit_inputs": 26,
+      "common_pairs": 20,
+      "inputs": 649,
+      "metrics": {
+        "outside_raw_hit_rate": {
+          "difference": -0.01386748844375963,
+          "ordered": 0.07087827426810478,
+          "paired_95pct_interval": [
+            -0.03081664098613251,
+            0.0030816640986132474
+          ],
+          "rloo": 0.05701078582434515
+        },
+        "outside_raw_pairs_per_input": {
+          "difference": -0.021571648690292752,
+          "ordered": 0.0847457627118644,
+          "paired_95pct_interval": [
+            -0.04160246533127889,
+            -0.0015408320493066202
+          ],
+          "rloo": 0.06317411402157165
+        },
+        "repeat_rate_among_typed": {
+          "difference": 0.16446343220551363,
+          "ordered": 0.3571025930101466,
+          "paired_95pct_interval": [
+            0.1485068640035655,
+            0.18062247698997178
+          ],
+          "rloo": 0.5215660252156602
+        },
+        "typed_rate": {
+          "difference": 0.18740369799691836,
+          "ordered": 0.6833590138674884,
+          "paired_95pct_interval": [
+            0.17315100154083196,
+            0.20185381355932205
+          ],
+          "rloo": 0.8707627118644068
+        },
+        "verified_hit_rate": {
+          "difference": -0.020030816640986132,
+          "ordered": 0.08012326656394453,
+          "paired_95pct_interval": [
+            -0.03697996918335902,
+            -0.0030816640986132543
+          ],
+          "rloo": 0.060092449922958396
+        },
+        "verified_pairs_per_input": {
+          "difference": -0.02773497688751926,
+          "ordered": 0.09553158705701079,
+          "paired_95pct_interval": [
+            -0.04930662557781202,
+            -0.006163328197226509
+          ],
+          "rloo": 0.06779661016949153
+        }
+      },
+      "neither_hit_inputs": 592,
+      "new_only_hit_inputs": 11,
+      "new_only_pairs": 21,
+      "old_only_hit_inputs": 20,
+      "old_only_pairs": 35,
+      "ordered_only_outside_candis_pairs": 39,
+      "rloo_only_outside_candis_pairs": 21,
+      "shared_outside_candis_pairs": 23
+    },
+    "alloy4fun": {
+      "both_hit_inputs": 3,
+      "common_pairs": 3,
+      "inputs": 303,
+      "metrics": {
+        "outside_raw_hit_rate": {
+          "difference": 0.0033003300330032986,
+          "ordered": 0.019801980198019802,
+          "paired_95pct_interval": [
+            -0.013201320132013201,
+            0.019801980198019806
+          ],
+          "rloo": 0.0231023102310231
+        },
+        "outside_raw_pairs_per_input": {
+          "difference": 0.0,
+          "ordered": 0.0231023102310231,
+          "paired_95pct_interval": [
+            -0.0198019801980198,
+            0.0198019801980198
+          ],
+          "rloo": 0.0231023102310231
+        },
+        "repeat_rate_among_typed": {
+          "difference": 0.15367469046605636,
+          "ordered": 0.4201729106628242,
+          "paired_95pct_interval": [
+            0.13391190985102525,
+            0.17332750754409465
+          ],
+          "rloo": 0.5738476011288806
+        },
+        "typed_rate": {
+          "difference": 0.1613036303630363,
+          "ordered": 0.7157590759075908,
+          "paired_95pct_interval": [
+            0.14150165016501648,
+            0.18110561056105612
+          ],
+          "rloo": 0.8770627062706271
+        },
+        "verified_hit_rate": {
+          "difference": -0.0033003300330032986,
+          "ordered": 0.033003300330033,
+          "paired_95pct_interval": [
+            -0.023102310231023104,
+            0.0165016501650165
+          ],
+          "rloo": 0.0297029702970297
+        },
+        "verified_pairs_per_input": {
+          "difference": -0.009900990099009903,
+          "ordered": 0.039603960396039604,
+          "paired_95pct_interval": [
+            -0.03300330033003301,
+            0.013201320132013201
+          ],
+          "rloo": 0.0297029702970297
+        }
+      },
+      "neither_hit_inputs": 293,
+      "new_only_hit_inputs": 4,
+      "new_only_pairs": 4,
+      "old_only_hit_inputs": 3,
+      "old_only_pairs": 4,
+      "ordered_only_outside_candis_pairs": 7,
+      "rloo_only_outside_candis_pairs": 4,
+      "shared_outside_candis_pairs": 5
+    },
+    "synthetic": {
+      "both_hit_inputs": 23,
+      "common_pairs": 17,
+      "inputs": 346,
+      "metrics": {
+        "outside_raw_hit_rate": {
+          "difference": -0.028901734104046242,
+          "ordered": 0.11560693641618497,
+          "paired_95pct_interval": [
+            -0.05780346820809247,
+            -0.002890173410404623
+          ],
+          "rloo": 0.08670520231213873
+        },
+        "outside_raw_pairs_per_input": {
+          "difference": -0.04046242774566472,
+          "ordered": 0.13872832369942195,
+          "paired_95pct_interval": [
+            -0.07514450867052024,
+            -0.0057803468208092595
+          ],
+          "rloo": 0.09826589595375723
+        },
+        "repeat_rate_among_typed": {
+          "difference": 0.17841085088326364,
+          "ordered": 0.2967457253171539,
+          "paired_95pct_interval": [
+            0.15423223590003715,
+            0.20316087621013698
+          ],
+          "rloo": 0.4751565762004175
+        },
+        "typed_rate": {
+          "difference": 0.21026011560693647,
+          "ordered": 0.6549855491329479,
+          "paired_95pct_interval": [
+            0.1896676300578034,
+            0.23121387283236994
+          ],
+          "rloo": 0.8652456647398844
+        },
+        "verified_hit_rate": {
+          "difference": -0.03468208092485549,
+          "ordered": 0.12138728323699421,
+          "paired_95pct_interval": [
+            -0.06358381502890173,
+            -0.0057803468208092595
+          ],
+          "rloo": 0.08670520231213873
+        },
+        "verified_pairs_per_input": {
+          "difference": -0.04335260115606937,
+          "ordered": 0.14450867052023122,
+          "paired_95pct_interval": [
+            -0.07803468208092486,
+            -0.008670520231213869
+          ],
+          "rloo": 0.10115606936416185
+        }
+      },
+      "neither_hit_inputs": 299,
+      "new_only_hit_inputs": 7,
+      "new_only_pairs": 17,
+      "old_only_hit_inputs": 17,
+      "old_only_pairs": 31,
+      "ordered_only_outside_candis_pairs": 32,
+      "rloo_only_outside_candis_pairs": 17,
+      "shared_outside_candis_pairs": 18
+    }
+  },
+  "seed": 7493
+}

@@ -1,0 +1,48 @@
+{
+  "acgn_commit": "444c4079f8b67f2d4940ed660662fef755d70487",
+  "adapter_sha256": "72441ebdd86a1587fb0714dc29090f9b6fd5f358b8ff7535fa1d798499cde91f",
+  "algorithm": "RLOO",
+  "base_receipt_sha256": "dec07a514468e6ba55cbef7a4ca9de89cc05d54ed0c6c417b3dae374184c6f56",
+  "base_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "heldout_schedule_sha256": "4b6f5125798f05734041c1e9f92b6c2c525d5886b78ec936fd7855e7f2c5a4f7",
+  "settings": {
+    "base": "/media/augustus/Shitgames/slopcache/acgn-qwen35-4b-qlora-20261202-xnplwte6/base",
+    "kl_beta": 0.02,
+    "lr": 1e-06,
+    "max_length": 2048,
+    "max_new_tokens": 96,
+    "output": "/home/augustus/ACGN-4B/build/frontier-study/rloo-2y3qu9/direct",
+    "rank": 16,
+    "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "samples": 8,
+    "seed": 7493,
+    "stage": "rl",
+    "steps": 706,
+    "temperature": 0.8,
+    "work": "/media/augustus/Shitgames/slopcache/acgn4b-v36-matched706-nobaWOYL"
+  },
+  "software": {
+    "bitsandbytes": "0.50.2",
+    "peft": "0.20.0",
+    "torch": "2.11.0",
+    "transformers": "5.5.0"
+  },
+  "source_sha256": {
+    "evidence/v3.6/matched-706/auditors/native_confirm.py": "a28d181f0a2f83b343c9015cfbf875eba4557f240dc3502c076de74e08ea7f61",
+    "rl/equality_explorer/TransferCheck.java": "16fc30aa944d7d692287f26dfd77b848d6cebc785da2e27fe4820424e3a49c81",
+    "rl/equality_explorer/conservative_normalization.py": "cb2cb478eebe2062ad71f15974faedead83be2289660b057bd67b92873241330",
+    "rl/equality_explorer/qlora_oracle.py": "16f141033f172295e613a90585104c247da88938f4ced9953937fe08bb1e8810",
+    "rl/equality_explorer/qlora_train.py": "80e6ad4f07b3a0d583d89b1632184048346beafe61ee1f1ce327268ea54add9e",
+    "rl/equality_explorer/train_mined.py": "4a536b5ccfaa708daddfa5d4dde12ff2b4318e55159aad75b47128f6ab9506b4",
+    "scripts/frontier_meter.py": "30b70cf08556d26b775bd09741ff663ea59f51d41782a06b48524e8c07700aac",
+    "scripts/instrumentation/CounterProbe.java": "b93c322df7003a7bbb38e08cd44d50e1c4cd359fce8a2b0a1a41e59bd0aae625",
+    "scripts/instrumentation/SatCounter.java": "0926ae95f61f360b3b2b6bde03b77a31e66813596f9e5023e430ec7c19416f69",
+    "scripts/replicate.py": "b3ab670650e5dd50946db464f84b5d50c11cb5d10c15b25bf7e5fc04a65951f0",
+    "scripts/symmetric_archive.py": "94135391e059ecd7b6a8b462888125efbc8e6715c9bbbaac02fb637d9fb59b03",
+    "scripts/symmetric_evaluate.py": "876eb7785c4818adbd126a2d3006676dbec904c931c8230b5cb40ba32006ad16",
+    "scripts/symmetric_meter.py": "dd5777d9107c5c4dbd12c114fd7081f2ff0c0162bfd59aca33f55ba101c88c0c",
+    "scripts/symmetric_rlvr.py": "03571f9d0e9aa78e19820bb9b08fcf258ff86b9ccc2d619df7216792da53c70e"
+  },
+  "training_schedule_sha256": "ec24e019bb44f47019557559bbb9784c6ca30761ac37ff11f57078cdb4a1dccf"
+}

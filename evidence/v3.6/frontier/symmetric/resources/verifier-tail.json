@@ -1,0 +1,10 @@
+{
+  "scoring_invocation_seconds": 99.07772415800173,
+  "tail_counts": {
+    "alloy_commands": 0,
+    "rewarder_alloy_commands": 0,
+    "rewarder_sat_calls": 0,
+    "sat_calls": 0
+  },
+  "tail_wall_seconds": 0.0429959550001513
+}

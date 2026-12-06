@@ -1,0 +1,67 @@
+{
+  "cutoffs": {
+    "1": {
+      "alloy_commands": 2954,
+      "decoder_gpu_s": 765.8645207519529,
+      "decoder_wall_s": 765.8881234519795,
+      "draws_exposed": 649,
+      "draws_generated": 5192,
+      "input_stream_wall_s": 766.6290571160007,
+      "rewarder_alloy_commands": 352,
+      "rewarder_sat_calls": 2030,
+      "sat_calls": 4519,
+      "search_wall_s": 790.0809361080483,
+      "verification_wall_s": 23.45187899204757,
+      "verified_pairs": 8
+    },
+    "4": {
+      "alloy_commands": 6475,
+      "decoder_gpu_s": 765.8645207519529,
+      "decoder_wall_s": 765.8881234519795,
+      "draws_exposed": 2596,
+      "draws_generated": 5192,
+      "input_stream_wall_s": 766.6290571160007,
+      "rewarder_alloy_commands": 934,
+      "rewarder_sat_calls": 5394,
+      "sat_calls": 10646,
+      "search_wall_s": 828.976627102018,
+      "verification_wall_s": 62.347569986017334,
+      "verified_pairs": 22
+    },
+    "8": {
+      "alloy_commands": 9884,
+      "decoder_gpu_s": 765.8645207519529,
+      "decoder_wall_s": 765.8881234519795,
+      "draws_exposed": 5192,
+      "draws_generated": 5192,
+      "input_stream_wall_s": 766.6290571160007,
+      "rewarder_alloy_commands": 1452,
+      "rewarder_sat_calls": 8603,
+      "sat_calls": 16583,
+      "search_wall_s": 865.6637849790022,
+      "verification_wall_s": 99.03472786300154,
+      "verified_pairs": 44
+    }
+  },
+  "decoder_setup": {
+    "invocation_wall_seconds": 775.9859961189995,
+    "last_batch_to_evaluator_exit_s": 0.00026602199977787677,
+    "model_loading": {
+      "gpu_seconds": 3.44840966796875,
+      "wall_seconds": 3.5354744029991707
+    },
+    "post_generation_wall_s": 0.05207084599896916,
+    "pre_generation_wall_s": 9.304602135000096
+  },
+  "definition": "Every input was actually generated as one batch of eight. At each retained prefix the full eight-sample decode is charged. CUDA event times are elapsed stream intervals. Verification deltas include source/teacher preparation, native solving, normalization and cache hits. Startup for the scoring invocation is charged to the first slot. Input-stream wall time also captures prompt preparation and inter-batch ledger overhead. Search wall adds that interval to measured verification. Decoder setup and post-scoring tail are separate. The prefix sums describe measured batch costs and measured slot deltas, not a rerun with a smaller batch.",
+  "verifier_tail": {
+    "scoring_invocation_seconds": 99.07772415800173,
+    "tail_counts": {
+      "alloy_commands": 0,
+      "rewarder_alloy_commands": 0,
+      "rewarder_sat_calls": 0,
+      "sat_calls": 0
+    },
+    "tail_wall_seconds": 0.0429959550001513
+  }
+}

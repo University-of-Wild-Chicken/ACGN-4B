@@ -1,0 +1,47 @@
+{
+  "complete": true,
+  "arm": "symbolic-single",
+  "equal_per_slot": [
+    "id",
+    "input_key",
+    "ordinal",
+    "seed",
+    "stage",
+    "candidate",
+    "status",
+    "reason",
+    "typed",
+    "normalized_candidate",
+    "first_output",
+    "discovery",
+    "possible_discovery",
+    "parent_slot",
+    "parent_depth",
+    "parent_key",
+    "eligible_before_draw",
+    "promoted",
+    "outside_root_menu",
+    "sat_calls",
+    "alloy_commands",
+    "rewarder_sat_calls",
+    "rewarder_alloy_commands"
+  ],
+  "slots": 20768,
+  "discoveries": 282,
+  "sat_calls": 69390,
+  "alloy_commands": 41328,
+  "rewarder_sat_calls": 37510,
+  "rewarder_alloy_commands": 7276,
+  "original_engine_sha256": "d1c7fe7f937f18fc0e84683ede4fb55774ee89649212ff4953877e0980ea39ae",
+  "replay_engine_sha256": "992b5ab8e5df847bf03185480f1cad87a2f3bb54ed174e741e77677ab9a0bc2d",
+  "overlapping_training": {
+    "ledger_sha256": "dc957419f2fbaf3e50c1ae246f8003452d1b75cbf746233e08134c5edde9e410",
+    "wall_s": 476.27478228199993,
+    "inclusive_wall_s": 477.80575224099994
+  },
+  "isolated_evaluation": {
+    "ledger_sha256": "ca5b2053cf68a47db2fc849b92727b64aa01ad3160e1559752540d83d23a90a7",
+    "wall_s": 460.63802966500043,
+    "inclusive_wall_s": 462.0445156090009
+  }
+}

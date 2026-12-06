@@ -1,0 +1,39 @@
+{
+  "ordered": {
+    "files": {
+      "adapter/adapter_config.json": "473230a69302dc636bca4795789aaccdd475d27819aa97edf1cd661b23e1a841",
+      "adapter/adapter_model.safetensors": "1a49fdb4ded8118b7e8204d3706a4ea320f114a087d2512d8e93fd9794af0539",
+      "report.json": "2d7ea20f7f53951384426f3545e0827c3e36595ac2ed72c11daadcb6bf3d9b5a"
+    },
+    "portable_cli": {
+      "adapter_sha256": "1a49fdb4ded8118b7e8204d3706a4ea320f114a087d2512d8e93fd9794af0539",
+      "complete": true,
+      "inputs": 1,
+      "protocol_sha256": "7f8ef19681e2107b000bba3f253f840a1ba59837a67ee3e5a287cc6098460d80",
+      "report_sha256": "2d7ea20f7f53951384426f3545e0827c3e36595ac2ed72c11daadcb6bf3d9b5a"
+    },
+    "source_protocols": [
+      "bm25-open",
+      "bm25-frontier"
+    ],
+    "weight_bytes": 84968408
+  },
+  "rloo": {
+    "files": {
+      "adapter/adapter_config.json": "c2e0d9370c85fef01682123e0068f707271f03e74e555ac1e879a5992caa18ef",
+      "adapter/adapter_model.safetensors": "72441ebdd86a1587fb0714dc29090f9b6fd5f358b8ff7535fa1d798499cde91f",
+      "report.json": "b8a3b1d811c5b91eedf78e3b3c8c4aa8c230b44d6830e869610eee75fcb7f536"
+    },
+    "portable_cli": {
+      "adapter_sha256": "72441ebdd86a1587fb0714dc29090f9b6fd5f358b8ff7535fa1d798499cde91f",
+      "complete": true,
+      "inputs": 1,
+      "protocol_sha256": "e58c46da96b374a2cc3f6e232aa8ede77232a2508208a3f4cbac73943dabf70f",
+      "report_sha256": "b8a3b1d811c5b91eedf78e3b3c8c4aa8c230b44d6830e869610eee75fcb7f536"
+    },
+    "source_protocols": [
+      "bm25-frontier-rloo"
+    ],
+    "weight_bytes": 84968408
+  }
+}

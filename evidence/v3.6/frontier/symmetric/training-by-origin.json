@@ -1,0 +1,71 @@
+{
+  "by_arm": {
+    "direct": {
+      "alloy4fun": {
+        "correctness_positive": 136,
+        "distinct_rewarded_pairs": 20,
+        "draws": 2232,
+        "inputs": 279,
+        "inputs_with_novelty": 18,
+        "syntax_positive": 1502,
+        "typed": 1374,
+        "typed_repeats": 490
+      },
+      "synthetic": {
+        "correctness_positive": 278,
+        "distinct_rewarded_pairs": 61,
+        "draws": 3416,
+        "inputs": 427,
+        "inputs_with_novelty": 47,
+        "syntax_positive": 2045,
+        "typed": 1823,
+        "typed_repeats": 565
+      }
+    },
+    "rloo": {
+      "alloy4fun": {
+        "correctness_positive": 209,
+        "distinct_rewarded_pairs": 21,
+        "draws": 2232,
+        "inputs": 279,
+        "inputs_with_novelty": 15,
+        "syntax_positive": 1785,
+        "typed": 1691,
+        "typed_repeats": 687
+      },
+      "synthetic": {
+        "correctness_positive": 400,
+        "distinct_rewarded_pairs": 59,
+        "draws": 3416,
+        "inputs": 427,
+        "inputs_with_novelty": 44,
+        "syntax_positive": 2571,
+        "typed": 2402,
+        "typed_repeats": 970
+      }
+    },
+    "sft_rlvr": {
+      "alloy4fun": {
+        "correctness_positive": 1765,
+        "distinct_rewarded_pairs": 7,
+        "draws": 2232,
+        "inputs": 279,
+        "inputs_with_novelty": 7,
+        "syntax_positive": 2017,
+        "typed": 1994,
+        "typed_repeats": 1463
+      },
+      "synthetic": {
+        "correctness_positive": 2128,
+        "distinct_rewarded_pairs": 2,
+        "draws": 3416,
+        "inputs": 427,
+        "inputs_with_novelty": 2,
+        "syntax_positive": 2241,
+        "typed": 2237,
+        "typed_repeats": 1883
+      }
+    }
+  },
+  "scope": "Actual training draws. Novelty is normalized, nonteacher and scope-3 verified outside CanDis. The reward has no mutation-menu exclusion."
+}

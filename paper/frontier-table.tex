@@ -1,0 +1,16 @@
+\begin{table*}[t]
+\caption{Search without replacement on 649 inputs. Each prefix reports distinct verified rewrites. The last three columns give measured costs through 32 slots per input, including startup. Wall and GPU times are rounded to seconds.}
+\label{tab:frontier}
+\centering\small
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}
+\toprule
+Policy & @1 & @4 & @8 & @16 & @32 & Wall (s) & SAT4J calls & GPU (s) \\
+\midrule
+Symbolic, original menu & 20 & 91 & 159 & 243 & 282 & 462 & 69,390 & 0 \\
+Symbolic, multi-hop & 20 & 106 & 221 & 491 & 1065 & 614 & 107,921 & 0 \\
+Hybrid, root prompt & 36 & 114 & 258 & 530 & 1086 & 2,934 & 118,421 & 2,263 \\
+Hybrid, frontier prompt & 36 & 116 & 261 & 530 & 1110 & 3,002 & 119,288 & 2,321 \\
+Hybrid, frontier prompt and RLOO & 44 & 123 & 253 & 528 & 1085 & 2,722 & 118,163 & 2,074 \\
+\bottomrule
+\end{tabular*}
+\end{table*}

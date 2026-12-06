@@ -1,0 +1,2639 @@
+{
+  "complete": true,
+  "multihop_endpoint_caps": {
+    "inclusive_wall_s": {
+      "limit": 614.1615481809986,
+      "arms": {
+        "symbolic-single": {
+          "slots": 20768,
+          "evaluated": 8887,
+          "discoveries": 282,
+          "inputs_started": 649,
+          "inputs_completed": 649,
+          "inputs_hit": 208
+        },
+        "symbolic-multi": {
+          "slots": 20768,
+          "evaluated": 11858,
+          "discoveries": 1065,
+          "inputs_started": 649,
+          "inputs_completed": 649,
+          "inputs_hit": 208
+        },
+        "bm25-open": {
+          "slots": 4032,
+          "evaluated": 3140,
+          "discoveries": 189,
+          "inputs_started": 128,
+          "inputs_completed": 120,
+          "inputs_hit": 49
+        },
+        "bm25-frontier": {
+          "slots": 4040,
+          "evaluated": 3146,
+          "discoveries": 197,
+          "inputs_started": 128,
+          "inputs_completed": 120,
+          "inputs_hit": 49
+        },
+        "bm25-frontier-rloo": {
+          "slots": 4232,
+          "evaluated": 3239,
+          "discoveries": 196,
+          "inputs_started": 136,
+          "inputs_completed": 128,
+          "inputs_hit": 49
+        }
+      }
+    },
+    "sat_calls": {
+      "limit": 107921,
+      "arms": {
+        "symbolic-single": {
+          "slots": 20768,
+          "evaluated": 8887,
+          "discoveries": 282,
+          "inputs_started": 649,
+          "inputs_completed": 649,
+          "inputs_hit": 208
+        },
+        "symbolic-multi": {
+          "slots": 20768,
+          "evaluated": 11858,
+          "discoveries": 1065,
+          "inputs_started": 649,
+          "inputs_completed": 649,
+          "inputs_hit": 208
+        },
+        "bm25-open": {
+          "slots": 18938,
+          "evaluated": 14418,
+          "discoveries": 992,
+          "inputs_started": 592,
+          "inputs_completed": 586,
+          "inputs_hit": 225
+        },
+        "bm25-frontier": {
+          "slots": 18765,
+          "evaluated": 14314,
+          "discoveries": 1000,
+          "inputs_started": 592,
+          "inputs_completed": 584,
+          "inputs_hit": 223
+        },
+        "bm25-frontier-rloo": {
+          "slots": 19069,
+          "evaluated": 14367,
+          "discoveries": 986,
+          "inputs_started": 600,
+          "inputs_completed": 592,
+          "inputs_hit": 225
+        }
+      }
+    }
+  },
+  "cohort": 649,
+  "budget": 32,
+  "definition": "Empirical right-continuous chronological curves; only completed slots count. Set identical caps at each fraction of smallest arm endpoint. On GPU axes, use smallest positive endpoint, with CPU-only endpoints reached at zero GPU-seconds. Other resources are unconstrained on each one-resource axis.",
+  "startup": "Inclusive wall starts at the invocation timestamp supplied by the CLI. It includes validation, model load, JVM agent build/calibration and worker startup. Search-only wall starts before cold worker startup. GPU startup is included on the inclusive GPU axis. SAT axis counts search solves only, excluding meter self-tests. Reserved GPU is charged continuously from the recorded device allocation origin until each result, including solver and CPU waits; CPU-only arms reserve zero. CUDA-stream seconds time measured model operations and are reported separately.",
+  "equal_slots": {
+    "symbolic-single": {
+      "1": {
+        "slots": 649,
+        "evaluated": 647,
+        "exhausted": 2,
+        "discoveries": 20,
+        "typed": 647,
+        "typed_repeats": 0,
+        "outside_root": 0,
+        "descendant_discoveries": 0,
+        "possible": 0,
+        "gpu_s": 0.0,
+        "wall_s": 33.551154979002604,
+        "sat_calls": 10198,
+        "alloy_commands": 8220,
+        "rewarder_sat_calls": 2661,
+        "rewarder_alloy_commands": 460,
+        "inputs_hit": 20,
+        "hit_rate": 0.030816640986132512,
+        "typed_repeat_rate": 0.0
+      },
+      "4": {
+        "slots": 2596,
+        "evaluated": 2545,
+        "exhausted": 51,
+        "discoveries": 91,
+        "typed": 2545,
+        "typed_repeats": 0,
+        "outside_root": 0,
+        "descendant_discoveries": 0,
+        "possible": 0,
+        "gpu_s": 0.0,
+        "wall_s": 110.47506682900348,
+        "sat_calls": 23868,
+        "alloy_commands": 15844,
+        "rewarder_sat_calls": 10635,
+        "rewarder_alloy_commands": 1964,
+        "inputs_hit": 84,
+        "hit_rate": 0.12942989214175654,
+        "typed_repeat_rate": 0.0
+      },
+      "8": {
+        "slots": 5192,
+        "evaluated": 4727,
+        "exhausted": 465,
+        "discoveries": 159,
+        "typed": 4727,
+        "typed_repeats": 0,
+        "outside_root": 0,
+        "descendant_discoveries": 0,
+        "possible": 0,
+        "gpu_s": 0.0,
+        "wall_s": 207.75223218399697,
+        "sat_calls": 39586,
+        "alloy_commands": 24614,
+        "rewarder_sat_calls": 19905,
+        "rewarder_alloy_commands": 3780,
+        "inputs_hit": 135,
+        "hit_rate": 0.20801232665639446,
+        "typed_repeat_rate": 0.0
+      },
+      "16": {
+        "slots": 10384,
+        "evaluated": 7727,
+        "exhausted": 2657,
+        "discoveries": 243,
+        "typed": 7727,
+        "typed_repeats": 0,
+        "outside_root": 0,
+        "descendant_discoveries": 0,
+        "possible": 0,
+        "gpu_s": 0.0,
+        "wall_s": 366.55822069901296,
+        "sat_calls": 61137,
+        "alloy_commands": 36624,
+        "rewarder_sat_calls": 32645,
+        "rewarder_alloy_commands": 6286,
+        "inputs_hit": 191,
+        "hit_rate": 0.2942989214175655,
+        "typed_repeat_rate": 0.0
+      },
+      "32": {
+        "slots": 20768,
+        "evaluated": 8887,
+        "exhausted": 11881,
+        "discoveries": 282,
+        "typed": 8887,
+        "typed_repeats": 0,
+        "outside_root": 0,
+        "descendant_discoveries": 0,
+        "possible": 0,
+        "gpu_s": 0.0,
+        "wall_s": 460.63802966500043,
+        "sat_calls": 69390,
+        "alloy_commands": 41328,
+        "rewarder_sat_calls": 37510,
+        "rewarder_alloy_commands": 7276,
+        "inputs_hit": 208,
+        "hit_rate": 0.3204930662557781,
+        "typed_repeat_rate": 0.0
+      }
+    },
+    "symbolic-multi": {
+      "1": {
+        "slots": 649,
+        "evaluated": 647,
+        "exhausted": 2,
+        "discoveries": 20,
+        "typed": 647,
+        "typed_repeats": 0,
+        "outside_root": 0,
+        "descendant_discoveries": 0,
+        "possible": 0,
+        "gpu_s": 0.0,
+        "wall_s": 32.42237073600336,
+        "sat_calls": 10197,
+        "alloy_commands": 8216,
+        "rewarder_sat_calls": 2661,
+        "rewarder_alloy_commands": 460,
+        "inputs_hit": 20,
+        "hit_rate": 0.030816640986132512,
+        "typed_repeat_rate": 0.0
+      },
+      "4": {
+        "slots": 2596,
+        "evaluated": 2572,
+        "exhausted": 24,
+        "discoveries": 106,
+        "typed": 2572,
+        "typed_repeats": 0,
+        "outside_root": 19,
+        "descendant_discoveries": 19,
+        "possible": 0,
+        "gpu_s": 0.0,
+        "wall_s": 109.27933433898397,
+        "sat_calls": 25023,
+        "alloy_commands": 16987,
+        "rewarder_sat_calls": 10737,
+        "rewarder_alloy_commands": 1976,
+        "inputs_hit": 84,
+        "hit_rate": 0.12942989214175654,
+        "typed_repeat_rate": 0.0
+      },
+      "8": {
+        "slots": 5192,
+        "evaluated": 4839,
+        "exhausted": 353,
+        "discoveries": 221,
+        "typed": 4839,
+        "typed_repeats": 0,
+        "outside_root": 78,
+        "descendant_discoveries": 78,
+        "possible": 0,
+        "gpu_s": 0.0,
+        "wall_s": 207.89767196899084,
+        "sat_calls": 42614,
+        "alloy_commands": 27429,
+        "rewarder_sat_calls": 20369,
+        "rewarder_alloy_commands": 3842,
+        "inputs_hit": 135,
+        "hit_rate": 0.20801232665639446,
+        "typed_repeat_rate": 0.0
+      },
+      "16": {
+        "slots": 10384,
+        "evaluated": 8332,
+        "exhausted": 2052,
+        "discoveries": 491,
+        "typed": 8332,
+        "typed_repeats": 0,
+        "outside_root": 275,
+        "descendant_discoveries": 275,
+        "possible": 0,
+        "gpu_s": 0.0,
+        "wall_s": 384.7905384409878,
+        "sat_calls": 71973,
+        "alloy_commands": 45603,
+        "rewarder_sat_calls": 35422,
+        "rewarder_alloy_commands": 6676,
+        "inputs_hit": 191,
+        "hit_rate": 0.2942989214175655,
+        "typed_repeat_rate": 0.0
+      },
+      "32": {
+        "slots": 20768,
+        "evaluated": 11858,
+        "exhausted": 8910,
+        "discoveries": 1065,
+        "typed": 11858,
+        "typed_repeats": 0,
+        "outside_root": 822,
+        "descendant_discoveries": 822,
+        "possible": 0,
+        "gpu_s": 0.0,
+        "wall_s": 612.7469260709986,
+        "sat_calls": 107921,
+        "alloy_commands": 69645,
+        "rewarder_sat_calls": 51158,
+        "rewarder_alloy_commands": 9288,
+        "inputs_hit": 208,
+        "hit_rate": 0.3204930662557781,
+        "typed_repeat_rate": 0.0
+      }
+    },
+    "bm25-open": {
+      "1": {
+        "slots": 649,
+        "evaluated": 649,
+        "exhausted": 0,
+        "discoveries": 36,
+        "typed": 471,
+        "typed_repeats": 0,
+        "outside_root": 19,
+        "descendant_discoveries": 0,
+        "possible": 0,
+        "gpu_s": 282.1315911865237,
+        "wall_s": 310.27522426100586,
+        "sat_calls": 8816,
+        "alloy_commands": 7614,
+        "rewarder_sat_calls": 1695,
+        "rewarder_alloy_commands": 304,
+        "inputs_hit": 36,
+        "hit_rate": 0.05546995377503852,
+        "typed_repeat_rate": 0.0
+      },
+      "4": {
+        "slots": 2596,
+        "evaluated": 2591,
+        "exhausted": 5,
+        "discoveries": 114,
+        "typed": 2231,
+        "typed_repeats": 80,
+        "outside_root": 57,
+        "descendant_discoveries": 21,
+        "possible": 0,
+        "gpu_s": 561.1284105224602,
+        "wall_s": 658.1103703840026,
+        "sat_calls": 21716,
+        "alloy_commands": 15138,
+        "rewarder_sat_calls": 8681,
+        "rewarder_alloy_commands": 1540,
+        "inputs_hit": 88,
+        "hit_rate": 0.13559322033898305,
+        "typed_repeat_rate": 0.03585835948005379
+      },
+      "8": {
+        "slots": 5192,
+        "evaluated": 5013,
+        "exhausted": 179,
+        "discoveries": 258,
+        "typed": 4653,
+        "typed_repeats": 80,
+        "outside_root": 136,
+        "descendant_discoveries": 100,
+        "possible": 0,
+        "gpu_s": 561.1284105224602,
+        "wall_s": 763.3535082640028,
+        "sat_calls": 40733,
+        "alloy_commands": 26461,
+        "rewarder_sat_calls": 18907,
+        "rewarder_alloy_commands": 3450,
+        "inputs_hit": 148,
+        "hit_rate": 0.2280431432973806,
+        "typed_repeat_rate": 0.017193208682570384
+      },
+      "16": {
+        "slots": 10384,
+        "evaluated": 9401,
+        "exhausted": 983,
+        "discoveries": 530,
+        "typed": 8671,
+        "typed_repeats": 443,
+        "outside_root": 348,
+        "descendant_discoveries": 289,
+        "possible": 0,
+        "gpu_s": 1123.219571411137,
+        "wall_s": 1503.1348089120029,
+        "sat_calls": 71971,
+        "alloy_commands": 45555,
+        "rewarder_sat_calls": 34855,
+        "rewarder_alloy_commands": 6376,
+        "inputs_hit": 213,
+        "hit_rate": 0.32819722650231126,
+        "typed_repeat_rate": 0.05108983969553685
+      },
+      "32": {
+        "slots": 20768,
+        "evaluated": 15913,
+        "exhausted": 4855,
+        "discoveries": 1086,
+        "typed": 14426,
+        "typed_repeats": 1414,
+        "outside_root": 862,
+        "descendant_discoveries": 771,
+        "possible": 0,
+        "gpu_s": 2258.257716186521,
+        "wall_s": 2920.73290801697,
+        "sat_calls": 118421,
+        "alloy_commands": 74816,
+        "rewarder_sat_calls": 57021,
+        "rewarder_alloy_commands": 10122,
+        "inputs_hit": 250,
+        "hit_rate": 0.3852080123266564,
+        "typed_repeat_rate": 0.09801746845972549
+      }
+    },
+    "bm25-frontier": {
+      "1": {
+        "slots": 649,
+        "evaluated": 649,
+        "exhausted": 0,
+        "discoveries": 36,
+        "typed": 471,
+        "typed_repeats": 0,
+        "outside_root": 19,
+        "descendant_discoveries": 0,
+        "possible": 0,
+        "gpu_s": 287.99729052734307,
+        "wall_s": 316.31910222101396,
+        "sat_calls": 8820,
+        "alloy_commands": 7618,
+        "rewarder_sat_calls": 1695,
+        "rewarder_alloy_commands": 304,
+        "inputs_hit": 36,
+        "hit_rate": 0.05546995377503852,
+        "typed_repeat_rate": 0.0
+      },
+      "4": {
+        "slots": 2596,
+        "evaluated": 2591,
+        "exhausted": 5,
+        "discoveries": 116,
+        "typed": 2228,
+        "typed_repeats": 74,
+        "outside_root": 59,
+        "descendant_discoveries": 26,
+        "possible": 0,
+        "gpu_s": 575.5476936035166,
+        "wall_s": 673.9874230790101,
+        "sat_calls": 21673,
+        "alloy_commands": 15123,
+        "rewarder_sat_calls": 8645,
+        "rewarder_alloy_commands": 1530,
+        "inputs_hit": 88,
+        "hit_rate": 0.13559322033898305,
+        "typed_repeat_rate": 0.03321364452423698
+      },
+      "8": {
+        "slots": 5192,
+        "evaluated": 5013,
+        "exhausted": 179,
+        "discoveries": 261,
+        "typed": 4650,
+        "typed_repeats": 74,
+        "outside_root": 137,
+        "descendant_discoveries": 104,
+        "possible": 0,
+        "gpu_s": 575.5476936035166,
+        "wall_s": 780.552879348008,
+        "sat_calls": 40733,
+        "alloy_commands": 26491,
+        "rewarder_sat_calls": 18877,
+        "rewarder_alloy_commands": 3442,
+        "inputs_hit": 148,
+        "hit_rate": 0.2280431432973806,
+        "typed_repeat_rate": 0.015913978494623657
+      },
+      "16": {
+        "slots": 10384,
+        "evaluated": 9398,
+        "exhausted": 986,
+        "discoveries": 530,
+        "typed": 8689,
+        "typed_repeats": 433,
+        "outside_root": 348,
+        "descendant_discoveries": 304,
+        "possible": 0,
+        "gpu_s": 1149.1532275390655,
+        "wall_s": 1534.2993566740042,
+        "sat_calls": 72156,
+        "alloy_commands": 45729,
+        "rewarder_sat_calls": 34910,
+        "rewarder_alloy_commands": 6372,
+        "inputs_hit": 213,
+        "hit_rate": 0.32819722650231126,
+        "typed_repeat_rate": 0.04983312233858902
+      },
+      "32": {
+        "slots": 20768,
+        "evaluated": 15914,
+        "exhausted": 4854,
+        "discoveries": 1110,
+        "typed": 14493,
+        "typed_repeats": 1405,
+        "outside_root": 890,
+        "descendant_discoveries": 833,
+        "possible": 1,
+        "gpu_s": 2317.3113119506775,
+        "wall_s": 2990.276975214005,
+        "sat_calls": 119288,
+        "alloy_commands": 75680,
+        "rewarder_sat_calls": 57231,
+        "rewarder_alloy_commands": 10152,
+        "inputs_hit": 250,
+        "hit_rate": 0.3852080123266564,
+        "typed_repeat_rate": 0.09694335196301662
+      }
+    },
+    "bm25-frontier-rloo": {
+      "1": {
+        "slots": 649,
+        "evaluated": 649,
+        "exhausted": 0,
+        "discoveries": 44,
+        "typed": 529,
+        "typed_repeats": 0,
+        "outside_root": 25,
+        "descendant_discoveries": 0,
+        "possible": 0,
+        "gpu_s": 254.58553265380894,
+        "wall_s": 283.9296504990034,
+        "sat_calls": 9322,
+        "alloy_commands": 7920,
+        "rewarder_sat_calls": 1923,
+        "rewarder_alloy_commands": 338,
+        "inputs_hit": 44,
+        "hit_rate": 0.06779661016949153,
+        "typed_repeat_rate": 0.0
+      },
+      "4": {
+        "slots": 2596,
+        "evaluated": 2591,
+        "exhausted": 5,
+        "discoveries": 123,
+        "typed": 2348,
+        "typed_repeats": 111,
+        "outside_root": 60,
+        "descendant_discoveries": 28,
+        "possible": 0,
+        "gpu_s": 512.6354487915054,
+        "wall_s": 611.2293340790075,
+        "sat_calls": 22506,
+        "alloy_commands": 15706,
+        "rewarder_sat_calls": 8967,
+        "rewarder_alloy_commands": 1554,
+        "inputs_hit": 92,
+        "hit_rate": 0.14175654853620956,
+        "typed_repeat_rate": 0.04727427597955707
+      },
+      "8": {
+        "slots": 5192,
+        "evaluated": 5000,
+        "exhausted": 192,
+        "discoveries": 253,
+        "typed": 4757,
+        "typed_repeats": 111,
+        "outside_root": 130,
+        "descendant_discoveries": 98,
+        "possible": 0,
+        "gpu_s": 512.6354487915054,
+        "wall_s": 713.2065930230019,
+        "sat_calls": 41233,
+        "alloy_commands": 26734,
+        "rewarder_sat_calls": 19119,
+        "rewarder_alloy_commands": 3424,
+        "inputs_hit": 147,
+        "hit_rate": 0.22650231124807396,
+        "typed_repeat_rate": 0.023334034055076728
+      },
+      "16": {
+        "slots": 10384,
+        "evaluated": 9354,
+        "exhausted": 1030,
+        "discoveries": 528,
+        "typed": 8864,
+        "typed_repeats": 567,
+        "outside_root": 342,
+        "descendant_discoveries": 301,
+        "possible": 0,
+        "gpu_s": 1030.287511291502,
+        "wall_s": 1403.622710493999,
+        "sat_calls": 72543,
+        "alloy_commands": 45841,
+        "rewarder_sat_calls": 35132,
+        "rewarder_alloy_commands": 6374,
+        "inputs_hit": 210,
+        "hit_rate": 0.3235747303543914,
+        "typed_repeat_rate": 0.06396660649819494
+      },
+      "32": {
+        "slots": 20768,
+        "evaluated": 15747,
+        "exhausted": 5021,
+        "discoveries": 1085,
+        "typed": 14773,
+        "typed_repeats": 1805,
+        "outside_root": 860,
+        "descendant_discoveries": 805,
+        "possible": 0,
+        "gpu_s": 2070.508544982924,
+        "wall_s": 2712.870806014008,
+        "sat_calls": 118163,
+        "alloy_commands": 74635,
+        "rewarder_sat_calls": 56738,
+        "rewarder_alloy_commands": 9992,
+        "inputs_hit": 247,
+        "hit_rate": 0.38058551617873654,
+        "typed_repeat_rate": 0.12218235971028227
+      }
+    }
+  },
+  "endpoints": {
+    "symbolic-single": {
+      "wall_s": 460.63802966500043,
+      "inclusive_wall_s": 462.0445156090009,
+      "sat_calls": 69390,
+      "gpu_s": 0.0,
+      "inclusive_gpu_s": 0.0,
+      "reserved_gpu_s": 0.0
+    },
+    "symbolic-multi": {
+      "wall_s": 612.7469260709986,
+      "inclusive_wall_s": 614.1615481809986,
+      "sat_calls": 107921,
+      "gpu_s": 0.0,
+      "inclusive_gpu_s": 0.0,
+      "reserved_gpu_s": 0.0
+    },
+    "bm25-open": {
+      "wall_s": 2920.7329080169993,
+      "inclusive_wall_s": 2933.8385999209995,
+      "sat_calls": 118421,
+      "gpu_s": 2258.257716186525,
+      "inclusive_gpu_s": 2263.0064080810566,
+      "reserved_gpu_s": 2926.5748850769996
+    },
+    "bm25-frontier": {
+      "wall_s": 2990.276975214001,
+      "inclusive_wall_s": 3002.1989808300004,
+      "sat_calls": 119288,
+      "gpu_s": 2317.3113119506856,
+      "inclusive_gpu_s": 2320.8183314819357,
+      "reserved_gpu_s": 2994.787651931001
+    },
+    "bm25-frontier-rloo": {
+      "wall_s": 2712.8708060139998,
+      "inclusive_wall_s": 2721.678590153,
+      "sat_calls": 118163,
+      "gpu_s": 2070.508544982911,
+      "inclusive_gpu_s": 2073.8948858032236,
+      "reserved_gpu_s": 2717.262282791
+    }
+  },
+  "resource_audit": {
+    "symbolic-single": {
+      "completed_decoder_batches": 0,
+      "neural_draws": 0,
+      "decoder_batch_gpu_s": 0.0,
+      "apportioned_search_wall_s": 460.63802966500043,
+      "startup_gpu_s": 0.0,
+      "startup_wall_s": 1.4064859440004511
+    },
+    "symbolic-multi": {
+      "completed_decoder_batches": 0,
+      "neural_draws": 0,
+      "decoder_batch_gpu_s": 0.0,
+      "apportioned_search_wall_s": 612.7469260709986,
+      "startup_gpu_s": 0.0,
+      "startup_wall_s": 1.414622109999982
+    },
+    "bm25-open": {
+      "completed_decoder_batches": 656,
+      "neural_draws": 5192,
+      "decoder_batch_gpu_s": 2258.257716186525,
+      "apportioned_search_wall_s": 2920.73290801697,
+      "startup_gpu_s": 4.74869189453125,
+      "startup_wall_s": 13.105691904000196
+    },
+    "bm25-frontier": {
+      "completed_decoder_batches": 656,
+      "neural_draws": 5192,
+      "decoder_batch_gpu_s": 2317.3113119506856,
+      "apportioned_search_wall_s": 2990.276975214005,
+      "startup_gpu_s": 3.50701953125,
+      "startup_wall_s": 11.922005615999296
+    },
+    "bm25-frontier-rloo": {
+      "completed_decoder_batches": 656,
+      "neural_draws": 5192,
+      "decoder_batch_gpu_s": 2070.508544982911,
+      "apportioned_search_wall_s": 2712.870806014008,
+      "startup_gpu_s": 3.3863408203125,
+      "startup_wall_s": 8.807784139000432
+    }
+  },
+  "provenance": {
+    "symbolic-single": {
+      "draws_sha256": "ca5b2053cf68a47db2fc849b92727b64aa01ad3160e1559752540d83d23a90a7",
+      "protocol_sha256": "9dc28322b5a9304d065eeea5ce9e83a3aa35c85394fc30f05f7131be986356fb"
+    },
+    "symbolic-multi": {
+      "draws_sha256": "28a38ef9d58cb5ea501a8679dbf408c9c66a367d0bb019bade9665f13f8eb9f6",
+      "protocol_sha256": "965b6d96f11fac6644152211585958916e0c400b89efcdbf069479a09bf46849"
+    },
+    "bm25-open": {
+      "draws_sha256": "e5f1e0a6a0700533c5fff604161616a168308bded2141cf3dac95ec6e40facf1",
+      "protocol_sha256": "6629e2f834f636c4928442377e7b81be33955a2850ed4b0387e50743e1e3e4c9"
+    },
+    "bm25-frontier": {
+      "draws_sha256": "fff6927fd3c0fad35e5b784873469fa0f2d2f2480b1cb1fbf14c8ff4fd78eca1",
+      "protocol_sha256": "3c8bbeed42285772b29930be9d48883c049709875ea3911b77b1ab1d9247bdeb"
+    },
+    "bm25-frontier-rloo": {
+      "draws_sha256": "6f1a5b3a08e43a125083b72d933268f6ba217ed73d921a7c889ae285a78ceb5b",
+      "protocol_sha256": "b318f9c5ed85e7faec92e0ffd7e3124185fbf499fcde9b3cb5b2242a7ad55994"
+    }
+  },
+  "resource_curves": {
+    "wall_s": {
+      "common_horizon": 460.63802966500043,
+      "points": [
+        {
+          "limit": 0.0,
+          "arms": {
+            "symbolic-single": {
+              "slots": 0,
+              "evaluated": 0,
+              "discoveries": 0,
+              "inputs_started": 0,
+              "inputs_completed": 0,
+              "inputs_hit": 0
+            },
+            "symbolic-multi": {
+              "slots": 0,
+              "evaluated": 0,
+              "discoveries": 0,
+              "inputs_started": 0,
+              "inputs_completed": 0,
+              "inputs_hit": 0
+            },
+            "bm25-open": {
+              "slots": 0,
+              "evaluated": 0,
+              "discoveries": 0,
+              "inputs_started": 0,
+              "inputs_completed": 0,
+              "inputs_hit": 0
+            },
+            "bm25-frontier": {
+              "slots": 0,
+              "evaluated": 0,
+              "discoveries": 0,
+              "inputs_started": 0,
+              "inputs_completed": 0,
+              "inputs_hit": 0
+            },
+            "bm25-frontier-rloo": {
+              "slots": 0,
+              "evaluated": 0,
+              "discoveries": 0,
+              "inputs_started": 0,
+              "inputs_completed": 0,
+              "inputs_hit": 0
+            }
+          }
+        },
+        {
+          "limit": 23.031901483250024,
+          "arms": {
+            "symbolic-single": {
+              "slots": 557,
+              "evaluated": 233,
+              "discoveries": 10,
+              "inputs_started": 24,
+              "inputs_completed": 16,
+              "inputs_hit": 9
+            },
+            "symbolic-multi": {
+              "slots": 401,
+              "evaluated": 243,
+              "discoveries": 23,
+              "inputs_started": 16,
+              "inputs_completed": 8,
+              "inputs_hit": 7
+            },
+            "bm25-open": {
+              "slots": 72,
+              "evaluated": 70,
+              "discoveries": 11,
+              "inputs_started": 8,
+              "inputs_completed": 0,
+              "inputs_hit": 4
+            },
+            "bm25-frontier": {
+              "slots": 72,
+              "evaluated": 70,
+              "discoveries": 11,
+              "inputs_started": 8,
+              "inputs_completed": 0,
+              "inputs_hit": 4
+            },
+            "bm25-frontier-rloo": {
+              "slots": 72,
+              "evaluated": 70,
+              "discoveries": 5,
+              "inputs_started": 8,
+              "inputs_completed": 0,
+              "inputs_hit": 2
+            }
+          }
+        },
+        {
+          "limit": 46.06380296650005,
+          "arms": {
+            "symbolic-single": {
+              "slots": 1469,
+              "evaluated": 653,
+              "discoveries": 19,
+              "inputs_started": 48,
+              "inputs_completed": 40,
+              "inputs_hit": 15
+            },
+            "symbolic-multi": {
+              "slots": 1155,
+              "evaluated": 707,
+              "discoveries": 55,
+              "inputs_started": 40,
+              "inputs_completed": 32,
+              "inputs_hit": 14
+            },
+            "bm25-open": {
+              "slots": 192,
+              "evaluated": 149,
+              "discoveries": 15,
+              "inputs_started": 8,
+              "inputs_completed": 0,
+              "inputs_hit": 4
+            },
+            "bm25-frontier": {
+              "slots": 200,
+              "evaluated": 156,
+              "discoveries": 20,
+              "inputs_started": 8,
+              "inputs_completed": 0,
+              "inputs_hit": 4
+            },
+            "bm25-frontier-rloo": {
+              "slots": 194,
+              "evaluated": 146,
+              "discoveries": 9,
+              "inputs_started": 8,
+              "inputs_completed": 0,
+              "inputs_hit": 3
+            }
+          }
+        },
+        {
+          "limit": 115.15950741625011,
+          "arms": {
+            "symbolic-single": {
+              "slots": 4885,
+              "evaluated": 2151,
+              "discoveries": 64,
+              "inputs_started": 160,
+              "inputs_completed": 152,
+              "inputs_hit": 49
+            },
+            "symbolic-multi": {
+              "slots": 3455,
+              "evaluated": 2019,
+              "discoveries": 154,
+              "inputs_started": 112,
+              "inputs_completed": 104,
+              "inputs_hit": 36
+            },
+            "bm25-open": {
+              "slots": 648,
+              "evaluated": 532,
+              "discoveries": 38,
+              "inputs_started": 24,
+              "inputs_completed": 16,
+              "inputs_hit": 12
+            },
+            "bm25-frontier": {
+              "slots": 648,
+              "evaluated": 531,
+              "discoveries": 41,
+              "inputs_started": 24,
+              "inputs_completed": 16,
+              "inputs_hit": 12
+            },
+            "bm25-frontier-rloo": {
+              "slots": 625,
+              "evaluated": 501,
+              "discoveries": 45,
+              "inputs_started": 24,
+              "inputs_completed": 16,
+              "inputs_hit": 12
+            }
+          }
+        },
+        {
+          "limit": 230.31901483250022,
+          "arms": {
+            "symbolic-single": {
+              "slots": 10433,
+              "evaluated": 4482,
+              "discoveries": 149,
+              "inputs_started": 328,
+              "inputs_completed": 320,
+              "inputs_hit": 113
+            },
+            "symbolic-multi": {
+              "slots": 7501,
+              "evaluated": 4356,
+              "discoveries": 351,
+              "inputs_started": 240,
+              "inputs_completed": 232,
+              "inputs_hit": 82
+            },
+            "bm25-open": {
+              "slots": 1450,
+              "evaluated": 1173,
+              "discoveries": 77,
+              "inputs_started": 48,
+              "inputs_completed": 40,
+              "inputs_hit": 20
+            },
+            "bm25-frontier": {
+              "slots": 1416,
+              "evaluated": 1148,
+              "discoveries": 83,
+              "inputs_started": 48,
+              "inputs_completed": 40,
+              "inputs_hit": 20
+            },
+            "bm25-frontier-rloo": {
+              "slots": 1416,
+              "evaluated": 1111,
+              "discoveries": 69,
+              "inputs_started": 48,
+              "inputs_completed": 40,
+              "inputs_hit": 18
+            }
+          }
+        },
+        {
+          "limit": 345.4785222487503,
+          "arms": {
+            "symbolic-single": {
+              "slots": 16252,
+              "evaluated": 6901,
+              "discoveries": 223,
+              "inputs_started": 512,
+              "inputs_completed": 504,
+              "inputs_hit": 163
+            },
+            "symbolic-multi": {
+              "slots": 11485,
+              "evaluated": 6650,
+              "discoveries": 628,
+              "inputs_started": 360,
+              "inputs_completed": 352,
+              "inputs_hit": 125
+            },
+            "bm25-open": {
+              "slots": 2239,
+              "evaluated": 1765,
+              "discoveries": 116,
+              "inputs_started": 72,
+              "inputs_completed": 64,
+              "inputs_hit": 31
+            },
+            "bm25-frontier": {
+              "slots": 2223,
+              "evaluated": 1756,
+              "discoveries": 119,
+              "inputs_started": 72,
+              "inputs_completed": 64,
+              "inputs_hit": 31
+            },
+            "bm25-frontier-rloo": {
+              "slots": 2240,
+              "evaluated": 1718,
+              "discoveries": 101,
+              "inputs_started": 72,
+              "inputs_completed": 64,
+              "inputs_hit": 28
+            }
+          }
+        },
+        {
+          "limit": 460.63802966500043,
+          "arms": {
+            "symbolic-single": {
+              "slots": 20768,
+              "evaluated": 8887,
+              "discoveries": 282,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "symbolic-multi": {
+              "slots": 16235,
+              "evaluated": 9185,
+              "discoveries": 836,
+              "inputs_started": 512,
+              "inputs_completed": 504,
+              "inputs_hit": 162
+            },
+            "bm25-open": {
+              "slots": 3040,
+              "evaluated": 2366,
+              "discoveries": 148,
+              "inputs_started": 96,
+              "inputs_completed": 88,
+              "inputs_hit": 39
+            },
+            "bm25-frontier": {
+              "slots": 3037,
+              "evaluated": 2363,
+              "discoveries": 155,
+              "inputs_started": 96,
+              "inputs_completed": 88,
+              "inputs_hit": 39
+            },
+            "bm25-frontier-rloo": {
+              "slots": 3072,
+              "evaluated": 2335,
+              "discoveries": 147,
+              "inputs_started": 96,
+              "inputs_completed": 96,
+              "inputs_hit": 37
+            }
+          }
+        }
+      ]
+    },
+    "inclusive_wall_s": {
+      "common_horizon": 462.0445156090009,
+      "points": [
+        {
+          "limit": 0.0,
+          "arms": {
+            "symbolic-single": {
+              "slots": 0,
+              "evaluated": 0,
+              "discoveries": 0,
+              "inputs_started": 0,
+              "inputs_completed": 0,
+              "inputs_hit": 0
+            },
+            "symbolic-multi": {
+              "slots": 0,
+              "evaluated": 0,
+              "discoveries": 0,
+              "inputs_started": 0,
+              "inputs_completed": 0,
+              "inputs_hit": 0
+            },
+            "bm25-open": {
+              "slots": 0,
+              "evaluated": 0,
+              "discoveries": 0,
+              "inputs_started": 0,
+              "inputs_completed": 0,
+              "inputs_hit": 0
+            },
+            "bm25-frontier": {
+              "slots": 0,
+              "evaluated": 0,
+              "discoveries": 0,
+              "inputs_started": 0,
+              "inputs_completed": 0,
+              "inputs_hit": 0
+            },
+            "bm25-frontier-rloo": {
+              "slots": 0,
+              "evaluated": 0,
+              "discoveries": 0,
+              "inputs_started": 0,
+              "inputs_completed": 0,
+              "inputs_hit": 0
+            }
+          }
+        },
+        {
+          "limit": 23.102225780450045,
+          "arms": {
+            "symbolic-single": {
+              "slots": 524,
+              "evaluated": 204,
+              "discoveries": 9,
+              "inputs_started": 24,
+              "inputs_completed": 16,
+              "inputs_hit": 8
+            },
+            "symbolic-multi": {
+              "slots": 374,
+              "evaluated": 223,
+              "discoveries": 21,
+              "inputs_started": 16,
+              "inputs_completed": 8,
+              "inputs_hit": 6
+            },
+            "bm25-open": {
+              "slots": 8,
+              "evaluated": 8,
+              "discoveries": 1,
+              "inputs_started": 8,
+              "inputs_completed": 0,
+              "inputs_hit": 1
+            },
+            "bm25-frontier": {
+              "slots": 18,
+              "evaluated": 18,
+              "discoveries": 4,
+              "inputs_started": 8,
+              "inputs_completed": 0,
+              "inputs_hit": 4
+            },
+            "bm25-frontier-rloo": {
+              "slots": 45,
+              "evaluated": 45,
+              "discoveries": 3,
+              "inputs_started": 8,
+              "inputs_completed": 0,
+              "inputs_hit": 2
+            }
+          }
+        },
+        {
+          "limit": 46.20445156090009,
+          "arms": {
+            "symbolic-single": {
+              "slots": 1421,
+              "evaluated": 646,
+              "discoveries": 18,
+              "inputs_started": 48,
+              "inputs_completed": 40,
+              "inputs_hit": 15
+            },
+            "symbolic-multi": {
+              "slots": 1124,
+              "evaluated": 691,
+              "discoveries": 53,
+              "inputs_started": 40,
+              "inputs_completed": 32,
+              "inputs_hit": 13
+            },
+            "bm25-open": {
+              "slots": 128,
+              "evaluated": 112,
+              "discoveries": 12,
+              "inputs_started": 8,
+              "inputs_completed": 0,
+              "inputs_hit": 4
+            },
+            "bm25-frontier": {
+              "slots": 136,
+              "evaluated": 119,
+              "discoveries": 12,
+              "inputs_started": 8,
+              "inputs_completed": 0,
+              "inputs_hit": 4
+            },
+            "bm25-frontier-rloo": {
+              "slots": 136,
+              "evaluated": 121,
+              "discoveries": 8,
+              "inputs_started": 8,
+              "inputs_completed": 0,
+              "inputs_hit": 3
+            }
+          }
+        },
+        {
+          "limit": 115.51112890225022,
+          "arms": {
+            "symbolic-single": {
+              "slots": 4868,
+              "evaluated": 2134,
+              "discoveries": 64,
+              "inputs_started": 156,
+              "inputs_completed": 152,
+              "inputs_hit": 49
+            },
+            "symbolic-multi": {
+              "slots": 3427,
+              "evaluated": 1997,
+              "discoveries": 154,
+              "inputs_started": 112,
+              "inputs_completed": 104,
+              "inputs_hit": 36
+            },
+            "bm25-open": {
+              "slots": 576,
+              "evaluated": 467,
+              "discoveries": 37,
+              "inputs_started": 24,
+              "inputs_completed": 16,
+              "inputs_hit": 11
+            },
+            "bm25-frontier": {
+              "slots": 576,
+              "evaluated": 466,
+              "discoveries": 39,
+              "inputs_started": 24,
+              "inputs_completed": 16,
+              "inputs_hit": 11
+            },
+            "bm25-frontier-rloo": {
+              "slots": 576,
+              "evaluated": 456,
+              "discoveries": 40,
+              "inputs_started": 24,
+              "inputs_completed": 16,
+              "inputs_hit": 10
+            }
+          }
+        },
+        {
+          "limit": 231.02225780450044,
+          "arms": {
+            "symbolic-single": {
+              "slots": 10390,
+              "evaluated": 4470,
+              "discoveries": 149,
+              "inputs_started": 328,
+              "inputs_completed": 320,
+              "inputs_hit": 113
+            },
+            "symbolic-multi": {
+              "slots": 7484,
+              "evaluated": 4341,
+              "discoveries": 350,
+              "inputs_started": 240,
+              "inputs_completed": 232,
+              "inputs_hit": 81
+            },
+            "bm25-open": {
+              "slots": 1352,
+              "evaluated": 1097,
+              "discoveries": 76,
+              "inputs_started": 48,
+              "inputs_completed": 40,
+              "inputs_hit": 20
+            },
+            "bm25-frontier": {
+              "slots": 1352,
+              "evaluated": 1096,
+              "discoveries": 83,
+              "inputs_started": 48,
+              "inputs_completed": 40,
+              "inputs_hit": 20
+            },
+            "bm25-frontier-rloo": {
+              "slots": 1381,
+              "evaluated": 1083,
+              "discoveries": 69,
+              "inputs_started": 48,
+              "inputs_completed": 40,
+              "inputs_hit": 18
+            }
+          }
+        },
+        {
+          "limit": 346.53338670675066,
+          "arms": {
+            "symbolic-single": {
+              "slots": 16247,
+              "evaluated": 6897,
+              "discoveries": 222,
+              "inputs_started": 512,
+              "inputs_completed": 504,
+              "inputs_hit": 162
+            },
+            "symbolic-multi": {
+              "slots": 11437,
+              "evaluated": 6638,
+              "discoveries": 627,
+              "inputs_started": 360,
+              "inputs_completed": 352,
+              "inputs_hit": 125
+            },
+            "bm25-open": {
+              "slots": 2130,
+              "evaluated": 1690,
+              "discoveries": 110,
+              "inputs_started": 72,
+              "inputs_completed": 64,
+              "inputs_hit": 29
+            },
+            "bm25-frontier": {
+              "slots": 2120,
+              "evaluated": 1680,
+              "discoveries": 114,
+              "inputs_started": 72,
+              "inputs_completed": 64,
+              "inputs_hit": 29
+            },
+            "bm25-frontier-rloo": {
+              "slots": 2184,
+              "evaluated": 1681,
+              "discoveries": 97,
+              "inputs_started": 72,
+              "inputs_completed": 64,
+              "inputs_hit": 28
+            }
+          }
+        },
+        {
+          "limit": 462.0445156090009,
+          "arms": {
+            "symbolic-single": {
+              "slots": 20768,
+              "evaluated": 8887,
+              "discoveries": 282,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "symbolic-multi": {
+              "slots": 16235,
+              "evaluated": 9185,
+              "discoveries": 836,
+              "inputs_started": 512,
+              "inputs_completed": 504,
+              "inputs_hit": 162
+            },
+            "bm25-open": {
+              "slots": 2981,
+              "evaluated": 2321,
+              "discoveries": 144,
+              "inputs_started": 96,
+              "inputs_completed": 88,
+              "inputs_hit": 38
+            },
+            "bm25-frontier": {
+              "slots": 3000,
+              "evaluated": 2334,
+              "discoveries": 154,
+              "inputs_started": 96,
+              "inputs_completed": 88,
+              "inputs_hit": 39
+            },
+            "bm25-frontier-rloo": {
+              "slots": 3016,
+              "evaluated": 2301,
+              "discoveries": 139,
+              "inputs_started": 96,
+              "inputs_completed": 88,
+              "inputs_hit": 36
+            }
+          }
+        }
+      ]
+    },
+    "sat_calls": {
+      "common_horizon": 69390,
+      "points": [
+        {
+          "limit": 0,
+          "arms": {
+            "symbolic-single": {
+              "slots": 0,
+              "evaluated": 0,
+              "discoveries": 0,
+              "inputs_started": 0,
+              "inputs_completed": 0,
+              "inputs_hit": 0
+            },
+            "symbolic-multi": {
+              "slots": 0,
+              "evaluated": 0,
+              "discoveries": 0,
+              "inputs_started": 0,
+              "inputs_completed": 0,
+              "inputs_hit": 0
+            },
+            "bm25-open": {
+              "slots": 0,
+              "evaluated": 0,
+              "discoveries": 0,
+              "inputs_started": 0,
+              "inputs_completed": 0,
+              "inputs_hit": 0
+            },
+            "bm25-frontier": {
+              "slots": 0,
+              "evaluated": 0,
+              "discoveries": 0,
+              "inputs_started": 0,
+              "inputs_completed": 0,
+              "inputs_hit": 0
+            },
+            "bm25-frontier-rloo": {
+              "slots": 0,
+              "evaluated": 0,
+              "discoveries": 0,
+              "inputs_started": 0,
+              "inputs_completed": 0,
+              "inputs_hit": 0
+            }
+          }
+        },
+        {
+          "limit": 3469,
+          "arms": {
+            "symbolic-single": {
+              "slots": 1046,
+              "evaluated": 436,
+              "discoveries": 16,
+              "inputs_started": 40,
+              "inputs_completed": 32,
+              "inputs_hit": 13
+            },
+            "symbolic-multi": {
+              "slots": 639,
+              "evaluated": 413,
+              "discoveries": 34,
+              "inputs_started": 24,
+              "inputs_completed": 16,
+              "inputs_hit": 9
+            },
+            "bm25-open": {
+              "slots": 567,
+              "evaluated": 460,
+              "discoveries": 37,
+              "inputs_started": 24,
+              "inputs_completed": 16,
+              "inputs_hit": 11
+            },
+            "bm25-frontier": {
+              "slots": 554,
+              "evaluated": 448,
+              "discoveries": 39,
+              "inputs_started": 24,
+              "inputs_completed": 16,
+              "inputs_hit": 11
+            },
+            "bm25-frontier-rloo": {
+              "slots": 556,
+              "evaluated": 440,
+              "discoveries": 39,
+              "inputs_started": 24,
+              "inputs_completed": 16,
+              "inputs_hit": 10
+            }
+          }
+        },
+        {
+          "limit": 6939,
+          "arms": {
+            "symbolic-single": {
+              "slots": 1873,
+              "evaluated": 855,
+              "discoveries": 26,
+              "inputs_started": 64,
+              "inputs_completed": 56,
+              "inputs_hit": 21
+            },
+            "symbolic-multi": {
+              "slots": 1365,
+              "evaluated": 815,
+              "discoveries": 62,
+              "inputs_started": 48,
+              "inputs_completed": 40,
+              "inputs_hit": 14
+            },
+            "bm25-open": {
+              "slots": 1171,
+              "evaluated": 956,
+              "discoveries": 66,
+              "inputs_started": 40,
+              "inputs_completed": 32,
+              "inputs_hit": 18
+            },
+            "bm25-frontier": {
+              "slots": 1139,
+              "evaluated": 924,
+              "discoveries": 71,
+              "inputs_started": 40,
+              "inputs_completed": 32,
+              "inputs_hit": 18
+            },
+            "bm25-frontier-rloo": {
+              "slots": 1169,
+              "evaluated": 940,
+              "discoveries": 66,
+              "inputs_started": 40,
+              "inputs_completed": 32,
+              "inputs_hit": 17
+            }
+          }
+        },
+        {
+          "limit": 17347,
+          "arms": {
+            "symbolic-single": {
+              "slots": 4917,
+              "evaluated": 2183,
+              "discoveries": 64,
+              "inputs_started": 160,
+              "inputs_completed": 152,
+              "inputs_hit": 49
+            },
+            "symbolic-multi": {
+              "slots": 3352,
+              "evaluated": 1928,
+              "discoveries": 151,
+              "inputs_started": 112,
+              "inputs_completed": 104,
+              "inputs_hit": 36
+            },
+            "bm25-open": {
+              "slots": 2941,
+              "evaluated": 2287,
+              "discoveries": 143,
+              "inputs_started": 96,
+              "inputs_completed": 88,
+              "inputs_hit": 37
+            },
+            "bm25-frontier": {
+              "slots": 2917,
+              "evaluated": 2267,
+              "discoveries": 150,
+              "inputs_started": 96,
+              "inputs_completed": 88,
+              "inputs_hit": 37
+            },
+            "bm25-frontier-rloo": {
+              "slots": 2920,
+              "evaluated": 2224,
+              "discoveries": 136,
+              "inputs_started": 96,
+              "inputs_completed": 88,
+              "inputs_hit": 35
+            }
+          }
+        },
+        {
+          "limit": 34695,
+          "arms": {
+            "symbolic-single": {
+              "slots": 9997,
+              "evaluated": 4306,
+              "discoveries": 140,
+              "inputs_started": 320,
+              "inputs_completed": 312,
+              "inputs_hit": 106
+            },
+            "symbolic-multi": {
+              "slots": 6678,
+              "evaluated": 3841,
+              "discoveries": 309,
+              "inputs_started": 216,
+              "inputs_completed": 208,
+              "inputs_hit": 71
+            },
+            "bm25-open": {
+              "slots": 6067,
+              "evaluated": 4655,
+              "discoveries": 286,
+              "inputs_started": 192,
+              "inputs_completed": 184,
+              "inputs_hit": 74
+            },
+            "bm25-frontier": {
+              "slots": 5994,
+              "evaluated": 4602,
+              "discoveries": 293,
+              "inputs_started": 192,
+              "inputs_completed": 184,
+              "inputs_hit": 73
+            },
+            "bm25-frontier-rloo": {
+              "slots": 6011,
+              "evaluated": 4555,
+              "discoveries": 302,
+              "inputs_started": 192,
+              "inputs_completed": 184,
+              "inputs_hit": 71
+            }
+          }
+        },
+        {
+          "limit": 52042,
+          "arms": {
+            "symbolic-single": {
+              "slots": 15403,
+              "evaluated": 6537,
+              "discoveries": 217,
+              "inputs_started": 488,
+              "inputs_completed": 480,
+              "inputs_hit": 158
+            },
+            "symbolic-multi": {
+              "slots": 9589,
+              "evaluated": 5592,
+              "discoveries": 483,
+              "inputs_started": 304,
+              "inputs_completed": 296,
+              "inputs_hit": 103
+            },
+            "bm25-open": {
+              "slots": 9007,
+              "evaluated": 6899,
+              "discoveries": 417,
+              "inputs_started": 288,
+              "inputs_completed": 280,
+              "inputs_hit": 107
+            },
+            "bm25-frontier": {
+              "slots": 8889,
+              "evaluated": 6812,
+              "discoveries": 445,
+              "inputs_started": 280,
+              "inputs_completed": 272,
+              "inputs_hit": 107
+            },
+            "bm25-frontier-rloo": {
+              "slots": 8898,
+              "evaluated": 6766,
+              "discoveries": 459,
+              "inputs_started": 280,
+              "inputs_completed": 272,
+              "inputs_hit": 109
+            }
+          }
+        },
+        {
+          "limit": 69390,
+          "arms": {
+            "symbolic-single": {
+              "slots": 20768,
+              "evaluated": 8887,
+              "discoveries": 282,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "symbolic-multi": {
+              "slots": 12698,
+              "evaluated": 7346,
+              "discoveries": 684,
+              "inputs_started": 400,
+              "inputs_completed": 392,
+              "inputs_hit": 137
+            },
+            "bm25-open": {
+              "slots": 11851,
+              "evaluated": 9091,
+              "discoveries": 631,
+              "inputs_started": 376,
+              "inputs_completed": 368,
+              "inputs_hit": 148
+            },
+            "bm25-frontier": {
+              "slots": 11709,
+              "evaluated": 8980,
+              "discoveries": 647,
+              "inputs_started": 368,
+              "inputs_completed": 360,
+              "inputs_hit": 147
+            },
+            "bm25-frontier-rloo": {
+              "slots": 11728,
+              "evaluated": 8919,
+              "discoveries": 659,
+              "inputs_started": 368,
+              "inputs_completed": 360,
+              "inputs_hit": 149
+            }
+          }
+        }
+      ]
+    },
+    "gpu_s": {
+      "common_horizon": 2070.508544982911,
+      "points": [
+        {
+          "limit": 0.0,
+          "arms": {
+            "symbolic-single": {
+              "slots": 20768,
+              "evaluated": 8887,
+              "discoveries": 282,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "symbolic-multi": {
+              "slots": 20768,
+              "evaluated": 11858,
+              "discoveries": 1065,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "bm25-open": {
+              "slots": 0,
+              "evaluated": 0,
+              "discoveries": 0,
+              "inputs_started": 0,
+              "inputs_completed": 0,
+              "inputs_hit": 0
+            },
+            "bm25-frontier": {
+              "slots": 0,
+              "evaluated": 0,
+              "discoveries": 0,
+              "inputs_started": 0,
+              "inputs_completed": 0,
+              "inputs_hit": 0
+            },
+            "bm25-frontier-rloo": {
+              "slots": 0,
+              "evaluated": 0,
+              "discoveries": 0,
+              "inputs_started": 0,
+              "inputs_completed": 0,
+              "inputs_hit": 0
+            }
+          }
+        },
+        {
+          "limit": 103.52542724914557,
+          "arms": {
+            "symbolic-single": {
+              "slots": 20768,
+              "evaluated": 8887,
+              "discoveries": 282,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "symbolic-multi": {
+              "slots": 20768,
+              "evaluated": 11858,
+              "discoveries": 1065,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "bm25-open": {
+              "slots": 896,
+              "evaluated": 729,
+              "discoveries": 52,
+              "inputs_started": 32,
+              "inputs_completed": 24,
+              "inputs_hit": 15
+            },
+            "bm25-frontier": {
+              "slots": 896,
+              "evaluated": 728,
+              "discoveries": 56,
+              "inputs_started": 32,
+              "inputs_completed": 24,
+              "inputs_hit": 15
+            },
+            "bm25-frontier-rloo": {
+              "slots": 896,
+              "evaluated": 725,
+              "discoveries": 61,
+              "inputs_started": 32,
+              "inputs_completed": 24,
+              "inputs_hit": 16
+            }
+          }
+        },
+        {
+          "limit": 207.05085449829113,
+          "arms": {
+            "symbolic-single": {
+              "slots": 20768,
+              "evaluated": 8887,
+              "discoveries": 282,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "symbolic-multi": {
+              "slots": 20768,
+              "evaluated": 11858,
+              "discoveries": 1065,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "bm25-open": {
+              "slots": 1800,
+              "evaluated": 1427,
+              "discoveries": 98,
+              "inputs_started": 64,
+              "inputs_completed": 56,
+              "inputs_hit": 26
+            },
+            "bm25-frontier": {
+              "slots": 1800,
+              "evaluated": 1426,
+              "discoveries": 103,
+              "inputs_started": 64,
+              "inputs_completed": 56,
+              "inputs_hit": 26
+            },
+            "bm25-frontier-rloo": {
+              "slots": 1800,
+              "evaluated": 1376,
+              "discoveries": 82,
+              "inputs_started": 64,
+              "inputs_completed": 56,
+              "inputs_hit": 23
+            }
+          }
+        },
+        {
+          "limit": 517.6271362457278,
+          "arms": {
+            "symbolic-single": {
+              "slots": 20768,
+              "evaluated": 8887,
+              "discoveries": 282,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "symbolic-multi": {
+              "slots": 20768,
+              "evaluated": 11858,
+              "discoveries": 1065,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "bm25-open": {
+              "slots": 4616,
+              "evaluated": 3540,
+              "discoveries": 199,
+              "inputs_started": 152,
+              "inputs_completed": 144,
+              "inputs_hit": 54
+            },
+            "bm25-frontier": {
+              "slots": 4616,
+              "evaluated": 3539,
+              "discoveries": 210,
+              "inputs_started": 152,
+              "inputs_completed": 144,
+              "inputs_hit": 54
+            },
+            "bm25-frontier-rloo": {
+              "slots": 4808,
+              "evaluated": 3637,
+              "discoveries": 219,
+              "inputs_started": 152,
+              "inputs_completed": 144,
+              "inputs_hit": 54
+            }
+          }
+        },
+        {
+          "limit": 1035.2542724914556,
+          "arms": {
+            "symbolic-single": {
+              "slots": 20768,
+              "evaluated": 8887,
+              "discoveries": 282,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "symbolic-multi": {
+              "slots": 20768,
+              "evaluated": 11858,
+              "discoveries": 1065,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "bm25-open": {
+              "slots": 9480,
+              "evaluated": 7299,
+              "discoveries": 473,
+              "inputs_started": 304,
+              "inputs_completed": 296,
+              "inputs_hit": 116
+            },
+            "bm25-frontier": {
+              "slots": 9416,
+              "evaluated": 7246,
+              "discoveries": 489,
+              "inputs_started": 296,
+              "inputs_completed": 288,
+              "inputs_hit": 116
+            },
+            "bm25-frontier-rloo": {
+              "slots": 10240,
+              "evaluated": 7809,
+              "discoveries": 552,
+              "inputs_started": 320,
+              "inputs_completed": 320,
+              "inputs_hit": 129
+            }
+          }
+        },
+        {
+          "limit": 1552.8814087371834,
+          "arms": {
+            "symbolic-single": {
+              "slots": 20768,
+              "evaluated": 8887,
+              "discoveries": 282,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "symbolic-multi": {
+              "slots": 20768,
+              "evaluated": 11858,
+              "discoveries": 1065,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "bm25-open": {
+              "slots": 14216,
+              "evaluated": 10770,
+              "discoveries": 731,
+              "inputs_started": 448,
+              "inputs_completed": 440,
+              "inputs_hit": 171
+            },
+            "bm25-frontier": {
+              "slots": 13960,
+              "evaluated": 10583,
+              "discoveries": 749,
+              "inputs_started": 440,
+              "inputs_completed": 432,
+              "inputs_hit": 168
+            },
+            "bm25-frontier-rloo": {
+              "slots": 15424,
+              "evaluated": 11612,
+              "discoveries": 819,
+              "inputs_started": 488,
+              "inputs_completed": 480,
+              "inputs_hit": 189
+            }
+          }
+        },
+        {
+          "limit": 2070.508544982911,
+          "arms": {
+            "symbolic-single": {
+              "slots": 20768,
+              "evaluated": 8887,
+              "discoveries": 282,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "symbolic-multi": {
+              "slots": 20768,
+              "evaluated": 11858,
+              "discoveries": 1065,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "bm25-open": {
+              "slots": 19072,
+              "evaluated": 14538,
+              "discoveries": 997,
+              "inputs_started": 600,
+              "inputs_completed": 592,
+              "inputs_hit": 227
+            },
+            "bm25-frontier": {
+              "slots": 18632,
+              "evaluated": 14196,
+              "discoveries": 989,
+              "inputs_started": 584,
+              "inputs_completed": 576,
+              "inputs_hit": 221
+            },
+            "bm25-frontier-rloo": {
+              "slots": 20768,
+              "evaluated": 15747,
+              "discoveries": 1085,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 247
+            }
+          }
+        }
+      ]
+    },
+    "inclusive_gpu_s": {
+      "common_horizon": 2073.8948858032236,
+      "points": [
+        {
+          "limit": 0.0,
+          "arms": {
+            "symbolic-single": {
+              "slots": 20768,
+              "evaluated": 8887,
+              "discoveries": 282,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "symbolic-multi": {
+              "slots": 20768,
+              "evaluated": 11858,
+              "discoveries": 1065,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "bm25-open": {
+              "slots": 0,
+              "evaluated": 0,
+              "discoveries": 0,
+              "inputs_started": 0,
+              "inputs_completed": 0,
+              "inputs_hit": 0
+            },
+            "bm25-frontier": {
+              "slots": 0,
+              "evaluated": 0,
+              "discoveries": 0,
+              "inputs_started": 0,
+              "inputs_completed": 0,
+              "inputs_hit": 0
+            },
+            "bm25-frontier-rloo": {
+              "slots": 0,
+              "evaluated": 0,
+              "discoveries": 0,
+              "inputs_started": 0,
+              "inputs_completed": 0,
+              "inputs_hit": 0
+            }
+          }
+        },
+        {
+          "limit": 103.69474429016118,
+          "arms": {
+            "symbolic-single": {
+              "slots": 20768,
+              "evaluated": 8887,
+              "discoveries": 282,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "symbolic-multi": {
+              "slots": 20768,
+              "evaluated": 11858,
+              "discoveries": 1065,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "bm25-open": {
+              "slots": 840,
+              "evaluated": 681,
+              "discoveries": 48,
+              "inputs_started": 32,
+              "inputs_completed": 24,
+              "inputs_hit": 14
+            },
+            "bm25-frontier": {
+              "slots": 840,
+              "evaluated": 680,
+              "discoveries": 52,
+              "inputs_started": 32,
+              "inputs_completed": 24,
+              "inputs_hit": 14
+            },
+            "bm25-frontier-rloo": {
+              "slots": 832,
+              "evaluated": 669,
+              "discoveries": 57,
+              "inputs_started": 32,
+              "inputs_completed": 24,
+              "inputs_hit": 15
+            }
+          }
+        },
+        {
+          "limit": 207.38948858032236,
+          "arms": {
+            "symbolic-single": {
+              "slots": 20768,
+              "evaluated": 8887,
+              "discoveries": 282,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "symbolic-multi": {
+              "slots": 20768,
+              "evaluated": 11858,
+              "discoveries": 1065,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "bm25-open": {
+              "slots": 1792,
+              "evaluated": 1419,
+              "discoveries": 97,
+              "inputs_started": 56,
+              "inputs_completed": 56,
+              "inputs_hit": 25
+            },
+            "bm25-frontier": {
+              "slots": 1792,
+              "evaluated": 1418,
+              "discoveries": 102,
+              "inputs_started": 56,
+              "inputs_completed": 56,
+              "inputs_hit": 25
+            },
+            "bm25-frontier-rloo": {
+              "slots": 1800,
+              "evaluated": 1376,
+              "discoveries": 82,
+              "inputs_started": 64,
+              "inputs_completed": 56,
+              "inputs_hit": 23
+            }
+          }
+        },
+        {
+          "limit": 518.4737214508059,
+          "arms": {
+            "symbolic-single": {
+              "slots": 20768,
+              "evaluated": 8887,
+              "discoveries": 282,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "symbolic-multi": {
+              "slots": 20768,
+              "evaluated": 11858,
+              "discoveries": 1065,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "bm25-open": {
+              "slots": 4608,
+              "evaluated": 3532,
+              "discoveries": 199,
+              "inputs_started": 144,
+              "inputs_completed": 144,
+              "inputs_hit": 54
+            },
+            "bm25-frontier": {
+              "slots": 4608,
+              "evaluated": 3531,
+              "discoveries": 210,
+              "inputs_started": 144,
+              "inputs_completed": 144,
+              "inputs_hit": 54
+            },
+            "bm25-frontier-rloo": {
+              "slots": 4800,
+              "evaluated": 3629,
+              "discoveries": 219,
+              "inputs_started": 152,
+              "inputs_completed": 144,
+              "inputs_hit": 54
+            }
+          }
+        },
+        {
+          "limit": 1036.9474429016118,
+          "arms": {
+            "symbolic-single": {
+              "slots": 20768,
+              "evaluated": 8887,
+              "discoveries": 282,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "symbolic-multi": {
+              "slots": 20768,
+              "evaluated": 11858,
+              "discoveries": 1065,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "bm25-open": {
+              "slots": 9472,
+              "evaluated": 7291,
+              "discoveries": 473,
+              "inputs_started": 296,
+              "inputs_completed": 296,
+              "inputs_hit": 116
+            },
+            "bm25-frontier": {
+              "slots": 9408,
+              "evaluated": 7238,
+              "discoveries": 489,
+              "inputs_started": 296,
+              "inputs_completed": 288,
+              "inputs_hit": 116
+            },
+            "bm25-frontier-rloo": {
+              "slots": 10184,
+              "evaluated": 7783,
+              "discoveries": 551,
+              "inputs_started": 320,
+              "inputs_completed": 312,
+              "inputs_hit": 129
+            }
+          }
+        },
+        {
+          "limit": 1555.4211643524177,
+          "arms": {
+            "symbolic-single": {
+              "slots": 20768,
+              "evaluated": 8887,
+              "discoveries": 282,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "symbolic-multi": {
+              "slots": 20768,
+              "evaluated": 11858,
+              "discoveries": 1065,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "bm25-open": {
+              "slots": 14208,
+              "evaluated": 10762,
+              "discoveries": 731,
+              "inputs_started": 448,
+              "inputs_completed": 440,
+              "inputs_hit": 171
+            },
+            "bm25-frontier": {
+              "slots": 13960,
+              "evaluated": 10583,
+              "discoveries": 749,
+              "inputs_started": 440,
+              "inputs_completed": 432,
+              "inputs_hit": 168
+            },
+            "bm25-frontier-rloo": {
+              "slots": 15424,
+              "evaluated": 11612,
+              "discoveries": 819,
+              "inputs_started": 488,
+              "inputs_completed": 480,
+              "inputs_hit": 189
+            }
+          }
+        },
+        {
+          "limit": 2073.8948858032236,
+          "arms": {
+            "symbolic-single": {
+              "slots": 20768,
+              "evaluated": 8887,
+              "discoveries": 282,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "symbolic-multi": {
+              "slots": 20768,
+              "evaluated": 11858,
+              "discoveries": 1065,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "bm25-open": {
+              "slots": 19016,
+              "evaluated": 14491,
+              "discoveries": 996,
+              "inputs_started": 600,
+              "inputs_completed": 592,
+              "inputs_hit": 227
+            },
+            "bm25-frontier": {
+              "slots": 18632,
+              "evaluated": 14196,
+              "discoveries": 989,
+              "inputs_started": 584,
+              "inputs_completed": 576,
+              "inputs_hit": 221
+            },
+            "bm25-frontier-rloo": {
+              "slots": 20768,
+              "evaluated": 15747,
+              "discoveries": 1085,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 247
+            }
+          }
+        }
+      ]
+    },
+    "reserved_gpu_s": {
+      "common_horizon": 2717.262282791,
+      "points": [
+        {
+          "limit": 0.0,
+          "arms": {
+            "symbolic-single": {
+              "slots": 20768,
+              "evaluated": 8887,
+              "discoveries": 282,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "symbolic-multi": {
+              "slots": 20768,
+              "evaluated": 11858,
+              "discoveries": 1065,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "bm25-open": {
+              "slots": 0,
+              "evaluated": 0,
+              "discoveries": 0,
+              "inputs_started": 0,
+              "inputs_completed": 0,
+              "inputs_hit": 0
+            },
+            "bm25-frontier": {
+              "slots": 0,
+              "evaluated": 0,
+              "discoveries": 0,
+              "inputs_started": 0,
+              "inputs_completed": 0,
+              "inputs_hit": 0
+            },
+            "bm25-frontier-rloo": {
+              "slots": 0,
+              "evaluated": 0,
+              "discoveries": 0,
+              "inputs_started": 0,
+              "inputs_completed": 0,
+              "inputs_hit": 0
+            }
+          }
+        },
+        {
+          "limit": 135.86311413955,
+          "arms": {
+            "symbolic-single": {
+              "slots": 20768,
+              "evaluated": 8887,
+              "discoveries": 282,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "symbolic-multi": {
+              "slots": 20768,
+              "evaluated": 11858,
+              "discoveries": 1065,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "bm25-open": {
+              "slots": 768,
+              "evaluated": 612,
+              "discoveries": 45,
+              "inputs_started": 24,
+              "inputs_completed": 24,
+              "inputs_hit": 12
+            },
+            "bm25-frontier": {
+              "slots": 772,
+              "evaluated": 615,
+              "discoveries": 49,
+              "inputs_started": 28,
+              "inputs_completed": 24,
+              "inputs_hit": 12
+            },
+            "bm25-frontier-rloo": {
+              "slots": 712,
+              "evaluated": 570,
+              "discoveries": 50,
+              "inputs_started": 24,
+              "inputs_completed": 16,
+              "inputs_hit": 12
+            }
+          }
+        },
+        {
+          "limit": 271.7262282791,
+          "arms": {
+            "symbolic-single": {
+              "slots": 20768,
+              "evaluated": 8887,
+              "discoveries": 282,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "symbolic-multi": {
+              "slots": 20768,
+              "evaluated": 11858,
+              "discoveries": 1065,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "bm25-open": {
+              "slots": 1728,
+              "evaluated": 1383,
+              "discoveries": 94,
+              "inputs_started": 56,
+              "inputs_completed": 48,
+              "inputs_hit": 25
+            },
+            "bm25-frontier": {
+              "slots": 1728,
+              "evaluated": 1382,
+              "discoveries": 100,
+              "inputs_started": 56,
+              "inputs_completed": 48,
+              "inputs_hit": 25
+            },
+            "bm25-frontier-rloo": {
+              "slots": 1728,
+              "evaluated": 1332,
+              "discoveries": 79,
+              "inputs_started": 56,
+              "inputs_completed": 48,
+              "inputs_hit": 22
+            }
+          }
+        },
+        {
+          "limit": 679.31557069775,
+          "arms": {
+            "symbolic-single": {
+              "slots": 20768,
+              "evaluated": 8887,
+              "discoveries": 282,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "symbolic-multi": {
+              "slots": 20768,
+              "evaluated": 11858,
+              "discoveries": 1065,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "bm25-open": {
+              "slots": 4672,
+              "evaluated": 3591,
+              "discoveries": 200,
+              "inputs_started": 152,
+              "inputs_completed": 144,
+              "inputs_hit": 55
+            },
+            "bm25-frontier": {
+              "slots": 4672,
+              "evaluated": 3590,
+              "discoveries": 211,
+              "inputs_started": 152,
+              "inputs_completed": 144,
+              "inputs_hit": 55
+            },
+            "bm25-frontier-rloo": {
+              "slots": 4864,
+              "evaluated": 3663,
+              "discoveries": 224,
+              "inputs_started": 152,
+              "inputs_completed": 152,
+              "inputs_hit": 54
+            }
+          }
+        },
+        {
+          "limit": 1358.6311413955,
+          "arms": {
+            "symbolic-single": {
+              "slots": 20768,
+              "evaluated": 8887,
+              "discoveries": 282,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "symbolic-multi": {
+              "slots": 20768,
+              "evaluated": 11858,
+              "discoveries": 1065,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "bm25-open": {
+              "slots": 9544,
+              "evaluated": 7363,
+              "discoveries": 475,
+              "inputs_started": 304,
+              "inputs_completed": 296,
+              "inputs_hit": 118
+            },
+            "bm25-frontier": {
+              "slots": 9480,
+              "evaluated": 7298,
+              "discoveries": 501,
+              "inputs_started": 304,
+              "inputs_completed": 296,
+              "inputs_hit": 116
+            },
+            "bm25-frontier-rloo": {
+              "slots": 10231,
+              "evaluated": 7805,
+              "discoveries": 551,
+              "inputs_started": 320,
+              "inputs_completed": 312,
+              "inputs_hit": 129
+            }
+          }
+        },
+        {
+          "limit": 2037.94671209325,
+          "arms": {
+            "symbolic-single": {
+              "slots": 20768,
+              "evaluated": 8887,
+              "discoveries": 282,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "symbolic-multi": {
+              "slots": 20768,
+              "evaluated": 11858,
+              "discoveries": 1065,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "bm25-open": {
+              "slots": 14518,
+              "evaluated": 11004,
+              "discoveries": 751,
+              "inputs_started": 456,
+              "inputs_completed": 448,
+              "inputs_hit": 175
+            },
+            "bm25-frontier": {
+              "slots": 14280,
+              "evaluated": 10817,
+              "discoveries": 759,
+              "inputs_started": 448,
+              "inputs_completed": 440,
+              "inputs_hit": 171
+            },
+            "bm25-frontier-rloo": {
+              "slots": 15560,
+              "evaluated": 11739,
+              "discoveries": 826,
+              "inputs_started": 488,
+              "inputs_completed": 480,
+              "inputs_hit": 190
+            }
+          }
+        },
+        {
+          "limit": 2717.262282791,
+          "arms": {
+            "symbolic-single": {
+              "slots": 20768,
+              "evaluated": 8887,
+              "discoveries": 282,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "symbolic-multi": {
+              "slots": 20768,
+              "evaluated": 11858,
+              "discoveries": 1065,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 208
+            },
+            "bm25-open": {
+              "slots": 19336,
+              "evaluated": 14761,
+              "discoveries": 1013,
+              "inputs_started": 608,
+              "inputs_completed": 600,
+              "inputs_hit": 232
+            },
+            "bm25-frontier": {
+              "slots": 18944,
+              "evaluated": 14426,
+              "discoveries": 1011,
+              "inputs_started": 592,
+              "inputs_completed": 592,
+              "inputs_hit": 225
+            },
+            "bm25-frontier-rloo": {
+              "slots": 20768,
+              "evaluated": 15747,
+              "discoveries": 1085,
+              "inputs_started": 649,
+              "inputs_completed": 649,
+              "inputs_hit": 247
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,12 +1,18 @@
 # ACGN-4B
 
-ACGN-4B tests whether a local Qwen3.5-4B model can propose equivalent Alloy predicates that give uniform mutation search better starting points. It includes the masked Alloy4Fun corpus, train/test schedules, both 706-update training trajectories, QLoRA and RLVR training code, three retrieval policies, and proposal-level evidence for the reported comparisons.
+ACGN-4B tests whether a local Qwen3.5-4B model can propose equivalent Alloy predicates that give uniform mutation search better starting points. It includes the masked Alloy4Fun corpus, train/test schedules, both 706-update training trajectories, QLoRA and RLVR training code, BM25 retrieval, and proposal-level evidence for the reported comparisons.
 
 The exporter masks declarations and binders using 128 signature names, 128 field names, and 256 bound-variable names. The 4B model reads these names with its native tokenizer.
 
 Fresh experiments use the annotated ACGN **v3.6** release at commit `444c4079f8b67f2d4940ed660662fef755d70487`. The original experiments used `9551f35d0f011ef1ac2c6382eaf32574d1322ff8`. [Dependency lock](deps/acgn.json) · [Historical results](docs/results.md) · [v3.6 checks](evidence/v3.6)
 
-## Frozen v3.6 results
+## Frontier search and group-credit RLVR
+
+The current symbolic baseline draws without replacement from the union of the verified parents’ mutation menus. The rolling hybrid uses the same pool and can show a previously verified predicate to its next Qwen draw. Fresh training uses eight-way leave-one-out credit and a KL penalty to the frozen base. [Search, cost curves and native evidence](evidence/v3.6/frontier/README.md) · [Live BM25 policy](docs/hybrid.md) · [Training and evaluation commands](docs/symmetric-rlvr.md) · [Exact inference adapters](replication/adapters/README.md) · [Why human predicates yield fewer pivots](docs/human-pivots.md)
+
+At 32 slots per input, root-only symbolic mutation found 282 verified rewrites and multi-hop mutation found 1,065. The original-adapter hybrids found 1,086 with the original prompt and 1,110 with a frontier-conditioned prompt. The RLOO+KL frontier hybrid found 1,085. The two original-adapter hybrids both reached 250 of 649 inputs. [Five-arm table and resource comparisons](evidence/v3.6/frontier/results.md) · [Anonymous ACM paper](paper/paper.pdf)
+
+## Earlier frozen v3.6 results
 
 With eight attempts on each of 649 held-out predicates, uniform mutation found 140 distinct verified nonteacher rewrites outside CanDis, direct RLVR found 62, untuned Qwen found 47, and SFT+RLVR found 11. The two RLVR paths completed 706 updates on the same inputs with the same rewards. Typed repeat rates were 36.73%, 35.71%, 31.74%, and 74.80%, respectively. The following CPU command recounts the fresh run from its archived draws. [Evidence and replay instructions](evidence/v3.6/matched-706/README.md)
 
@@ -43,7 +49,7 @@ The smoke test exercises CanDis canonicalization, the Alloy type checker, Pardin
 
 The four-arm recipe pins the official Qwen3.5-4B revision and checks its weight shards. It includes the 706-update direct and SFT-initialized RLVR schedules, eight proposals per update, and 5,192 held-out attempts per arm. The GPU smoke mode runs both training lineages and scores all four arms on one input. The base model, generated checkpoints and intermediate outputs go into the experiment directory chosen by the caller. [Setup, corpus regeneration and commands](docs/replication.md)
 
-The hybrid recipe rebuilds the training-only retrieval bank, continues RLVR with an extra reward for new verified rewrites outside the original mutation menu, and ranks demonstrations by BM25, by the yield of their own rewrites, or by the descendants they produce when shown on other training inputs. A separate CPU path uses saved model text to exercise fresh v3.6 search and verification. [Hybrid and retrieval commands](docs/hybrid.md)
+The hybrid recipe rebuilds the training-only retrieval bank, continues RLVR with an extra reward for new verified rewrites outside the original mutation menu, and ranks demonstrations by BM25. The historical yield-ranker comparisons remain available for replay. A separate CPU path uses saved model text to exercise fresh v3.6 search and verification. [Hybrid and retrieval commands](docs/hybrid.md)
 
 The repository also includes the feedback-selected LoRA mask, its training scores, and a CPU script that reconstructs the original edited adapter from the parent weights. [Ablation recipe and adapter fingerprints](docs/results.md#reconstruct-the-feedback-selected-lora-edit)
 

@@ -1,0 +1,57 @@
+{
+  "all": {
+    "eligible_pivot": 54,
+    "exactly_recovered_at32": 32,
+    "exactly_recovered_at8": 19,
+    "inputs_with_any_model_pivot_at32": 79,
+    "inputs_with_any_model_pivot_at8": 40,
+    "inputs_with_other_model_pivot_at32": 58,
+    "inputs_with_other_model_pivot_at8": 25,
+    "positive_scope3": 79,
+    "tested": 346
+  },
+  "biconditional": {
+    "eligible_pivot": 9,
+    "exactly_recovered_at32": 1,
+    "exactly_recovered_at8": 1,
+    "inputs_with_any_model_pivot_at32": 19,
+    "inputs_with_any_model_pivot_at8": 9,
+    "inputs_with_other_model_pivot_at32": 19,
+    "inputs_with_other_model_pivot_at8": 8,
+    "positive_scope3": 9,
+    "tested": 76
+  },
+  "conjunction": {
+    "eligible_pivot": 0,
+    "exactly_recovered_at32": 0,
+    "exactly_recovered_at8": 0,
+    "inputs_with_any_model_pivot_at32": 8,
+    "inputs_with_any_model_pivot_at8": 4,
+    "inputs_with_other_model_pivot_at32": 8,
+    "inputs_with_other_model_pivot_at8": 4,
+    "positive_scope3": 14,
+    "tested": 85
+  },
+  "disjunction": {
+    "eligible_pivot": 0,
+    "exactly_recovered_at32": 0,
+    "exactly_recovered_at8": 0,
+    "inputs_with_any_model_pivot_at32": 7,
+    "inputs_with_any_model_pivot_at8": 3,
+    "inputs_with_other_model_pivot_at32": 7,
+    "inputs_with_other_model_pivot_at8": 3,
+    "positive_scope3": 0,
+    "tested": 94
+  },
+  "implication": {
+    "eligible_pivot": 45,
+    "exactly_recovered_at32": 31,
+    "exactly_recovered_at8": 18,
+    "inputs_with_any_model_pivot_at32": 45,
+    "inputs_with_any_model_pivot_at8": 24,
+    "inputs_with_other_model_pivot_at32": 24,
+    "inputs_with_other_model_pivot_at8": 10,
+    "positive_scope3": 56,
+    "tested": 91
+  }
+}
