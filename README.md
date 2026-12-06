@@ -6,6 +6,19 @@ The exporter masks declarations and binders using 128 signature names, 128 field
 
 Fresh experiments use the annotated ACGN **v3.6** release at commit `444c4079f8b67f2d4940ed660662fef755d70487`. The original experiments used `9551f35d0f011ef1ac2c6382eaf32574d1322ff8`. [Dependency lock](deps/acgn.json) · [Historical results](docs/results.md) · [v3.6 checks](evidence/v3.6)
 
+## Verify a fresh clone
+
+These commands verify the archived frontier evidence and recount the four-arm comparison on CPU. They require Git, Python 3.9 or newer, and GNU `sha256sum`.
+
+```bash
+git clone https://github.com/University-of-Wild-Chicken/ACGN-4B.git
+cd ACGN-4B
+(cd evidence/v3.6/frontier && sha256sum -c SHA256SUMS)
+python3 evidence/v3.6/matched-706/recount.py
+```
+
+The clone includes the two measured inference adapters. For fresh generation or training, download the pinned Qwen base separately. [Setup and model download](docs/replication.md)
+
 ## Frontier search and group-credit RLVR
 
 The current symbolic baseline draws without replacement from the union of the verified parents’ mutation menus. The rolling hybrid uses the same pool and can show a previously verified predicate to its next Qwen draw. Fresh training uses eight-way leave-one-out credit and a KL penalty to the frozen base. [Search, cost curves and native evidence](evidence/v3.6/frontier/README.md) · [Live BM25 policy](docs/hybrid.md) · [Training and evaluation commands](docs/symmetric-rlvr.md) · [Exact inference adapters](replication/adapters/README.md) · [Why human predicates yield fewer pivots](docs/human-pivots.md)
@@ -53,4 +66,4 @@ The hybrid recipe rebuilds the training-only retrieval bank, continues RLVR with
 
 The repository also includes the feedback-selected LoRA mask, its training scores, and a CPU script that reconstructs the original edited adapter from the parent weights. [Ablation recipe and adapter fingerprints](docs/results.md#reconstruct-the-feedback-selected-lora-edit)
 
-The code derived from ACGN retains its MIT license. The Qwen snapshot includes its original model license. Dataset and third-party software provenance appear in the replication guide and the pinned ACGN checkout. [Code license](LICENSE) · [Data and model sources](docs/replication.md)
+The code derived from ACGN retains its MIT license. The Qwen base model uses Apache License 2.0. Its license and copyright notice accompany the adapters. Dataset and third-party software provenance appear in the replication guide and the pinned ACGN checkout. [Code license](LICENSE) · [Qwen license](replication/adapters/LICENSE-Qwen.txt) · [Data and model sources](docs/replication.md)

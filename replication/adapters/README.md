@@ -1,5 +1,7 @@
 # Inference checkpoints for the frontier experiment
 
+These locally trained LoRA adapters target Qwen3.5-4B. The upstream model carries the 2026 Alibaba Cloud copyright notice and Apache License 2.0. [Upstream license and notice](LICENSE-Qwen.txt)
+
 Both inference adapters use the [pinned Qwen3.5-4B base](../qwen3.5-4b.json). The PEFT parameters contain 21.23 million trainable values in rank-16 adapters. The base model is acquired separately using the artifact model receipt. The generation scripts verify the adapter weights, adapter configuration and base receipt before inference.
 
 | Adapter directory | Training | SHA-256 of adapter_model.safetensors |
