@@ -1,0 +1,11 @@
+\begin{table}[t]
+\centering\small
+\caption{Fresh full-menu residual search. Each arm spends all 5,192 neural draws on 406 CPU misses. Pairs are measured before and after the larger-scope cardinality checks. The last two columns count inputs with a surviving rewrite.}
+\label{tab:full-menu-406}
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+Policy & Raw & Refuted & Kept & /406 & /216 human \\ \midrule
+RLOO, disc. & 314 & 26 & 288 & 48 & 32 \\
+RLOO, all & 328 & 26 & 302 & 50 & 34 \\
+Escape, all & 403 & 25 & 378 & 59 & 38 \\
+\bottomrule\end{tabular}
+\end{table}

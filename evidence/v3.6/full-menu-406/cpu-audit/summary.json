@@ -1,0 +1,53 @@
+{
+  "after_excluding_inconclusive": {
+    "all": {
+      "discoveries": 1100,
+      "hit_inputs": 243
+    },
+    "alloy4fun": {
+      "discoveries": 406,
+      "hit_inputs": 87
+    },
+    "synthetic": {
+      "discoveries": 694,
+      "hit_inputs": 156
+    }
+  },
+  "after_observed_counterexamples": {
+    "all": {
+      "discoveries": 1100,
+      "hit_inputs": 243
+    },
+    "alloy4fun": {
+      "discoveries": 406,
+      "hit_inputs": 87
+    },
+    "synthetic": {
+      "discoveries": 694,
+      "hit_inputs": 156
+    }
+  },
+  "cardinality_pairs": 0,
+  "cpu_draws_sha256": "b059dff5030ac02193f1c83fb16760ed3f66c607d066a52b4e0c911c359c82e0",
+  "full_root_sha256": "666cddec25a5e819c5a006af0aa59dcebaf401e2746e9f790906bdcd20da363f",
+  "inconclusive_only_pairs": 0,
+  "independent_multi_hop_sha256": "dea37a0baae8f5da0466237e1c4dcd19f3843261eb8957492cb6fce8436f0ac3",
+  "ledger_sha256": "8bec0d9e02233d098478205b6fac275729e2a1dd1a09bb2a635bb253332f044a",
+  "queries": {},
+  "refuted_pairs": 0,
+  "registered": {
+    "all": {
+      "discoveries": 1100,
+      "hit_inputs": 243
+    },
+    "alloy4fun": {
+      "discoveries": 406,
+      "hit_inputs": 87
+    },
+    "synthetic": {
+      "discoveries": 694,
+      "hit_inputs": 156
+    }
+  },
+  "schedule_sha256": "4b6f5125798f05734041c1e9f92b6c2c525d5886b78ec936fd7855e7f2c5a4f7"
+}

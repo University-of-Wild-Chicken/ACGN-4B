@@ -1,0 +1,10 @@
+{
+  "alloy_commands": 1521,
+  "inclusive_native_wall_s": 28.613622768010828,
+  "rewarder_alloy_commands": 222,
+  "rewarder_sat_calls": 966,
+  "sat_calls": 2104,
+  "scoring_wall_s": 27.715376546009793,
+  "selection_and_provenance_wall_s": 0.6169214789988473,
+  "through_native_ledger_wall_s": 29.331943045996013
+}

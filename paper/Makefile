@@ -4,7 +4,8 @@ export SOURCE_DATE_EPOCH ?= 1796428800
 
 FRONTIER_EVIDENCE = ../evidence/v3.6/frontier
 ESCAPE_EVIDENCE = ../evidence/v3.6/escape-study
-SOURCES = paper.tex related.tex escape-results.tex references.bib budget-table.tex budget-results.tex frontier-table.tex frontier-costs.pdf escape-table.tex
+FULL_MENU_EVIDENCE = ../evidence/v3.6/full-menu-406
+SOURCES = paper.tex related.tex escape-results.tex references.bib budget-table.tex budget-results.tex frontier-table.tex frontier-costs.pdf escape-table.tex full-menu-table.tex
 
 .PHONY: all table archive
 all: paper.pdf
@@ -23,7 +24,10 @@ frontier-costs.pdf: $(FRONTIER_EVIDENCE)/cost-curves.pdf
 escape-table.tex: render_escape.py $(ESCAPE_EVIDENCE)/search-comparison.json $(ESCAPE_EVIDENCE)/cardinality-summary.json
 	python3 render_escape.py $(ESCAPE_EVIDENCE)/search-comparison.json $(ESCAPE_EVIDENCE)/cardinality-summary.json --tex "$@"
 
-table: frontier-table.tex escape-table.tex
+full-menu-table.tex: render_full_menu.py render_escape.py $(FULL_MENU_EVIDENCE)/audit/summary.json $(FULL_MENU_EVIDENCE)/cpu-audit/summary.json $(FULL_MENU_EVIDENCE)/paired-intervals.json
+	python3 render_full_menu.py $(FULL_MENU_EVIDENCE) --tex "$@"
+
+table: frontier-table.tex escape-table.tex full-menu-table.tex
 	python3 render_table.py ../evidence/v3.6/exploration-budgets/tables/budget-table.json budget-table.tex
 
 archive: paper.pdf

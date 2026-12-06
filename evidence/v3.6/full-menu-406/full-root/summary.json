@@ -1,0 +1,159 @@
+{
+  "acgn_commit": "444c4079f8b67f2d4940ed660662fef755d70487",
+  "cost": {
+    "alloy_commands": 1521,
+    "inclusive_native_wall_s": 28.613622768010828,
+    "rewarder_alloy_commands": 222,
+    "rewarder_sat_calls": 966,
+    "sat_calls": 2104,
+    "scoring_wall_s": 27.715376546009793,
+    "selection_and_provenance_wall_s": 0.6169214789988473,
+    "through_native_ledger_wall_s": 29.331943045996013
+  },
+  "cpu_decisions_sha256": "20d57dcef9c4c469232431bf74585fff379e08225d273891bd019f3d86deff8c",
+  "cpu_draws_sha256": "b059dff5030ac02193f1c83fb16760ed3f66c607d066a52b4e0c911c359c82e0",
+  "cpu_protocol_sha256": "965b6d96f11fac6644152211585958916e0c400b89efcdbf069479a09bf46849",
+  "extra_sha256": "cee914eda05c4472f0db60ef2e04fbc52d71bce4538b6eace0dd1d7e84e9c431",
+  "menu": {
+    "all_all_input_count": 441,
+    "all_all_typed_keys": 6113,
+    "all_key_unseen_fresh_key_input_count": 86,
+    "all_key_unseen_fresh_key_typed_keys": 271,
+    "all_key_unseen_input_count": 143,
+    "all_key_unseen_teacher_key_input_count": 123,
+    "all_key_unseen_teacher_key_typed_keys": 123,
+    "all_key_unseen_typed_keys": 394,
+    "all_unevaluated_spellings": 569,
+    "extra_all_input_count": 144,
+    "extra_all_typed_keys": 402,
+    "extra_key_unseen_fresh_key_input_count": 86,
+    "extra_key_unseen_fresh_key_typed_keys": 271,
+    "extra_key_unseen_input_count": 143,
+    "extra_key_unseen_teacher_key_input_count": 123,
+    "extra_key_unseen_teacher_key_typed_keys": 123,
+    "extra_key_unseen_typed_keys": 394,
+    "extra_spellings": 408,
+    "filtered_all_input_count": 439,
+    "filtered_all_typed_keys": 5719,
+    "raw_spellings": 6288
+  },
+  "menu_sha256": "26d0de661e2838c2a7af55ccec50d89ab75ff8deaf9b726f47d557a83a3c8b04",
+  "positives": {
+    "all": {
+      "all": {
+        "hit_inputs": 35,
+        "remaining_inputs": 406,
+        "rewrites": 35
+      },
+      "alloy4fun": {
+        "hit_inputs": 15,
+        "remaining_inputs": 216,
+        "rewrites": 15
+      },
+      "synthetic": {
+        "hit_inputs": 20,
+        "remaining_inputs": 190,
+        "rewrites": 20
+      }
+    },
+    "fresh_key": {
+      "all": {
+        "hit_inputs": 35,
+        "remaining_inputs": 406,
+        "rewrites": 35
+      },
+      "alloy4fun": {
+        "hit_inputs": 15,
+        "remaining_inputs": 216,
+        "rewrites": 15
+      },
+      "synthetic": {
+        "hit_inputs": 20,
+        "remaining_inputs": 190,
+        "rewrites": 20
+      }
+    },
+    "fresh_spelling_of_seen_key": {
+      "all": {
+        "hit_inputs": 0,
+        "remaining_inputs": 441,
+        "rewrites": 0
+      },
+      "alloy4fun": {
+        "hit_inputs": 0,
+        "remaining_inputs": 231,
+        "rewrites": 0
+      },
+      "synthetic": {
+        "hit_inputs": 0,
+        "remaining_inputs": 210,
+        "rewrites": 0
+      }
+    }
+  },
+  "references_sha256": "382a716171fd91f174e027592dc77e650f40af2fb31653179f5649563a6d6ed3",
+  "residual_inputs": 441,
+  "schedule_sha256": "4b6f5125798f05734041c1e9f92b6c2c525d5886b78ec936fd7855e7f2c5a4f7",
+  "script_sha256": "dc81c65a178a3b58228ee96d54e2b35d8ab43c123782ff04c93e286388f4371b",
+  "strata": {
+    "already_evaluated_spelling": {
+      "all_inputs": 439,
+      "all_typed_keys": 5158,
+      "extra_inputs": 0,
+      "extra_typed_keys": 0,
+      "filtered_inputs": 439,
+      "filtered_spellings": 5158,
+      "filtered_typed_keys": 5158
+    },
+    "fresh_key": {
+      "all_inputs": 86,
+      "all_typed_keys": 271,
+      "extra_inputs": 86,
+      "extra_spellings": 271,
+      "extra_typed_keys": 271,
+      "filtered_inputs": 0,
+      "filtered_typed_keys": 0,
+      "rejected_spellings": 236,
+      "verified_spellings": 35
+    },
+    "fresh_spelling_of_seen_key": {
+      "all_inputs": 2,
+      "all_typed_keys": 2,
+      "extra_inputs": 0,
+      "extra_typed_keys": 0,
+      "filtered_inputs": 2,
+      "filtered_spellings": 3,
+      "filtered_typed_keys": 2,
+      "rejected_spellings": 3
+    },
+    "input_key": {
+      "all_inputs": 294,
+      "all_typed_keys": 294,
+      "extra_inputs": 7,
+      "extra_spellings": 7,
+      "extra_typed_keys": 7,
+      "filtered_inputs": 294,
+      "filtered_spellings": 451,
+      "filtered_typed_keys": 294
+    },
+    "teacher_key": {
+      "all_inputs": 388,
+      "all_typed_keys": 390,
+      "extra_inputs": 124,
+      "extra_spellings": 124,
+      "extra_typed_keys": 124,
+      "filtered_inputs": 265,
+      "filtered_spellings": 268,
+      "filtered_typed_keys": 267
+    },
+    "untyped": {
+      "all_inputs": 2,
+      "all_typed_keys": 0,
+      "extra_inputs": 2,
+      "extra_spellings": 6,
+      "extra_typed_keys": 0,
+      "filtered_inputs": 0,
+      "filtered_typed_keys": 0
+    }
+  }
+}

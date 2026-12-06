@@ -1,0 +1,81 @@
+{
+  "input_sha256": {
+    "audit/stress.jsonl.gz": "43de93f4b980eabf83b475a67a00ebd67b17cacb0636df68d8dc084a81ccd225",
+    "cpu-screen/draws.jsonl.gz": "b059dff5030ac02193f1c83fb16760ed3f66c607d066a52b4e0c911c359c82e0",
+    "escape-all/draws.jsonl.gz": "0be689d08add92aea6b5a649e1823d049bf5f8f063228de3e75da0c18ef78f4c",
+    "full-root/native.jsonl.gz": "666cddec25a5e819c5a006af0aa59dcebaf401e2746e9f790906bdcd20da363f",
+    "rloo-all/draws.jsonl.gz": "23e25ced76d90919529ff766ca2164f4eb01a7502fc53c13fc446b82f5a42776",
+    "rloo-discoveries/draws.jsonl.gz": "5a6cc3c22f2649f472174be3a0a283058992a11e5d01ea04440bc67463b745ef"
+  },
+  "method": "Paired parent-cluster bootstrap of count differences. Keep eligible members and drop empty clusters separately for each population. Remove a key in every arm on any observed counterexample. Retain and flag inconclusive stress outcomes.",
+  "populations": {
+    "all": {
+      "arms": {
+        "escape-all": {
+          "inputs_hit": 59,
+          "rewrites": 378,
+          "rewrites_with_inconclusive_stress": 0
+        },
+        "rloo-all": {
+          "inputs_hit": 50,
+          "rewrites": 302,
+          "rewrites_with_inconclusive_stress": 0
+        },
+        "rloo-discoveries": {
+          "inputs_hit": 48,
+          "rewrites": 288,
+          "rewrites_with_inconclusive_stress": 0
+        }
+      },
+      "escape_minus_rloo": {
+        "hit_inputs_delta": 9,
+        "hit_inputs_interval95": [
+          -2,
+          20
+        ],
+        "rewrites_delta": 76,
+        "rewrites_interval95": [
+          -2,
+          157
+        ]
+      },
+      "inputs": 406,
+      "parent_clusters": 231
+    },
+    "human": {
+      "arms": {
+        "escape-all": {
+          "inputs_hit": 38,
+          "rewrites": 271,
+          "rewrites_with_inconclusive_stress": 0
+        },
+        "rloo-all": {
+          "inputs_hit": 34,
+          "rewrites": 215,
+          "rewrites_with_inconclusive_stress": 0
+        },
+        "rloo-discoveries": {
+          "inputs_hit": 32,
+          "rewrites": 201,
+          "rewrites_with_inconclusive_stress": 0
+        }
+      },
+      "escape_minus_rloo": {
+        "hit_inputs_delta": 4,
+        "hit_inputs_interval95": [
+          -5,
+          13
+        ],
+        "rewrites_delta": 56,
+        "rewrites_interval95": [
+          -18,
+          135
+        ]
+      },
+      "inputs": 216,
+      "parent_clusters": 216
+    }
+  },
+  "replicates": 10000,
+  "seed": 7493
+}

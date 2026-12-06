@@ -106,3 +106,24 @@ That archival union uses the same number of neural and mutation slots,
 with a fresh history in its hybrid branch. Concentrating probes on
 zero-hit predicates can broaden coverage while foregoing variants of
 predicates already solved.
+
+
+\paragraph{Spending the full neural budget on the 406 CPU misses.}
+We reran both CPU stages before decoding. They found 1,100 rewrites on
+243 inputs in 10.8 minutes. Each remaining predicate received twelve
+neural probes, and a seeded allocation gave 320 predicates a thirteenth.
+Each arm used 5,192 neural draws and 15,576 mutation slots.
+Table~\ref{tab:full-menu-406} reports the fresh comparison. Of 612 distinct
+credited spellings, 84 contained a cardinality operator at either endpoint.
+All 252 larger-scope checks completed. Counterexamples refuted 56 distinct
+normalized pairs across four inputs.
+\input{full-menu-table}
+
+With the same all-sampled mask, the escape-trained weights raised direct
+neural discoveries from 75 to 82 and mutation descendants from 227 to 296.
+The two arms reached 26 of the same human predicates. Escape training
+reached another 12 that the control missed and lost eight that the control
+had reached. Parent-paired 95\% bootstrap intervals for the net gains were
+$-2$ to $+157$ for 76 additional rewrites and $-5$ to $+13$ for four
+additional human inputs. The complete escape-trained pipeline retained 1,478
+rewrites on 302 inputs, including 125 of the 303 human predicates.

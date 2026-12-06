@@ -49,14 +49,17 @@ def allocate(keys, draws):
     return {key: equal + int(key in extras) for key in keys}
 
 
-def schedule_slots(guaranteed, assigned):
+def schedule_slots(guaranteed, assigned, *, paired_rounds=None):
     """Two neural slots then six mutations; the odd common probe and the extra probe each get three."""
     if assigned not in {guaranteed, guaranteed + 1} or guaranteed < 1:
         raise ValueError("Invalid balanced allocation")
+    pairs = guaranteed // 2 if paired_rounds is None else paired_rounds
+    if not 0 <= pairs <= guaranteed // 2:
+        raise ValueError("Paired rounds exceed the common probe budget")
     slots = []
-    for pair in range(guaranteed // 2):
+    for pair in range(pairs):
         slots.extend((2 * pair + 1, 2 * pair + 2, None, None, None, None, None, None))
-    for ordinal in range(2 * (guaranteed // 2) + 1, assigned + 1):
+    for ordinal in range(2 * pairs + 1, assigned + 1):
         slots.extend((ordinal, None, None, None))
     return slots
 
@@ -70,6 +73,7 @@ class Screen:
     budgets: dict
     menus: dict
     references: dict
+    full_root: dict | None = None
 
 
 def load_screen(directory, schedule):
@@ -133,26 +137,29 @@ def handoff(state, prefix, budget, policy):
     """Restore the observed verdicts and root pool without submitting CPU candidates again."""
     key = state.key
     h = state.oracle.histories[key]
+    if len(prefix) < BUDGET:
+        raise ValueError("Incomplete capped CPU prefix")
     for d in prefix:
+        allowed_stages = {"root", "exhausted"} if d["ordinal"] <= BUDGET else {"uncapped-root"}
         if (
             d["input_key"] != key
             or d["ordinal"] != h.next_ordinal
             or d["discovery"]
-            or d["stage"] not in {"root", "exhausted"}
+            or d["stage"] not in allowed_stages
         ):
             raise ValueError("Only a contiguous, zero-hit symbolic prefix may be resumed")
         if d["stage"] == "exhausted":
             h.next_ordinal += 1
             continue
         identity = proposal_key(d["candidate"], d["normalized_candidate"])
-        if identity in state.seen:
+        if identity in state.seen and (d["stage"] != "uncapped-root" or d["candidate"].strip() in h.evidence):
             raise ValueError("Repeated CPU key in the handoff")
         state.seen.add(identity)
         h.observe(d)
         policy.observe(d)
-    if h.next_ordinal != BUDGET + 1 or h.found:
+    if h.next_ordinal != len(prefix) + 1 or h.found:
         raise ValueError("CPU prefix did not reach the registered handoff boundary")
-    state.oracle.budget = BUDGET + budget
+    state.oracle.budget = len(prefix) + budget
     # The CPU stage generated and validated this root menu against the sealed receipt.
     state.unbuilt.clear()
     for spelling in state.frozen_menu["uniform32"]:
@@ -173,7 +180,7 @@ def run_residual(args, policy, screen, metadata, invoked):
     if metadata["correctness_policy"] == "candis-escape":
         checkpoint = "escape"
     suffix = "all" if args.exclusion == "all-sampled" else "discoveries"
-    arm = f"residual-{checkpoint}-{suffix}"
+    arm = f"{checkpoint}-{suffix}" if screen.full_root else f"residual-{checkpoint}-{suffix}"
     if args.condition == "open":
         arm += "-open"
     rows = screen.residual[: args.limit]
@@ -181,7 +188,7 @@ def run_residual(args, policy, screen, metadata, invoked):
     output.mkdir(parents=True, exist_ok=False)
     keys = [r["input_key"] for r in rows]
     common = min(screen.budgets.values())
-    plans = {k: schedule_slots(common, screen.budgets[k]) for k in keys}
+    plans = {k: schedule_slots(common, screen.budgets[k], paired_rounds=5 if screen.full_root else None) for k in keys}
     sources = [
         Path(__file__),
         ROOT / "scripts/frontier_search.py",
@@ -226,6 +233,11 @@ def run_residual(args, policy, screen, metadata, invoked):
             )
         },
     )
+    if screen.full_root:
+        protocol.update(**screen.full_root["protocol"],
+                        selection="Zero credited discoveries after the capped CPU screen and every eligible uncapped spelling.",
+                        cadence="Five rounds of two probes and six mutations, then individual probes followed by three mutations.",
+                        handoff="Carry all scored spellings and normalized keys from both CPU stages; resume from each input's own next ordinal.")
     write_json(output / "protocol.json", protocol)
     counts, hits = Counter(), set()
     elapsed_gpu = 0.0
@@ -246,6 +258,8 @@ def run_residual(args, policy, screen, metadata, invoked):
                 key = row["input_key"]
                 state = Frontier(row, screen.menus[key], screen.references[key], strict, norm, larger, True)
                 handoff(state, screen.prefix[key], len(plans[key]), policy)
+                if screen.full_root and state.pool:
+                    raise ValueError("Untried filtered root candidate after complete root screen")
                 states.append(state)
             for local in range(1, max(len(plans[s.key]) for s in states) + 1):
                 active = [s for s in states if local <= len(plans[s.key])]
@@ -253,16 +267,16 @@ def run_residual(args, policy, screen, metadata, invoked):
                 if len(ordinals) != 1:
                     raise ValueError("Variable budgets must share an identical scheduling prefix")
                 neural = ordinals.pop()
-                slot = BUDGET + local
+                slots = {s.key: len(screen.prefix[s.key]) + local for s in active}
                 generation_wall = 0.0
                 proposals = [None] * len(active)
                 if neural is not None:
                     before = time.monotonic()
-                    proposals = policy.generate_many([s.request(neural, slot) for s in active])
+                    proposals = policy.generate_many([s.request(neural, slots[s.key]) for s in active])
                     generation_wall = time.monotonic() - before
                     elapsed_gpu += sum(p["gpu_s"] for p in proposals)
                 for i, (s, proposal) in enumerate(zip(active, proposals, strict=True)):
-                    d = s.step(slot, proposal)
+                    d = s.step(slots[s.key], proposal)
                     policy.observe(d)
                     now_counts, now = snapshot(), time.monotonic()
                     d.update(
@@ -345,6 +359,13 @@ def run_residual(args, policy, screen, metadata, invoked):
             discoveries=summary["cpu_screen"]["discoveries"] + counts["discoveries"],
             inputs_hit=summary["cpu_screen"]["inputs_hit"] + len(hits),
         )
+    if screen.full_root:
+        extra = summary["full_root_screen"] = screen.full_root["cost"]
+        if summary["complete_dataset"]:
+            endpoint = summary["end_to_end"]
+            endpoint["allocated_slots"] += extra["checked_spellings"]
+            for field in ("wall_s", "sat_calls", "discoveries", "inputs_hit"):
+                endpoint[field] += extra[field]
     write_json(output / "summary.json", summary)
     print(json.dumps(summary, indent=2), flush=True)
     return summary

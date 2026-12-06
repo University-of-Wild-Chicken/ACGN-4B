@@ -13,7 +13,7 @@ from replicate import SEED, digest, read
 from frontier_feedback_audit import replay_tokenizer, sealed_schedule
 from frontier_meter import FIELDS
 from frontier_model import FrontierPolicy, HORIZON, load_index
-from residual_search import BUDGET, GPU_DRAWS, load_screen, schedule_slots
+from residual_search import GPU_DRAWS, load_screen, schedule_slots
 from rl.equality_explorer.exclusion_decode import validated_body
 from rl.equality_explorer.exclusion_mutation import write_json
 from rl.equality_explorer.hybrid_neural import prompt_digest
@@ -38,6 +38,10 @@ def check(screen, folder, tokenizer, stops):
         for r in screen.residual
     ]:
         raise ValueError("Saved allocations differ from CPU-only selection")
+    if screen.full_root:
+        if (any(proto.get(k) != v for k, v in screen.full_root["protocol"].items())
+                or summary.get("full_root_screen") != screen.full_root["cost"]):
+            raise ValueError("Wrong complete-menu handoff or stage cost")
     if metadata["eos_ids"] != sorted(stops):
         raise ValueError("Stopping token IDs differ from the pinned model and tokenizer")
     model = SimpleNamespace(generation_config=SimpleNamespace(eos_token_id=list(stops)))
@@ -50,7 +54,8 @@ def check(screen, folder, tokenizer, stops):
         return tuple(tokenizer.encode(text, add_special_tokens=False))
 
     records = {r["input_key"]: r for r in screen.residual}
-    plans = {k: schedule_slots(min(screen.budgets.values()), n) for k, n in screen.budgets.items()}
+    plans = {k: schedule_slots(min(screen.budgets.values()), n, paired_rounds=5 if screen.full_root else None)
+             for k, n in screen.budgets.items()}
     sampled = defaultdict(dict)
     spellings = defaultdict(dict)
     found, next_slot, totals = defaultdict(list), Counter(), Counter()
@@ -85,7 +90,7 @@ def check(screen, folder, tokenizer, stops):
             next_slot[key] += 1
             if (
                 local != next_slot[key]
-                or local + BUDGET != slot
+                or local + len(screen.prefix[key]) != slot
                 or plans[key][local - 1] != draw["model_ordinal"]
                 or (draw["model_ordinal"] is not None) != (draw["stage"] == "model")
                 or draw["id"] != records[key]["id"]
@@ -213,11 +218,16 @@ def check(screen, folder, tokenizer, stops):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--screen", required=True, type=Path)
+    parser.add_argument("--full-root", type=Path, help="Supplemental complete-menu census to include")
     parser.add_argument("--arm", required=True, type=Path)
     parser.add_argument("--tokenizer", required=True, type=Path)
     parser.add_argument("--output", required=True, type=Path)
     args = parser.parse_args()
     tokenizer, stops = replay_tokenizer(args.tokenizer)
-    result = check(load_screen(args.screen, sealed_schedule()), args.arm, tokenizer, stops)
+    screen = load_screen(args.screen, sealed_schedule())
+    if args.full_root:
+        from full_menu_screen import continue_screen
+        screen = continue_screen(screen, args.full_root)
+    result = check(screen, args.arm, tokenizer, stops)
     write_json(args.output, result)
     print(json.dumps(result, indent=2))

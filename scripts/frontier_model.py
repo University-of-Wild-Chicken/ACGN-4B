@@ -205,6 +205,7 @@ def main():
                      help="Mask every sampled token body, or replay the archived discovery-only policy")
     cli.add_argument("--residual-screen", type=Path,
                      help="Continue only inputs without a verified hit in a completed 32-slot symbolic-multi run")
+    cli.add_argument("--full-root", type=Path, help="Also continue the verified uncapped root-menu CPU screen")
     cli.add_argument("--output", type=Path, required=True)
     cli.add_argument("--limit", type=int, help="Optional smaller cohort for a smoke run")
     cli.add_argument("--batch-size", type=int, default=8)
@@ -213,6 +214,8 @@ def main():
         cli.error("--limit and --batch-size must be between 1 and 649")
     if args.output.exists():
         cli.error("choose a fresh --output directory")
+    if args.full_root and not args.residual_screen:
+        cli.error("--full-root requires the preceding --residual-screen")
     import torch
     from frontier_search import run
     from rl.equality_explorer import qlora_train
@@ -223,6 +226,9 @@ def main():
     if args.residual_screen:
         from residual_search import load_screen
         screen = load_screen(args.residual_screen, schedule)
+        if args.full_root:
+            from full_menu_screen import continue_screen
+            screen = continue_screen(screen, args.full_root)
     index = load_index(schedule)
     validate_model(args.base, download=False)
     adapter = read(args.adapter.parent / "report.json")
