@@ -170,6 +170,12 @@ def handoff(state, prefix, budget, policy):
 
 
 def run_residual(args, policy, screen, metadata, invoked):
+    seed = getattr(args, "search_seed", SEED)
+    frontier_type = Frontier
+    if seed != SEED:
+        from full_menu_multiseed import registered_seed, seeded_frontier
+        registration = registered_seed(seed)
+        frontier_type = seeded_frontier(seed)
     verify_build(CLASSES, NORMALIZER, RELEASE)
     if (
         digest(CLASSES.parent / "build.json") != screen.protocol["verifier_sha256"]
@@ -214,7 +220,7 @@ def run_residual(args, policy, screen, metadata, invoked):
         cpu_draws_sha256=screen.summary["draws_sha256"],
         cpu_protocol_sha256=screen.summary["protocol_sha256"],
         cpu_budget=BUDGET,
-        seed=SEED,
+        seed=seed,
         model_metadata=metadata,
         source_sha256={p.name: digest(p) for p in sources},
         selection="Zero credited discoveries after every input completes its 32 CPU slots.",
@@ -238,6 +244,9 @@ def run_residual(args, policy, screen, metadata, invoked):
                         selection="Zero credited discoveries after the capped CPU screen and every eligible uncapped spelling.",
                         cadence="Five rounds of two probes and six mutations, then individual probes followed by three mutations.",
                         handoff="Carry all scored spellings and normalized keys from both CPU stages; resume from each input's own next ordinal.")
+    if seed != SEED:
+        protocol.update(allocation_seed=SEED, registered_protocol_sha256=registration,
+                        multiseed_runner_sha256=digest(ROOT / "scripts/full_menu_multiseed.py"))
     write_json(output / "protocol.json", protocol)
     counts, hits = Counter(), set()
     elapsed_gpu = 0.0
@@ -256,7 +265,7 @@ def run_residual(args, policy, screen, metadata, invoked):
             states = []
             for row in batch:
                 key = row["input_key"]
-                state = Frontier(row, screen.menus[key], screen.references[key], strict, norm, larger, True)
+                state = frontier_type(row, screen.menus[key], screen.references[key], strict, norm, larger, True)
                 handoff(state, screen.prefix[key], len(plans[key]), policy)
                 if screen.full_root and state.pool:
                     raise ValueError("Untried filtered root candidate after complete root screen")

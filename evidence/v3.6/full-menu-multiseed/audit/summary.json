@@ -1,0 +1,3159 @@
+{
+  "acgn": "444c4079f8b67f2d4940ed660662fef755d70487",
+  "arm_files": {
+    "7494/escape-all": {
+      "allocation.json": "6dd0d00ebb9434e4d90cf2f5fb6781c3af2ae9f7945946aaf066ef335ff1e525",
+      "draws.jsonl.gz": "fd7e65a10b6b594bf27fa9dc91e2d1a7177a734c7886f2422fe658a19c722dd2",
+      "prompt-audit.json": "1187093c29f57dd727b62d950d63366d455612851960c5654652dfdc9dc02936",
+      "protocol.json": "0cee50785ae17dbd74b3cf90ab093a08664f9a8ee22fdf1aef9959d7ec47cf77",
+      "summary.json": "a089823d1fbf91052d51eff45dd1be20d892d9fbb60b711c343981dd27834d9d"
+    },
+    "7494/rloo-all": {
+      "allocation.json": "6dd0d00ebb9434e4d90cf2f5fb6781c3af2ae9f7945946aaf066ef335ff1e525",
+      "draws.jsonl.gz": "3fb87eb54664fc26597d83289e34e14be5db2561d0140e404f4d16b8f138c819",
+      "prompt-audit.json": "59205084784f2e60c7d66fb51f07d4d5408247043b7a13ce76b29e1ed3260d26",
+      "protocol.json": "18d096ab55cb863f2d6fd548e1cb56a63a1067e7db6975d7e9fe12d9b549e1bf",
+      "summary.json": "07f663764846d9b8799507a0815ff32c493ee425a40fcfadcfa0caf696abf3f0"
+    },
+    "7495/escape-all": {
+      "allocation.json": "6dd0d00ebb9434e4d90cf2f5fb6781c3af2ae9f7945946aaf066ef335ff1e525",
+      "draws.jsonl.gz": "efdea8d779f4e637283ba9c8187b1e70e3bae8bea284060555b24171c1518477",
+      "prompt-audit.json": "7b4d6cfff3c6165078841361fd544812b70bc013467b05dfa1ce39daff62df50",
+      "protocol.json": "3fe31e99d1fabf129137d5c67dd8f75216e00139144ad81f848f67ec0087e49e",
+      "summary.json": "bfd199fa954c9a93908ea0756b2743f56c31cd646695b4e5078dc951458b9577"
+    },
+    "7495/rloo-all": {
+      "allocation.json": "6dd0d00ebb9434e4d90cf2f5fb6781c3af2ae9f7945946aaf066ef335ff1e525",
+      "draws.jsonl.gz": "869dc2aff104ab5ada514cc9471c17b3587a4016ecbb24dcb778e3537ad67a61",
+      "prompt-audit.json": "c59cca9c3c8912cca744390ca387d36e7c38203ee9cbffcc0bf1abd83a742cc5",
+      "protocol.json": "6b5203875aeb55793091db5ba9b5f5270bc82f51185ce805a4969c136af3d81a",
+      "summary.json": "e81d97e0e8e8854671fa9c922664d10ada0e4c69820bde7ad7524134aa8f23eb"
+    },
+    "7496/escape-all": {
+      "allocation.json": "6dd0d00ebb9434e4d90cf2f5fb6781c3af2ae9f7945946aaf066ef335ff1e525",
+      "draws.jsonl.gz": "87bb011b7b94663d414c09e0f236a79b3f366a11c0db0d67a18b0025a02cd342",
+      "prompt-audit.json": "d0e5719ff7a07161e81c814a3e8c3c170708f671b9b2611b7490b2364fa2c630",
+      "protocol.json": "34207afe7556bc1f867aa449379cf1560ede5825eca140959b9b9b69c06acf69",
+      "summary.json": "9767c4dfbddabc2c6ec73382b7461f2a7700e1cb8788a53c952bc5fc5d947da4"
+    },
+    "7496/rloo-all": {
+      "allocation.json": "6dd0d00ebb9434e4d90cf2f5fb6781c3af2ae9f7945946aaf066ef335ff1e525",
+      "draws.jsonl.gz": "407ac91abfb072040fb8a63012cfd36743ecf52d7f5704ea5c2d2e04c70c41e4",
+      "prompt-audit.json": "0f2638ef16444e3f0eb3356fa462a56949c3c29f931081f73b97c0d58e206dad",
+      "protocol.json": "426c25223490ac9d8f15b0e736cb94eadcfdb417181a96f48a133fb86d4c83e3",
+      "summary.json": "9476c8705c28cd43d30af4d6eb383e2fd37e423e842933a6a406a2c1c61d8356"
+    }
+  },
+  "arms": {
+    "7494/escape-all": {
+      "after_excluding_inconclusive_selected": {
+        "all": {
+          "coverage": 0.13054187192118227,
+          "discoveries": 309,
+          "hit_inputs": 53,
+          "inputs": 406,
+          "model_discoveries": 74,
+          "model_hit_inputs": 53,
+          "mutation_discoveries": 235,
+          "mutation_hit_inputs": 51,
+          "neural_outside_full_root_menu": 73,
+          "outside_full_root_menu": 308,
+          "uncovered_inputs": 353
+        },
+        "alloy4fun": {
+          "coverage": 0.1527777777777778,
+          "discoveries": 200,
+          "hit_inputs": 33,
+          "inputs": 216,
+          "model_discoveries": 46,
+          "model_hit_inputs": 33,
+          "mutation_discoveries": 154,
+          "mutation_hit_inputs": 33,
+          "neural_outside_full_root_menu": 45,
+          "outside_full_root_menu": 199,
+          "uncovered_inputs": 183
+        },
+        "synthetic": {
+          "coverage": 0.10526315789473684,
+          "discoveries": 109,
+          "hit_inputs": 20,
+          "inputs": 190,
+          "model_discoveries": 28,
+          "model_hit_inputs": 20,
+          "mutation_discoveries": 81,
+          "mutation_hit_inputs": 18,
+          "neural_outside_full_root_menu": 28,
+          "outside_full_root_menu": 109,
+          "uncovered_inputs": 170
+        }
+      },
+      "after_observed_counterexamples": {
+        "all": {
+          "coverage": 0.13054187192118227,
+          "discoveries": 309,
+          "hit_inputs": 53,
+          "inputs": 406,
+          "model_discoveries": 74,
+          "model_hit_inputs": 53,
+          "mutation_discoveries": 235,
+          "mutation_hit_inputs": 51,
+          "neural_outside_full_root_menu": 73,
+          "outside_full_root_menu": 308,
+          "uncovered_inputs": 353
+        },
+        "alloy4fun": {
+          "coverage": 0.1527777777777778,
+          "discoveries": 200,
+          "hit_inputs": 33,
+          "inputs": 216,
+          "model_discoveries": 46,
+          "model_hit_inputs": 33,
+          "mutation_discoveries": 154,
+          "mutation_hit_inputs": 33,
+          "neural_outside_full_root_menu": 45,
+          "outside_full_root_menu": 199,
+          "uncovered_inputs": 183
+        },
+        "synthetic": {
+          "coverage": 0.10526315789473684,
+          "discoveries": 109,
+          "hit_inputs": 20,
+          "inputs": 190,
+          "model_discoveries": 28,
+          "model_hit_inputs": 20,
+          "mutation_discoveries": 81,
+          "mutation_hit_inputs": 18,
+          "neural_outside_full_root_menu": 28,
+          "outside_full_root_menu": 109,
+          "uncovered_inputs": 170
+        }
+      },
+      "ancestry": {
+        "all": {
+          "hit_inputs_without_refuted_ancestor": 53,
+          "independently_surviving_with_refuted_ancestor": 0,
+          "survivors_without_refuted_ancestor": 309,
+          "with_refuted_ancestor": 15
+        },
+        "alloy4fun": {
+          "hit_inputs_without_refuted_ancestor": 33,
+          "independently_surviving_with_refuted_ancestor": 0,
+          "survivors_without_refuted_ancestor": 200,
+          "with_refuted_ancestor": 15
+        },
+        "synthetic": {
+          "hit_inputs_without_refuted_ancestor": 20,
+          "independently_surviving_with_refuted_ancestor": 0,
+          "survivors_without_refuted_ancestor": 109,
+          "with_refuted_ancestor": 0
+        }
+      },
+      "passed_all_stress_bounds_on_every_credited_surface": {
+        "all": {
+          "coverage": 0.0,
+          "discoveries": 0,
+          "hit_inputs": 0,
+          "inputs": 406,
+          "model_discoveries": 0,
+          "model_hit_inputs": 0,
+          "mutation_discoveries": 0,
+          "mutation_hit_inputs": 0,
+          "neural_outside_full_root_menu": 0,
+          "outside_full_root_menu": 0,
+          "uncovered_inputs": 406
+        },
+        "alloy4fun": {
+          "coverage": 0.0,
+          "discoveries": 0,
+          "hit_inputs": 0,
+          "inputs": 216,
+          "model_discoveries": 0,
+          "model_hit_inputs": 0,
+          "mutation_discoveries": 0,
+          "mutation_hit_inputs": 0,
+          "neural_outside_full_root_menu": 0,
+          "outside_full_root_menu": 0,
+          "uncovered_inputs": 216
+        },
+        "synthetic": {
+          "coverage": 0.0,
+          "discoveries": 0,
+          "hit_inputs": 0,
+          "inputs": 190,
+          "model_discoveries": 0,
+          "model_hit_inputs": 0,
+          "mutation_discoveries": 0,
+          "mutation_hit_inputs": 0,
+          "neural_outside_full_root_menu": 0,
+          "outside_full_root_menu": 0,
+          "uncovered_inputs": 190
+        }
+      },
+      "registered": {
+        "all": {
+          "coverage": 0.1354679802955665,
+          "discoveries": 326,
+          "hit_inputs": 55,
+          "inputs": 406,
+          "model_discoveries": 77,
+          "model_hit_inputs": 55,
+          "mutation_discoveries": 249,
+          "mutation_hit_inputs": 53,
+          "neural_outside_full_root_menu": 76,
+          "outside_full_root_menu": 325,
+          "uncovered_inputs": 351
+        },
+        "alloy4fun": {
+          "coverage": 0.16203703703703703,
+          "discoveries": 217,
+          "hit_inputs": 35,
+          "inputs": 216,
+          "model_discoveries": 49,
+          "model_hit_inputs": 35,
+          "mutation_discoveries": 168,
+          "mutation_hit_inputs": 35,
+          "neural_outside_full_root_menu": 48,
+          "outside_full_root_menu": 216,
+          "uncovered_inputs": 181
+        },
+        "synthetic": {
+          "coverage": 0.10526315789473684,
+          "discoveries": 109,
+          "hit_inputs": 20,
+          "inputs": 190,
+          "model_discoveries": 28,
+          "model_hit_inputs": 20,
+          "mutation_discoveries": 81,
+          "mutation_hit_inputs": 18,
+          "neural_outside_full_root_menu": 28,
+          "outside_full_root_menu": 109,
+          "uncovered_inputs": 170
+        }
+      },
+      "search": {
+        "all": {
+          "exact_neural_body_repeat_rate": 0.0,
+          "exact_neural_body_repeats": 0,
+          "neural_draws": 5192,
+          "neural_typed": 3318,
+          "normalized_repeats_among_typed_neural": 1209,
+          "slots": 20768,
+          "typed_neural_rate": 0.639060092449923,
+          "typed_neural_repeat_rate": 0.364376130198915
+        },
+        "alloy4fun": {
+          "exact_neural_body_repeat_rate": 0.0,
+          "exact_neural_body_repeats": 0,
+          "neural_draws": 2763,
+          "neural_typed": 1746,
+          "normalized_repeats_among_typed_neural": 590,
+          "slots": 11052,
+          "typed_neural_rate": 0.6319218241042345,
+          "typed_neural_repeat_rate": 0.33791523482245134
+        },
+        "synthetic": {
+          "exact_neural_body_repeat_rate": 0.0,
+          "exact_neural_body_repeats": 0,
+          "neural_draws": 2429,
+          "neural_typed": 1572,
+          "normalized_repeats_among_typed_neural": 619,
+          "slots": 9716,
+          "typed_neural_rate": 0.6471799094277481,
+          "typed_neural_repeat_rate": 0.393765903307888
+        }
+      },
+      "stress": {
+        "all": {
+          "by_scope_bitwidth": {
+            "16/4": {
+              "attempted": 17,
+              "sat_counterexample": 17,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            },
+            "8/3": {
+              "attempted": 17,
+              "sat_counterexample": 17,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            },
+            "8/4": {
+              "attempted": 17,
+              "sat_counterexample": 0,
+              "timeout": 0,
+              "unsat": 17,
+              "worker_failure": 0
+            }
+          },
+          "counterexample_surfaces": 17,
+          "credited_surfaces": 326,
+          "inconclusive_surfaces": 0,
+          "normalized_pairs": {
+            "counterexample": 17,
+            "outside_selection": 309
+          },
+          "outside_selection": 309,
+          "passed_all_stress_bounds": 0,
+          "surface_pooled_status_disagreements": 0,
+          "targeted_surfaces": 17
+        },
+        "alloy4fun": {
+          "by_scope_bitwidth": {
+            "16/4": {
+              "attempted": 17,
+              "sat_counterexample": 17,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            },
+            "8/3": {
+              "attempted": 17,
+              "sat_counterexample": 17,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            },
+            "8/4": {
+              "attempted": 17,
+              "sat_counterexample": 0,
+              "timeout": 0,
+              "unsat": 17,
+              "worker_failure": 0
+            }
+          },
+          "counterexample_surfaces": 17,
+          "credited_surfaces": 217,
+          "inconclusive_surfaces": 0,
+          "normalized_pairs": {
+            "counterexample": 17,
+            "outside_selection": 200
+          },
+          "outside_selection": 200,
+          "passed_all_stress_bounds": 0,
+          "surface_pooled_status_disagreements": 0,
+          "targeted_surfaces": 17
+        },
+        "synthetic": {
+          "by_scope_bitwidth": {
+            "16/4": {
+              "attempted": 0,
+              "sat_counterexample": 0,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            },
+            "8/3": {
+              "attempted": 0,
+              "sat_counterexample": 0,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            },
+            "8/4": {
+              "attempted": 0,
+              "sat_counterexample": 0,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            }
+          },
+          "counterexample_surfaces": 0,
+          "credited_surfaces": 109,
+          "inconclusive_surfaces": 0,
+          "normalized_pairs": {
+            "outside_selection": 109
+          },
+          "outside_selection": 109,
+          "passed_all_stress_bounds": 0,
+          "surface_pooled_status_disagreements": 0,
+          "targeted_surfaces": 0
+        }
+      }
+    },
+    "7494/rloo-all": {
+      "after_excluding_inconclusive_selected": {
+        "all": {
+          "coverage": 0.13793103448275862,
+          "discoveries": 313,
+          "hit_inputs": 56,
+          "inputs": 406,
+          "model_discoveries": 70,
+          "model_hit_inputs": 56,
+          "mutation_discoveries": 243,
+          "mutation_hit_inputs": 52,
+          "neural_outside_full_root_menu": 70,
+          "outside_full_root_menu": 313,
+          "uncovered_inputs": 350
+        },
+        "alloy4fun": {
+          "coverage": 0.18055555555555555,
+          "discoveries": 229,
+          "hit_inputs": 39,
+          "inputs": 216,
+          "model_discoveries": 48,
+          "model_hit_inputs": 39,
+          "mutation_discoveries": 181,
+          "mutation_hit_inputs": 37,
+          "neural_outside_full_root_menu": 48,
+          "outside_full_root_menu": 229,
+          "uncovered_inputs": 177
+        },
+        "synthetic": {
+          "coverage": 0.08947368421052632,
+          "discoveries": 84,
+          "hit_inputs": 17,
+          "inputs": 190,
+          "model_discoveries": 22,
+          "model_hit_inputs": 17,
+          "mutation_discoveries": 62,
+          "mutation_hit_inputs": 15,
+          "neural_outside_full_root_menu": 22,
+          "outside_full_root_menu": 84,
+          "uncovered_inputs": 173
+        }
+      },
+      "after_observed_counterexamples": {
+        "all": {
+          "coverage": 0.13793103448275862,
+          "discoveries": 313,
+          "hit_inputs": 56,
+          "inputs": 406,
+          "model_discoveries": 70,
+          "model_hit_inputs": 56,
+          "mutation_discoveries": 243,
+          "mutation_hit_inputs": 52,
+          "neural_outside_full_root_menu": 70,
+          "outside_full_root_menu": 313,
+          "uncovered_inputs": 350
+        },
+        "alloy4fun": {
+          "coverage": 0.18055555555555555,
+          "discoveries": 229,
+          "hit_inputs": 39,
+          "inputs": 216,
+          "model_discoveries": 48,
+          "model_hit_inputs": 39,
+          "mutation_discoveries": 181,
+          "mutation_hit_inputs": 37,
+          "neural_outside_full_root_menu": 48,
+          "outside_full_root_menu": 229,
+          "uncovered_inputs": 177
+        },
+        "synthetic": {
+          "coverage": 0.08947368421052632,
+          "discoveries": 84,
+          "hit_inputs": 17,
+          "inputs": 190,
+          "model_discoveries": 22,
+          "model_hit_inputs": 17,
+          "mutation_discoveries": 62,
+          "mutation_hit_inputs": 15,
+          "neural_outside_full_root_menu": 22,
+          "outside_full_root_menu": 84,
+          "uncovered_inputs": 173
+        }
+      },
+      "ancestry": {
+        "all": {
+          "hit_inputs_without_refuted_ancestor": 56,
+          "independently_surviving_with_refuted_ancestor": 0,
+          "survivors_without_refuted_ancestor": 313,
+          "with_refuted_ancestor": 21
+        },
+        "alloy4fun": {
+          "hit_inputs_without_refuted_ancestor": 39,
+          "independently_surviving_with_refuted_ancestor": 0,
+          "survivors_without_refuted_ancestor": 229,
+          "with_refuted_ancestor": 21
+        },
+        "synthetic": {
+          "hit_inputs_without_refuted_ancestor": 17,
+          "independently_surviving_with_refuted_ancestor": 0,
+          "survivors_without_refuted_ancestor": 84,
+          "with_refuted_ancestor": 0
+        }
+      },
+      "passed_all_stress_bounds_on_every_credited_surface": {
+        "all": {
+          "coverage": 0.0024630541871921183,
+          "discoveries": 1,
+          "hit_inputs": 1,
+          "inputs": 406,
+          "model_discoveries": 1,
+          "model_hit_inputs": 1,
+          "mutation_discoveries": 0,
+          "mutation_hit_inputs": 0,
+          "neural_outside_full_root_menu": 1,
+          "outside_full_root_menu": 1,
+          "uncovered_inputs": 405
+        },
+        "alloy4fun": {
+          "coverage": 0.0,
+          "discoveries": 0,
+          "hit_inputs": 0,
+          "inputs": 216,
+          "model_discoveries": 0,
+          "model_hit_inputs": 0,
+          "mutation_discoveries": 0,
+          "mutation_hit_inputs": 0,
+          "neural_outside_full_root_menu": 0,
+          "outside_full_root_menu": 0,
+          "uncovered_inputs": 216
+        },
+        "synthetic": {
+          "coverage": 0.005263157894736842,
+          "discoveries": 1,
+          "hit_inputs": 1,
+          "inputs": 190,
+          "model_discoveries": 1,
+          "model_hit_inputs": 1,
+          "mutation_discoveries": 0,
+          "mutation_hit_inputs": 0,
+          "neural_outside_full_root_menu": 1,
+          "outside_full_root_menu": 1,
+          "uncovered_inputs": 189
+        }
+      },
+      "registered": {
+        "all": {
+          "coverage": 0.14285714285714285,
+          "discoveries": 337,
+          "hit_inputs": 58,
+          "inputs": 406,
+          "model_discoveries": 72,
+          "model_hit_inputs": 58,
+          "mutation_discoveries": 265,
+          "mutation_hit_inputs": 55,
+          "neural_outside_full_root_menu": 72,
+          "outside_full_root_menu": 337,
+          "uncovered_inputs": 348
+        },
+        "alloy4fun": {
+          "coverage": 0.18981481481481483,
+          "discoveries": 252,
+          "hit_inputs": 41,
+          "inputs": 216,
+          "model_discoveries": 50,
+          "model_hit_inputs": 41,
+          "mutation_discoveries": 202,
+          "mutation_hit_inputs": 39,
+          "neural_outside_full_root_menu": 50,
+          "outside_full_root_menu": 252,
+          "uncovered_inputs": 175
+        },
+        "synthetic": {
+          "coverage": 0.08947368421052632,
+          "discoveries": 85,
+          "hit_inputs": 17,
+          "inputs": 190,
+          "model_discoveries": 22,
+          "model_hit_inputs": 17,
+          "mutation_discoveries": 63,
+          "mutation_hit_inputs": 16,
+          "neural_outside_full_root_menu": 22,
+          "outside_full_root_menu": 85,
+          "uncovered_inputs": 173
+        }
+      },
+      "search": {
+        "all": {
+          "exact_neural_body_repeat_rate": 0.0,
+          "exact_neural_body_repeats": 0,
+          "neural_draws": 5192,
+          "neural_typed": 3245,
+          "normalized_repeats_among_typed_neural": 1232,
+          "slots": 20768,
+          "typed_neural_rate": 0.625,
+          "typed_neural_repeat_rate": 0.37966101694915255
+        },
+        "alloy4fun": {
+          "exact_neural_body_repeat_rate": 0.0,
+          "exact_neural_body_repeats": 0,
+          "neural_draws": 2763,
+          "neural_typed": 1696,
+          "normalized_repeats_among_typed_neural": 608,
+          "slots": 11052,
+          "typed_neural_rate": 0.6138255519363012,
+          "typed_neural_repeat_rate": 0.3584905660377358
+        },
+        "synthetic": {
+          "exact_neural_body_repeat_rate": 0.0,
+          "exact_neural_body_repeats": 0,
+          "neural_draws": 2429,
+          "neural_typed": 1549,
+          "normalized_repeats_among_typed_neural": 624,
+          "slots": 9716,
+          "typed_neural_rate": 0.637710992177851,
+          "typed_neural_repeat_rate": 0.4028405422853454
+        }
+      },
+      "stress": {
+        "all": {
+          "by_scope_bitwidth": {
+            "16/4": {
+              "attempted": 25,
+              "sat_counterexample": 24,
+              "timeout": 0,
+              "unsat": 1,
+              "worker_failure": 0
+            },
+            "8/3": {
+              "attempted": 25,
+              "sat_counterexample": 24,
+              "timeout": 0,
+              "unsat": 1,
+              "worker_failure": 0
+            },
+            "8/4": {
+              "attempted": 25,
+              "sat_counterexample": 0,
+              "timeout": 0,
+              "unsat": 25,
+              "worker_failure": 0
+            }
+          },
+          "counterexample_surfaces": 24,
+          "credited_surfaces": 337,
+          "inconclusive_surfaces": 0,
+          "normalized_pairs": {
+            "counterexample": 24,
+            "outside_selection": 312,
+            "passed_all_stress_bounds": 1
+          },
+          "outside_selection": 312,
+          "passed_all_stress_bounds": 1,
+          "surface_pooled_status_disagreements": 0,
+          "targeted_surfaces": 25
+        },
+        "alloy4fun": {
+          "by_scope_bitwidth": {
+            "16/4": {
+              "attempted": 23,
+              "sat_counterexample": 23,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            },
+            "8/3": {
+              "attempted": 23,
+              "sat_counterexample": 23,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            },
+            "8/4": {
+              "attempted": 23,
+              "sat_counterexample": 0,
+              "timeout": 0,
+              "unsat": 23,
+              "worker_failure": 0
+            }
+          },
+          "counterexample_surfaces": 23,
+          "credited_surfaces": 252,
+          "inconclusive_surfaces": 0,
+          "normalized_pairs": {
+            "counterexample": 23,
+            "outside_selection": 229
+          },
+          "outside_selection": 229,
+          "passed_all_stress_bounds": 0,
+          "surface_pooled_status_disagreements": 0,
+          "targeted_surfaces": 23
+        },
+        "synthetic": {
+          "by_scope_bitwidth": {
+            "16/4": {
+              "attempted": 2,
+              "sat_counterexample": 1,
+              "timeout": 0,
+              "unsat": 1,
+              "worker_failure": 0
+            },
+            "8/3": {
+              "attempted": 2,
+              "sat_counterexample": 1,
+              "timeout": 0,
+              "unsat": 1,
+              "worker_failure": 0
+            },
+            "8/4": {
+              "attempted": 2,
+              "sat_counterexample": 0,
+              "timeout": 0,
+              "unsat": 2,
+              "worker_failure": 0
+            }
+          },
+          "counterexample_surfaces": 1,
+          "credited_surfaces": 85,
+          "inconclusive_surfaces": 0,
+          "normalized_pairs": {
+            "counterexample": 1,
+            "outside_selection": 83,
+            "passed_all_stress_bounds": 1
+          },
+          "outside_selection": 83,
+          "passed_all_stress_bounds": 1,
+          "surface_pooled_status_disagreements": 0,
+          "targeted_surfaces": 2
+        }
+      }
+    },
+    "7495/escape-all": {
+      "after_excluding_inconclusive_selected": {
+        "all": {
+          "coverage": 0.12561576354679804,
+          "discoveries": 264,
+          "hit_inputs": 51,
+          "inputs": 406,
+          "model_discoveries": 65,
+          "model_hit_inputs": 51,
+          "mutation_discoveries": 199,
+          "mutation_hit_inputs": 47,
+          "neural_outside_full_root_menu": 64,
+          "outside_full_root_menu": 263,
+          "uncovered_inputs": 355
+        },
+        "alloy4fun": {
+          "coverage": 0.1527777777777778,
+          "discoveries": 176,
+          "hit_inputs": 33,
+          "inputs": 216,
+          "model_discoveries": 40,
+          "model_hit_inputs": 33,
+          "mutation_discoveries": 136,
+          "mutation_hit_inputs": 31,
+          "neural_outside_full_root_menu": 39,
+          "outside_full_root_menu": 175,
+          "uncovered_inputs": 183
+        },
+        "synthetic": {
+          "coverage": 0.09473684210526316,
+          "discoveries": 88,
+          "hit_inputs": 18,
+          "inputs": 190,
+          "model_discoveries": 25,
+          "model_hit_inputs": 18,
+          "mutation_discoveries": 63,
+          "mutation_hit_inputs": 16,
+          "neural_outside_full_root_menu": 25,
+          "outside_full_root_menu": 88,
+          "uncovered_inputs": 172
+        }
+      },
+      "after_observed_counterexamples": {
+        "all": {
+          "coverage": 0.12561576354679804,
+          "discoveries": 264,
+          "hit_inputs": 51,
+          "inputs": 406,
+          "model_discoveries": 65,
+          "model_hit_inputs": 51,
+          "mutation_discoveries": 199,
+          "mutation_hit_inputs": 47,
+          "neural_outside_full_root_menu": 64,
+          "outside_full_root_menu": 263,
+          "uncovered_inputs": 355
+        },
+        "alloy4fun": {
+          "coverage": 0.1527777777777778,
+          "discoveries": 176,
+          "hit_inputs": 33,
+          "inputs": 216,
+          "model_discoveries": 40,
+          "model_hit_inputs": 33,
+          "mutation_discoveries": 136,
+          "mutation_hit_inputs": 31,
+          "neural_outside_full_root_menu": 39,
+          "outside_full_root_menu": 175,
+          "uncovered_inputs": 183
+        },
+        "synthetic": {
+          "coverage": 0.09473684210526316,
+          "discoveries": 88,
+          "hit_inputs": 18,
+          "inputs": 190,
+          "model_discoveries": 25,
+          "model_hit_inputs": 18,
+          "mutation_discoveries": 63,
+          "mutation_hit_inputs": 16,
+          "neural_outside_full_root_menu": 25,
+          "outside_full_root_menu": 88,
+          "uncovered_inputs": 172
+        }
+      },
+      "ancestry": {
+        "all": {
+          "hit_inputs_without_refuted_ancestor": 51,
+          "independently_surviving_with_refuted_ancestor": 0,
+          "survivors_without_refuted_ancestor": 264,
+          "with_refuted_ancestor": 18
+        },
+        "alloy4fun": {
+          "hit_inputs_without_refuted_ancestor": 33,
+          "independently_surviving_with_refuted_ancestor": 0,
+          "survivors_without_refuted_ancestor": 176,
+          "with_refuted_ancestor": 18
+        },
+        "synthetic": {
+          "hit_inputs_without_refuted_ancestor": 18,
+          "independently_surviving_with_refuted_ancestor": 0,
+          "survivors_without_refuted_ancestor": 88,
+          "with_refuted_ancestor": 0
+        }
+      },
+      "passed_all_stress_bounds_on_every_credited_surface": {
+        "all": {
+          "coverage": 0.0,
+          "discoveries": 0,
+          "hit_inputs": 0,
+          "inputs": 406,
+          "model_discoveries": 0,
+          "model_hit_inputs": 0,
+          "mutation_discoveries": 0,
+          "mutation_hit_inputs": 0,
+          "neural_outside_full_root_menu": 0,
+          "outside_full_root_menu": 0,
+          "uncovered_inputs": 406
+        },
+        "alloy4fun": {
+          "coverage": 0.0,
+          "discoveries": 0,
+          "hit_inputs": 0,
+          "inputs": 216,
+          "model_discoveries": 0,
+          "model_hit_inputs": 0,
+          "mutation_discoveries": 0,
+          "mutation_hit_inputs": 0,
+          "neural_outside_full_root_menu": 0,
+          "outside_full_root_menu": 0,
+          "uncovered_inputs": 216
+        },
+        "synthetic": {
+          "coverage": 0.0,
+          "discoveries": 0,
+          "hit_inputs": 0,
+          "inputs": 190,
+          "model_discoveries": 0,
+          "model_hit_inputs": 0,
+          "mutation_discoveries": 0,
+          "mutation_hit_inputs": 0,
+          "neural_outside_full_root_menu": 0,
+          "outside_full_root_menu": 0,
+          "uncovered_inputs": 190
+        }
+      },
+      "registered": {
+        "all": {
+          "coverage": 0.1330049261083744,
+          "discoveries": 285,
+          "hit_inputs": 54,
+          "inputs": 406,
+          "model_discoveries": 70,
+          "model_hit_inputs": 54,
+          "mutation_discoveries": 215,
+          "mutation_hit_inputs": 49,
+          "neural_outside_full_root_menu": 69,
+          "outside_full_root_menu": 284,
+          "uncovered_inputs": 352
+        },
+        "alloy4fun": {
+          "coverage": 0.16666666666666666,
+          "discoveries": 197,
+          "hit_inputs": 36,
+          "inputs": 216,
+          "model_discoveries": 45,
+          "model_hit_inputs": 36,
+          "mutation_discoveries": 152,
+          "mutation_hit_inputs": 33,
+          "neural_outside_full_root_menu": 44,
+          "outside_full_root_menu": 196,
+          "uncovered_inputs": 180
+        },
+        "synthetic": {
+          "coverage": 0.09473684210526316,
+          "discoveries": 88,
+          "hit_inputs": 18,
+          "inputs": 190,
+          "model_discoveries": 25,
+          "model_hit_inputs": 18,
+          "mutation_discoveries": 63,
+          "mutation_hit_inputs": 16,
+          "neural_outside_full_root_menu": 25,
+          "outside_full_root_menu": 88,
+          "uncovered_inputs": 172
+        }
+      },
+      "search": {
+        "all": {
+          "exact_neural_body_repeat_rate": 0.0,
+          "exact_neural_body_repeats": 0,
+          "neural_draws": 5192,
+          "neural_typed": 3274,
+          "normalized_repeats_among_typed_neural": 1180,
+          "slots": 20768,
+          "typed_neural_rate": 0.6305855161787365,
+          "typed_neural_repeat_rate": 0.3604153940134392
+        },
+        "alloy4fun": {
+          "exact_neural_body_repeat_rate": 0.0,
+          "exact_neural_body_repeats": 0,
+          "neural_draws": 2763,
+          "neural_typed": 1736,
+          "normalized_repeats_among_typed_neural": 574,
+          "slots": 11052,
+          "typed_neural_rate": 0.6283025696706478,
+          "typed_neural_repeat_rate": 0.33064516129032256
+        },
+        "synthetic": {
+          "exact_neural_body_repeat_rate": 0.0,
+          "exact_neural_body_repeats": 0,
+          "neural_draws": 2429,
+          "neural_typed": 1538,
+          "normalized_repeats_among_typed_neural": 606,
+          "slots": 9716,
+          "typed_neural_rate": 0.6331823795800741,
+          "typed_neural_repeat_rate": 0.3940182054616385
+        }
+      },
+      "stress": {
+        "all": {
+          "by_scope_bitwidth": {
+            "16/4": {
+              "attempted": 21,
+              "sat_counterexample": 21,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            },
+            "8/3": {
+              "attempted": 21,
+              "sat_counterexample": 21,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            },
+            "8/4": {
+              "attempted": 21,
+              "sat_counterexample": 3,
+              "timeout": 0,
+              "unsat": 18,
+              "worker_failure": 0
+            }
+          },
+          "counterexample_surfaces": 21,
+          "credited_surfaces": 285,
+          "inconclusive_surfaces": 0,
+          "normalized_pairs": {
+            "counterexample": 21,
+            "outside_selection": 264
+          },
+          "outside_selection": 264,
+          "passed_all_stress_bounds": 0,
+          "surface_pooled_status_disagreements": 0,
+          "targeted_surfaces": 21
+        },
+        "alloy4fun": {
+          "by_scope_bitwidth": {
+            "16/4": {
+              "attempted": 21,
+              "sat_counterexample": 21,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            },
+            "8/3": {
+              "attempted": 21,
+              "sat_counterexample": 21,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            },
+            "8/4": {
+              "attempted": 21,
+              "sat_counterexample": 3,
+              "timeout": 0,
+              "unsat": 18,
+              "worker_failure": 0
+            }
+          },
+          "counterexample_surfaces": 21,
+          "credited_surfaces": 197,
+          "inconclusive_surfaces": 0,
+          "normalized_pairs": {
+            "counterexample": 21,
+            "outside_selection": 176
+          },
+          "outside_selection": 176,
+          "passed_all_stress_bounds": 0,
+          "surface_pooled_status_disagreements": 0,
+          "targeted_surfaces": 21
+        },
+        "synthetic": {
+          "by_scope_bitwidth": {
+            "16/4": {
+              "attempted": 0,
+              "sat_counterexample": 0,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            },
+            "8/3": {
+              "attempted": 0,
+              "sat_counterexample": 0,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            },
+            "8/4": {
+              "attempted": 0,
+              "sat_counterexample": 0,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            }
+          },
+          "counterexample_surfaces": 0,
+          "credited_surfaces": 88,
+          "inconclusive_surfaces": 0,
+          "normalized_pairs": {
+            "outside_selection": 88
+          },
+          "outside_selection": 88,
+          "passed_all_stress_bounds": 0,
+          "surface_pooled_status_disagreements": 0,
+          "targeted_surfaces": 0
+        }
+      }
+    },
+    "7495/rloo-all": {
+      "after_excluding_inconclusive_selected": {
+        "all": {
+          "coverage": 0.12561576354679804,
+          "discoveries": 292,
+          "hit_inputs": 51,
+          "inputs": 406,
+          "model_discoveries": 68,
+          "model_hit_inputs": 51,
+          "mutation_discoveries": 224,
+          "mutation_hit_inputs": 47,
+          "neural_outside_full_root_menu": 67,
+          "outside_full_root_menu": 291,
+          "uncovered_inputs": 355
+        },
+        "alloy4fun": {
+          "coverage": 0.16666666666666666,
+          "discoveries": 201,
+          "hit_inputs": 36,
+          "inputs": 216,
+          "model_discoveries": 48,
+          "model_hit_inputs": 36,
+          "mutation_discoveries": 153,
+          "mutation_hit_inputs": 34,
+          "neural_outside_full_root_menu": 47,
+          "outside_full_root_menu": 200,
+          "uncovered_inputs": 180
+        },
+        "synthetic": {
+          "coverage": 0.07894736842105263,
+          "discoveries": 91,
+          "hit_inputs": 15,
+          "inputs": 190,
+          "model_discoveries": 20,
+          "model_hit_inputs": 15,
+          "mutation_discoveries": 71,
+          "mutation_hit_inputs": 13,
+          "neural_outside_full_root_menu": 20,
+          "outside_full_root_menu": 91,
+          "uncovered_inputs": 175
+        }
+      },
+      "after_observed_counterexamples": {
+        "all": {
+          "coverage": 0.12561576354679804,
+          "discoveries": 292,
+          "hit_inputs": 51,
+          "inputs": 406,
+          "model_discoveries": 68,
+          "model_hit_inputs": 51,
+          "mutation_discoveries": 224,
+          "mutation_hit_inputs": 47,
+          "neural_outside_full_root_menu": 67,
+          "outside_full_root_menu": 291,
+          "uncovered_inputs": 355
+        },
+        "alloy4fun": {
+          "coverage": 0.16666666666666666,
+          "discoveries": 201,
+          "hit_inputs": 36,
+          "inputs": 216,
+          "model_discoveries": 48,
+          "model_hit_inputs": 36,
+          "mutation_discoveries": 153,
+          "mutation_hit_inputs": 34,
+          "neural_outside_full_root_menu": 47,
+          "outside_full_root_menu": 200,
+          "uncovered_inputs": 180
+        },
+        "synthetic": {
+          "coverage": 0.07894736842105263,
+          "discoveries": 91,
+          "hit_inputs": 15,
+          "inputs": 190,
+          "model_discoveries": 20,
+          "model_hit_inputs": 15,
+          "mutation_discoveries": 71,
+          "mutation_hit_inputs": 13,
+          "neural_outside_full_root_menu": 20,
+          "outside_full_root_menu": 91,
+          "uncovered_inputs": 175
+        }
+      },
+      "ancestry": {
+        "all": {
+          "hit_inputs_without_refuted_ancestor": 51,
+          "independently_surviving_with_refuted_ancestor": 0,
+          "survivors_without_refuted_ancestor": 292,
+          "with_refuted_ancestor": 1
+        },
+        "alloy4fun": {
+          "hit_inputs_without_refuted_ancestor": 36,
+          "independently_surviving_with_refuted_ancestor": 0,
+          "survivors_without_refuted_ancestor": 201,
+          "with_refuted_ancestor": 1
+        },
+        "synthetic": {
+          "hit_inputs_without_refuted_ancestor": 15,
+          "independently_surviving_with_refuted_ancestor": 0,
+          "survivors_without_refuted_ancestor": 91,
+          "with_refuted_ancestor": 0
+        }
+      },
+      "passed_all_stress_bounds_on_every_credited_surface": {
+        "all": {
+          "coverage": 0.0,
+          "discoveries": 0,
+          "hit_inputs": 0,
+          "inputs": 406,
+          "model_discoveries": 0,
+          "model_hit_inputs": 0,
+          "mutation_discoveries": 0,
+          "mutation_hit_inputs": 0,
+          "neural_outside_full_root_menu": 0,
+          "outside_full_root_menu": 0,
+          "uncovered_inputs": 406
+        },
+        "alloy4fun": {
+          "coverage": 0.0,
+          "discoveries": 0,
+          "hit_inputs": 0,
+          "inputs": 216,
+          "model_discoveries": 0,
+          "model_hit_inputs": 0,
+          "mutation_discoveries": 0,
+          "mutation_hit_inputs": 0,
+          "neural_outside_full_root_menu": 0,
+          "outside_full_root_menu": 0,
+          "uncovered_inputs": 216
+        },
+        "synthetic": {
+          "coverage": 0.0,
+          "discoveries": 0,
+          "hit_inputs": 0,
+          "inputs": 190,
+          "model_discoveries": 0,
+          "model_hit_inputs": 0,
+          "mutation_discoveries": 0,
+          "mutation_hit_inputs": 0,
+          "neural_outside_full_root_menu": 0,
+          "outside_full_root_menu": 0,
+          "uncovered_inputs": 190
+        }
+      },
+      "registered": {
+        "all": {
+          "coverage": 0.12807881773399016,
+          "discoveries": 294,
+          "hit_inputs": 52,
+          "inputs": 406,
+          "model_discoveries": 69,
+          "model_hit_inputs": 52,
+          "mutation_discoveries": 225,
+          "mutation_hit_inputs": 48,
+          "neural_outside_full_root_menu": 68,
+          "outside_full_root_menu": 293,
+          "uncovered_inputs": 354
+        },
+        "alloy4fun": {
+          "coverage": 0.1712962962962963,
+          "discoveries": 203,
+          "hit_inputs": 37,
+          "inputs": 216,
+          "model_discoveries": 49,
+          "model_hit_inputs": 37,
+          "mutation_discoveries": 154,
+          "mutation_hit_inputs": 35,
+          "neural_outside_full_root_menu": 48,
+          "outside_full_root_menu": 202,
+          "uncovered_inputs": 179
+        },
+        "synthetic": {
+          "coverage": 0.07894736842105263,
+          "discoveries": 91,
+          "hit_inputs": 15,
+          "inputs": 190,
+          "model_discoveries": 20,
+          "model_hit_inputs": 15,
+          "mutation_discoveries": 71,
+          "mutation_hit_inputs": 13,
+          "neural_outside_full_root_menu": 20,
+          "outside_full_root_menu": 91,
+          "uncovered_inputs": 175
+        }
+      },
+      "search": {
+        "all": {
+          "exact_neural_body_repeat_rate": 0.0,
+          "exact_neural_body_repeats": 0,
+          "neural_draws": 5192,
+          "neural_typed": 3263,
+          "normalized_repeats_among_typed_neural": 1216,
+          "slots": 20768,
+          "typed_neural_rate": 0.6284668721109399,
+          "typed_neural_repeat_rate": 0.37266319338032483
+        },
+        "alloy4fun": {
+          "exact_neural_body_repeat_rate": 0.0,
+          "exact_neural_body_repeats": 0,
+          "neural_draws": 2763,
+          "neural_typed": 1736,
+          "normalized_repeats_among_typed_neural": 600,
+          "slots": 11052,
+          "typed_neural_rate": 0.6283025696706478,
+          "typed_neural_repeat_rate": 0.3456221198156682
+        },
+        "synthetic": {
+          "exact_neural_body_repeat_rate": 0.0,
+          "exact_neural_body_repeats": 0,
+          "neural_draws": 2429,
+          "neural_typed": 1527,
+          "normalized_repeats_among_typed_neural": 616,
+          "slots": 9716,
+          "typed_neural_rate": 0.6286537669822972,
+          "typed_neural_repeat_rate": 0.4034053700065488
+        }
+      },
+      "stress": {
+        "all": {
+          "by_scope_bitwidth": {
+            "16/4": {
+              "attempted": 2,
+              "sat_counterexample": 2,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            },
+            "8/3": {
+              "attempted": 2,
+              "sat_counterexample": 2,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            },
+            "8/4": {
+              "attempted": 2,
+              "sat_counterexample": 2,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            }
+          },
+          "counterexample_surfaces": 2,
+          "credited_surfaces": 294,
+          "inconclusive_surfaces": 0,
+          "normalized_pairs": {
+            "counterexample": 2,
+            "outside_selection": 292
+          },
+          "outside_selection": 292,
+          "passed_all_stress_bounds": 0,
+          "surface_pooled_status_disagreements": 0,
+          "targeted_surfaces": 2
+        },
+        "alloy4fun": {
+          "by_scope_bitwidth": {
+            "16/4": {
+              "attempted": 2,
+              "sat_counterexample": 2,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            },
+            "8/3": {
+              "attempted": 2,
+              "sat_counterexample": 2,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            },
+            "8/4": {
+              "attempted": 2,
+              "sat_counterexample": 2,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            }
+          },
+          "counterexample_surfaces": 2,
+          "credited_surfaces": 203,
+          "inconclusive_surfaces": 0,
+          "normalized_pairs": {
+            "counterexample": 2,
+            "outside_selection": 201
+          },
+          "outside_selection": 201,
+          "passed_all_stress_bounds": 0,
+          "surface_pooled_status_disagreements": 0,
+          "targeted_surfaces": 2
+        },
+        "synthetic": {
+          "by_scope_bitwidth": {
+            "16/4": {
+              "attempted": 0,
+              "sat_counterexample": 0,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            },
+            "8/3": {
+              "attempted": 0,
+              "sat_counterexample": 0,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            },
+            "8/4": {
+              "attempted": 0,
+              "sat_counterexample": 0,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            }
+          },
+          "counterexample_surfaces": 0,
+          "credited_surfaces": 91,
+          "inconclusive_surfaces": 0,
+          "normalized_pairs": {
+            "outside_selection": 91
+          },
+          "outside_selection": 91,
+          "passed_all_stress_bounds": 0,
+          "surface_pooled_status_disagreements": 0,
+          "targeted_surfaces": 0
+        }
+      }
+    },
+    "7496/escape-all": {
+      "after_excluding_inconclusive_selected": {
+        "all": {
+          "coverage": 0.12315270935960591,
+          "discoveries": 320,
+          "hit_inputs": 50,
+          "inputs": 406,
+          "model_discoveries": 70,
+          "model_hit_inputs": 50,
+          "mutation_discoveries": 250,
+          "mutation_hit_inputs": 50,
+          "neural_outside_full_root_menu": 70,
+          "outside_full_root_menu": 320,
+          "uncovered_inputs": 356
+        },
+        "alloy4fun": {
+          "coverage": 0.14814814814814814,
+          "discoveries": 204,
+          "hit_inputs": 32,
+          "inputs": 216,
+          "model_discoveries": 42,
+          "model_hit_inputs": 32,
+          "mutation_discoveries": 162,
+          "mutation_hit_inputs": 32,
+          "neural_outside_full_root_menu": 42,
+          "outside_full_root_menu": 204,
+          "uncovered_inputs": 184
+        },
+        "synthetic": {
+          "coverage": 0.09473684210526316,
+          "discoveries": 116,
+          "hit_inputs": 18,
+          "inputs": 190,
+          "model_discoveries": 28,
+          "model_hit_inputs": 18,
+          "mutation_discoveries": 88,
+          "mutation_hit_inputs": 18,
+          "neural_outside_full_root_menu": 28,
+          "outside_full_root_menu": 116,
+          "uncovered_inputs": 172
+        }
+      },
+      "after_observed_counterexamples": {
+        "all": {
+          "coverage": 0.12315270935960591,
+          "discoveries": 320,
+          "hit_inputs": 50,
+          "inputs": 406,
+          "model_discoveries": 70,
+          "model_hit_inputs": 50,
+          "mutation_discoveries": 250,
+          "mutation_hit_inputs": 50,
+          "neural_outside_full_root_menu": 70,
+          "outside_full_root_menu": 320,
+          "uncovered_inputs": 356
+        },
+        "alloy4fun": {
+          "coverage": 0.14814814814814814,
+          "discoveries": 204,
+          "hit_inputs": 32,
+          "inputs": 216,
+          "model_discoveries": 42,
+          "model_hit_inputs": 32,
+          "mutation_discoveries": 162,
+          "mutation_hit_inputs": 32,
+          "neural_outside_full_root_menu": 42,
+          "outside_full_root_menu": 204,
+          "uncovered_inputs": 184
+        },
+        "synthetic": {
+          "coverage": 0.09473684210526316,
+          "discoveries": 116,
+          "hit_inputs": 18,
+          "inputs": 190,
+          "model_discoveries": 28,
+          "model_hit_inputs": 18,
+          "mutation_discoveries": 88,
+          "mutation_hit_inputs": 18,
+          "neural_outside_full_root_menu": 28,
+          "outside_full_root_menu": 116,
+          "uncovered_inputs": 172
+        }
+      },
+      "ancestry": {
+        "all": {
+          "hit_inputs_without_refuted_ancestor": 50,
+          "independently_surviving_with_refuted_ancestor": 0,
+          "survivors_without_refuted_ancestor": 320,
+          "with_refuted_ancestor": 49
+        },
+        "alloy4fun": {
+          "hit_inputs_without_refuted_ancestor": 32,
+          "independently_surviving_with_refuted_ancestor": 0,
+          "survivors_without_refuted_ancestor": 204,
+          "with_refuted_ancestor": 45
+        },
+        "synthetic": {
+          "hit_inputs_without_refuted_ancestor": 18,
+          "independently_surviving_with_refuted_ancestor": 0,
+          "survivors_without_refuted_ancestor": 116,
+          "with_refuted_ancestor": 4
+        }
+      },
+      "passed_all_stress_bounds_on_every_credited_surface": {
+        "all": {
+          "coverage": 0.0,
+          "discoveries": 0,
+          "hit_inputs": 0,
+          "inputs": 406,
+          "model_discoveries": 0,
+          "model_hit_inputs": 0,
+          "mutation_discoveries": 0,
+          "mutation_hit_inputs": 0,
+          "neural_outside_full_root_menu": 0,
+          "outside_full_root_menu": 0,
+          "uncovered_inputs": 406
+        },
+        "alloy4fun": {
+          "coverage": 0.0,
+          "discoveries": 0,
+          "hit_inputs": 0,
+          "inputs": 216,
+          "model_discoveries": 0,
+          "model_hit_inputs": 0,
+          "mutation_discoveries": 0,
+          "mutation_hit_inputs": 0,
+          "neural_outside_full_root_menu": 0,
+          "outside_full_root_menu": 0,
+          "uncovered_inputs": 216
+        },
+        "synthetic": {
+          "coverage": 0.0,
+          "discoveries": 0,
+          "hit_inputs": 0,
+          "inputs": 190,
+          "model_discoveries": 0,
+          "model_hit_inputs": 0,
+          "mutation_discoveries": 0,
+          "mutation_hit_inputs": 0,
+          "neural_outside_full_root_menu": 0,
+          "outside_full_root_menu": 0,
+          "uncovered_inputs": 190
+        }
+      },
+      "registered": {
+        "all": {
+          "coverage": 0.1330049261083744,
+          "discoveries": 373,
+          "hit_inputs": 54,
+          "inputs": 406,
+          "model_discoveries": 79,
+          "model_hit_inputs": 54,
+          "mutation_discoveries": 294,
+          "mutation_hit_inputs": 54,
+          "neural_outside_full_root_menu": 79,
+          "outside_full_root_menu": 373,
+          "uncovered_inputs": 352
+        },
+        "alloy4fun": {
+          "coverage": 0.16203703703703703,
+          "discoveries": 252,
+          "hit_inputs": 35,
+          "inputs": 216,
+          "model_discoveries": 50,
+          "model_hit_inputs": 35,
+          "mutation_discoveries": 202,
+          "mutation_hit_inputs": 35,
+          "neural_outside_full_root_menu": 50,
+          "outside_full_root_menu": 252,
+          "uncovered_inputs": 181
+        },
+        "synthetic": {
+          "coverage": 0.1,
+          "discoveries": 121,
+          "hit_inputs": 19,
+          "inputs": 190,
+          "model_discoveries": 29,
+          "model_hit_inputs": 19,
+          "mutation_discoveries": 92,
+          "mutation_hit_inputs": 19,
+          "neural_outside_full_root_menu": 29,
+          "outside_full_root_menu": 121,
+          "uncovered_inputs": 171
+        }
+      },
+      "search": {
+        "all": {
+          "exact_neural_body_repeat_rate": 0.0,
+          "exact_neural_body_repeats": 0,
+          "neural_draws": 5192,
+          "neural_typed": 3300,
+          "normalized_repeats_among_typed_neural": 1225,
+          "slots": 20768,
+          "typed_neural_rate": 0.635593220338983,
+          "typed_neural_repeat_rate": 0.3712121212121212
+        },
+        "alloy4fun": {
+          "exact_neural_body_repeat_rate": 0.0,
+          "exact_neural_body_repeats": 0,
+          "neural_draws": 2763,
+          "neural_typed": 1719,
+          "normalized_repeats_among_typed_neural": 573,
+          "slots": 11052,
+          "typed_neural_rate": 0.6221498371335505,
+          "typed_neural_repeat_rate": 0.3333333333333333
+        },
+        "synthetic": {
+          "exact_neural_body_repeat_rate": 0.0,
+          "exact_neural_body_repeats": 0,
+          "neural_draws": 2429,
+          "neural_typed": 1581,
+          "normalized_repeats_among_typed_neural": 652,
+          "slots": 9716,
+          "typed_neural_rate": 0.6508851379168382,
+          "typed_neural_repeat_rate": 0.41239721695129666
+        }
+      },
+      "stress": {
+        "all": {
+          "by_scope_bitwidth": {
+            "16/4": {
+              "attempted": 53,
+              "sat_counterexample": 53,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            },
+            "8/3": {
+              "attempted": 53,
+              "sat_counterexample": 53,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            },
+            "8/4": {
+              "attempted": 53,
+              "sat_counterexample": 17,
+              "timeout": 0,
+              "unsat": 36,
+              "worker_failure": 0
+            }
+          },
+          "counterexample_surfaces": 53,
+          "credited_surfaces": 373,
+          "inconclusive_surfaces": 0,
+          "normalized_pairs": {
+            "counterexample": 53,
+            "outside_selection": 320
+          },
+          "outside_selection": 320,
+          "passed_all_stress_bounds": 0,
+          "surface_pooled_status_disagreements": 0,
+          "targeted_surfaces": 53
+        },
+        "alloy4fun": {
+          "by_scope_bitwidth": {
+            "16/4": {
+              "attempted": 48,
+              "sat_counterexample": 48,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            },
+            "8/3": {
+              "attempted": 48,
+              "sat_counterexample": 48,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            },
+            "8/4": {
+              "attempted": 48,
+              "sat_counterexample": 12,
+              "timeout": 0,
+              "unsat": 36,
+              "worker_failure": 0
+            }
+          },
+          "counterexample_surfaces": 48,
+          "credited_surfaces": 252,
+          "inconclusive_surfaces": 0,
+          "normalized_pairs": {
+            "counterexample": 48,
+            "outside_selection": 204
+          },
+          "outside_selection": 204,
+          "passed_all_stress_bounds": 0,
+          "surface_pooled_status_disagreements": 0,
+          "targeted_surfaces": 48
+        },
+        "synthetic": {
+          "by_scope_bitwidth": {
+            "16/4": {
+              "attempted": 5,
+              "sat_counterexample": 5,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            },
+            "8/3": {
+              "attempted": 5,
+              "sat_counterexample": 5,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            },
+            "8/4": {
+              "attempted": 5,
+              "sat_counterexample": 5,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            }
+          },
+          "counterexample_surfaces": 5,
+          "credited_surfaces": 121,
+          "inconclusive_surfaces": 0,
+          "normalized_pairs": {
+            "counterexample": 5,
+            "outside_selection": 116
+          },
+          "outside_selection": 116,
+          "passed_all_stress_bounds": 0,
+          "surface_pooled_status_disagreements": 0,
+          "targeted_surfaces": 5
+        }
+      }
+    },
+    "7496/rloo-all": {
+      "after_excluding_inconclusive_selected": {
+        "all": {
+          "coverage": 0.11330049261083744,
+          "discoveries": 271,
+          "hit_inputs": 46,
+          "inputs": 406,
+          "model_discoveries": 68,
+          "model_hit_inputs": 46,
+          "mutation_discoveries": 203,
+          "mutation_hit_inputs": 44,
+          "neural_outside_full_root_menu": 67,
+          "outside_full_root_menu": 270,
+          "uncovered_inputs": 360
+        },
+        "alloy4fun": {
+          "coverage": 0.1388888888888889,
+          "discoveries": 191,
+          "hit_inputs": 30,
+          "inputs": 216,
+          "model_discoveries": 45,
+          "model_hit_inputs": 30,
+          "mutation_discoveries": 146,
+          "mutation_hit_inputs": 29,
+          "neural_outside_full_root_menu": 44,
+          "outside_full_root_menu": 190,
+          "uncovered_inputs": 186
+        },
+        "synthetic": {
+          "coverage": 0.08421052631578947,
+          "discoveries": 80,
+          "hit_inputs": 16,
+          "inputs": 190,
+          "model_discoveries": 23,
+          "model_hit_inputs": 16,
+          "mutation_discoveries": 57,
+          "mutation_hit_inputs": 15,
+          "neural_outside_full_root_menu": 23,
+          "outside_full_root_menu": 80,
+          "uncovered_inputs": 174
+        }
+      },
+      "after_observed_counterexamples": {
+        "all": {
+          "coverage": 0.11330049261083744,
+          "discoveries": 271,
+          "hit_inputs": 46,
+          "inputs": 406,
+          "model_discoveries": 68,
+          "model_hit_inputs": 46,
+          "mutation_discoveries": 203,
+          "mutation_hit_inputs": 44,
+          "neural_outside_full_root_menu": 67,
+          "outside_full_root_menu": 270,
+          "uncovered_inputs": 360
+        },
+        "alloy4fun": {
+          "coverage": 0.1388888888888889,
+          "discoveries": 191,
+          "hit_inputs": 30,
+          "inputs": 216,
+          "model_discoveries": 45,
+          "model_hit_inputs": 30,
+          "mutation_discoveries": 146,
+          "mutation_hit_inputs": 29,
+          "neural_outside_full_root_menu": 44,
+          "outside_full_root_menu": 190,
+          "uncovered_inputs": 186
+        },
+        "synthetic": {
+          "coverage": 0.08421052631578947,
+          "discoveries": 80,
+          "hit_inputs": 16,
+          "inputs": 190,
+          "model_discoveries": 23,
+          "model_hit_inputs": 16,
+          "mutation_discoveries": 57,
+          "mutation_hit_inputs": 15,
+          "neural_outside_full_root_menu": 23,
+          "outside_full_root_menu": 80,
+          "uncovered_inputs": 174
+        }
+      },
+      "ancestry": {
+        "all": {
+          "hit_inputs_without_refuted_ancestor": 46,
+          "independently_surviving_with_refuted_ancestor": 0,
+          "survivors_without_refuted_ancestor": 271,
+          "with_refuted_ancestor": 42
+        },
+        "alloy4fun": {
+          "hit_inputs_without_refuted_ancestor": 30,
+          "independently_surviving_with_refuted_ancestor": 0,
+          "survivors_without_refuted_ancestor": 191,
+          "with_refuted_ancestor": 28
+        },
+        "synthetic": {
+          "hit_inputs_without_refuted_ancestor": 16,
+          "independently_surviving_with_refuted_ancestor": 0,
+          "survivors_without_refuted_ancestor": 80,
+          "with_refuted_ancestor": 14
+        }
+      },
+      "passed_all_stress_bounds_on_every_credited_surface": {
+        "all": {
+          "coverage": 0.0,
+          "discoveries": 0,
+          "hit_inputs": 0,
+          "inputs": 406,
+          "model_discoveries": 0,
+          "model_hit_inputs": 0,
+          "mutation_discoveries": 0,
+          "mutation_hit_inputs": 0,
+          "neural_outside_full_root_menu": 0,
+          "outside_full_root_menu": 0,
+          "uncovered_inputs": 406
+        },
+        "alloy4fun": {
+          "coverage": 0.0,
+          "discoveries": 0,
+          "hit_inputs": 0,
+          "inputs": 216,
+          "model_discoveries": 0,
+          "model_hit_inputs": 0,
+          "mutation_discoveries": 0,
+          "mutation_hit_inputs": 0,
+          "neural_outside_full_root_menu": 0,
+          "outside_full_root_menu": 0,
+          "uncovered_inputs": 216
+        },
+        "synthetic": {
+          "coverage": 0.0,
+          "discoveries": 0,
+          "hit_inputs": 0,
+          "inputs": 190,
+          "model_discoveries": 0,
+          "model_hit_inputs": 0,
+          "mutation_discoveries": 0,
+          "mutation_hit_inputs": 0,
+          "neural_outside_full_root_menu": 0,
+          "outside_full_root_menu": 0,
+          "uncovered_inputs": 190
+        }
+      },
+      "registered": {
+        "all": {
+          "coverage": 0.12315270935960591,
+          "discoveries": 317,
+          "hit_inputs": 50,
+          "inputs": 406,
+          "model_discoveries": 74,
+          "model_hit_inputs": 50,
+          "mutation_discoveries": 243,
+          "mutation_hit_inputs": 48,
+          "neural_outside_full_root_menu": 73,
+          "outside_full_root_menu": 316,
+          "uncovered_inputs": 356
+        },
+        "alloy4fun": {
+          "coverage": 0.14814814814814814,
+          "discoveries": 221,
+          "hit_inputs": 32,
+          "inputs": 216,
+          "model_discoveries": 49,
+          "model_hit_inputs": 32,
+          "mutation_discoveries": 172,
+          "mutation_hit_inputs": 31,
+          "neural_outside_full_root_menu": 48,
+          "outside_full_root_menu": 220,
+          "uncovered_inputs": 184
+        },
+        "synthetic": {
+          "coverage": 0.09473684210526316,
+          "discoveries": 96,
+          "hit_inputs": 18,
+          "inputs": 190,
+          "model_discoveries": 25,
+          "model_hit_inputs": 18,
+          "mutation_discoveries": 71,
+          "mutation_hit_inputs": 17,
+          "neural_outside_full_root_menu": 25,
+          "outside_full_root_menu": 96,
+          "uncovered_inputs": 172
+        }
+      },
+      "search": {
+        "all": {
+          "exact_neural_body_repeat_rate": 0.0,
+          "exact_neural_body_repeats": 0,
+          "neural_draws": 5192,
+          "neural_typed": 3250,
+          "normalized_repeats_among_typed_neural": 1267,
+          "slots": 20768,
+          "typed_neural_rate": 0.6259630200308166,
+          "typed_neural_repeat_rate": 0.38984615384615384
+        },
+        "alloy4fun": {
+          "exact_neural_body_repeat_rate": 0.0,
+          "exact_neural_body_repeats": 0,
+          "neural_draws": 2763,
+          "neural_typed": 1665,
+          "normalized_repeats_among_typed_neural": 579,
+          "slots": 11052,
+          "typed_neural_rate": 0.6026058631921825,
+          "typed_neural_repeat_rate": 0.34774774774774775
+        },
+        "synthetic": {
+          "exact_neural_body_repeat_rate": 0.0,
+          "exact_neural_body_repeats": 0,
+          "neural_draws": 2429,
+          "neural_typed": 1585,
+          "normalized_repeats_among_typed_neural": 688,
+          "slots": 9716,
+          "typed_neural_rate": 0.6525319061342116,
+          "typed_neural_repeat_rate": 0.4340694006309148
+        }
+      },
+      "stress": {
+        "all": {
+          "by_scope_bitwidth": {
+            "16/4": {
+              "attempted": 46,
+              "sat_counterexample": 46,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            },
+            "8/3": {
+              "attempted": 46,
+              "sat_counterexample": 46,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            },
+            "8/4": {
+              "attempted": 46,
+              "sat_counterexample": 29,
+              "timeout": 0,
+              "unsat": 17,
+              "worker_failure": 0
+            }
+          },
+          "counterexample_surfaces": 46,
+          "credited_surfaces": 317,
+          "inconclusive_surfaces": 0,
+          "normalized_pairs": {
+            "counterexample": 46,
+            "outside_selection": 271
+          },
+          "outside_selection": 271,
+          "passed_all_stress_bounds": 0,
+          "surface_pooled_status_disagreements": 0,
+          "targeted_surfaces": 46
+        },
+        "alloy4fun": {
+          "by_scope_bitwidth": {
+            "16/4": {
+              "attempted": 30,
+              "sat_counterexample": 30,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            },
+            "8/3": {
+              "attempted": 30,
+              "sat_counterexample": 30,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            },
+            "8/4": {
+              "attempted": 30,
+              "sat_counterexample": 13,
+              "timeout": 0,
+              "unsat": 17,
+              "worker_failure": 0
+            }
+          },
+          "counterexample_surfaces": 30,
+          "credited_surfaces": 221,
+          "inconclusive_surfaces": 0,
+          "normalized_pairs": {
+            "counterexample": 30,
+            "outside_selection": 191
+          },
+          "outside_selection": 191,
+          "passed_all_stress_bounds": 0,
+          "surface_pooled_status_disagreements": 0,
+          "targeted_surfaces": 30
+        },
+        "synthetic": {
+          "by_scope_bitwidth": {
+            "16/4": {
+              "attempted": 16,
+              "sat_counterexample": 16,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            },
+            "8/3": {
+              "attempted": 16,
+              "sat_counterexample": 16,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            },
+            "8/4": {
+              "attempted": 16,
+              "sat_counterexample": 16,
+              "timeout": 0,
+              "unsat": 0,
+              "worker_failure": 0
+            }
+          },
+          "counterexample_surfaces": 16,
+          "credited_surfaces": 96,
+          "inconclusive_surfaces": 0,
+          "normalized_pairs": {
+            "counterexample": 16,
+            "outside_selection": 80
+          },
+          "outside_selection": 80,
+          "passed_all_stress_bounds": 0,
+          "surface_pooled_status_disagreements": 0,
+          "targeted_surfaces": 16
+        }
+      }
+    }
+  },
+  "borderline": [],
+  "bounded_sha256": "8d838902d660297f537ab658f392caee41fe4e11d07928e33480c5e3ed8bab18",
+  "claim_slot_exposures": 1932,
+  "distinct_normalized_pairs_all_arms": 1228,
+  "fresh_pair_stress": {
+    "counterexample": 100,
+    "outside_selection": 1127,
+    "passed_all_stress_bounds": 1
+  },
+  "fresh_seed_path_sha256": {
+    "7494": "124a52950241409f92285973cb787d65167859a5e0c0caccfb3f17f43c7712f7",
+    "7495": "444ab1a9f1f9df9203d2503839bb96b1b06439e1e880b8ceae2f6d66406dcd63",
+    "7496": "5dbec21837a4c1df74e51a9eb5bd7949451a25b7fa6a1a6dff15b2cb9cba08d9"
+  },
+  "handoff": {
+    "cpu_draws_sha256": "b059dff5030ac02193f1c83fb16760ed3f66c607d066a52b4e0c911c359c82e0",
+    "cpu_protocol_sha256": "965b6d96f11fac6644152211585958916e0c400b89efcdbf069479a09bf46849",
+    "full_root_cost_sha256": "6ed2fb16b5c2cb878d65a070b9a10c15e18faae8e7414210ddc0a6e4f6578af1",
+    "full_root_inventory_sha256": "646c0dfca1134b2b8484f80553a7de71d6077132d61b870896f232cc226db4dc",
+    "full_root_native_sha256": "666cddec25a5e819c5a006af0aa59dcebaf401e2746e9f790906bdcd20da363f",
+    "full_root_summary_sha256": "a86195550b4f46ee59f6bda9c9df8d145fe0fc1eddd0bc39338e8f57a5ad4b99",
+    "full_root_verified_sha256": "00042a82a1288871c4ad140dacf3d7edd41d79fea2e8b8813b83fc0183990ea7"
+  },
+  "historical_7493_published_result_unchanged": true,
+  "historical_witness_inventory": {
+    "escape-families/pairs.jsonl.gz": {
+      "historical_refuted_pairs": 24,
+      "keys_also_credited_in_fresh_arms": 14,
+      "sha256": "fd522df9bcf4a89ecd83791349e9f6b90d4bb1a7cf0c8db6b7e6c72bf83ea2cf"
+    },
+    "escape-study/cardinality-probes.jsonl.gz": {
+      "historical_refuted_pairs": 55,
+      "keys_also_credited_in_fresh_arms": 28,
+      "sha256": "f52ad1be102e3be62ff6caecd0d8c5552ead0e855ac38f7bb407ab4c33196fc1"
+    },
+    "full-menu-406/audit/stress.jsonl.gz": {
+      "historical_refuted_pairs": 56,
+      "keys_also_credited_in_fresh_arms": 29,
+      "sha256": "43de93f4b980eabf83b475a67a00ebd67b17cacb0636df68d8dc084a81ccd225"
+    },
+    "full-menu-406/cpu-audit/pairs.jsonl.gz": {
+      "historical_refuted_pairs": 0,
+      "keys_also_credited_in_fresh_arms": 0,
+      "sha256": "8bec0d9e02233d098478205b6fac275729e2a1dd1a09bb2a635bb253332f044a"
+    }
+  },
+  "independent_submission_exposures": 1932,
+  "interpretation": {
+    "after_excluding_inconclusive_selected": "Also exclude selected pairs with a timeout or failed worker unless a counterexample already removed them. Pairs outside the AST selection remain.",
+    "after_observed_counterexamples": "Remove a normalized pair across all arms when at least one credited spelling has a larger-scope counterexample. Untested pairs and inconclusive selected pairs remain.",
+    "ancestry": "Ancestors are earlier, promoted, original-relative discoveries on the same trajectory. An independently surviving child can descend from a refuted parent. Ancestry counts describe recorded paths.",
+    "passed_all_stress_bounds_on_every_credited_surface": "Only positive pairs for which every credited exact spelling received UNSAT at all three larger-scope queries.",
+    "registered": "Normalized input\u2013candidate pairs on their original predicates, bounded at scopes 3, 4 and 5."
+  },
+  "population": {
+    "all": 406,
+    "alloy4fun": 216,
+    "synthetic": 190
+  },
+  "protocol_sha256": "8901588feeddad9035efb05137ffccfbd0ad92dc2ea86c0b69c790405cfcadbc",
+  "runtime": {
+    "cuda_runtime": "13.0",
+    "gpu": "NVIDIA GeForce RTX 5080",
+    "policy_sha256": "826f884f165575376883ad1201c3e71c49b158b9edd142bdb57617c17f4232a7",
+    "source_sha256": {
+      "exclusion_decode.py": "577283ea012fb09b2b60e9ac870bf7706e17316629daa604591fe4a5e48bc26b",
+      "exclusion_oracle.py": "3b22d676644d4b54c7b5dc2d649107430d7950e6e2508935ee1ab953e80d425c",
+      "frontier_meter.py": "30b70cf08556d26b775bd09741ff663ea59f51d41782a06b48524e8c07700aac",
+      "frontier_model.py": "826f884f165575376883ad1201c3e71c49b158b9edd142bdb57617c17f4232a7",
+      "frontier_search.py": "992b5ab8e5df847bf03185480f1cad87a2f3bb54ed174e741e77677ab9a0bc2d",
+      "residual_search.py": "fb5ae7c70a8bd9a33214848134c5f8b2ca1a72340f1a9e426e29b5ddecdcacdc"
+    }
+  },
+  "seed_paired": {
+    "7494": {
+      "after_excluding_inconclusive_selected": {
+        "all": {
+          "inputs": {
+            "delta": -3,
+            "left_only": 17,
+            "right_only": 14,
+            "shared": 39
+          },
+          "normalized_pairs": {
+            "delta": -4,
+            "left_only": 179,
+            "right_only": 175,
+            "shared": 134
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "delta": -6,
+            "left_only": 12,
+            "right_only": 6,
+            "shared": 27
+          },
+          "normalized_pairs": {
+            "delta": -29,
+            "left_only": 136,
+            "right_only": 107,
+            "shared": 93
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "delta": 3,
+            "left_only": 5,
+            "right_only": 8,
+            "shared": 12
+          },
+          "normalized_pairs": {
+            "delta": 25,
+            "left_only": 43,
+            "right_only": 68,
+            "shared": 41
+          }
+        }
+      },
+      "after_observed_counterexamples": {
+        "all": {
+          "inputs": {
+            "delta": -3,
+            "left_only": 17,
+            "right_only": 14,
+            "shared": 39
+          },
+          "normalized_pairs": {
+            "delta": -4,
+            "left_only": 179,
+            "right_only": 175,
+            "shared": 134
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "delta": -6,
+            "left_only": 12,
+            "right_only": 6,
+            "shared": 27
+          },
+          "normalized_pairs": {
+            "delta": -29,
+            "left_only": 136,
+            "right_only": 107,
+            "shared": 93
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "delta": 3,
+            "left_only": 5,
+            "right_only": 8,
+            "shared": 12
+          },
+          "normalized_pairs": {
+            "delta": 25,
+            "left_only": 43,
+            "right_only": 68,
+            "shared": 41
+          }
+        }
+      },
+      "passed_all_stress_bounds_on_every_credited_surface": {
+        "all": {
+          "inputs": {
+            "delta": -1,
+            "left_only": 1,
+            "right_only": 0,
+            "shared": 0
+          },
+          "normalized_pairs": {
+            "delta": -1,
+            "left_only": 1,
+            "right_only": 0,
+            "shared": 0
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "delta": 0,
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 0
+          },
+          "normalized_pairs": {
+            "delta": 0,
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 0
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "delta": -1,
+            "left_only": 1,
+            "right_only": 0,
+            "shared": 0
+          },
+          "normalized_pairs": {
+            "delta": -1,
+            "left_only": 1,
+            "right_only": 0,
+            "shared": 0
+          }
+        }
+      },
+      "registered": {
+        "all": {
+          "inputs": {
+            "delta": -3,
+            "left_only": 17,
+            "right_only": 14,
+            "shared": 41
+          },
+          "normalized_pairs": {
+            "delta": -11,
+            "left_only": 189,
+            "right_only": 178,
+            "shared": 148
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "delta": -6,
+            "left_only": 12,
+            "right_only": 6,
+            "shared": 29
+          },
+          "normalized_pairs": {
+            "delta": -35,
+            "left_only": 145,
+            "right_only": 110,
+            "shared": 107
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "delta": 3,
+            "left_only": 5,
+            "right_only": 8,
+            "shared": 12
+          },
+          "normalized_pairs": {
+            "delta": 24,
+            "left_only": 44,
+            "right_only": 68,
+            "shared": 41
+          }
+        }
+      }
+    },
+    "7495": {
+      "after_excluding_inconclusive_selected": {
+        "all": {
+          "inputs": {
+            "delta": 0,
+            "left_only": 17,
+            "right_only": 17,
+            "shared": 34
+          },
+          "normalized_pairs": {
+            "delta": -28,
+            "left_only": 182,
+            "right_only": 154,
+            "shared": 110
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "delta": -3,
+            "left_only": 11,
+            "right_only": 8,
+            "shared": 25
+          },
+          "normalized_pairs": {
+            "delta": -25,
+            "left_only": 123,
+            "right_only": 98,
+            "shared": 78
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "delta": 3,
+            "left_only": 6,
+            "right_only": 9,
+            "shared": 9
+          },
+          "normalized_pairs": {
+            "delta": -3,
+            "left_only": 59,
+            "right_only": 56,
+            "shared": 32
+          }
+        }
+      },
+      "after_observed_counterexamples": {
+        "all": {
+          "inputs": {
+            "delta": 0,
+            "left_only": 17,
+            "right_only": 17,
+            "shared": 34
+          },
+          "normalized_pairs": {
+            "delta": -28,
+            "left_only": 182,
+            "right_only": 154,
+            "shared": 110
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "delta": -3,
+            "left_only": 11,
+            "right_only": 8,
+            "shared": 25
+          },
+          "normalized_pairs": {
+            "delta": -25,
+            "left_only": 123,
+            "right_only": 98,
+            "shared": 78
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "delta": 3,
+            "left_only": 6,
+            "right_only": 9,
+            "shared": 9
+          },
+          "normalized_pairs": {
+            "delta": -3,
+            "left_only": 59,
+            "right_only": 56,
+            "shared": 32
+          }
+        }
+      },
+      "passed_all_stress_bounds_on_every_credited_surface": {
+        "all": {
+          "inputs": {
+            "delta": 0,
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 0
+          },
+          "normalized_pairs": {
+            "delta": 0,
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 0
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "delta": 0,
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 0
+          },
+          "normalized_pairs": {
+            "delta": 0,
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 0
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "delta": 0,
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 0
+          },
+          "normalized_pairs": {
+            "delta": 0,
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 0
+          }
+        }
+      },
+      "registered": {
+        "all": {
+          "inputs": {
+            "delta": 2,
+            "left_only": 17,
+            "right_only": 19,
+            "shared": 35
+          },
+          "normalized_pairs": {
+            "delta": -9,
+            "left_only": 182,
+            "right_only": 173,
+            "shared": 112
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "delta": -1,
+            "left_only": 11,
+            "right_only": 10,
+            "shared": 26
+          },
+          "normalized_pairs": {
+            "delta": -6,
+            "left_only": 123,
+            "right_only": 117,
+            "shared": 80
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "delta": 3,
+            "left_only": 6,
+            "right_only": 9,
+            "shared": 9
+          },
+          "normalized_pairs": {
+            "delta": -3,
+            "left_only": 59,
+            "right_only": 56,
+            "shared": 32
+          }
+        }
+      }
+    },
+    "7496": {
+      "after_excluding_inconclusive_selected": {
+        "all": {
+          "inputs": {
+            "delta": 4,
+            "left_only": 12,
+            "right_only": 16,
+            "shared": 34
+          },
+          "normalized_pairs": {
+            "delta": 49,
+            "left_only": 125,
+            "right_only": 174,
+            "shared": 146
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "delta": 2,
+            "left_only": 8,
+            "right_only": 10,
+            "shared": 22
+          },
+          "normalized_pairs": {
+            "delta": 13,
+            "left_only": 87,
+            "right_only": 100,
+            "shared": 104
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "delta": 2,
+            "left_only": 4,
+            "right_only": 6,
+            "shared": 12
+          },
+          "normalized_pairs": {
+            "delta": 36,
+            "left_only": 38,
+            "right_only": 74,
+            "shared": 42
+          }
+        }
+      },
+      "after_observed_counterexamples": {
+        "all": {
+          "inputs": {
+            "delta": 4,
+            "left_only": 12,
+            "right_only": 16,
+            "shared": 34
+          },
+          "normalized_pairs": {
+            "delta": 49,
+            "left_only": 125,
+            "right_only": 174,
+            "shared": 146
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "delta": 2,
+            "left_only": 8,
+            "right_only": 10,
+            "shared": 22
+          },
+          "normalized_pairs": {
+            "delta": 13,
+            "left_only": 87,
+            "right_only": 100,
+            "shared": 104
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "delta": 2,
+            "left_only": 4,
+            "right_only": 6,
+            "shared": 12
+          },
+          "normalized_pairs": {
+            "delta": 36,
+            "left_only": 38,
+            "right_only": 74,
+            "shared": 42
+          }
+        }
+      },
+      "passed_all_stress_bounds_on_every_credited_surface": {
+        "all": {
+          "inputs": {
+            "delta": 0,
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 0
+          },
+          "normalized_pairs": {
+            "delta": 0,
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 0
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "delta": 0,
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 0
+          },
+          "normalized_pairs": {
+            "delta": 0,
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 0
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "delta": 0,
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 0
+          },
+          "normalized_pairs": {
+            "delta": 0,
+            "left_only": 0,
+            "right_only": 0,
+            "shared": 0
+          }
+        }
+      },
+      "registered": {
+        "all": {
+          "inputs": {
+            "delta": 4,
+            "left_only": 12,
+            "right_only": 16,
+            "shared": 38
+          },
+          "normalized_pairs": {
+            "delta": 56,
+            "left_only": 153,
+            "right_only": 209,
+            "shared": 164
+          }
+        },
+        "alloy4fun": {
+          "inputs": {
+            "delta": 3,
+            "left_only": 8,
+            "right_only": 11,
+            "shared": 24
+          },
+          "normalized_pairs": {
+            "delta": 31,
+            "left_only": 104,
+            "right_only": 135,
+            "shared": 117
+          }
+        },
+        "synthetic": {
+          "inputs": {
+            "delta": 1,
+            "left_only": 4,
+            "right_only": 5,
+            "shared": 14
+          },
+          "normalized_pairs": {
+            "delta": 25,
+            "left_only": 49,
+            "right_only": 74,
+            "shared": 47
+          }
+        }
+      }
+    }
+  },
+  "sensitivity": {
+    "7494/escape-all": {
+      "pooled": {
+        "all": {
+          "discoveries": 309,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 53
+        },
+        "alloy4fun": {
+          "discoveries": 200,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 33
+        },
+        "synthetic": {
+          "discoveries": 109,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 20
+        }
+      },
+      "with_7493": {
+        "all": {
+          "discoveries": 309,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 53
+        },
+        "alloy4fun": {
+          "discoveries": 200,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 33
+        },
+        "synthetic": {
+          "discoveries": 109,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 20
+        }
+      },
+      "with_all_prior": {
+        "all": {
+          "discoveries": 309,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 53
+        },
+        "alloy4fun": {
+          "discoveries": 200,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 33
+        },
+        "synthetic": {
+          "discoveries": 109,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 20
+        }
+      },
+      "within_seed": {
+        "all": {
+          "discoveries": 309,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 53
+        },
+        "alloy4fun": {
+          "discoveries": 200,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 33
+        },
+        "synthetic": {
+          "discoveries": 109,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 20
+        }
+      }
+    },
+    "7494/rloo-all": {
+      "pooled": {
+        "all": {
+          "discoveries": 313,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 56
+        },
+        "alloy4fun": {
+          "discoveries": 229,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 39
+        },
+        "synthetic": {
+          "discoveries": 84,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 17
+        }
+      },
+      "with_7493": {
+        "all": {
+          "discoveries": 313,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 56
+        },
+        "alloy4fun": {
+          "discoveries": 229,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 39
+        },
+        "synthetic": {
+          "discoveries": 84,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 17
+        }
+      },
+      "with_all_prior": {
+        "all": {
+          "discoveries": 313,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 56
+        },
+        "alloy4fun": {
+          "discoveries": 229,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 39
+        },
+        "synthetic": {
+          "discoveries": 84,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 17
+        }
+      },
+      "within_seed": {
+        "all": {
+          "discoveries": 313,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 56
+        },
+        "alloy4fun": {
+          "discoveries": 229,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 39
+        },
+        "synthetic": {
+          "discoveries": 84,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 17
+        }
+      }
+    },
+    "7495/escape-all": {
+      "pooled": {
+        "all": {
+          "discoveries": 264,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 51
+        },
+        "alloy4fun": {
+          "discoveries": 176,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 33
+        },
+        "synthetic": {
+          "discoveries": 88,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 18
+        }
+      },
+      "with_7493": {
+        "all": {
+          "discoveries": 264,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 51
+        },
+        "alloy4fun": {
+          "discoveries": 176,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 33
+        },
+        "synthetic": {
+          "discoveries": 88,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 18
+        }
+      },
+      "with_all_prior": {
+        "all": {
+          "discoveries": 264,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 51
+        },
+        "alloy4fun": {
+          "discoveries": 176,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 33
+        },
+        "synthetic": {
+          "discoveries": 88,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 18
+        }
+      },
+      "within_seed": {
+        "all": {
+          "discoveries": 264,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 51
+        },
+        "alloy4fun": {
+          "discoveries": 176,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 33
+        },
+        "synthetic": {
+          "discoveries": 88,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 18
+        }
+      }
+    },
+    "7495/rloo-all": {
+      "pooled": {
+        "all": {
+          "discoveries": 292,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 51
+        },
+        "alloy4fun": {
+          "discoveries": 201,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 36
+        },
+        "synthetic": {
+          "discoveries": 91,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 15
+        }
+      },
+      "with_7493": {
+        "all": {
+          "discoveries": 292,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 51
+        },
+        "alloy4fun": {
+          "discoveries": 201,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 36
+        },
+        "synthetic": {
+          "discoveries": 91,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 15
+        }
+      },
+      "with_all_prior": {
+        "all": {
+          "discoveries": 292,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 51
+        },
+        "alloy4fun": {
+          "discoveries": 201,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 36
+        },
+        "synthetic": {
+          "discoveries": 91,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 15
+        }
+      },
+      "within_seed": {
+        "all": {
+          "discoveries": 292,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 51
+        },
+        "alloy4fun": {
+          "discoveries": 201,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 36
+        },
+        "synthetic": {
+          "discoveries": 91,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 15
+        }
+      }
+    },
+    "7496/escape-all": {
+      "pooled": {
+        "all": {
+          "discoveries": 320,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 50
+        },
+        "alloy4fun": {
+          "discoveries": 204,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 32
+        },
+        "synthetic": {
+          "discoveries": 116,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 18
+        }
+      },
+      "with_7493": {
+        "all": {
+          "discoveries": 320,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 50
+        },
+        "alloy4fun": {
+          "discoveries": 204,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 32
+        },
+        "synthetic": {
+          "discoveries": 116,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 18
+        }
+      },
+      "with_all_prior": {
+        "all": {
+          "discoveries": 320,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 50
+        },
+        "alloy4fun": {
+          "discoveries": 204,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 32
+        },
+        "synthetic": {
+          "discoveries": 116,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 18
+        }
+      },
+      "within_seed": {
+        "all": {
+          "discoveries": 320,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 50
+        },
+        "alloy4fun": {
+          "discoveries": 204,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 32
+        },
+        "synthetic": {
+          "discoveries": 116,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 18
+        }
+      }
+    },
+    "7496/rloo-all": {
+      "pooled": {
+        "all": {
+          "discoveries": 271,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 46
+        },
+        "alloy4fun": {
+          "discoveries": 191,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 30
+        },
+        "synthetic": {
+          "discoveries": 80,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 16
+        }
+      },
+      "with_7493": {
+        "all": {
+          "discoveries": 271,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 46
+        },
+        "alloy4fun": {
+          "discoveries": 191,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 30
+        },
+        "synthetic": {
+          "discoveries": 80,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 16
+        }
+      },
+      "with_all_prior": {
+        "all": {
+          "discoveries": 271,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 46
+        },
+        "alloy4fun": {
+          "discoveries": 191,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 30
+        },
+        "synthetic": {
+          "discoveries": 80,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 16
+        }
+      },
+      "within_seed": {
+        "all": {
+          "discoveries": 271,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 46
+        },
+        "alloy4fun": {
+          "discoveries": 191,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 30
+        },
+        "synthetic": {
+          "discoveries": 80,
+          "extra_lost_inputs": 0,
+          "extra_removed_pairs": 0,
+          "hit_inputs": 16
+        }
+      }
+    }
+  },
+  "statistical_plan_sha256": "4d17f4d67172915d4ae493f3f9d9663bb513cde878f567d98bd382a68f7b63f9",
+  "stress_queries_by_bound": {
+    "16/4": {
+      "counterexample": 121,
+      "timeout": 0,
+      "unsat": 1,
+      "worker_failure": 0
+    },
+    "8/3": {
+      "counterexample": 121,
+      "timeout": 0,
+      "unsat": 1,
+      "worker_failure": 0
+    },
+    "8/4": {
+      "counterexample": 34,
+      "timeout": 0,
+      "unsat": 88,
+      "worker_failure": 0
+    }
+  },
+  "stress_sha256": "a75acaa0f0f7c83cae83b4e14acdacd5e58f28b774ce82248623c720ffce719b",
+  "stress_surfaces": {
+    "counterexample": 121,
+    "outside_selection": 1279,
+    "passed_all_stress_bounds": 1
+  },
+  "unique_credited_exact_surfaces": 1401,
+  "unique_submitted_exact_surfaces": 1401,
+  "verifier_files": {
+    "scripts/audit_pivot32.py": "7bed6c5a843f542f34be0d646617193baff64f361dafcc9c63a502af05910936",
+    "scripts/escape_families/EscapeTerms.java": "038eb538f5318b0ecfcf692f3f2e7d8db68e2174afbfa18cd87605577753f350",
+    "scripts/escape_families/cohort.py": "558d4c1e313829c0040bf4b3047a8993e0ecdc977adb0b57e92c01f9a8e79649",
+    "scripts/escape_families/stress.py": "4729fec70e7506a17d2bc7f1b97958e16a46ad09f5238cf1a49fae1e752ed5a1",
+    "scripts/escape_full_root.py": "dc81c65a178a3b58228ee96d54e2b35d8ab43c123782ff04c93e286388f4371b",
+    "scripts/fullmenu406_report.py": "ae2ab0f4d8d34ff96ab31691d07080f72d0e8a9169ffa58113c49b7112b10a88",
+    "scripts/fullmenu406_verify.py": "4fdc7f426c3b271844b735d867573c004b4f35668c2ab1ffe2e3ff64780bd37a",
+    "scripts/multiseed_ledger.py": "6997541f7a7400dcd34dae150754eb4e404c87483c026f9f49206bc633664cc1",
+    "scripts/multiseed_verify.py": "a69cca21f4f4a465badd08fba0bac1a743339f9ba94f32d5e2dc0ed483025506"
+  }
+}

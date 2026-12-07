@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering\small
+\caption{Both all-sampled arms on three fresh search seeds. Each arm spends 5,192 neural draws on the same 406 CPU misses. Rewrites and human inputs reached (of 216) are counted after the cardinality checks.}
+\label{tab:multiseed}
+\begin{tabular}{@{}r rrr rrr@{}}\toprule
+ & \multicolumn{3}{c}{Surviving rewrites} & \multicolumn{3}{c}{Human inputs reached} \\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+Seed & RLOO & Escape & $\Delta$ & RLOO & Escape & $\Delta$ \\ \midrule
+7494 & 313 & 309 & $-4$ & 39 & 33 & $-6$ \\
+7495 & 292 & 264 & $-28$ & 36 & 33 & $-3$ \\
+7496 & 271 & 320 & $+49$ & 30 & 32 & $+2$ \\
+\midrule
+Mean & 292.0 & 297.7 & $+5.7$ & 35.0 & 32.7 & $-2.3$ \\
+\bottomrule\end{tabular}
+\end{table}

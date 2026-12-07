@@ -23,6 +23,11 @@ from rl.equality_explorer.train import stable_seed
 def check(screen, folder, tokenizer, stops):
     proto, summary = read(folder / "protocol.json"), read(folder / "summary.json")
     metadata = proto["model_metadata"]
+    seed = proto["seed"]
+    if seed != SEED:
+        from full_menu_multiseed import registered_seed
+        if proto["allocation_seed"] != SEED or proto["registered_protocol_sha256"] != registered_seed(seed):
+            raise ValueError("Wrong allocation seed or experimental registration")
     if not (
         summary["complete"]
         and summary["complete_dataset"]
@@ -112,7 +117,7 @@ def check(screen, folder, tokenizer, stops):
                     or gen["conditioning_parent_depth"] != (parent["depth"] if parent else 0)
                     or gen["model_ordinal"] != draw["model_ordinal"]
                     or gen["seed"] != draw["seed"]
-                    or gen["seed"] != stable_seed(SEED, "frontier-bm25-v1", key, draw["model_ordinal"])
+                    or gen["seed"] != stable_seed(seed, "frontier-bm25-v1", key, draw["model_ordinal"])
                 ):
                     raise ValueError(f"Prompt, seed or frontier parent differs at {key} #{slot}")
                 sequence = tuple(
@@ -161,8 +166,9 @@ def check(screen, folder, tokenizer, stops):
                 batch.append(
                     (key, width, gen["padded_width"], gen["batch_size"], gen["batch_gpu_s"], draw["gpu_s"])
                 )
-            if draw["stage"] != "model" and draw["gpu_s"] != 0:
-                raise ValueError("Symbolic slot claimed a device charge")
+            if draw["stage"] != "model" and (draw["gpu_s"] != 0
+                    or draw["seed"] != stable_seed(seed, "frontier-distinct-v1", key, slot)):
+                raise ValueError("Symbolic seed or device charge differs")
             if min(draw[k] for k in FIELDS) < 0 or min(draw["wall_s"], draw["gpu_s"]) < 0:
                 raise ValueError("Negative elapsed resource charge")
             cost.update({k: draw[k] for k in (*FIELDS, "wall_s", "gpu_s")})

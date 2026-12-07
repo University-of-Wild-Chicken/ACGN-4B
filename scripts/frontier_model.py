@@ -41,7 +41,7 @@ def load_index(schedule):
 
 
 class FrontierPolicy:
-    def __init__(self, model, tokenizer, index, condition, exclusion="discoveries"):
+    def __init__(self, model, tokenizer, index, condition, exclusion="discoveries", search_seed=SEED):
         # Direct users of this class include the archived discovery-only prompt auditor.
         if exclusion not in {"discoveries", "all-sampled"}:
             raise ValueError("Unknown completion exclusion policy")
@@ -49,6 +49,7 @@ class FrontierPolicy:
         self.tokenizer = tokenizer
         self.index = index
         self.condition = condition
+        self.search_seed = search_seed
         self.open_prompts = {}
         self.bodies = {}
         self.spellings = {}
@@ -168,7 +169,7 @@ class FrontierPolicy:
             prompts.append(body)
             widths.append(width)
             banned.append(blocked)
-            receipts.append(dict(seed=stable_seed(SEED, "frontier-bm25-v1", key, ordinal),
+            receipts.append(dict(seed=stable_seed(self.search_seed, "frontier-bm25-v1", key, ordinal),
                                  prompt_sha256=prompt_digest(body), prompt_tokens=len(body),
                                  bm25_example_ids=examples, known_pivots=len(history),
                                  conditioning_parent_key=parent["key"] if parent else None,
@@ -206,6 +207,7 @@ def main():
     cli.add_argument("--residual-screen", type=Path,
                      help="Continue only inputs without a verified hit in a completed 32-slot symbolic-multi run")
     cli.add_argument("--full-root", type=Path, help="Also continue the verified uncapped root-menu CPU screen")
+    cli.add_argument("--search-seed", type=int, default=SEED, help="Neural and symbolic continuation seed; allocation stays fixed")
     cli.add_argument("--output", type=Path, required=True)
     cli.add_argument("--limit", type=int, help="Optional smaller cohort for a smoke run")
     cli.add_argument("--batch-size", type=int, default=8)
@@ -216,6 +218,8 @@ def main():
         cli.error("choose a fresh --output directory")
     if args.full_root and not args.residual_screen:
         cli.error("--full-root requires the preceding --residual-screen")
+    if args.search_seed != SEED and not args.full_root:
+        cli.error("changing the continuation seed requires the complete CPU handoff")
     import torch
     from frontier_search import run
     from rl.equality_explorer import qlora_train
@@ -242,7 +246,7 @@ def main():
     model.eval()
     gpu_end.record()
     gpu_end.synchronize()
-    policy = FrontierPolicy(model, tokenizer, index, args.condition == "frontier", args.exclusion)
+    policy = FrontierPolicy(model, tokenizer, index, args.condition == "frontier", args.exclusion, args.search_seed)
     metadata = dict(condition=args.condition, base_revision=revision, base_receipt_sha256=digest(RECEIPT),
                     adapter_sha256=adapter["adapter_sha256"], adapter_updates=adapter["updates"],
                     adapter_algorithm=adapter.get("algorithm", "historical sequential policy gradient"),

@@ -1,0 +1,12 @@
+{
+  "complete": true,
+  "arm": "rloo-all",
+  "cpu_draws_sha256": "b059dff5030ac02193f1c83fb16760ed3f66c607d066a52b4e0c911c359c82e0",
+  "draws_sha256": "3fb87eb54664fc26597d83289e34e14be5db2561d0140e404f4d16b8f138c819",
+  "draws_with_extra_sampled_masks": 4776,
+  "neural_draws": 5192,
+  "repeated_bodies": 0,
+  "conditioned": 391,
+  "decoded_batches": 663,
+  "decode_gpu_s": 2361.5952678222643
+}

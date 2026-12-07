@@ -1,0 +1,264 @@
+{
+  "counts": {
+    "7494/escape-all": {
+      "1": {
+        "human_inputs": 4,
+        "inputs": 7,
+        "rewrites": 7
+      },
+      "16": {
+        "human_inputs": 18,
+        "inputs": 25,
+        "rewrites": 80
+      },
+      "32": {
+        "human_inputs": 26,
+        "inputs": 43,
+        "rewrites": 189
+      },
+      "4": {
+        "human_inputs": 12,
+        "inputs": 18,
+        "rewrites": 29
+      },
+      "52": {
+        "human_inputs": 33,
+        "inputs": 53,
+        "rewrites": 309
+      },
+      "8": {
+        "human_inputs": 12,
+        "inputs": 18,
+        "rewrites": 51
+      }
+    },
+    "7494/rloo-all": {
+      "1": {
+        "human_inputs": 5,
+        "inputs": 7,
+        "rewrites": 7
+      },
+      "16": {
+        "human_inputs": 17,
+        "inputs": 23,
+        "rewrites": 75
+      },
+      "32": {
+        "human_inputs": 28,
+        "inputs": 40,
+        "rewrites": 171
+      },
+      "4": {
+        "human_inputs": 9,
+        "inputs": 12,
+        "rewrites": 19
+      },
+      "52": {
+        "human_inputs": 39,
+        "inputs": 56,
+        "rewrites": 313
+      },
+      "8": {
+        "human_inputs": 9,
+        "inputs": 12,
+        "rewrites": 35
+      }
+    },
+    "7495/escape-all": {
+      "1": {
+        "human_inputs": 8,
+        "inputs": 9,
+        "rewrites": 9
+      },
+      "16": {
+        "human_inputs": 15,
+        "inputs": 22,
+        "rewrites": 71
+      },
+      "32": {
+        "human_inputs": 22,
+        "inputs": 35,
+        "rewrites": 140
+      },
+      "4": {
+        "human_inputs": 11,
+        "inputs": 14,
+        "rewrites": 21
+      },
+      "52": {
+        "human_inputs": 33,
+        "inputs": 51,
+        "rewrites": 264
+      },
+      "8": {
+        "human_inputs": 11,
+        "inputs": 14,
+        "rewrites": 37
+      }
+    },
+    "7495/rloo-all": {
+      "1": {
+        "human_inputs": 6,
+        "inputs": 7,
+        "rewrites": 7
+      },
+      "16": {
+        "human_inputs": 14,
+        "inputs": 20,
+        "rewrites": 60
+      },
+      "32": {
+        "human_inputs": 25,
+        "inputs": 36,
+        "rewrites": 155
+      },
+      "4": {
+        "human_inputs": 8,
+        "inputs": 12,
+        "rewrites": 18
+      },
+      "52": {
+        "human_inputs": 36,
+        "inputs": 51,
+        "rewrites": 292
+      },
+      "8": {
+        "human_inputs": 8,
+        "inputs": 12,
+        "rewrites": 31
+      }
+    },
+    "7496/escape-all": {
+      "1": {
+        "human_inputs": 4,
+        "inputs": 8,
+        "rewrites": 8
+      },
+      "16": {
+        "human_inputs": 17,
+        "inputs": 24,
+        "rewrites": 77
+      },
+      "32": {
+        "human_inputs": 27,
+        "inputs": 43,
+        "rewrites": 183
+      },
+      "4": {
+        "human_inputs": 8,
+        "inputs": 14,
+        "rewrites": 19
+      },
+      "52": {
+        "human_inputs": 32,
+        "inputs": 50,
+        "rewrites": 320
+      },
+      "8": {
+        "human_inputs": 8,
+        "inputs": 14,
+        "rewrites": 34
+      }
+    },
+    "7496/rloo-all": {
+      "1": {
+        "human_inputs": 5,
+        "inputs": 9,
+        "rewrites": 9
+      },
+      "16": {
+        "human_inputs": 14,
+        "inputs": 22,
+        "rewrites": 71
+      },
+      "32": {
+        "human_inputs": 23,
+        "inputs": 35,
+        "rewrites": 157
+      },
+      "4": {
+        "human_inputs": 8,
+        "inputs": 12,
+        "rewrites": 16
+      },
+      "52": {
+        "human_inputs": 30,
+        "inputs": 46,
+        "rewrites": 271
+      },
+      "8": {
+        "human_inputs": 8,
+        "inputs": 12,
+        "rewrites": 28
+      }
+    }
+  },
+  "means": {
+    "escape-all": {
+      "1": {
+        "human_inputs": 5.333333333333333,
+        "inputs": 8.0,
+        "rewrites": 8.0
+      },
+      "16": {
+        "human_inputs": 16.666666666666668,
+        "inputs": 23.666666666666668,
+        "rewrites": 76.0
+      },
+      "32": {
+        "human_inputs": 25.0,
+        "inputs": 40.333333333333336,
+        "rewrites": 170.66666666666666
+      },
+      "4": {
+        "human_inputs": 10.333333333333334,
+        "inputs": 15.333333333333334,
+        "rewrites": 23.0
+      },
+      "52": {
+        "human_inputs": 32.666666666666664,
+        "inputs": 51.333333333333336,
+        "rewrites": 297.6666666666667
+      },
+      "8": {
+        "human_inputs": 10.333333333333334,
+        "inputs": 15.333333333333334,
+        "rewrites": 40.666666666666664
+      }
+    },
+    "rloo-all": {
+      "1": {
+        "human_inputs": 5.333333333333333,
+        "inputs": 7.666666666666667,
+        "rewrites": 7.666666666666667
+      },
+      "16": {
+        "human_inputs": 15.0,
+        "inputs": 21.666666666666668,
+        "rewrites": 68.66666666666667
+      },
+      "32": {
+        "human_inputs": 25.333333333333332,
+        "inputs": 37.0,
+        "rewrites": 161.0
+      },
+      "4": {
+        "human_inputs": 8.333333333333334,
+        "inputs": 12.0,
+        "rewrites": 17.666666666666668
+      },
+      "52": {
+        "human_inputs": 35.0,
+        "inputs": 51.0,
+        "rewrites": 292.0
+      },
+      "8": {
+        "human_inputs": 8.333333333333334,
+        "inputs": 12.0,
+        "rewrites": 31.333333333333332
+      }
+    }
+  },
+  "pairs_sha256": "76bac5cc36894e0a8f19e8976f9795c2e61866af45f6f09e44e7cebe4c41b756",
+  "unit": "Continuation slots per input including neural, symbolic and exhausted symbolic slots. At 52 every input has finished its assigned 48 or 52 slots. The means give each complete fresh search seed equal weight."
+}

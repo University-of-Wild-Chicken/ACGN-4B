@@ -1,0 +1,25 @@
+# Independent verification of three paired search seeds
+
+The audit reconstructs the 406-input CPU handoff and all six trajectories from the sealed arm ledgers. It verifies each neural or mutation random seed, the fixed draw allocation, all previously sampled token body receipts, first prompts, normalized-key history, original/input/teacher filters, promotions and original-relative parentage. The runner also records a tokenizer-based audit of the complete prompt and exclusion mask for every draw. Search evaluation uses frozen CanDis v3.6, Pardinus/Kodkod SAT4J and the ACGN Rewarder.
+
+## Measured outcomes
+
+The 1,932 arm-level credits contained 1,401 distinct input–spelling pairs. Each passed independent native verification at scopes 3, 4 and 5. Among the 122 spellings with explicit cardinality, 121 had a concrete counterexample at both scope 8 with bitwidth 3 and scope 16 with bitwidth 4. Of those 121, 34 also failed at scope 8 with bitwidth 4. All 366 larger-bound queries completed. The counterexamples refuted 100 normalized pairs on seven input predicates, five human and two generated. Across the six arms, 1,128 distinct normalized pairs survived the observed counterexamples. One passed all three larger bounds, and 1,127 fell outside the cardinality selection.
+
+| Search seed | Control pairs, scopes 3–5 → after stress | Escape pairs, scopes 3–5 → after stress | Control human hits after stress | Escape human hits after stress |
+|---|---:|---:|---:|---:|
+| 7494 | 337 → 313 | 326 → 309 | 39/216 | 33/216 |
+| 7495 | 294 → 292 | 285 → 264 | 36/216 | 33/216 |
+| 7496 | 317 → 271 | 373 → 320 | 30/216 | 32/216 |
+
+Pooling witnesses within each matched seed gave the same counts as pooling across all three fresh seeds. The historical 7493 audit had already refuted 29 of the fresh credited keys. Considering all four historical ledgers recovered witnesses for 35 distinct fresh credited keys. All 35 had independent fresh counterexamples, so the historical sensitivity removed zero additional pairs. Every surviving mutation descendant also had a surviving recorded parent.
+
+## Reproduce and inspect
+
+From the repository root, replay the published decisions offline with `python scripts/multiseed_verify.py`. Use `python scripts/multiseed_verify.py --native --output build/multiseed-verification` to repeat the native checks separately for every unique input and exact output text across all six arms. Rerun the first command with `--output build/multiseed-verification` to validate the new evidence. Use `--root "$WORK/sealed"` to audit six newly generated arms against the same published registration. The native replay requires the repository’s verifier environment and Java build. All measurements here are independent of the timed search.
+
+[Bounded native evidence](bounded.jsonl.gz) records an independent normalization, the gates at scope 3 and the scope-4/5 checks for each submitted spelling against its original context, including every credited or borderline spelling. Every exposure links to an arm, seed and original-relative slot. [Stress queries](stress.jsonl.gz) includes resolved ASTs for every credited spelling. If either endpoint has an explicit `CARDINALITY` node, the native worker makes three additional disagreement queries under the original declarations at scope/bitwidth 8/3, 8/4 and 16/4. Each countermodel records both Boolean values and concrete assignments. Queries shared by multiple arms or seeds have one exact proof row. Empty stress checks identify surfaces outside the selection.
+
+[Pair-level decisions](pairs.jsonl.gz) use the key consisting of the original input and the normalized candidate. Each row gives the pooled fresh decision, the decision within each seed that found the pair, any known historical witness flags, and the exact earning surface, stage and slot in each arm. Arm IDs use the spelling `7494/escape-all`. The primary analysis removes a pair in all six arms if any fresh credited spelling yields a counterexample. The result retains both pairs outside the selection and any inconclusive pairs without an observed counterexample. The summary also reports incomplete checks and the narrower count that actually passed every registered larger bound. A mutation descendant is evaluated independently against the original predicate, including when its parent has a counterexample.
+
+[Per-input results](per-input.jsonl.gz) retain all 406 inputs. [Summary](summary.json) reports counts for the 216 human and 190 generated inputs, discovery and stage counts by method, paired comparisons within seeds, separate counts and scope denominators for observed failures, and counts of independently surviving descendants with refuted ancestors. The `sensitivity` section compares within-seed pooling, all-fresh pooling, adding historical seed 7493 witnesses, and adding all four historical original-context witness ledgers. [Historical witness references](historical-witnesses.jsonl.gz) point to the original file and one-based decompressed line, candidate spelling and bounds. Their source digests are in the summary. These records are a separate sensitivity analysis.

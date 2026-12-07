@@ -127,3 +127,25 @@ had reached. Parent-paired 95\% bootstrap intervals for the net gains were
 $-2$ to $+157$ for 76 additional rewrites and $-5$ to $+13$ for four
 additional human inputs. The complete escape-trained pipeline retained 1,478
 rewrites on 302 inputs, including 125 of the 303 human predicates.
+
+\paragraph{Matched search-seed replication.}
+We kept both 706-update adapters, the CPU histories, and the exact
+twelve- or thirteen-draw allocation fixed. We changed the neural and
+mutation sampling seed together, using a shared seed within each pair.
+Table~\ref{tab:multiseed} gives the three fresh pairs. Each distinct
+input--spelling pair passed independent replay at scopes 3--5. Of the
+122 cardinality-bearing spellings, 121 admitted larger-scope
+counterexamples, corresponding to 100 normalized pairs across seven inputs.
+Pooling these counterexamples across all six runs gave the same counts
+as adjudicating each seed separately.
+\input{multiseed-table}
+
+The initial advantages of 76 rewrites and four human inputs did not
+recur consistently. The escape-trained model gained 49 rewrites on one
+seed and lost four and 28 on the others. The winning seed produced two
+additional direct neural rewrites and 47 additional mutation descendants.
+The paired 95\% parent-bootstrap intervals, conditional on these three
+seeds, were $-36.7$ to $+46.7$ for mean rewrite gain and $-6.7$ to
+$+2.3$ for mean human coverage gain. Across at least one of the three
+searches, standard RLOO reached 63 distinct human inputs and the
+escape-trained weights reached 57.
