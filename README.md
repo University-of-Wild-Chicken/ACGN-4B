@@ -1,75 +1,108 @@
 # ACGN-4B
 
-ACGN-4B tests whether a local Qwen3.5-4B model can propose equivalent Alloy predicates that give uniform mutation search better starting points. It includes the masked Alloy4Fun corpus, train/test schedules, both 706-update training trajectories, QLoRA and RLVR training code, BM25 retrieval, and proposal-level evidence for the reported comparisons.
+**Finding equivalences beyond an Alloy canonicalizer with local language models, multi-hop symbolic search, and formal law lifting.**
 
-The exporter masks declarations and binders using 128 signature names, 128 field names, and 256 bound-variable names. The 4B model reads these names with its native tokenizer.
+ACGN-4B investigates what still escapes a mature Alloy canonicalizer (**frozen ACGN/CanDis v3.6**, commit `444c4079f8b67f2d4940ed660662fef755d70487`), whether a local four-billion-parameter model (`Qwen3.5-4B`, rank-16 NF4 QLoRA) can supply off-menu starting points ("pivots") where symbolic search stalls, how many discoveries lift to reusable formal laws, and how scarce GPU inference should be routed alongside zero-GPU symbolic search.
 
-Fresh experiments use the annotated ACGN **v3.6** release at commit `444c4079f8b67f2d4940ed660662fef755d70487`. The original experiments used `9551f35d0f011ef1ac2c6382eaf32574d1322ff8`. [Dependency lock](deps/acgn.json) · [Historical results](docs/results.md) · [v3.6 checks](evidence/v3.6)
+> **Start here:** [Anonymous ACM paper (`paper/paper.pdf`)](paper/paper.pdf) · [Documentation index (`docs/README.md`)](docs/README.md) · [Lean 4 law proofs (`proofs/EscapeLaws.lean`)](proofs/EscapeLaws.lean) · [Pinned ACGN dependency](deps/acgn.json)
 
-## Verify a fresh clone
+---
 
-These commands verify the archived frontier evidence and recount the four-arm comparison on CPU. They require Git, Python 3.9 or newer, and GNU `sha256sum`.
+## Headline Results (Frozen ACGN/CanDis v3.6)
+
+All evaluations share **649 held-out Alloy predicates** (`lts` and `trash`: **303 human Alloy4Fun**, **346 synthetic**). Every credited rewrite must parse, type-check, differ from the input and known teacher answers after normalization, trigger explicit CanDis v3.6 disagreement, pass SAT4J equivalence and polarity-witness checks at scopes 3–5, and receive ACGN Rewarder credit.
+
+### 1. All-Input Search vs. CPU-First Residual Routing
+
+| Pipeline / Policy | Cohort / Budget | Surviving Rewrites | Inputs Hit / 649 | Human Hit / 303 | Wall Time | GPU Stream (s) | Evidence |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Symbolic, 1-hop (no repeats) | All 649 @ 32 slots | 282 | 208 | 72 | 7.7 min | 0 | [Frontier results](evidence/v3.6/frontier/results.md) |
+| Symbolic, multi-hop (no repeats) | All 649 @ 32 slots | 1,065 | 208 | 72 | 10.2 min | 0 | [Frontier results](evidence/v3.6/frontier/results.md) |
+| Hybrid, BM25 frontier (ordered) | All 649 @ 32 slots | 1,110 | 250 | 105 | 50.0 min | 2,321 | [Frontier results](evidence/v3.6/frontier/results.md) |
+| **CPU-only two-stage screen** | Multi-hop + 29 s full-root | **1,100** | **243** | **87** | **10.8 min** | **0** | [CPU audit](evidence/v3.6/full-menu-406/cpu-audit/summary.json) |
+| **CPU-first + RLOO (all-sampled)** | 5,192 probes on 406 misses (seed 7493) | **1,402** | **293** | **121** | **49.0 min** | **2,145** | [406-input results](evidence/v3.6/full-menu-406/results.md) |
+| **CPU-first + Escape RLOO (all-sampled)** | 5,192 probes on 406 misses (seed 7493) | **1,478** | **302** | **125** | **48.9 min** | **2,133** | [406-input results](evidence/v3.6/full-menu-406/results.md) |
+
+* **Strict Pareto dominance:** Exhausting zero-GPU symbolic search first and redirecting all 5,192 neural probes onto the **406 CPU misses** (with all-sampled token blocking, cutting neural typed repeats from **59.0% → 37–38%**) beats the all-input frontier hybrid simultaneously on inputs reached (+43 to +52), human inputs (+16 to +20), surviving rewrites (+292 to +368), wall time, and GPU seconds.
+* **Pre-registered three-seed replication (`7494`–`7496` on the 406 CPU misses):** The single-seed Escape RLOO lead on seed 7493 (`+76` rewrites) **did not replicate consistently**—averaging **297.7 vs. 292.0** surviving rewrites (`+5.7`, 95% CI `[-36.7, +46.7]`) and **32.7 vs. 35.0** human inputs (`-2.3`, 95% CI `[-6.7, +2.3]`), swamped by heavy-tailed mutation bursts (`-8, -25, +47`). Across those three fresh seeds, however, standard RLOO reached **63 of 216** human CPU misses (**71** across both checkpoints), pushing cumulative human coverage with CPU (87) past half of the Alloy4Fun cohort (**150–158 / 303**). [Multi-seed report](evidence/v3.6/full-menu-multiseed/results.md) · [Statistical analysis](evidence/v3.6/full-menu-multiseed/statistical-results.md)
+
+### 2. Rule Generalization, Lean 4 Proofs & the Cardinality Wraparound Trap
+
+Auditing the **666** frontier hybrid-only and human neural off-menu pairs (185 inputs, 151 Alloy4Fun parents) with Z3 first-order queries, CanDis `StructuralAntiUnifier`, Lean 4, and larger-scope (`8/3`, `8/4`, `16/4`) stress tests showed:
+
+* **404 unconditional** (non-guard) and **160 declaration-dependent** equivalences discharged by unbounded Z3 proofs, plus **55 vacuous-guard** variants isolated.
+* **32 declaration-free** (60 pairs / 37 parents) and **4 declaration-guarded** (9 pairs / 6 parents) multi-parent schemas proved by anti-unification, with representative arbitrary-arity laws mechanized in [proofs/EscapeLaws.lean](proofs/EscapeLaws.lean).
+* **99% bounded cardinality trap:** Larger-scope checks refuted **24 / 24** cardinality-bearing pairs in the 666-pair audit and **121 / 122** cardinality spellings across the six fresh multi-seed runs (`no R ↔ #R = 0` wrapping modulo 8 and 16 under Alloy's signed bitwidths). [Escape-family catalog](evidence/v3.6/escape-families/results.md) · [Human pivot diagnosis](docs/human-pivots.md)
+
+---
+
+## Quick Start (CPU Verification, No GPU Required)
+
+Verify archived SHA-256 receipts, recount the matched 706-update comparison, replay the pre-registered three-seed statistics, and check the historical archive using Git, Python 3.9+, and GNU `sha256sum`:
 
 ```bash
 git clone https://github.com/University-of-Wild-Chicken/ACGN-4B.git
 cd ACGN-4B
+
+# 1. Verify frozen evidence manifests
 (cd evidence/v3.6/frontier && sha256sum -c SHA256SUMS)
+(cd evidence/v3.6/full-menu-406 && sha256sum -c SHA256SUMS)
+(cd evidence/v3.6/full-menu-multiseed && sha256sum -c SHA256SUMS)
+
+# 2. Offline CPU recounts (no JVM or GPU needed)
 python3 evidence/v3.6/matched-706/recount.py
-```
-
-The artifact includes the three measured inference adapters. For fresh generation or training, download the pinned Qwen base separately. [Setup and model download](docs/replication.md)
-
-## Frontier search and group-credit RLVR
-
-The [CanDis escape study](docs/escape-search.md) groups historical hybrid discoveries into rule families, checks declaration dependence and integer overflow, and uses the local model only on predicates where the registered zero-GPU multi-hop search found no rewrite. [Rule-family catalog](evidence/v3.6/escape-families/results.md) · [CPU-first search protocol](evidence/v3.6/escape-residual/README.md) · [Lean proofs of representative laws](proofs/EscapeLaws.lean)
-
-A fresh full-menu CPU pass found 1,100 rewrites on 243 inputs. Spending every one of 5,192 neural draws on the remaining 406 predicates gave 288, 302 and 378 distinct rewrites after larger-scope cardinality checks for discovery-only RLOO, all-sampled RLOO and all-sampled escape-trained RLOO, respectively. The three arms reached 32, 34 and 38 of the 216 remaining human inputs. The earlier 441-input search spent 4,776 draws on this subgroup. [Full-budget comparison](evidence/v3.6/full-menu-406/results.md) · [Reproduction commands](docs/full-menu-406-run.md) · [Earlier allocation](evidence/v3.6/escape-study/results.md)
-
-Three fresh paired search seeds gave a smaller average difference. After larger-scope checks, escape-trained RLOO averaged **297.7 surviving rewrites** and **32.7 human inputs reached** per run, versus **292.0** and **35.0** for standard RLOO with the same all-sampled mask. Both outcomes improved on one of the three seeds. [Seed-by-seed comparison and budgets](evidence/v3.6/full-menu-multiseed/results.md)
-
-The current symbolic baseline draws without replacement from the union of the verified parents’ mutation menus. The rolling hybrid uses the same pool and can show a previously verified predicate to its next Qwen draw. Fresh training uses eight-way leave-one-out credit and a KL penalty to the frozen base. [Search, cost curves and native evidence](evidence/v3.6/frontier/README.md) · [Live BM25 policy](docs/hybrid.md) · [Training and evaluation commands](docs/symmetric-rlvr.md) · [Exact inference adapters](replication/adapters/README.md) · [Why human predicates yield fewer pivots](docs/human-pivots.md)
-
-At 32 slots per input, root-only symbolic mutation found 282 verified rewrites and multi-hop mutation found 1,065. The original-adapter hybrids found 1,086 with the original prompt and 1,110 with a frontier-conditioned prompt. The RLOO+KL frontier hybrid found 1,085. The two original-adapter hybrids both reached 250 of 649 inputs. [Five-arm table and resource comparisons](evidence/v3.6/frontier/results.md) · [Anonymous ACM paper](paper/paper.pdf)
-
-## Earlier frozen v3.6 results
-
-With eight attempts on each of 649 held-out predicates, uniform mutation found 140 distinct verified nonteacher rewrites outside CanDis, direct RLVR found 62, untuned Qwen found 47, and SFT+RLVR found 11. The two RLVR paths completed 706 updates on the same inputs with the same rewards. Typed repeat rates were 36.73%, 35.71%, 31.74%, and 74.80%, respectively. The following CPU command recounts the fresh run from its archived draws. [Evidence and replay instructions](evidence/v3.6/matched-706/README.md)
-
-```bash
-python3 evidence/v3.6/matched-706/recount.py
-```
-
-At 32 draws per input, mutating the direct model’s verified out-of-menu rewrites found 378 distinct rewrites, compared with 273 for the same eight model draws followed by original-only mutation and 252 for uniform mutation. [Pivot experiment and catalogue of model rewrites](evidence/v3.6/pivot-search-32/README.md)
-
-The [five-budget tracker](evidence/v3.6/exploration-budgets/tables/budget-table.md) follows uniform mutation, direct RLVR, original-only continuation, fixed model pivots, and rolling expansion at 1, 4, 8, 16 and 32 draws. The [anonymous ACM paper draft](paper/paper.pdf) gives the design, results and related work. [Editable manuscript](paper/paper.tex) · [Tracker data and reproduction](evidence/v3.6/exploration-budgets/README.md)
-
-## Replay the original experiments on CPU
-
-From the repository root, run the following with Python 3.8 or later. It reads the compressed ledgers included in Git and checks their contents against the original digest and reported counts.
-
-```bash
+python3 scripts/fullmenu_multiseed_statistics.py | cmp - evidence/v3.6/full-menu-multiseed/statistics.json
 python3 scripts/replay_results.py
 ```
 
-At eight draws on each of 649 held-out predicates, uniform mutation found 140 distinct verified rewrites, direct RLVR found 56, untuned Qwen found 47, and the SFT model with matched RLVR training found 4. At 32 allocated slots per input, the BM25 hybrid found 571 rewrites. A control given the same first sixteen proposals found 357 when its final mutations started at the original predicate. Both reached the same 253 inputs. [Per-arm results, budgets and replay instructions](docs/results.md)
-
-## Run the v3.6 verifier
-
-On Linux with Git, Bash, Python 3 and JDK 17, run the following. To build offline from a local checkout that contains the release, pass its directory to the first command.
+To build and smoke-test the pinned **ACGN v3.6 JVM verifier** (requires Linux, Git, Bash, Python 3, and JDK 17; pass a local ACGN checkout path to `acgn_fetch.sh` for offline setup):
 
 ```bash
 scripts/acgn_fetch.sh
 scripts/verifier_smoke.sh
 ```
 
-The smoke test exercises CanDis canonicalization, the Alloy type checker, Pardinus/Kodkod with SAT4J, the ACGN Rewarder, and normalization. The search counts a distinct discovery per input only after excluding normalized copies, known teacher answers, repeats and rewrites already recognized by CanDis. Semantic evidence is bounded to scopes 3, 4 and 5 in the declared Alloy context. [Verifier and scope details](docs/verifier.md)
+The repository ships the three measured LoRA inference adapters (`ordered`, `rloo`, `escape-rloo` in [replication/adapters/](replication/adapters/README.md)); download the pinned `Qwen/Qwen3.5-4B` base snapshot separately for live GPU generation or training ([docs/replication.md](docs/replication.md)).
 
-## Train and evaluate Qwen
+---
 
-The four-arm recipe pins the official Qwen3.5-4B revision and checks its weight shards. It includes the 706-update direct and SFT-initialized RLVR schedules, eight proposals per update, and 5,192 held-out attempts per arm. The GPU smoke mode runs both training lineages and scores all four arms on one input. The base model, generated checkpoints and intermediate outputs go into the experiment directory chosen by the caller. [Setup, corpus regeneration and commands](docs/replication.md)
+## Documentation Guide
 
-The hybrid recipe rebuilds the training-only retrieval bank, continues RLVR with an extra reward for new verified rewrites outside the original mutation menu, and ranks demonstrations by BM25. The historical yield-ranker comparisons remain available for replay. A separate CPU path uses saved model text to exercise fresh v3.6 search and verification. [Hybrid and retrieval commands](docs/hybrid.md)
+See [docs/README.md](docs/README.md) for the full reading roadmap. Guides are grouped by task:
 
-The repository also includes the feedback-selected LoRA mask, its training scores, and a CPU script that reconstructs the original edited adapter from the parent weights. [Ablation recipe and adapter fingerprints](docs/results.md#reconstruct-the-feedback-selected-lora-edit)
+### Findings & Diagnostic Studies
+* [docs/escape-search.md](docs/escape-search.md) — End-to-end CanDis escape study: rule families, CPU-first residual search (441 and 406 inputs), Escape RLOO, cardinality refutations, and three-seed replication.
+* [docs/human-pivots.md](docs/human-pivots.md) — Gate-by-gate attrition explaining why CanDis v3.6 absorbed 171/187 equivalent human draws and why wrapper stripping accounted for 19/48 synthetic pivots.
+* [docs/escape-families.md](docs/escape-families.md) — Methodology and CPU Z3/JVM reproduction for the 666-pair unbounded classification, anti-unification, and stress battery.
+* [docs/results.md](docs/results.md) — Historical pre-v3.6 archive (`9551f35d`), CPU ledger replay, retrieval comparisons, and feedback-selected LoRA edit reconstruction.
 
-The code derived from ACGN retains its MIT license. The Qwen base model uses Apache License 2.0. Its license and copyright notice accompany the adapters. Dataset and third-party software provenance appear in the replication guide and the pinned ACGN checkout. [Code license](LICENSE) · [Qwen license](replication/adapters/LICENSE-Qwen.txt) · [Data and model sources](docs/replication.md)
+### Setup, Verification & Reproduction
+* [docs/verifier.md](docs/verifier.md) — Frozen ACGN v3.6 build inventory, five discovery gates, bounded scopes, and conservative normalization.
+* [docs/replication.md](docs/replication.md) — GPU/Python environment setup, pinned Qwen3.5-4B acquisition, corpus regeneration, and the matched four-arm 706-update recipe.
+* [docs/symmetric-rlvr.md](docs/symmetric-rlvr.md) — Symmetric leave-one-out RLVR + KL training (`all-verified` vs. `candis-escape`), evaluation, and independent audit packaging.
+* [docs/hybrid.md](docs/hybrid.md) — Live BM25 frontier-conditioned search, token-trie masking, training-bank rebuilding, and historical retrieval replays.
+* [docs/full-menu-406-run.md](docs/full-menu-406-run.md) — Reproducing the two-stage CPU sweep and full 5,192-draw neural reallocation on the 406 CPU misses.
+* [docs/full-menu-multiseed-run.md](docs/full-menu-multiseed-run.md) — Reproducing the pre-registered three-seed replication (`7494`–`7496`) and prompt/mask replay audit.
+
+---
+
+## Repository Layout
+
+| Path | Contents |
+| --- | --- |
+| [`paper/`](paper/README.md) | Anonymous ACM `sigconf` LaTeX source, evidence-driven table/figure generators, `Makefile`, and compiled [`paper.pdf`](paper/paper.pdf). |
+| [`docs/`](docs/README.md) | Structured guides covering verification, findings, law lifting, training, and reproduction. |
+| [`rl/`](rl/) | Core QLoRA/RLVR trainer, verifier JVM bridges, conservative normalizer, mutation menus, trie decoder, BM25 retrieval, and unit tests. |
+| [`scripts/`](scripts/) | Experiment runners, SAT4J/CUDA metering, residual/multi-seed harnesses, escape-family Z3/anti-unifier auditors, and replay scripts. |
+| [`proofs/`](proofs/EscapeLaws.lean) | Arbitrary-arity Lean 4 proofs for representative CanDis escape laws. |
+| [`replication/`](replication/) | Masked corpus/schedules, pinned Qwen3.5-4B manifest, and the three measured LoRA inference adapters ([`adapters/`](replication/adapters/README.md)). |
+| [`evidence/`](evidence/) | Hash-sealed v3.6 experiment ledgers (`matched-706`, `pivot-search-32`, `exploration-budgets`, `frontier`, `escape-families`, `escape-study`, `escape-training`, `full-menu-406`, `full-menu-multiseed`) and historical archives. |
+| [`deps/acgn.json`](deps/acgn.json) | Pinned upstream ACGN v3.6 tag (`5628736d`) and commit (`444c4079`). |
+
+---
+
+## Licenses & Provenance
+
+* Code derived from ACGN retains its MIT license ([LICENSE](LICENSE)).
+* The Qwen3.5-4B base model uses Apache License 2.0; its license and copyright notice accompany the bundled adapters ([replication/adapters/LICENSE-Qwen.txt](replication/adapters/LICENSE-Qwen.txt)).
+* Dataset provenance (Alloy4Fun and NoviceAlloyStudy classified submissions) and third-party software details are documented in [docs/replication.md](docs/replication.md) and the pinned ACGN checkout.

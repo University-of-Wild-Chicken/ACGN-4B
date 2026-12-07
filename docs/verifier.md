@@ -1,28 +1,57 @@
-# Frozen ACGN verifier
+# Frozen ACGN v3.6 Verifier
 
-Run the CPU path from the repository root on Linux with Git, Bash, Python 3 and JDK 17.
+[← Documentation Index](README.md)
 
-```sh
+Every fresh experiment in ACGN-4B verifies candidates against a hash-pinned checkout of **ACGN/CanDis v3.6** (`444c4079f8b67f2d4940ed660662fef755d70487`). This guide covers building the verifier on CPU, checking the build receipt, and understanding the exact discovery gates.
+
+## Quick Start (CPU + JDK 17)
+
+On Linux with Git, Bash, Python 3, and JDK 17, run from the repository root:
+
+```bash
 scripts/acgn_fetch.sh
 scripts/verifier_smoke.sh
 ```
 
-The first command checks out the annotated upstream tag recorded in [the dependency lock](../deps/acgn.json). It materializes the Java sources, parser overlay, runtime JARs, classified Alloy inputs and the historical input index used by the data exporter. For offline setup, pass a local Git repository that contains the release tag as the sole argument to `scripts/acgn_fetch.sh`. The command reads committed objects, so local working-tree edits do not enter the dependency.
+* `scripts/acgn_fetch.sh` checks out the annotated upstream tag recorded in [deps/acgn.json](../deps/acgn.json), materializing the Java sources, parser overlay, runtime JARs, classified Alloy corpus, and historical input index.
+* **Offline setup:** Pass the path to a local Git repository containing the v3.6 tag as the sole argument (`scripts/acgn_fetch.sh /path/to/local/ACGN`). The script reads committed objects only, ignoring working-tree edits.
+* `scripts/verifier_build.sh` verifies the checkout and every runtime JAR against the release SHA-256 inventory, compiles the parser overlay, ACGN, and experiment workers, and writes a verified receipt (`build/verifier/build.json`) that is re-checked whenever cached classes are reused. A clean public fetch and an offline fetch produced byte-identical JDK 17 build receipts on the reference machine ([smoke receipt](../evidence/v3.6/verifier-smoke.json)).
 
-| Build input or output | Identity or location |
-|---|---|
-| Upstream | [ACGN v3.6](https://github.com/AlexandervonWu/ACGN/releases/tag/v3.6) |
+## Pinned Build Inventory
+
+| Component | Identity or path |
+| --- | --- |
+| Upstream release | [ACGN v3.6](https://github.com/AlexandervonWu/ACGN/releases/tag/v3.6) |
 | Annotated tag object | `5628736dd5ee5b990e9b881acfc5bd6c07e9edb5` |
 | Release commit | `444c4079f8b67f2d4940ed660662fef755d70487` |
 | Dependency checkout | `.deps/acgn-v3.6` |
-| Strict worker | `build/verifier/classes` |
+| Strict scope-3 worker | `build/verifier/classes` |
 | SAT and Rewarder fallback | `build/semantic/classes` |
-| Normalizer | `build/normalizer` |
-| Normalizer provider for hybrid commands | `rl/equality_explorer/normalizer_runtime.py` |
+| Normalizer worker | `build/normalizer` |
+| Normalizer provider (hybrid runs) | `rl/equality_explorer/normalizer_runtime.py` |
 | Fresh build receipt | `build/verifier/build.json` |
 
-`scripts/verifier_build.sh` checks the pinned source checkout and every runtime JAR against the release's SHA-256 inventory. It compiles the release parser overlay first, then ACGN and the experiment adapter. Its receipt records the compiler version, SHA-256 hashes of artifact build inputs, and hashes covering all compiled worker classes. The build command checks the receipts again when reused. The original Qwen experiments recorded ACGN commit `9551f35d0f011ef1ac2c6382eaf32574d1322ff8`. Their archived results retain that identity. A clean public-tag fetch and an offline fetch produced identical JDK 17 build receipts on the reference machine. [Fresh smoke result](../evidence/v3.6/verifier-smoke.json)
+> **Historical note:** The pre-v3.6 Qwen experiments archived under `evidence/historical/` used ACGN commit `9551f35d0f011ef1ac2c6382eaf32574d1322ff8` ([docs/results.md](results.md)). Compare historical and v3.6 series separately.
 
-The smoke test uses the real CanDis pipeline, Pardinus/Kodkod with SAT4J, and ACGN Rewarder. Its 25 scope-three cases include a structural match, a bounded-equivalent pair with distinct canonical forms, a counterexample, an inconsistent context, alpha-renaming, malformed input and unsupported higher-order quantification. For `no F0` and `no V0: S0 | some V0.F0` in `sig S0 { F0: set S0 }`, CanDis produces distinct canonical forms, SAT4J finds no disagreement at scopes 3, 4 or 5, and Rewarder returns 1 at scope 3. The test also checks rejection of an inequivalent pair at each scope, normalization of redundant conjunctions and carrier intersections, typed temporal repeat keys, the parser-terminal inventory and the three masked-name capacities.
+## What the Smoke Test Checks
 
-A reported discovery requires a well-typed candidate, nonvacuous source polarity witnesses, bounded agreement, Rewarder acceptance and a determinate outside-CanDis verdict. It must also survive the experiment's input, teacher and repeat exclusions. The strict check uses scope 3, integer bitwidth 3 and maximum sequence length 3. The independent transfer worker checks scopes 4 and 5 with bitwidth 4 and maximum sequence length equal to the scope. If canonicalization fails, the separate semantic probe can supply bounded SAT and Rewarder evidence. It leaves CanDis membership unresolved. Fresh mutation-menu receipts identify options whose normalization could not discharge every obligation. Such inputs can still yield verified rewrites, but those rewrites receive no outside-menu credit and cannot become model-selected pivots. Untyped options retain their sampling slots. The combined normalizer retains unresolved obligations and temporal repeat keys so uncertain simplifications receive no novelty credit.
+`scripts/verifier_smoke.sh` runs the real CanDis canonicalization pipeline, Pardinus/Kodkod with SAT4J, and ACGN Rewarder across 25 scope-3 cases—covering structural matches, bounded-equivalent CanDis escapes, counterexamples, inconsistent contexts, alpha-renaming, malformed inputs, and unsupported higher-order quantification.
+
+For example, in `sig S0 { F0: set S0 }`, `no F0` and `no V0: S0 | some V0.F0` yield distinct CanDis canonical forms, zero SAT4J counterexamples at scopes 3, 4, and 5, and ACGN Rewarder score `1`. The suite also checks counterexample rejection at each scope, normalization of redundant conjuncts and carrier intersections, typed temporal repeat keys, parser-terminal inventory, and the masked-name capacities (128 signatures, 128 fields, 256 bound variables).
+
+## Discovery Gates & Conservative Semantics
+
+A proposal earns credit as a distinct discovery `(input, normalized_candidate)` only after passing all five gates:
+
+1. **Isolation & typing:** Parses as a single isolated predicate body (preventing body escape), type-checks as a Boolean formula in the unmodified declarations, and avoids unsupported higher-order or temporal constructs.
+2. **Normalized exclusions:** Differs after normalization from the source predicate, every known teacher answer for that input, and prior discoveries.
+3. **Determinate CanDis escape:** CanDis v3.6 returns distinct canonical forms with an empty matched command-rule list. If canonicalization errors, the separate semantic fallback (`build/semantic/classes`) can supply SAT and Rewarder verdicts, but CanDis membership remains unresolved and **cannot** earn novelty credit.
+4. **Bounded SAT4J equivalence & non-vacuity:**
+   * **Strict scope-3 check:** scope `3`, integer bitwidth `3`, max sequence length `3`.
+   * **Transfer check:** scopes `4` and `5`, integer bitwidth `4`, max sequence length equal to scope.
+   * At every scope, `source xor candidate` must be unsatisfiable while both `source` and `not source` must be satisfiable in the declared context (ruling out inconsistent contexts and vacuous predicates).
+5. **Rewarder agreement:** ACGN Rewarder awards `1.0` at scope 3.
+
+**Conservative normalization & menu receipts:** The combined normalizer preserves unresolved obligations and temporal repeat keys so uncertain simplifications never receive novelty credit. Fresh mutation-menu receipts flag any menu option with unresolved normalization obligations; those inputs can still yield verified rewrites, but receive no outside-menu credit and cannot become model-selected pivots. Untyped menu options still consume their sampling slots.
+
+> **Integer cardinality caveat:** As documented in [escape-families.md](escape-families.md) and [escape-search.md](escape-search.md), bounded checks at bitwidths 3 and 4 suffer signed two's-complement wraparound on explicit `#` expressions (e.g., `no R ↔ #R = 0`). Post-search audits therefore re-check all cardinality-bearing discoveries at scope/bitwidth `8/3`, `8/4`, and `16/4`.
