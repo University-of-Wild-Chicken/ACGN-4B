@@ -1,9 +1,15 @@
 # Anonymous ACM conference draft
 
-[Read the paper](paper.pdf) or edit [the LaTeX source](paper.tex). The paper uses the ACM `acmart` class in anonymous, two-column `sigconf` format. Its [original budget table](../evidence/v3.6/exploration-budgets/tables/budget-table.md) and [frontier resource curves](../evidence/v3.6/frontier/README.md) are generated from the checked experiment ledgers.
+[Read the paper](paper.pdf) or edit [the LaTeX source](paper.tex). The paper uses the ACM `acmart` class in anonymous, two-column `sigconf` format and presents the full three-stage study—CPU-first symbolic search, local `Qwen3.5-4B` residual probing, formal law lifting, cardinality stress audits, and three-seed replication—in a unified narrative.
 
-The [rule-family and residual-search sections](escape-results.tex) use the [family ledger](../evidence/v3.6/escape-families/results.md), the [unrestricted CPU control](../evidence/v3.6/escape-full-root/README.md), and the [three held-out continuations](../evidence/v3.6/escape-study/results.md). The new [full-budget comparison](../evidence/v3.6/full-menu-406/results.md) allocates all 5,192 neural draws to the 406 full-menu CPU misses. The [three-seed replication](../evidence/v3.6/full-menu-multiseed/results.md) compares both all-sampled adapters with fixed weights and per-input allocations. The residual tables regenerate from the independent adjudication and recount.
+All result tables and figures regenerate directly from the archived experiment ledgers:
+- [Pipeline overview figure](pipeline-overview.pdf) (`render_overview.py`)
+- [Original five-budget table](budget-table.tex) (`render_table.py` from `../evidence/v3.6/exploration-budgets/tables/budget-table.json`)
+- [Frontier table and resource curves](frontier-table.tex), [frontier-costs.pdf](frontier-costs.pdf) (`render_frontier.py` from `../evidence/v3.6/frontier/`)
+- [Gate-attrition and 666-pair law-classification tables](attrition-table.tex), [families-table.tex](families-table.tex) (`render_audit_tables.py` from `../evidence/v3.6/frontier/pivot-attrition.json` and `../evidence/v3.6/escape-families/summary.json`)
+- [441-input and 406-input CPU-residual tables](escape-table.tex), [full-menu-table.tex](full-menu-table.tex) (`render_escape.py`, `render_full_menu.py`)
+- [Three-seed matched replication table](multiseed-table.tex) (`render_matched_seeds.py` from `../evidence/v3.6/full-menu-multiseed/`)
 
-From this directory, use `make table` to regenerate the paper tables from the archived measurements and `make` to build the PDF with Tectonic. A first build may download the public TeX bundle. With a populated cache, `make -B TEXFLAGS=--only-cached` builds offline. The published draft was built with Tectonic 0.17.0.
+From this directory, run `make table` to regenerate all tables and the overview figure from the archived evidence, and `make` to build `paper.pdf` with Tectonic. With a populated cache, `make -B TEXFLAGS=--only-cached` builds completely offline. The published draft was built with Tectonic 0.17.0.
 
-`make archive` writes `../build/paper/anonymous-source.zip`. The archive contains the manuscript, bibliography, all included result tables and the measured cost figure. It compiles on its own with `tectonic paper.tex`. To reproduce the distributed PDF bytes using the same TeX bundle, run `SOURCE_DATE_EPOCH=1796428800 tectonic -Z deterministic-mode paper.tex` in the extracted archive.
+`make archive` writes `../build/paper/anonymous-source.zip`, containing the manuscript, bibliography, all included result tables, and both vector figures so it compiles standalone via `tectonic paper.tex`. To reproduce the distributed PDF bytes using the same TeX bundle, run `SOURCE_DATE_EPOCH=1796428800 tectonic -Z deterministic-mode paper.tex` in the extracted archive.

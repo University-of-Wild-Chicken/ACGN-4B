@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering\small
+\caption{Gate attrition across eight direct-RLVR draws per input (ordered checkpoint). Top rows count inputs passing every preceding gate; bottom rows count changed, scope-3-equivalent nonteacher draws absorbed by frozen CanDis v3.6.}
+\label{tab:attrition}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Gate (at 8 direct draws / input) & Human & Synthetic \\
+\midrule
+Scheduled inputs & 303 & 346 \\
+$\ge 1$ well-typed proposal & 301 & 341 \\
+Changed, distinct from teachers & 287 & 333 \\
+Equivalent at scope 3 + Rewarder & 87 & 106 \\
+Also outside CanDis (scopes 3--5) & 10 & 42 \\
+Also outside full root menu (pivot) & \textbf{6} & \textbf{40} \\
+\midrule
+Changed equiv.\ draws (scope 3) & 187 & 217 \\
+\quad Absorbed by CanDis v3.6 & 171 & 152 \\
+\quad Escaped CanDis (occurrences) & 16 & 65 \\
+\bottomrule
+\end{tabular}
+\end{table}
