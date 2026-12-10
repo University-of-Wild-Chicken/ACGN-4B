@@ -1,0 +1,114 @@
+{
+  "acgn_commit": "f80b6012ba8082c8ec1c8f826276e78a35e8d434",
+  "after_excluding_inconclusive": {
+    "all": {
+      "discoveries": 1067,
+      "hit_inputs": 240
+    },
+    "alloy4fun": {
+      "discoveries": 395,
+      "hit_inputs": 86
+    },
+    "synthetic": {
+      "discoveries": 672,
+      "hit_inputs": 154
+    }
+  },
+  "after_observed_counterexamples": {
+    "all": {
+      "discoveries": 1067,
+      "hit_inputs": 240
+    },
+    "alloy4fun": {
+      "discoveries": 395,
+      "hit_inputs": 86
+    },
+    "synthetic": {
+      "discoveries": 672,
+      "hit_inputs": 154
+    }
+  },
+  "borderline": [],
+  "bounded_sha256": "8ec96d14d7aaa90476b6fc73a24fdbe5bb722357fff7f110daf2bdba1be23447",
+  "cardinality_pairs": 0,
+  "comparison_with_v36": {
+    "both_tags": {
+      "all": {
+        "discoveries": 1043,
+        "hit_inputs": 240
+      },
+      "alloy4fun": {
+        "discoveries": 388,
+        "hit_inputs": 86
+      },
+      "synthetic": {
+        "discoveries": 655,
+        "hit_inputs": 154
+      }
+    },
+    "residual": {
+      "both_tags": {
+        "alloy4fun": 216,
+        "synthetic": 190,
+        "total": 406
+      },
+      "v36_only": {
+        "total": 0
+      },
+      "v37_only": {
+        "alloy4fun": 1,
+        "synthetic": 2,
+        "total": 3
+      }
+    },
+    "v36_only": {
+      "all": {
+        "discoveries": 57,
+        "hit_inputs": 16
+      },
+      "alloy4fun": {
+        "discoveries": 18,
+        "hit_inputs": 4
+      },
+      "synthetic": {
+        "discoveries": 39,
+        "hit_inputs": 12
+      }
+    },
+    "v37_only": {
+      "all": {
+        "discoveries": 24,
+        "hit_inputs": 9
+      },
+      "alloy4fun": {
+        "discoveries": 7,
+        "hit_inputs": 3
+      },
+      "synthetic": {
+        "discoveries": 17,
+        "hit_inputs": 6
+      }
+    }
+  },
+  "credited_spellings": 1067,
+  "handoff_sha256": "61544fa194b00ea45a3f32d74dcf31451332a835e7a066518b0a8e529cacc928",
+  "historical_cpu_pairs_sha256": "8bec0d9e02233d098478205b6fac275729e2a1dd1a09bb2a635bb253332f044a",
+  "inconclusive_only_pairs": 0,
+  "queries": {},
+  "refuted_pairs": 0,
+  "registered": {
+    "all": {
+      "discoveries": 1067,
+      "hit_inputs": 240
+    },
+    "alloy4fun": {
+      "discoveries": 395,
+      "hit_inputs": 86
+    },
+    "synthetic": {
+      "discoveries": 672,
+      "hit_inputs": 154
+    }
+  },
+  "stress_sha256": "b23e49682fa6a34386d388732c9f70b21487e46bca590e5ca9728a5f2cd9a592"
+}

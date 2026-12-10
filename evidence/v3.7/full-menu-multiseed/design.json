@@ -1,0 +1,63 @@
+{
+  "adapter_sha256": {
+    "escape-all": "0e67048d14170dd48a4f0c39da3e6a093d50fb0dc08d77d7bcaa3b4ae87ddafe",
+    "rloo-all": "72441ebdd86a1587fb0714dc29090f9b6fd5f358b8ff7535fa1d798499cde91f"
+  },
+  "allocation": "Divide 5,192 evenly over the actual v3.7 residual. Give one extra draw to inputs selected by the original stable hash ordering. In each arm, five paired rounds of two neural draws then six mutations precede rounds of one neural draw then three mutations until the allocation is spent.",
+  "allocation_seed": 7493,
+  "analysis": "Treat each matched seed as one search replication. Report paired yields, means and signs. Resample frozen human parent clusters jointly over seeds and arms to describe input-cohort uncertainty. Distinguish cohort and CPU-baseline changes from residual search performance.",
+  "audit": "Replay the credited spellings against their original declarations, with parser, nonvacuity, SAT scopes 3/4/5, Rewarder and explicit CanDis exclusion. Run all three larger bounds on every credited source or candidate containing a resolved cardinality operator. Pool observed counterexamples by normalized key and input across six fresh runs; evaluate witness sensitivity separately when available.",
+  "cpu_population": 649,
+  "cpu_screen": "Re-normalize the held-out source, all known teachers and full root mutation spellings at v3.7, run the 32-slot without-replacement multi-hop search, then test eligible unevaluated spellings of the unlimited one-step root menu on each remaining zero-hit input. The resulting zero-hit cohort is shared by all six neural runs.",
+  "cpu_seed": 7493,
+  "draws_per_seed_arm": 5192,
+  "larger_bounds": [
+    [
+      8,
+      3
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      16,
+      4
+    ]
+  ],
+  "neural_training": "Use archived 706-update standard and escape-reward RLOO+KL weights from v3.6. Both use all-sampled masking. Hold weights fixed to the previous comparison. Use only training-derived BM25 examples that qualify under v3.7.",
+  "pair_order": [
+    [
+      "rloo-all",
+      "escape-all"
+    ],
+    [
+      "escape-all",
+      "rloo-all"
+    ],
+    [
+      "rloo-all",
+      "escape-all"
+    ]
+  ],
+  "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+  "primary": [
+    "Distinct surviving normalized nonteacher rewrites outside v3.7 per full run",
+    "Human Alloy4Fun inputs with at least one surviving rewrite per full run"
+  ],
+  "reference_artifact": "4c3a257",
+  "reference_registration_sha256": "8901588feeddad9035efb05137ffccfbd0ad92dc2ea86c0b69c790405cfcadbc",
+  "registered_utc": "2026-12-10T18:07:18+00:00",
+  "release": {
+    "commit": "f80b6012ba8082c8ec1c8f826276e78a35e8d434",
+    "tag": "v3.7",
+    "tag_object": "6d8f7a3e01447ba2bf27f51e20b6cbe4b251b304",
+    "url": "https://github.com/AlexandervonWu/ACGN.git"
+  },
+  "release_build_method": "Compile the pinned tag with the unchanged verifier, semantic, parser and rewrite-normalizer worker sources. The release tag and upstream measured source have identical src, lib and parser-overlay trees.",
+  "seeds": [
+    7494,
+    7495,
+    7496
+  ]
+}

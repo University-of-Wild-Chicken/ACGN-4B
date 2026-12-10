@@ -1,0 +1,486 @@
+{
+  "acgn_commit": "f80b6012ba8082c8ec1c8f826276e78a35e8d434",
+  "exact_spellings": {
+    "recognized_structurally": 86,
+    "still_outside": 2415
+  },
+  "groups": {
+    "7494/escape-all": {
+      "all_spellings_recognized": {
+        "human_inputs": 1,
+        "inputs": 1,
+        "pairs": 8
+      },
+      "all_spellings_unresolved": {
+        "human_inputs": 0,
+        "inputs": 0,
+        "pairs": 0
+      },
+      "any_recognized_spelling": {
+        "human_inputs": 1,
+        "inputs": 1,
+        "pairs": 8
+      },
+      "any_still_outside_spelling": {
+        "human_inputs": 34,
+        "inputs": 54,
+        "pairs": 318
+      },
+      "changed_bounded_evidence": {
+        "human_inputs": 0,
+        "inputs": 0,
+        "pairs": 0
+      },
+      "changed_normalized_key": {
+        "human_inputs": 0,
+        "inputs": 0,
+        "pairs": 0
+      },
+      "previously_surviving": {
+        "human_inputs": 33,
+        "inputs": 53,
+        "pairs": 309
+      },
+      "previously_surviving_with_v37_positive_spelling": {
+        "human_inputs": 32,
+        "inputs": 52,
+        "pairs": 301
+      },
+      "raw_registered": {
+        "human_inputs": 35,
+        "inputs": 55,
+        "pairs": 326
+      }
+    },
+    "7494/rloo-all": {
+      "all_spellings_recognized": {
+        "human_inputs": 1,
+        "inputs": 1,
+        "pairs": 8
+      },
+      "all_spellings_unresolved": {
+        "human_inputs": 0,
+        "inputs": 0,
+        "pairs": 0
+      },
+      "any_recognized_spelling": {
+        "human_inputs": 1,
+        "inputs": 1,
+        "pairs": 8
+      },
+      "any_still_outside_spelling": {
+        "human_inputs": 40,
+        "inputs": 57,
+        "pairs": 329
+      },
+      "changed_bounded_evidence": {
+        "human_inputs": 0,
+        "inputs": 0,
+        "pairs": 0
+      },
+      "changed_normalized_key": {
+        "human_inputs": 0,
+        "inputs": 0,
+        "pairs": 0
+      },
+      "previously_surviving": {
+        "human_inputs": 39,
+        "inputs": 56,
+        "pairs": 313
+      },
+      "previously_surviving_with_v37_positive_spelling": {
+        "human_inputs": 38,
+        "inputs": 55,
+        "pairs": 305
+      },
+      "raw_registered": {
+        "human_inputs": 41,
+        "inputs": 58,
+        "pairs": 337
+      }
+    },
+    "7495/escape-all": {
+      "all_spellings_recognized": {
+        "human_inputs": 1,
+        "inputs": 1,
+        "pairs": 4
+      },
+      "all_spellings_unresolved": {
+        "human_inputs": 0,
+        "inputs": 0,
+        "pairs": 0
+      },
+      "any_recognized_spelling": {
+        "human_inputs": 1,
+        "inputs": 1,
+        "pairs": 4
+      },
+      "any_still_outside_spelling": {
+        "human_inputs": 35,
+        "inputs": 53,
+        "pairs": 281
+      },
+      "changed_bounded_evidence": {
+        "human_inputs": 0,
+        "inputs": 0,
+        "pairs": 0
+      },
+      "changed_normalized_key": {
+        "human_inputs": 0,
+        "inputs": 0,
+        "pairs": 0
+      },
+      "previously_surviving": {
+        "human_inputs": 33,
+        "inputs": 51,
+        "pairs": 264
+      },
+      "previously_surviving_with_v37_positive_spelling": {
+        "human_inputs": 32,
+        "inputs": 50,
+        "pairs": 260
+      },
+      "raw_registered": {
+        "human_inputs": 36,
+        "inputs": 54,
+        "pairs": 285
+      }
+    },
+    "7495/rloo-all": {
+      "all_spellings_recognized": {
+        "human_inputs": 2,
+        "inputs": 2,
+        "pairs": 9
+      },
+      "all_spellings_unresolved": {
+        "human_inputs": 0,
+        "inputs": 0,
+        "pairs": 0
+      },
+      "any_recognized_spelling": {
+        "human_inputs": 2,
+        "inputs": 2,
+        "pairs": 9
+      },
+      "any_still_outside_spelling": {
+        "human_inputs": 35,
+        "inputs": 50,
+        "pairs": 285
+      },
+      "changed_bounded_evidence": {
+        "human_inputs": 0,
+        "inputs": 0,
+        "pairs": 0
+      },
+      "changed_normalized_key": {
+        "human_inputs": 0,
+        "inputs": 0,
+        "pairs": 0
+      },
+      "previously_surviving": {
+        "human_inputs": 36,
+        "inputs": 51,
+        "pairs": 292
+      },
+      "previously_surviving_with_v37_positive_spelling": {
+        "human_inputs": 34,
+        "inputs": 49,
+        "pairs": 283
+      },
+      "raw_registered": {
+        "human_inputs": 37,
+        "inputs": 52,
+        "pairs": 294
+      }
+    },
+    "7496/escape-all": {
+      "all_spellings_recognized": {
+        "human_inputs": 2,
+        "inputs": 2,
+        "pairs": 15
+      },
+      "all_spellings_unresolved": {
+        "human_inputs": 0,
+        "inputs": 0,
+        "pairs": 0
+      },
+      "any_recognized_spelling": {
+        "human_inputs": 2,
+        "inputs": 2,
+        "pairs": 15
+      },
+      "any_still_outside_spelling": {
+        "human_inputs": 33,
+        "inputs": 52,
+        "pairs": 358
+      },
+      "changed_bounded_evidence": {
+        "human_inputs": 0,
+        "inputs": 0,
+        "pairs": 0
+      },
+      "changed_normalized_key": {
+        "human_inputs": 0,
+        "inputs": 0,
+        "pairs": 0
+      },
+      "previously_surviving": {
+        "human_inputs": 32,
+        "inputs": 50,
+        "pairs": 320
+      },
+      "previously_surviving_with_v37_positive_spelling": {
+        "human_inputs": 30,
+        "inputs": 48,
+        "pairs": 305
+      },
+      "raw_registered": {
+        "human_inputs": 35,
+        "inputs": 54,
+        "pairs": 373
+      }
+    },
+    "7496/rloo-all": {
+      "all_spellings_recognized": {
+        "human_inputs": 1,
+        "inputs": 1,
+        "pairs": 3
+      },
+      "all_spellings_unresolved": {
+        "human_inputs": 0,
+        "inputs": 0,
+        "pairs": 0
+      },
+      "any_recognized_spelling": {
+        "human_inputs": 1,
+        "inputs": 1,
+        "pairs": 3
+      },
+      "any_still_outside_spelling": {
+        "human_inputs": 31,
+        "inputs": 49,
+        "pairs": 314
+      },
+      "changed_bounded_evidence": {
+        "human_inputs": 0,
+        "inputs": 0,
+        "pairs": 0
+      },
+      "changed_normalized_key": {
+        "human_inputs": 0,
+        "inputs": 0,
+        "pairs": 0
+      },
+      "previously_surviving": {
+        "human_inputs": 30,
+        "inputs": 46,
+        "pairs": 271
+      },
+      "previously_surviving_with_v37_positive_spelling": {
+        "human_inputs": 29,
+        "inputs": 45,
+        "pairs": 268
+      },
+      "raw_registered": {
+        "human_inputs": 32,
+        "inputs": 50,
+        "pairs": 317
+      }
+    },
+    "all_cpu": {
+      "all_spellings_recognized": {
+        "human_inputs": 4,
+        "inputs": 16,
+        "pairs": 47
+      },
+      "all_spellings_unresolved": {
+        "human_inputs": 0,
+        "inputs": 0,
+        "pairs": 0
+      },
+      "any_recognized_spelling": {
+        "human_inputs": 4,
+        "inputs": 16,
+        "pairs": 47
+      },
+      "any_still_outside_spelling": {
+        "human_inputs": 86,
+        "inputs": 240,
+        "pairs": 1053
+      },
+      "changed_bounded_evidence": {
+        "human_inputs": 0,
+        "inputs": 0,
+        "pairs": 0
+      },
+      "changed_normalized_key": {
+        "human_inputs": 0,
+        "inputs": 0,
+        "pairs": 0
+      },
+      "previously_surviving": {
+        "human_inputs": 87,
+        "inputs": 243,
+        "pairs": 1100
+      },
+      "previously_surviving_with_v37_positive_spelling": {
+        "human_inputs": 86,
+        "inputs": 240,
+        "pairs": 1053
+      },
+      "raw_registered": {
+        "human_inputs": 87,
+        "inputs": 243,
+        "pairs": 1100
+      }
+    },
+    "all_neural": {
+      "all_spellings_recognized": {
+        "human_inputs": 3,
+        "inputs": 3,
+        "pairs": 35
+      },
+      "all_spellings_unresolved": {
+        "human_inputs": 0,
+        "inputs": 0,
+        "pairs": 0
+      },
+      "any_recognized_spelling": {
+        "human_inputs": 3,
+        "inputs": 3,
+        "pairs": 35
+      },
+      "any_still_outside_spelling": {
+        "human_inputs": 72,
+        "inputs": 118,
+        "pairs": 1193
+      },
+      "changed_bounded_evidence": {
+        "human_inputs": 0,
+        "inputs": 0,
+        "pairs": 0
+      },
+      "changed_normalized_key": {
+        "human_inputs": 0,
+        "inputs": 0,
+        "pairs": 0
+      },
+      "previously_surviving": {
+        "human_inputs": 71,
+        "inputs": 117,
+        "pairs": 1128
+      },
+      "previously_surviving_with_v37_positive_spelling": {
+        "human_inputs": 68,
+        "inputs": 114,
+        "pairs": 1093
+      },
+      "raw_registered": {
+        "human_inputs": 75,
+        "inputs": 121,
+        "pairs": 1228
+      }
+    },
+    "cpu/full_root": {
+      "all_spellings_recognized": {
+        "human_inputs": 0,
+        "inputs": 0,
+        "pairs": 0
+      },
+      "all_spellings_unresolved": {
+        "human_inputs": 0,
+        "inputs": 0,
+        "pairs": 0
+      },
+      "any_recognized_spelling": {
+        "human_inputs": 0,
+        "inputs": 0,
+        "pairs": 0
+      },
+      "any_still_outside_spelling": {
+        "human_inputs": 15,
+        "inputs": 35,
+        "pairs": 35
+      },
+      "changed_bounded_evidence": {
+        "human_inputs": 0,
+        "inputs": 0,
+        "pairs": 0
+      },
+      "changed_normalized_key": {
+        "human_inputs": 0,
+        "inputs": 0,
+        "pairs": 0
+      },
+      "previously_surviving": {
+        "human_inputs": 15,
+        "inputs": 35,
+        "pairs": 35
+      },
+      "previously_surviving_with_v37_positive_spelling": {
+        "human_inputs": 15,
+        "inputs": 35,
+        "pairs": 35
+      },
+      "raw_registered": {
+        "human_inputs": 15,
+        "inputs": 35,
+        "pairs": 35
+      }
+    },
+    "cpu/multi_hop": {
+      "all_spellings_recognized": {
+        "human_inputs": 4,
+        "inputs": 16,
+        "pairs": 47
+      },
+      "all_spellings_unresolved": {
+        "human_inputs": 0,
+        "inputs": 0,
+        "pairs": 0
+      },
+      "any_recognized_spelling": {
+        "human_inputs": 4,
+        "inputs": 16,
+        "pairs": 47
+      },
+      "any_still_outside_spelling": {
+        "human_inputs": 71,
+        "inputs": 205,
+        "pairs": 1018
+      },
+      "changed_bounded_evidence": {
+        "human_inputs": 0,
+        "inputs": 0,
+        "pairs": 0
+      },
+      "changed_normalized_key": {
+        "human_inputs": 0,
+        "inputs": 0,
+        "pairs": 0
+      },
+      "previously_surviving": {
+        "human_inputs": 72,
+        "inputs": 208,
+        "pairs": 1065
+      },
+      "previously_surviving_with_v37_positive_spelling": {
+        "human_inputs": 71,
+        "inputs": 205,
+        "pairs": 1018
+      },
+      "raw_registered": {
+        "human_inputs": 72,
+        "inputs": 208,
+        "pairs": 1065
+      }
+    }
+  },
+  "note": "Replayed archived v3.6 winners only on their original declarations. The previous cardinality exclusions are inherited for the previously-surviving column. A normalized pair persists if any originally credited spelling remains eligible. No new trajectories or reward updates are represented.",
+  "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+  "source_files": {
+    "full-menu-406/cpu-audit/pairs.jsonl.gz": "8bec0d9e02233d098478205b6fac275729e2a1dd1a09bb2a635bb253332f044a",
+    "full-menu-multiseed/audit/bounded.jsonl.gz": "8d838902d660297f537ab658f392caee41fe4e11d07928e33480c5e3ed8bab18",
+    "full-menu-multiseed/audit/pairs.jsonl.gz": "76bac5cc36894e0a8f19e8976f9795c2e61866af45f6f09e44e7cebe4c41b756"
+  }
+}

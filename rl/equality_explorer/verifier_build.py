@@ -37,8 +37,11 @@ def release_identity(release):
     def git(*args):
         return subprocess.check_output(["git", "-C", str(release), *args], text=True).strip()
 
-    lock = json.loads(LOCK.read_text())
-    if git("rev-parse", "HEAD") != lock["commit"] or git("rev-parse", "refs/tags/" + lock["tag"]) != lock["tag_object"]:
+    commit = git("rev-parse", "HEAD")
+    locks = (LOCK, ROOT / "deps/acgn-v3.7.json")
+    lock = next((spec for path in locks if path.is_file()
+                 if (spec := json.loads(path.read_text()))["commit"] == commit), None)
+    if lock is None or git("rev-parse", "refs/tags/" + lock["tag"]) != lock["tag_object"]:
         raise ValueError("Expected the pinned ACGN release tag and commit in " + str(release))
     paths = ("lib", "src", "scripts/proven-rules/parser")
     if git("diff", "--name-only", "HEAD", "--", *paths) or git("ls-files", "--others", "--", *paths):
@@ -54,10 +57,14 @@ def receipt(classes, normalizer, semantic, release):
     normal = json.loads((normalizer / "build.json").read_text())
     if not normal["complete"] or normal["profile"] != "bounded-conjunction-carrier-v1-with-temporal-repeat":
         raise ValueError("Incorrect novelty normalizer build")
+    lock = release_identity(release)
+    inputs = BUILD_INPUTS
+    if lock["tag"] == "v3.7":
+        inputs = (*BUILD_INPUTS[:-1], "scripts/verifier_build_v37.sh")
     return {
         "format": 1,
-        "acgn": release_identity(release),
-        "inputs_sha256": {p: file_sha(ROOT / p) for p in BUILD_INPUTS},
+        "acgn": lock,
+        "inputs_sha256": {p: file_sha(ROOT / p) for p in inputs},
         "verifier_classes": class_tree(classes),
         "semantic_classes": class_tree(semantic),
         "normalizer_classes": class_tree(normalizer / "classes"),
@@ -73,7 +80,7 @@ def verify_build(classes, normalizer, release=None):
     # Using resolve lets callers symlink a sealed cohort's normalizer to this build.
     semantic = classes.parent.parent / "semantic" / "classes"
     if stored["build"] != receipt(classes, normalizer, semantic, release):
-        raise ValueError("Verifier sources, classes, or normalizer differ from the v3.6 build receipt")
+        raise ValueError("Verifier sources, classes, or normalizer differ from the recorded frozen build")
     return stored
 
 

@@ -1,0 +1,37 @@
+{
+  "build": {
+    "acgn": {
+      "commit": "f80b6012ba8082c8ec1c8f826276e78a35e8d434",
+      "tag": "v3.7",
+      "tag_object": "6d8f7a3e01447ba2bf27f51e20b6cbe4b251b304",
+      "url": "https://github.com/AlexandervonWu/ACGN.git"
+    },
+    "format": 1,
+    "inputs_sha256": {
+      "rl/equality_explorer/EqualityVerifier.java": "db66787e14cc6a3cade741b7c0d4f4a74a466222e4fcd74fdd37bf07c25d8737",
+      "rl/equality_explorer/FormulaShape.java": "8533b9f1f4e33e30517649cb50cd0a22a9c007bd9ce81270778fe461cece418b",
+      "rl/equality_explorer/RewriteNormalizer.java": "6074283434024be7eb700e1cab705b16e8032a5ef626393ce92239e4d24920e0",
+      "rl/equality_explorer/SemanticVerifier.java": "67dcd4e137ed272b7c08cc4fcd03aa9306a1ec3d07ec5b637ba4b28f3ebbced3",
+      "rl/equality_explorer/TransferCheck.java": "16fc30aa944d7d692287f26dfd77b848d6cebc785da2e27fe4820424e3a49c81",
+      "rl/equality_explorer/build_normalizer.sh": "bd710e2bc443e502427a2910e6c6037eee77bc64cad6b8293252fcf7347d7b85",
+      "rl/equality_explorer/build_verifier.sh": "9611db2231d0fd22b134a83ecd1294008b4a792dfbfb2419b46ae3c602ff47ef",
+      "rl/equality_explorer/normalizer_runtime.py": "16b4d5ee3c7986d41cc838fb9f133d03b34479892d45c44303d299d79d0db2be",
+      "rl/equality_explorer/rewrite_normalizer.py": "a4cd1d34b46355de058c32b181577351d40d192858944ab826b434f468eb6aab",
+      "scripts/verifier_build_v37.sh": "8a5f567b5545963aed5a7e076adfa6b63c98e13b73fa6110cca5767f9ef4e14d"
+    },
+    "normalizer_classes": {
+      "files": 3,
+      "sha256": "46a053a65de88e39eaf7d80eef12977e495c235e542e3d3270d9f91a14713a9f"
+    },
+    "normalizer_manifest_sha256": "1fce281ea9e621d6ed6cea7e06c00614dae745f05972200e2abf0bf455fe5256",
+    "semantic_classes": {
+      "files": 1,
+      "sha256": "ecde46c4314a21efddef22b2ad76db894b9f22ad28561890315da2e2f8590b26"
+    },
+    "verifier_classes": {
+      "files": 1658,
+      "sha256": "cce247f3b3cfc50f42be1008bcc45969ae86069f997714abcf01003024383db1"
+    }
+  },
+  "javac": "javac 17.0.21.1"
+}

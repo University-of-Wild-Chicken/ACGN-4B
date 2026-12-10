@@ -20,13 +20,14 @@ from rl.equality_explorer.hybrid_neural import prompt_digest
 from rl.equality_explorer.train import stable_seed
 
 
-def check(screen, folder, tokenizer, stops):
+def check(screen, folder, tokenizer, stops, *, index=None, registration=None):
     proto, summary = read(folder / "protocol.json"), read(folder / "summary.json")
     metadata = proto["model_metadata"]
     seed = proto["seed"]
     if seed != SEED:
         from full_menu_multiseed import registered_seed
-        if proto["allocation_seed"] != SEED or proto["registered_protocol_sha256"] != registered_seed(seed):
+        expected = registered_seed(seed) if registration is None else registration
+        if proto["allocation_seed"] != SEED or proto["registered_protocol_sha256"] != expected:
             raise ValueError("Wrong allocation seed or experimental registration")
     if not (
         summary["complete"]
@@ -51,7 +52,7 @@ def check(screen, folder, tokenizer, stops):
         raise ValueError("Stopping token IDs differ from the pinned model and tokenizer")
     model = SimpleNamespace(generation_config=SimpleNamespace(eos_token_id=list(stops)))
     prompts = FrontierPolicy(
-        model, tokenizer, load_index(sealed_schedule()), metadata["condition"] == "frontier"
+        model, tokenizer, load_index(sealed_schedule()) if index is None else index, metadata["condition"] == "frontier"
     )
 
     @lru_cache(maxsize=32768)

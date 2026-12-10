@@ -1,0 +1,16 @@
+\subsection{Transfer to CanDis v3.7}
+We repeated both CPU stages on the same 649 inputs under the released CanDis~v3.7 verifier, holding the two v3.6-trained adapters fixed. The CPU found 1,067 surviving pairs across 240 inputs. A further 409 inputs remained, including 217 human predicates. The new canonicalizer recognized 35 of the 1,128 previously surviving pairs from the six v3.6 residual runs. We rechecked the training demonstrations, retaining 733 of 740.
+\begin{table}[t]\centering\small
+\caption{Post-cardinality results on the CanDis v3.7 residual. Each arm received 5,192 neural draws and 15,576 mutation slots per seed. Human coverage is out of 217 residual Alloy4Fun inputs.}
+\label{tab:v37matched}
+\begin{tabular}{lrrrr}\toprule
+ & \multicolumn{2}{c}{Surviving pairs} & \multicolumn{2}{c}{Human inputs} \\
+Seed & Standard & Escape & Standard & Escape \\ \midrule
+7494 & 269 & 320 & 32 & 35 \\
+7495 & 295 & 236 & 34 & 29 \\
+7496 & 274 & 263 & 30 & 26 \\
+Mean & 279.3 & 273.0 & 32.0 & 30.0 \\
+\bottomrule\end{tabular}\end{table}
+Table~\ref{tab:v37matched} reports the full new search, including descendants of neural pivots. The escape-minus-standard mean differences were -6.3 surviving pairs and -2.0 human inputs. The corresponding 95\% paired parent-bootstrap intervals were -48.0 to +33.7 and -6.3 to +2.3, conditional on the three seeds and fixed weights.
+On seed 7496, the escape-minus-standard rewrite difference moved from +18 before cardinality testing to -11 afterward.
+Standard RLOO on seed 7495 required a restart after a symbolic candidate timed out in CanDis. SAT4J produced a counterexample at scope~3 and bitwidth~3. The cost curves cover completed runs. The artifact records the additional failed-attempt costs.

@@ -25,11 +25,11 @@ TEMPERATURE = 0.8
 PIVOT_RESERVE = 144
 
 
-def load_index(schedule):
-    raw = gzip.decompress(BANK.read_bytes())
-    report = read(BANK_REPORT)["build_report"]
+def load_index(schedule, bank=BANK, bank_report=BANK_REPORT):
+    raw = gzip.decompress(bank.read_bytes())
+    report = read(bank_report)["build_report"]
     if sha256(raw).hexdigest() != report["index_sha256"]:
-        raise ValueError("Training bank differs from its verified v3.6 receipt")
+        raise ValueError("Training bank differs from its verified receipt")
     entries = [json.loads(line) for line in raw.splitlines()]
     if len(entries) != report["entries"]:
         raise ValueError("Incomplete training bank")
@@ -196,6 +196,46 @@ class FrontierPolicy:
         return receipts
 
 
+def load_policy(args, index, bank_sha256, started, invoked):
+    import torch
+    from rl.equality_explorer import qlora_train
+    validate_model(args.base, download=False)
+    adapter = read(args.adapter.parent / "report.json")
+    revision = read(RECEIPT)["revision"]
+    settings = SimpleNamespace(base=args.base, adapter=args.adapter, revision=revision, stage="evaluate")
+    validated_s = time.monotonic() - started
+    gpu_allocation_start_offset_s = time.monotonic() - invoked
+    gpu_begin, gpu_end = (torch.cuda.Event(enable_timing=True) for _ in range(2))
+    gpu_begin.record()
+    model, tokenizer, info = qlora_train.load_model(settings, digest(RECEIPT))
+    model.eval()
+    gpu_end.record()
+    gpu_end.synchronize()
+    policy = FrontierPolicy(model, tokenizer, index, args.condition == "frontier", args.exclusion, args.search_seed)
+    metadata = dict(condition=args.condition, base_revision=revision, base_receipt_sha256=digest(RECEIPT),
+                    adapter_sha256=adapter["adapter_sha256"], adapter_updates=adapter["updates"],
+                    adapter_algorithm=adapter.get("algorithm", "historical sequential policy gradient"),
+                    adapter_training_groups=adapter.get("groups", adapter["updates"]),
+                    adapter_report_sha256=digest(args.adapter.parent / "report.json"),
+                    retrieval="source-first BM25", bank_sha256=bank_sha256,
+                    decoder_sha256=digest(ROOT / "rl/equality_explorer/exclusion_decode.py"),
+                    retrieval_sha256=digest(ROOT / "rl/equality_explorer/rewrite_retrieval.py"),
+                    prompt_builder_sha256=digest(ROOT / "rl/equality_explorer/hybrid_neural.py"),
+                    model_loader_sha256=digest(Path(qlora_train.__file__)),
+                    packages={name: version(name) for name in ("torch", "transformers", "peft", "bitsandbytes")},
+                    cuda_runtime=torch.version.cuda,
+                    policy_sha256=digest(Path(__file__)), gpu=info["device"], temperature=TEMPERATURE,
+                    context=CONTEXT, horizon=HORIZON, pivot_reserve=PIVOT_RESERVE,
+                    gpu_allocation_start_offset_s=gpu_allocation_start_offset_s,
+                    validation_wall_s=validated_s, startup_wall_s=time.monotonic() - started,
+                    startup_gpu_s=gpu_begin.elapsed_time(gpu_end) / 1000.0,
+                    gpu_seconds_definition="CUDA stream elapsed during generation, divided equally among batch members. "
+                                           "Startup is measured separately.")
+    metadata.update(exclusion=args.exclusion, eos_ids=sorted(policy.stops),
+                    correctness_policy=adapter.get("settings", {}).get("correctness_policy", "verified"))
+    return policy, metadata
+
+
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--work", type=Path, required=True)
@@ -220,9 +260,7 @@ def main():
         cli.error("--full-root requires the preceding --residual-screen")
     if args.search_seed != SEED and not args.full_root:
         cli.error("changing the continuation seed requires the complete CPU handoff")
-    import torch
     from frontier_search import run
-    from rl.equality_explorer import qlora_train
     started = time.monotonic()
     prepare(args.work)
     schedule = list(jsonl(args.work / "schedules/heldout.jsonl"))
@@ -234,45 +272,12 @@ def main():
             from full_menu_screen import continue_screen
             screen = continue_screen(screen, args.full_root)
     index = load_index(schedule)
-    validate_model(args.base, download=False)
-    adapter = read(args.adapter.parent / "report.json")
-    revision = read(RECEIPT)["revision"]
-    settings = SimpleNamespace(base=args.base, adapter=args.adapter, revision=revision, stage="evaluate")
-    validated_s = time.monotonic() - started
-    gpu_allocation_start_offset_s = time.monotonic() - PROCESS_STARTED
-    gpu_begin, gpu_end = (torch.cuda.Event(enable_timing=True) for _ in range(2))
-    gpu_begin.record()
-    model, tokenizer, info = qlora_train.load_model(settings, digest(RECEIPT))
-    model.eval()
-    gpu_end.record()
-    gpu_end.synchronize()
-    policy = FrontierPolicy(model, tokenizer, index, args.condition == "frontier", args.exclusion, args.search_seed)
-    metadata = dict(condition=args.condition, base_revision=revision, base_receipt_sha256=digest(RECEIPT),
-                    adapter_sha256=adapter["adapter_sha256"], adapter_updates=adapter["updates"],
-                    adapter_algorithm=adapter.get("algorithm", "historical sequential policy gradient"),
-                    adapter_training_groups=adapter.get("groups", adapter["updates"]),
-                    adapter_report_sha256=digest(args.adapter.parent / "report.json"),
-                    retrieval="source-first BM25", bank_sha256=read(BANK_REPORT)["build_report"]["index_sha256"],
-                    decoder_sha256=digest(ROOT / "rl/equality_explorer/exclusion_decode.py"),
-                    retrieval_sha256=digest(ROOT / "rl/equality_explorer/rewrite_retrieval.py"),
-                    prompt_builder_sha256=digest(ROOT / "rl/equality_explorer/hybrid_neural.py"),
-                    model_loader_sha256=digest(Path(qlora_train.__file__)),
-                    packages={name: version(name) for name in ("torch", "transformers", "peft", "bitsandbytes")},
-                    cuda_runtime=torch.version.cuda,
-                    policy_sha256=digest(Path(__file__)), gpu=info["device"], temperature=TEMPERATURE,
-                    context=CONTEXT, horizon=HORIZON, pivot_reserve=PIVOT_RESERVE,
-                    gpu_allocation_start_offset_s=gpu_allocation_start_offset_s,
-                    validation_wall_s=validated_s, startup_wall_s=time.monotonic() - started,
-                    startup_gpu_s=gpu_begin.elapsed_time(gpu_end) / 1000.0,
-                    gpu_seconds_definition="CUDA stream elapsed during generation, divided equally among batch members. "
-                                           "Startup is measured separately.")
+    policy, metadata = load_policy(args, index, read(BANK_REPORT)["build_report"]["index_sha256"], started, PROCESS_STARTED)
     arm = "bm25-" + args.condition
-    if adapter.get("algorithm") == "RLOO":
+    if metadata["adapter_algorithm"] == "RLOO":
         arm += "-rloo"
     if args.exclusion == "all-sampled":
         arm += "-all-sampled"
-    metadata.update(exclusion=args.exclusion, eos_ids=sorted(policy.stops),
-                    correctness_policy=adapter.get("settings", {}).get("correctness_policy", "verified"))
     if screen is not None:
         from residual_search import run_residual
         return run_residual(args, policy, screen, metadata, PROCESS_STARTED)

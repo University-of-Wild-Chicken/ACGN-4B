@@ -169,17 +169,32 @@ def handoff(state, prefix, budget, policy):
             state.pool.setdefault(identity, (spelling, normalized, state.source))
 
 
-def run_residual(args, policy, screen, metadata, invoked):
+@dataclass(frozen=True)
+class NativeSearch:
+    release: Path
+    classes: Path
+    normalizer: Path
+    engine: type
+    registration: str
+    runner: Path
+
+
+def run_residual(args, policy, screen, metadata, invoked, *, runtime=None):
     seed = getattr(args, "search_seed", SEED)
     frontier_type = Frontier
-    if seed != SEED:
+    classes, normalizer, release = CLASSES, NORMALIZER, RELEASE
+    runner = ROOT / "scripts/full_menu_multiseed.py"
+    if runtime is not None:
+        classes, normalizer, release = runtime.classes, runtime.normalizer, runtime.release
+        frontier_type, registration, runner = runtime.engine, runtime.registration, runtime.runner
+    elif seed != SEED:
         from full_menu_multiseed import registered_seed, seeded_frontier
         registration = registered_seed(seed)
         frontier_type = seeded_frontier(seed)
-    verify_build(CLASSES, NORMALIZER, RELEASE)
+    verify_build(classes, normalizer, release)
     if (
-        digest(CLASSES.parent / "build.json") != screen.protocol["verifier_sha256"]
-        or digest(NORMALIZER / "build.json") != screen.protocol["normalizer_sha256"]
+        digest(classes.parent / "build.json") != screen.protocol["verifier_sha256"]
+        or digest(normalizer / "build.json") != screen.protocol["normalizer_sha256"]
     ):
         raise ValueError("The residual verifier differs from the CPU screen")
     checkpoint = "rloo" if metadata["adapter_algorithm"] == "RLOO" else "ordered"
@@ -246,17 +261,17 @@ def run_residual(args, policy, screen, metadata, invoked):
                         handoff="Carry all scored spellings and normalized keys from both CPU stages; resume from each input's own next ordinal.")
     if seed != SEED:
         protocol.update(allocation_seed=SEED, registered_protocol_sha256=registration,
-                        multiseed_runner_sha256=digest(ROOT / "scripts/full_menu_multiseed.py"))
+                        multiseed_runner_sha256=digest(runner))
     write_json(output / "protocol.json", protocol)
     counts, hits = Counter(), set()
     elapsed_gpu = 0.0
     with ExitStack() as stack:
         scratch = Path(stack.enter_context(tempfile.TemporaryDirectory()))
-        larger = transfer_check.Worker(transfer_check.build(scratch, RELEASE), 60)
+        larger = transfer_check.Worker(transfer_check.build(scratch, release), 60)
         stack.callback(larger.close)
-        snapshot = stack.enter_context(meter(scratch, RELEASE))
-        norm = stack.enter_context(RewriteNormalizer(NORMALIZER, RELEASE))
-        strict = stack.enter_context(Verifier(CLASSES, RELEASE, 60))
+        snapshot = stack.enter_context(meter(scratch, release))
+        norm = stack.enter_context(RewriteNormalizer(normalizer, release))
+        strict = stack.enter_context(Verifier(classes, release, 60))
         ledger = stack.enter_context(gzip.open(output / "draws.partial.gz", "xt", compresslevel=3))
         started = previous = time.monotonic()
         counters = snapshot()

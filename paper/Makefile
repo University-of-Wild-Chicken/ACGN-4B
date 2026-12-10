@@ -7,10 +7,11 @@ ESCAPE_FAMILIES = ../evidence/v3.6/escape-families
 ESCAPE_EVIDENCE = ../evidence/v3.6/escape-study
 FULL_MENU_EVIDENCE = ../evidence/v3.6/full-menu-406
 MATCHED_SEEDS = ../evidence/v3.6/full-menu-multiseed
+V37_STUDY = ../evidence/v3.7/full-menu-multiseed
 SOURCES = paper.tex related.tex escape-results.tex references.bib \
 	pipeline-overview.pdf budget-table.tex budget-results.tex \
 	frontier-table.tex frontier-costs.pdf attrition-table.tex \
-	families-table.tex escape-table.tex full-menu-table.tex multiseed-table.tex
+	families-table.tex escape-table.tex full-menu-table.tex multiseed-table.tex v37-results.tex
 
 .PHONY: all table archive
 all: paper.pdf
@@ -44,7 +45,10 @@ full-menu-table.tex: render_full_menu.py render_escape.py $(FULL_MENU_EVIDENCE)/
 multiseed-table.tex: render_matched_seeds.py $(MATCHED_SEEDS)/statistics.json $(MATCHED_SEEDS)/protocol.json
 	python3 render_matched_seeds.py $(MATCHED_SEEDS) "$@"
 
-table: pipeline-overview.pdf frontier-table.tex attrition-table.tex families-table.tex escape-table.tex full-menu-table.tex multiseed-table.tex
+v37-results.tex: render_v37.py render_escape.py $(V37_STUDY)/statistics.json $(V37_STUDY)/version-comparison.json $(V37_STUDY)/cpu-audit/summary.json $(V37_STUDY)/audit/summary.json $(V37_STUDY)/transfer/summary.json $(V37_STUDY)/handoff.json $(V37_STUDY)/retrieval/training-bank.json $(wildcard $(V37_STUDY)/seed-*/*/summary.json)
+	python3 render_v37.py $(V37_STUDY) --tex "$@"
+
+table: pipeline-overview.pdf frontier-table.tex attrition-table.tex families-table.tex escape-table.tex full-menu-table.tex multiseed-table.tex v37-results.tex
 	python3 render_table.py ../evidence/v3.6/exploration-budgets/tables/budget-table.json budget-table.tex
 
 archive: paper.pdf

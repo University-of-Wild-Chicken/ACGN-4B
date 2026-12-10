@@ -1,0 +1,120 @@
+[
+  {
+    "candidate": "S1 + S2 = S4",
+    "context": "sig S0 {}\nsig S1,S2,S3,S4 in S0 {}",
+    "name": "RexGen absorption",
+    "normalized_candidate": "95d33eb12944e3796d186d5bf9e1357cd792933ccaf4c4d23411c0381bb440b9",
+    "scope3": {
+      "accepted": true,
+      "bitwidth": 3,
+      "candidate_ast_sha256": "95d33eb12944e3796d186d5bf9e1357cd792933ccaf4c4d23411c0381bb440b9",
+      "candidate_canonical": "219002ec1f53cb9a9e3b204f93e6806f7a3d43188eeadf012f2e0ce38ffc29e2",
+      "canonical_equal": true,
+      "carrier_bounds": {
+        "Int": 8,
+        "seq/Int": 3,
+        "this/S0": 3
+      },
+      "command_rules": [],
+      "correctness_reward": 1,
+      "counterexample": false,
+      "id": 1,
+      "maxseq": 3,
+      "negative_sat": true,
+      "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+      "positive_sat": true,
+      "reward": 1.1,
+      "rewarder_score": 1,
+      "scope": 3,
+      "solver": "sat4j",
+      "source_ast_sha256": "67819c609459ba41d408d5d9236000ffbec4e406fdcda9928d7e807fdcb4c65f",
+      "source_canonical": "219002ec1f53cb9a9e3b204f93e6806f7a3d43188eeadf012f2e0ce38ffc29e2",
+      "status": "BOUNDED_EQUIVALENT",
+      "syntax_reward": 0.1,
+      "typed": true
+    },
+    "scopes4_5": [
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 4,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 4,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      },
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 5,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 5,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      }
+    ],
+    "source": "(S1 - S2) + S2 = S4",
+    "unresolved": []
+  },
+  {
+    "candidate": "S1 + S3 = S4",
+    "context": "sig S0 {}\nsig S1,S2,S3,S4 in S0 {}",
+    "name": "different added relation",
+    "normalized_candidate": "e57c5fc589b66c7268eeac0d0dc3b793e0a248977788341abec6bd5a84eab3b9",
+    "scope3": {
+      "accepted": false,
+      "bitwidth": 3,
+      "candidate_ast_sha256": "e57c5fc589b66c7268eeac0d0dc3b793e0a248977788341abec6bd5a84eab3b9",
+      "candidate_canonical": "72353d4efa6fe31e8d62bbae5a23e8cf304715434164d535b6c8019566a329ef",
+      "canonical_equal": false,
+      "carrier_bounds": {
+        "Int": 8,
+        "seq/Int": 3,
+        "this/S0": 3
+      },
+      "command_rules": [],
+      "correctness_reward": 0,
+      "counterexample": true,
+      "id": 2,
+      "maxseq": 3,
+      "negative_sat": true,
+      "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+      "positive_sat": true,
+      "reward": 0.1,
+      "rewarder_score": 0.5,
+      "scope": 3,
+      "solver": "sat4j",
+      "source_ast_sha256": "4bb47978ee8a20c7d8b007deb500849b94f1736de28d12bf9b4a7ab13d05f77e",
+      "source_canonical": "2f459b8a52e9587ff92aa4f441d8d0e7a55d50ac8109e7d09359b6764d279f60",
+      "status": "COUNTEREXAMPLE",
+      "syntax_reward": 0.1,
+      "typed": true
+    },
+    "scopes4_5": [
+      {
+        "bitwidth": 4,
+        "counterexample": true,
+        "maxseq": 4,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 4,
+        "solver": "sat4j",
+        "status": "COUNTEREXAMPLE"
+      },
+      {
+        "bitwidth": 4,
+        "counterexample": true,
+        "maxseq": 5,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 5,
+        "solver": "sat4j",
+        "status": "COUNTEREXAMPLE"
+      }
+    ],
+    "source": "(S1 - S2) + S3 = S4",
+    "unresolved": []
+  }
+]

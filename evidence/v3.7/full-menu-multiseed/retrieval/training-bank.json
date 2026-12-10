@@ -1,0 +1,25 @@
+{
+  "acgn": "f80b6012ba8082c8ec1c8f826276e78a35e8d434",
+  "bank_gzip_sha256": "f3d88206b989857685340264143b3eb127738ce1b96c135cdd5b8d6dce0836d0",
+  "build_report": {
+    "candidate_examples": 740,
+    "decisions": {
+      "original_example_ids_retained": 733,
+      "recognized_candis": 7,
+      "verified": 733
+    },
+    "entries": 733,
+    "index_sha256": "6d1854e1527d3df042e536461ccfac1950cc1dfc1437669f0eddaa8754c4eb60",
+    "inputs": 563
+  },
+  "candidate_pool_sha256": "6410ff7310dc7f99178762775b011fd6c5779574b732384624eb1d7034a1c449",
+  "heldout_groups": 27,
+  "heldout_input_or_group_overlap": 0,
+  "heldout_keys": 649,
+  "historical_bank_receipt": "9997a588509e33478f9f931bc5608d2086ef131152c501205c20f1642bf458fa",
+  "intake": "Every archived training-only BM25 example, without additional candidates",
+  "native_sha256": "a25a4bb76235f329dbb2b05f85dc6e972f23cfc72323a2794c84ae2480398392",
+  "normalizer_sha256": "1fce281ea9e621d6ed6cea7e06c00614dae745f05972200e2abf0bf455fe5256",
+  "producer_sha256": "f49b98850fe7ef3dd9aaf37e4716db896c8a773304259f26fcefdb1cc4b65016",
+  "verifier_sha256": "bdfe9c609924c0e0d753323c05fd53cd0aab3d236c271381ba8d34a21922a504"
+}

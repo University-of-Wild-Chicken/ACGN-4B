@@ -43,7 +43,9 @@ def run(script, args, log):
         )
 
 
-def seal(folder, target, model, mask):
+def seal(folder, target, model, mask, *, expected_counts=None):
+    if expected_counts is None:
+        expected_counts = {12: 86, 13: 320}
     summary = read(folder / "summary.json")
     audit = read(folder / "prompt-audit.json")
     protocol = read(folder / "protocol.json")
@@ -56,8 +58,8 @@ def seal(folder, target, model, mask):
         and protocol["arm"] == audit["arm"] == summary["arm"] == folder.name
         and summary["model_draws"] == audit["neural_draws"] == 5192
         and summary["slots"] == 20768
-        and counts == {12: 86, 13: 320}
-        and protocol["cohort"] == summary["inputs"] == 406
+        and counts == expected_counts
+        and protocol["cohort"] == summary["inputs"] == sum(expected_counts.values())
         and summary["draws_sha256"] == audit["draws_sha256"] == digest(folder / "draws.jsonl.gz")
         and meta["adapter_sha256"] == ADAPTERS[model]
         and meta["exclusion"] == mask

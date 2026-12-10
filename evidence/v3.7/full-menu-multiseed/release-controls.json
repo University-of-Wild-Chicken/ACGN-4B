@@ -1,0 +1,114 @@
+{
+  "v3.6": {
+    "build_receipt_sha256": "cc72dc7590ac5e57321b3c33e78296898facbedee31ed39e4d547740ab9e5751",
+    "cases": {
+      "different_subtrahend": {
+        "candidate": "S1+S3=S3",
+        "evidence": {
+          "bitwidth": 3,
+          "candidate_ast_sha256": "f50c63a477d306227f07735a0a76ad8d05b7c0dc47355883d7ae00ffb988fe67",
+          "candidate_canonical": "66f70ced8167444865685a6d781b46a1d3e98a0bd263d157a18818749e67ca75",
+          "canonical_equal": false,
+          "command_rules": [],
+          "counterexample": true,
+          "negative_sat": true,
+          "positive_sat": true,
+          "rewarder_score": 0.5,
+          "scope": 3,
+          "source_ast_sha256": "3dc6129996f5ca0fc489ae73bcdccc366a5a20f66d92d25b0e6f6a39a3997f3b",
+          "source_canonical": "7765476012171df9f0ba74ab3d32bea130ffb66690b255ff8284710eb7d0fe32",
+          "status": "COUNTEREXAMPLE"
+        },
+        "source": "(S1-S2)+S3=S3"
+      },
+      "set_difference_absorption": {
+        "candidate": "S1+S2=S3",
+        "evidence": {
+          "bitwidth": 3,
+          "candidate_ast_sha256": "3b08219e16e42950bce9199a4839f38ab27938523dd6b2690b0369ee384be748",
+          "candidate_canonical": "510024b257bb03b31a618ef636c2db1987289529fa5c637c0f5fda6524242373",
+          "canonical_equal": false,
+          "command_rules": [],
+          "counterexample": false,
+          "negative_sat": true,
+          "positive_sat": true,
+          "rewarder_score": 1,
+          "scope": 3,
+          "source_ast_sha256": "577a799ee1efdab5ac09303fcbf19c19d4d5c99a7fd4b3c82e6fd057ea2afd55",
+          "source_canonical": "42a6a96c946a3eb8297578f3cd5e82ac222c33a3e4cc078fe687becaba25b4a8",
+          "status": "BOUNDED_EQUIVALENT"
+        },
+        "source": "(S1-S2)+S2=S3"
+      }
+    },
+    "context": "sig S0 {} sig S1, S2, S3 in S0 {}",
+    "lock": {
+      "commit": "444c4079f8b67f2d4940ed660662fef755d70487",
+      "tag": "v3.6",
+      "tag_object": "5628736dd5ee5b990e9b881acfc5bd6c07e9edb5",
+      "url": "https://github.com/AlexandervonWu/ACGN.git"
+    },
+    "pipeline": "canonical-alloy-pipeline-v42-guarded-image-membership",
+    "release_source_objects": {
+      "lib": "a6c234e0069894af84ed0d4d591632d61bd03b0d",
+      "scripts/proven-rules/parser/CompUtil.java": "6af777b4317d769c2164a9c1713843bdab92f439",
+      "src": "554720e12aa1dd9737730441904be8c88015e5d0"
+    }
+  },
+  "v3.7": {
+    "build_receipt_sha256": "bdfe9c609924c0e0d753323c05fd53cd0aab3d236c271381ba8d34a21922a504",
+    "cases": {
+      "different_subtrahend": {
+        "candidate": "S1+S3=S3",
+        "evidence": {
+          "bitwidth": 3,
+          "candidate_ast_sha256": "f50c63a477d306227f07735a0a76ad8d05b7c0dc47355883d7ae00ffb988fe67",
+          "candidate_canonical": "66f70ced8167444865685a6d781b46a1d3e98a0bd263d157a18818749e67ca75",
+          "canonical_equal": false,
+          "command_rules": [],
+          "counterexample": true,
+          "negative_sat": true,
+          "positive_sat": true,
+          "rewarder_score": 0.5,
+          "scope": 3,
+          "source_ast_sha256": "3dc6129996f5ca0fc489ae73bcdccc366a5a20f66d92d25b0e6f6a39a3997f3b",
+          "source_canonical": "7765476012171df9f0ba74ab3d32bea130ffb66690b255ff8284710eb7d0fe32",
+          "status": "COUNTEREXAMPLE"
+        },
+        "source": "(S1-S2)+S3=S3"
+      },
+      "set_difference_absorption": {
+        "candidate": "S1+S2=S3",
+        "evidence": {
+          "bitwidth": 3,
+          "candidate_ast_sha256": "3b08219e16e42950bce9199a4839f38ab27938523dd6b2690b0369ee384be748",
+          "candidate_canonical": "510024b257bb03b31a618ef636c2db1987289529fa5c637c0f5fda6524242373",
+          "canonical_equal": true,
+          "command_rules": [],
+          "counterexample": false,
+          "negative_sat": true,
+          "positive_sat": true,
+          "rewarder_score": 1,
+          "scope": 3,
+          "source_ast_sha256": "577a799ee1efdab5ac09303fcbf19c19d4d5c99a7fd4b3c82e6fd057ea2afd55",
+          "source_canonical": "510024b257bb03b31a618ef636c2db1987289529fa5c637c0f5fda6524242373",
+          "status": "BOUNDED_EQUIVALENT"
+        },
+        "source": "(S1-S2)+S2=S3"
+      }
+    },
+    "context": "sig S0 {} sig S1, S2, S3 in S0 {}",
+    "lock": {
+      "commit": "f80b6012ba8082c8ec1c8f826276e78a35e8d434",
+      "tag": "v3.7",
+      "tag_object": "6d8f7a3e01447ba2bf27f51e20b6cbe4b251b304",
+      "url": "https://github.com/AlexandervonWu/ACGN.git"
+    },
+    "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+    "release_source_objects": {
+      "lib": "a6c234e0069894af84ed0d4d591632d61bd03b0d",
+      "scripts/proven-rules/parser/CompUtil.java": "6af777b4317d769c2164a9c1713843bdab92f439",
+      "src": "c5d1c6550a2bc85730da9d090c6124519db32d79"
+    }
+  }
+}

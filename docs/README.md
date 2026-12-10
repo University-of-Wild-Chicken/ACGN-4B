@@ -1,8 +1,10 @@
 # ACGN-4B Documentation Index
 
-This directory contains all technical guides for understanding, auditing, and reproducing the ACGN-4B study on frozen **ACGN/CanDis v3.6**.
+This directory contains all technical guides for understanding, auditing, and reproducing the ACGN-4B study on frozen **ACGN/CanDis v3.6** and its matched residual-search replication on **v3.7**.
 
 ## Choose Your Path
+
+* For the v3.7 baseline, see the [matched search results](../evidence/v3.7/full-menu-multiseed/results.md) and [reproduction commands](v37-replication.md).
 
 * **Want the complete research narrative?** Read the [anonymous ACM manuscript](../paper/paper.pdf) ([build guide](../paper/README.md)) or start with [escape-search.md](escape-search.md) and [human-pivots.md](human-pivots.md).
 * **Want to verify claims on CPU (no GPU)?** Build the verifier via [verifier.md](verifier.md), run the Z3/anti-unifier replay in [escape-families.md](escape-families.md), or replay archived ledgers via [results.md](results.md).

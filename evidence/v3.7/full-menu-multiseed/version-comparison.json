@@ -1,0 +1,463 @@
+{
+  "cohorts": {
+    "common_residual": {
+      "human_inputs": 216,
+      "inputs": 406
+    },
+    "only_v36_residual": {
+      "human_inputs": 0,
+      "inputs": 0
+    },
+    "only_v37_residual": {
+      "human_inputs": 1,
+      "inputs": 3
+    }
+  },
+  "common_allocations": {
+    "equal_per_input_draws": 369,
+    "inputs": 406,
+    "neural_draws": 5155,
+    "slots": 20620
+  },
+  "common_matched_pair_overlap": {
+    "7494": {
+      "escape-all": {
+        "shared": {
+          "hit_inputs": 50,
+          "human_hits": 30,
+          "rewrites": 281
+        },
+        "v36_only": {
+          "hit_inputs": 6,
+          "human_hits": 5,
+          "rewrites": 26
+        },
+        "v37_only": {
+          "hit_inputs": 9,
+          "human_hits": 7,
+          "rewrites": 39
+        }
+      },
+      "rloo-all": {
+        "shared": {
+          "hit_inputs": 46,
+          "human_hits": 32,
+          "rewrites": 254
+        },
+        "v36_only": {
+          "hit_inputs": 13,
+          "human_hits": 9,
+          "rewrites": 55
+        },
+        "v37_only": {
+          "hit_inputs": 4,
+          "human_hits": 2,
+          "rewrites": 15
+        }
+      }
+    },
+    "7495": {
+      "escape-all": {
+        "shared": {
+          "hit_inputs": 42,
+          "human_hits": 26,
+          "rewrites": 214
+        },
+        "v36_only": {
+          "hit_inputs": 10,
+          "human_hits": 8,
+          "rewrites": 45
+        },
+        "v37_only": {
+          "hit_inputs": 5,
+          "human_hits": 4,
+          "rewrites": 22
+        }
+      },
+      "rloo-all": {
+        "shared": {
+          "hit_inputs": 48,
+          "human_hits": 33,
+          "rewrites": 269
+        },
+        "v36_only": {
+          "hit_inputs": 4,
+          "human_hits": 4,
+          "rewrites": 21
+        },
+        "v37_only": {
+          "hit_inputs": 5,
+          "human_hits": 2,
+          "rewrites": 26
+        }
+      }
+    },
+    "7496": {
+      "escape-all": {
+        "shared": {
+          "hit_inputs": 42,
+          "human_hits": 25,
+          "rewrites": 260
+        },
+        "v36_only": {
+          "hit_inputs": 9,
+          "human_hits": 7,
+          "rewrites": 58
+        },
+        "v37_only": {
+          "hit_inputs": 2,
+          "human_hits": 1,
+          "rewrites": 3
+        }
+      },
+      "rloo-all": {
+        "shared": {
+          "hit_inputs": 45,
+          "human_hits": 29,
+          "rewrites": 259
+        },
+        "v36_only": {
+          "hit_inputs": 4,
+          "human_hits": 2,
+          "rewrites": 9
+        },
+        "v37_only": {
+          "hit_inputs": 4,
+          "human_hits": 2,
+          "rewrites": 15
+        }
+      }
+    }
+  },
+  "note": "The common comparison counts each shared predicate up to the smaller of its two allocated budgets, including matching mutation slots. Histories, batch composition and the release-qualified retrieval bank can differ. Each release uses its own observed cardinality counterexamples.",
+  "seeds": {
+    "v3.6": {
+      "7494": {
+        "escape-all": {
+          "common_matched_prefix": {
+            "hit_inputs": 53,
+            "human_hits": 33,
+            "rewrites": 307
+          },
+          "full": {
+            "hit_inputs": 53,
+            "human_hits": 33,
+            "rewrites": 309
+          }
+        },
+        "rloo-all": {
+          "common_matched_prefix": {
+            "hit_inputs": 56,
+            "human_hits": 39,
+            "rewrites": 309
+          },
+          "full": {
+            "hit_inputs": 56,
+            "human_hits": 39,
+            "rewrites": 313
+          }
+        }
+      },
+      "7495": {
+        "escape-all": {
+          "common_matched_prefix": {
+            "hit_inputs": 51,
+            "human_hits": 33,
+            "rewrites": 259
+          },
+          "full": {
+            "hit_inputs": 51,
+            "human_hits": 33,
+            "rewrites": 264
+          }
+        },
+        "rloo-all": {
+          "common_matched_prefix": {
+            "hit_inputs": 51,
+            "human_hits": 36,
+            "rewrites": 290
+          },
+          "full": {
+            "hit_inputs": 51,
+            "human_hits": 36,
+            "rewrites": 292
+          }
+        }
+      },
+      "7496": {
+        "escape-all": {
+          "common_matched_prefix": {
+            "hit_inputs": 50,
+            "human_hits": 32,
+            "rewrites": 318
+          },
+          "full": {
+            "hit_inputs": 50,
+            "human_hits": 32,
+            "rewrites": 320
+          }
+        },
+        "rloo-all": {
+          "common_matched_prefix": {
+            "hit_inputs": 46,
+            "human_hits": 30,
+            "rewrites": 268
+          },
+          "full": {
+            "hit_inputs": 46,
+            "human_hits": 30,
+            "rewrites": 271
+          }
+        }
+      }
+    },
+    "v3.7": {
+      "7494": {
+        "escape-all": {
+          "common_matched_prefix": {
+            "hit_inputs": 56,
+            "human_hits": 35,
+            "rewrites": 320
+          },
+          "full": {
+            "hit_inputs": 56,
+            "human_hits": 35,
+            "rewrites": 320
+          }
+        },
+        "rloo-all": {
+          "common_matched_prefix": {
+            "hit_inputs": 47,
+            "human_hits": 32,
+            "rewrites": 269
+          },
+          "full": {
+            "hit_inputs": 47,
+            "human_hits": 32,
+            "rewrites": 269
+          }
+        }
+      },
+      "7495": {
+        "escape-all": {
+          "common_matched_prefix": {
+            "hit_inputs": 46,
+            "human_hits": 29,
+            "rewrites": 236
+          },
+          "full": {
+            "hit_inputs": 46,
+            "human_hits": 29,
+            "rewrites": 236
+          }
+        },
+        "rloo-all": {
+          "common_matched_prefix": {
+            "hit_inputs": 52,
+            "human_hits": 34,
+            "rewrites": 295
+          },
+          "full": {
+            "hit_inputs": 52,
+            "human_hits": 34,
+            "rewrites": 295
+          }
+        }
+      },
+      "7496": {
+        "escape-all": {
+          "common_matched_prefix": {
+            "hit_inputs": 43,
+            "human_hits": 26,
+            "rewrites": 263
+          },
+          "full": {
+            "hit_inputs": 43,
+            "human_hits": 26,
+            "rewrites": 263
+          }
+        },
+        "rloo-all": {
+          "common_matched_prefix": {
+            "hit_inputs": 46,
+            "human_hits": 30,
+            "rewrites": 274
+          },
+          "full": {
+            "hit_inputs": 46,
+            "human_hits": 30,
+            "rewrites": 274
+          }
+        }
+      }
+    }
+  },
+  "source_pair_ledger_sha256": {
+    "v3.6": "76bac5cc36894e0a8f19e8976f9795c2e61866af45f6f09e44e7cebe4c41b756",
+    "v3.7": "689696deaf4f29ef3ea1a96d5ed4be44a6bdacba95264b460dea16b03ff00e7b"
+  },
+  "v37_prefixes": {
+    "7494/escape-all": {
+      "1": {
+        "hit_inputs": 7,
+        "human_hits": 4,
+        "rewrites": 7
+      },
+      "16": {
+        "hit_inputs": 24,
+        "human_hits": 17,
+        "rewrites": 76
+      },
+      "32": {
+        "hit_inputs": 43,
+        "human_hits": 26,
+        "rewrites": 182
+      },
+      "4": {
+        "hit_inputs": 17,
+        "human_hits": 11,
+        "rewrites": 28
+      },
+      "8": {
+        "hit_inputs": 17,
+        "human_hits": 11,
+        "rewrites": 48
+      }
+    },
+    "7494/rloo-all": {
+      "1": {
+        "hit_inputs": 7,
+        "human_hits": 5,
+        "rewrites": 7
+      },
+      "16": {
+        "hit_inputs": 22,
+        "human_hits": 15,
+        "rewrites": 71
+      },
+      "32": {
+        "hit_inputs": 34,
+        "human_hits": 22,
+        "rewrites": 154
+      },
+      "4": {
+        "hit_inputs": 12,
+        "human_hits": 9,
+        "rewrites": 19
+      },
+      "8": {
+        "hit_inputs": 12,
+        "human_hits": 9,
+        "rewrites": 34
+      }
+    },
+    "7495/escape-all": {
+      "1": {
+        "hit_inputs": 8,
+        "human_hits": 7,
+        "rewrites": 8
+      },
+      "16": {
+        "hit_inputs": 19,
+        "human_hits": 12,
+        "rewrites": 58
+      },
+      "32": {
+        "hit_inputs": 32,
+        "human_hits": 19,
+        "rewrites": 121
+      },
+      "4": {
+        "hit_inputs": 12,
+        "human_hits": 9,
+        "rewrites": 16
+      },
+      "8": {
+        "hit_inputs": 12,
+        "human_hits": 9,
+        "rewrites": 32
+      }
+    },
+    "7495/rloo-all": {
+      "1": {
+        "hit_inputs": 7,
+        "human_hits": 6,
+        "rewrites": 7
+      },
+      "16": {
+        "hit_inputs": 23,
+        "human_hits": 14,
+        "rewrites": 67
+      },
+      "32": {
+        "hit_inputs": 38,
+        "human_hits": 24,
+        "rewrites": 159
+      },
+      "4": {
+        "hit_inputs": 14,
+        "human_hits": 8,
+        "rewrites": 19
+      },
+      "8": {
+        "hit_inputs": 14,
+        "human_hits": 8,
+        "rewrites": 36
+      }
+    },
+    "7496/escape-all": {
+      "1": {
+        "hit_inputs": 7,
+        "human_hits": 3,
+        "rewrites": 7
+      },
+      "16": {
+        "hit_inputs": 21,
+        "human_hits": 15,
+        "rewrites": 66
+      },
+      "32": {
+        "hit_inputs": 37,
+        "human_hits": 22,
+        "rewrites": 151
+      },
+      "4": {
+        "hit_inputs": 12,
+        "human_hits": 7,
+        "rewrites": 15
+      },
+      "8": {
+        "hit_inputs": 12,
+        "human_hits": 7,
+        "rewrites": 28
+      }
+    },
+    "7496/rloo-all": {
+      "1": {
+        "hit_inputs": 10,
+        "human_hits": 6,
+        "rewrites": 10
+      },
+      "16": {
+        "hit_inputs": 23,
+        "human_hits": 15,
+        "rewrites": 76
+      },
+      "32": {
+        "hit_inputs": 36,
+        "human_hits": 24,
+        "rewrites": 168
+      },
+      "4": {
+        "hit_inputs": 13,
+        "human_hits": 9,
+        "rewrites": 18
+      },
+      "8": {
+        "hit_inputs": 13,
+        "human_hits": 9,
+        "rewrites": 30
+      }
+    }
+  }
+}

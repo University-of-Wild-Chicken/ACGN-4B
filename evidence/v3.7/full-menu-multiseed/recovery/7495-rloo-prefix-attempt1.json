@@ -1,0 +1,51 @@
+{
+  "acgn": "f80b6012ba8082c8ec1c8f826276e78a35e8d434",
+  "actions_sha256": "87a3d265c6d9896a1dbf24ce9701ae21deee19763ecb5ebf57057a90f271b58f",
+  "allocation_sha256": "02db1310aa30a665f0109f1a6a56b54bebfb918a8a36c16d4032ac47bdc06a4f",
+  "arm": "rloo-all",
+  "attempt": "attempt1",
+  "completed_neural_draws": 1523,
+  "completed_slots": 6082,
+  "exclusions": {
+    "cost_fields": [
+      "alloy_commands",
+      "cumulative_gpu_s",
+      "cumulative_sat_calls",
+      "cumulative_wall_s",
+      "gpu_s",
+      "inclusive_cumulative_gpu_s",
+      "inclusive_cumulative_wall_s",
+      "rewarder_alloy_commands",
+      "rewarder_sat_calls",
+      "sat_calls",
+      "wall_s"
+    ],
+    "decoder_timing_fields": [
+      "batch_decoder_wall_s",
+      "batch_gpu_s",
+      "gpu_s"
+    ],
+    "verification_transport_fields": [
+      "id"
+    ]
+  },
+  "failed_attempt_sha256": "128feae8a9277aab545ee2cee1e76364ae839a9d20b06f10b9237377ce43bd81",
+  "fingerprint_file": "7495-rloo-actions-87a3d265c6d9896a1dbf24ce9701ae21deee19763ecb5ebf57057a90f271b58f.sha256.gz",
+  "fingerprint_gzip_sha256": "93831d2015128fbe0800867206a37c504960c62aa49f749d3d373490871ecf68",
+  "last_event": {
+    "input_key": "6c10ca43c2b9ea788f5723ed4567f4971edafdc9d72125f5cf05cd5a513bffcd",
+    "ordinal": 82,
+    "residual_slot": 50,
+    "seed": 7061843855158286348,
+    "stage": "pivot"
+  },
+  "protocol_sha256": "40644f6308a1711e63ad959a20bd60b0a12333eb77114e2360e4567237a68c27",
+  "seed": 7495,
+  "through_last_completed_event": {
+    "cumulative_gpu_s": 655.6061916503902,
+    "cumulative_sat_calls": 10140,
+    "cumulative_wall_s": 793.4446346379991,
+    "inclusive_cumulative_gpu_s": 658.7719729003902,
+    "inclusive_cumulative_wall_s": 808.6584118579995
+  }
+}

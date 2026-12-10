@@ -6,6 +6,8 @@ ACGN-4B investigates what still escapes a mature Alloy canonicalizer (**frozen A
 
 > **Start here:** [Anonymous ACM paper (`paper/paper.pdf`)](paper/paper.pdf) · [Documentation index (`docs/README.md`)](docs/README.md) · [Lean 4 law proofs (`proofs/EscapeLaws.lean`)](proofs/EscapeLaws.lean) · [Pinned ACGN dependency](deps/acgn.json)
 
+The matched residual-search replication uses **CanDis v3.7** (commit `f80b6012`). It repeats the CPU screen on all 649 predicates and evaluates both fixed Qwen adapters on the 409 remaining inputs. [v3.7 results and native evidence](evidence/v3.7/full-menu-multiseed/results.md) · [Pinned release](deps/acgn-v3.7.json)
+
 ---
 
 ## Headline Results (Frozen ACGN/CanDis v3.6)
@@ -83,6 +85,7 @@ See [docs/README.md](docs/README.md) for the full reading roadmap. Guides are gr
 * [docs/hybrid.md](docs/hybrid.md) — Live BM25 frontier-conditioned search, token-trie masking, training-bank rebuilding, and historical retrieval replays.
 * [docs/full-menu-406-run.md](docs/full-menu-406-run.md) — Reproducing the two-stage CPU sweep and full 5,192-draw neural reallocation on the 406 CPU misses.
 * [docs/full-menu-multiseed-run.md](docs/full-menu-multiseed-run.md) — Reproducing the pre-registered three-seed replication (`7494`–`7496`) and prompt/mask replay audit.
+* [CanDis v3.7 matched search](evidence/v3.7/full-menu-multiseed/results.md) — Repeated CPU screen and three matched residual-search seeds using the fixed v3.6-trained adapters. [Reproduction guide](docs/v37-replication.md)
 
 ---
 

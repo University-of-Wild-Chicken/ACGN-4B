@@ -1,0 +1,55 @@
+{
+  "attempts": [
+    {
+      "arm": "rloo-all",
+      "arm_protocol_sha256": "40644f6308a1711e63ad959a20bd60b0a12333eb77114e2360e4567237a68c27",
+      "attempt": 1,
+      "completed_arm": false,
+      "costs_counted_in_primary": false,
+      "decisive_log_excerpt": "RuntimeError: Native verifier failure at acef546856be5d996fffc190: {'id': 1803, 'status': 'TIMEOUT', 'syntax_reward': 0.1, 'typed': True, 'correctness_reward': 0.0, 'reward': 0.1, 'accepted': False, 'rewarder_score': None, 'canonical_equal': None, 'detail': 'Verifier exceeded the wall-clock deadline'}",
+      "distinct_decoder_batches": 195,
+      "failure_flushed_log_mtime_utc": "2026-12-10T20:47:36.010045+00:00",
+      "failure_wall_s_lower_bound": 928.6584118579995,
+      "finalized_neural_draws": 1523,
+      "finalized_rows": 6082,
+      "last_completed_costs": {
+        "cumulative_gpu_s": 655.6061916503902,
+        "cumulative_sat_calls": 10140,
+        "cumulative_wall_s": 793.4446346379991,
+        "inclusive_cumulative_gpu_s": 658.7719729003902,
+        "inclusive_cumulative_wall_s": 808.6584118579995
+      },
+      "model_loaded_protocol_mtime_utc": "2026-12-10T20:32:21.550450+00:00",
+      "partial_gzip_sha256": "128feae8a9277aab545ee2cee1e76364ae839a9d20b06f10b9237377ce43bd81",
+      "seed": 7495
+    },
+    {
+      "arm": "rloo-all",
+      "arm_protocol_sha256": "4341332c8a6a278dacd3b52036e25dd654c1aa3d79da991cd95fa541d80e00b5",
+      "attempt": 2,
+      "completed_arm": false,
+      "costs_counted_in_primary": false,
+      "decisive_log_excerpt": "RuntimeError: Native verifier failure at acef546856be5d996fffc190: {'id': 1803, 'status': 'TIMEOUT', 'syntax_reward': 0.1, 'typed': True, 'correctness_reward': 0.0, 'reward': 0.1, 'accepted': False, 'rewarder_score': None, 'canonical_equal': None, 'detail': 'Verifier exceeded the wall-clock deadline'}",
+      "distinct_decoder_batches": 195,
+      "failure_flushed_log_mtime_utc": "2026-12-10T21:07:36.407946+00:00",
+      "failure_wall_s_lower_bound": 930.9716411480003,
+      "finalized_neural_draws": 1523,
+      "finalized_rows": 6082,
+      "last_completed_costs": {
+        "cumulative_gpu_s": 659.1421693115229,
+        "cumulative_sat_calls": 10140,
+        "cumulative_wall_s": 796.8376090570018,
+        "inclusive_cumulative_gpu_s": 662.3768238525386,
+        "inclusive_cumulative_wall_s": 810.9716411480003
+      },
+      "model_loaded_protocol_mtime_utc": "2026-12-10T20:52:18.533175+00:00",
+      "partial_gzip_sha256": "f11e36c0cab7f2f8a04eef57f620981a9f1b8b94fb2549ea41efa74868699a9d",
+      "seed": 7495
+    }
+  ],
+  "policy": "All failed-attempt prefix resources are reported separately. Neither incomplete arm counts in per-arm primary yields or costs. Each final arm restarts at draw 1 and has its own complete metered ledger. The failed wall-time lower bound adds the two mandatory strict verifier deadlines after the final written slot. Native SAT calls after the last slot are unknown.",
+  "total_saved_decode_gpu_s": 1314.748360961913,
+  "total_saved_neural_draws": 3046,
+  "total_saved_sat_calls": 20280,
+  "total_wall_s_lower_bound": 1859.6300530059998
+}

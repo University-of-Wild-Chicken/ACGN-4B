@@ -1,0 +1,16 @@
+{
+  "result": {
+    "id": 1,
+    "status": "WORKER_ERROR",
+    "syntax_reward": 0.1,
+    "typed": true,
+    "correctness_reward": 0.0,
+    "reward": 0.1,
+    "accepted": false,
+    "rewarder_score": null,
+    "canonical_equal": null,
+    "detail": "Verifier exited without a response"
+  },
+  "elapsed": 246.78250388499873,
+  "deadline_s": 300
+}

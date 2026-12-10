@@ -1,0 +1,272 @@
+{
+  "candidate": "( ( V134 ! in S2 ) iff ( some S109 ) ) iff ( some S2 ) iff ( some S109 ) iff ( some S109 ) and ( some S2 ) iff ( one S109 ) iff ( some S109 )",
+  "checks": {
+    "3/3": {
+      "assignments": {
+        "F49": [
+          [
+            "S109$1",
+            "S109$1"
+          ]
+        ],
+        "this/S109": [
+          [
+            "S109$0"
+          ],
+          [
+            "S109$1"
+          ]
+        ],
+        "this/S19": [
+          [
+            "S109$1"
+          ]
+        ],
+        "this/S2": [
+          [
+            "S109$0"
+          ]
+        ],
+        "this/V134": [
+          [
+            "S109$1"
+          ]
+        ]
+      },
+      "bitwidth": 3,
+      "candidate": false,
+      "mismatch": true,
+      "scope": 3,
+      "solver": "sat4j",
+      "source": true
+    },
+    "3/4": {
+      "assignments": {
+        "F49": [
+          [
+            "S109$1",
+            "S109$1"
+          ]
+        ],
+        "this/S109": [
+          [
+            "S109$0"
+          ],
+          [
+            "S109$1"
+          ]
+        ],
+        "this/S19": [
+          [
+            "S109$1"
+          ]
+        ],
+        "this/S2": [
+          [
+            "S109$0"
+          ]
+        ],
+        "this/V134": [
+          [
+            "S109$1"
+          ]
+        ]
+      },
+      "bitwidth": 4,
+      "candidate": false,
+      "mismatch": true,
+      "scope": 3,
+      "solver": "sat4j",
+      "source": true
+    },
+    "4/4": {
+      "assignments": {
+        "F49": [
+          [
+            "S109$0",
+            "S109$0"
+          ],
+          [
+            "S109$0",
+            "S109$2"
+          ],
+          [
+            "S109$2",
+            "S109$0"
+          ],
+          [
+            "S109$2",
+            "S109$2"
+          ]
+        ],
+        "this/S109": [
+          [
+            "S109$0"
+          ],
+          [
+            "S109$1"
+          ],
+          [
+            "S109$2"
+          ]
+        ],
+        "this/S19": [
+          [
+            "S109$1"
+          ],
+          [
+            "S109$2"
+          ]
+        ],
+        "this/S2": [
+          [
+            "S109$0"
+          ]
+        ],
+        "this/V134": [
+          [
+            "S109$2"
+          ]
+        ]
+      },
+      "bitwidth": 4,
+      "candidate": false,
+      "mismatch": true,
+      "scope": 4,
+      "solver": "sat4j",
+      "source": true
+    },
+    "5/4": {
+      "assignments": {
+        "F49": [
+          [
+            "S109$0",
+            "S109$2"
+          ],
+          [
+            "S109$1",
+            "S109$1"
+          ],
+          [
+            "S109$1",
+            "S109$3"
+          ],
+          [
+            "S109$2",
+            "S109$0"
+          ],
+          [
+            "S109$3",
+            "S109$1"
+          ],
+          [
+            "S109$3",
+            "S109$3"
+          ]
+        ],
+        "this/S109": [
+          [
+            "S109$0"
+          ],
+          [
+            "S109$1"
+          ],
+          [
+            "S109$2"
+          ],
+          [
+            "S109$3"
+          ]
+        ],
+        "this/S19": [
+          [
+            "S109$3"
+          ]
+        ],
+        "this/S2": [
+          [
+            "S109$2"
+          ]
+        ],
+        "this/V134": [
+          [
+            "S109$3"
+          ]
+        ]
+      },
+      "bitwidth": 4,
+      "candidate": false,
+      "mismatch": true,
+      "scope": 5,
+      "solver": "sat4j",
+      "source": true
+    },
+    "5/5": {
+      "assignments": {
+        "F49": [
+          [
+            "S109$0",
+            "S109$2"
+          ],
+          [
+            "S109$1",
+            "S109$1"
+          ],
+          [
+            "S109$1",
+            "S109$3"
+          ],
+          [
+            "S109$2",
+            "S109$0"
+          ],
+          [
+            "S109$3",
+            "S109$1"
+          ],
+          [
+            "S109$3",
+            "S109$3"
+          ]
+        ],
+        "this/S109": [
+          [
+            "S109$0"
+          ],
+          [
+            "S109$1"
+          ],
+          [
+            "S109$2"
+          ],
+          [
+            "S109$3"
+          ]
+        ],
+        "this/S19": [
+          [
+            "S109$3"
+          ]
+        ],
+        "this/S2": [
+          [
+            "S109$2"
+          ]
+        ],
+        "this/V134": [
+          [
+            "S109$3"
+          ]
+        ]
+      },
+      "bitwidth": 5,
+      "candidate": false,
+      "mismatch": true,
+      "scope": 5,
+      "solver": "sat4j",
+      "source": true
+    }
+  },
+  "input_key": "efe1e1af759e206d1f848145b42a508f5e4b00683b9c6d3d6a41c55eb68292d6",
+  "normalized_candidate": "4148811fbbcdc39d9f4b94c94188862d1d9b974fa230b60300cc11163dd64add"
+}

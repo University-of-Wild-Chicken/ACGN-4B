@@ -1,9 +1,16 @@
 #!/usr/bin/env bash
 # Populate a clean, sparse dependency, using the published repo or a local Git object store.
 set -euo pipefail
-[[ $# -le 1 ]] || { echo 'Usage: scripts/acgn_fetch.sh [LOCAL_ACGN_GIT_REPO]' >&2; exit 2; }
+version=v3.6
+lock_file=acgn.json
+if [[ "${1:-}" == "--v3.7" ]]; then
+  version=v3.7
+  lock_file=acgn-v3.7.json
+  shift
+fi
+[[ $# -le 1 ]] || { echo 'Usage: scripts/acgn_fetch.sh [--v3.7] [LOCAL_ACGN_GIT_REPO]' >&2; exit 2; }
 root=$(cd -- "$(dirname -- "$0")/.." && pwd)
-mapfile -t lock < <(python3 - "$root/deps/acgn.json" <<'PY'
+mapfile -t lock < <(python3 - "$root/deps/$lock_file" <<'PY'
 import json, sys
 lock = json.load(open(sys.argv[1]))
 print(*(lock[key] for key in ('url', 'tag', 'tag_object', 'commit')), sep='\n')
@@ -11,7 +18,7 @@ PY
 )
 source=${1:-${lock[0]}}
 deps="$root/.deps"
-target="$deps/acgn-v3.6"
+target="$deps/acgn-$version"
 validate() {
   local dir=$1
   [[ $(git -C "$dir" rev-parse "refs/tags/${lock[1]}") == "${lock[2]}" && $(git -C "$dir" rev-parse HEAD) == "${lock[3]}" ]] || { echo 'Frozen ACGN tag or commit mismatch' >&2; exit 1; }

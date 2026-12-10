@@ -1,0 +1,2538 @@
+{
+  "acgn_commit": "f80b6012ba8082c8ec1c8f826276e78a35e8d434",
+  "allocation": [
+    {
+      "draws": 13,
+      "id": "9d47b829cc308a8f1d457f96",
+      "input_key": "966626a1ed800dbc0d8cae3e9819e5b50c9a0e848e16964d8d029f61b51a6ca2",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "b6255c7c09b9ce35405fc25c",
+      "input_key": "0da57b374d4dbc419b57416a8c19a550e3df53b9ab036aca1eb1a9c73e53668f",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "05ce6cc1bcff6f933db48e9e",
+      "input_key": "a8d0207886922bf175bbfc771e2f6f94886aa6f3537c1b40dff0528140c50ead",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "a2e9bc7f8c4308ccea16212c",
+      "input_key": "dc16fcd405fc901c1f5db8966dc5e0c804a582335c1855ef54cbebea5e59eb7c",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "a4403a61901b5482d77f707f",
+      "input_key": "957271fcefb218de04d3ccbd47e7916c5c2c099497ccaf3436c577a37dff2d92",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "7f252bbd4783ca803a7332b8",
+      "input_key": "305c150007a49f34c0d4ab4d5f04694a7c4dcfd813a6924a92cc3f8c70547997",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "5177ed8f65b32380be5edeb9",
+      "input_key": "ff1f84c5411dfb29a4520bed9d26ef27e0e66e08bd7562cda49d934b588a8515",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "bd47b422db405be6b35c1dee",
+      "input_key": "3c2b04106f5ffcfbb4f8b5cd19cfeed2e443b1693394384b29996ebec82bf107",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "f08fd57280a57bd08e5d38c3",
+      "input_key": "4909e85c38f954591daf65b62786012bcfd872c69bd97d931b8d3777eaec591b",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "fcd8a68e6cfcc8677150ec47",
+      "input_key": "691ed034b42bad3ed8ecc5b5ca31d9826ac800a270dc8437851b6234782addeb",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "8fe4cb75997aa438935d9336",
+      "input_key": "f026f59d21cda3558a47a6e9c2f7d45a8642cf55affc51ceb3621db36c320666",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "c3ac96f422a732096fd77190",
+      "input_key": "719136993a46b45316f528a2d8c9e72a2fe29b13a88795daf4e58906e77c9a18",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "002a71de7607cd63676b0b0a",
+      "input_key": "118e10d5224fb37ae6411f1fcf0fbd504a335440a0006ad4f45eae907b8efb2a",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "f227fbbf6d2fd5b19b38dba1",
+      "input_key": "c1653889fae06140e88cbefe0339bf1aa5e1bccf017070a6a3daf071215f143b",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "e21e41efa3ef81acd9bdbcd8",
+      "input_key": "a88310451cb83bf01acc996be519d532b17cdccc10d22b16597b6b02d030abdf",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "482f121afc7840f304d16b34",
+      "input_key": "c4ae644623d70bfe0f0862b44216ad28ee962c4c5ca1c951bfd52dcd15c51e5d",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "75aca744bb9c2b4cbcf3b6b7",
+      "input_key": "80942da74b9f05c4aedb182f59c4ace2a0221b3f3a386505c3bfcc51b7eb5213",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "a744ddf05cb42352d380cdc1",
+      "input_key": "6900c5ea7e4025707e08859f0a173efe167735f6579337cbd4f06c4e7fccbc8b",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "3ebbf32bb231d17f2f17b599",
+      "input_key": "8885841e041d231c85ab33af292bbe47bd80c3c10589f7f5de66024fbe5ec94d",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "35d4de518211de789d519db7",
+      "input_key": "85d2a42b0729347220b00bcfc9bfc1caf7e65a0d94bfd4788229ce91ac099b8c",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "17eed8f53db2743c40dcbe56",
+      "input_key": "bc125169fba482dc69187979e79eac7847c00c945cadb07990af5e77c4d1c2af",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "7b9e3e1c7373b5b5fc7155ef",
+      "input_key": "8f5692dcbff5b1156634c20ee917dbc6f0d761e9e23db24b25c7453951ac12d0",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "b4cc1a66405c1bb34fd61ff5",
+      "input_key": "aceec82b677d4b31802f3f340ed91b62ec781e1415cc8ab3193ad4a068026219",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "312dd34f634d387b7375791b",
+      "input_key": "432824f03c1d80ed5dd738c289d000095f6209d1c3293bcee0939da4cfa6602b",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "46f966a22c00c25eaa61357e",
+      "input_key": "24ce2466fabc213516103d2a38d864d385130f4165048d8eeccde75e0e73a6f3",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "8536408c263fd5c8495d68fd",
+      "input_key": "b94a6d4e8d7490df1cf859cba7bb2482478d5c9c473036ce15db87cbd261fbee",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "1f3e6c84b55b9cb652e11b67",
+      "input_key": "d6e9d088cc90295de58f468d9f1f33a3e1559c1a84c0f9166aac635f8af96b75",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "f2e35dbb521d851a9442b0ff",
+      "input_key": "cbf118d4c172c7812b671e011880d8969484b5b0adaa267018490ceab039c115",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "880377f5932bdb72fbaae8ed",
+      "input_key": "d6d2939718db534f1d940f7620e2622479da00bcf2992ca0eab42752396b04a0",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "61deeafc6631a7a597b977ce",
+      "input_key": "1fb3cf9c8085cf23e1432cd2fcb9afca01734fb47398b89f21dd444c7e9b033e",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "784f18b1013b7c46ca65338a",
+      "input_key": "768e96b03747521ebe2e595c79fce44e9381cda873d59deadcfc6bfa99835a67",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "d2264d0a97f06b165ad16ede",
+      "input_key": "dc50efbab075eec0a0b210178809760a154f8d8c820f87688b9be44f3e6a64f8",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "6dc91c3ced598ea99e91f126",
+      "input_key": "5dc4a347e793c171ed31e472685b9c24d8255c6c7a3e2d54e3887ca358e11db5",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "99444702402bdbe4d208b49d",
+      "input_key": "472a6e0f0e1d3cee90cb99ee2180140f73656b19dec35ab4568bbf1ee529bfeb",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "6aa966fbdeb5cb22910ce2c8",
+      "input_key": "5ddb7eadc2a6556dcf18f520e8c5bcaf309287fed7e0f61c78ab9fac3dcec5b4",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "0c3cdbd3258c952a0c1a6282",
+      "input_key": "b7c8b22a035c7f1424a88cf6e629f75b981fd456913df7f4d8431ed3ddb974db",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "93280badef9cc1ef2006375a",
+      "input_key": "aade636340fd19072b9def06d9b17dd140d9f9fb75de74fecd9014ce340cbadc",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "974ed55bbdcabaa855f9134b",
+      "input_key": "d118e7f2ea89aa2fbffe3ce417187a4e59f4f7ddb8f1c0cce08d53a2be04b82b",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "09754c6cd5bb69b7e7e09edc",
+      "input_key": "64632459693761caf5064f92bc1705b714b2b26935526750502b2d8bdd322673",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "6d9d332a7f6194a3686615df",
+      "input_key": "4faf86e8bc21a7e0eb87ae4350cb8924d59b60e7969f759a0ff737247cd2be4c",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "5ba57e1b3d87e57654d94d39",
+      "input_key": "44be5c259fc88c33a491a24ad803d17313f261e2d0f747e9a5801d688f196214",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "f49911639946d574fad50729",
+      "input_key": "834c684d778d99056de6407d7fcc5fab64fe3c51b4d65fc611d113d931a357a7",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "f2b33f86bd46dad296ba6260",
+      "input_key": "da82abeb56dafadb48ea06401a9597ae268f9e47eb03466291ae4a5547b682e0",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "1200ccc5c9e5c56012c9dde7",
+      "input_key": "0a0b68a88992cedb2f549b7a094edb4145033b43337ee212f7cbd3bad19da211",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "89e6528622deac30f2d8e402",
+      "input_key": "b77eaf1ffe3940fd2e9434053afd12f28c6e3d789fc7399c48e1c5eb8470efd8",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "787303f0fdd0593d9c98c89a",
+      "input_key": "b7b97ba97056087ae74405368d83db50e4b39af0a91fe07300bdff0864fd2b86",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "b9ccc4ce52ddb01d37f8d180",
+      "input_key": "4e2a3e53d1d9e9969f3a8c4b83632bf289ee41059de24c3a09eaf53c0240f3f6",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "8e9cf116e95d23fd4aecf0ea",
+      "input_key": "9426bce27801f72f841105c0757c02fb57dc414c81d6fe3647e1db4712957bf4",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "204e7b90b26fc254a78e50ca",
+      "input_key": "47aad538f66b48a6985f0d8f90206081afd2578574577f11d10e336dcab0caff",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "902da91b800e3038c8f76bad",
+      "input_key": "fa668cca5a98dba7bee171bb8a71e63740f57c93404dfa60427cf03c8fccd926",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "26f44256dc4101ba6c49819a",
+      "input_key": "e9b88951f16a2fa03eadbe05a585cf0cae7381fd1703951c631382f868275676",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "4f7ce899d91029ebc14183cd",
+      "input_key": "f611ed42ff5ce053803e0bd1c4f5cbd93565d4af6adb9cdc5b429cff49c1e0eb",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "118961dad3906b3b2e5d7e36",
+      "input_key": "8952d0d1963c46c056d6f4e17d3e36a20069cf1dae4a1073874eb110a1391eec",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "5c76cd5919eaca508bd40d61",
+      "input_key": "8c54ea5eed935eb269cc3bf8e14856d1a984ddaa65ae83915cdf9fe0e00e7948",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "31ce9e90ecdf0bfc362073df",
+      "input_key": "2dc95547dc95264c0e95a8df8a58bfc217de7d682c2f13abcf9c4fef5aa298eb",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "fe3b7c2885184b4bfbd4cff2",
+      "input_key": "a42c4262b2465e9bdf8a3b6b63229aa30903a8f176338984fd25d6095e86cef0",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "ce2c848d06633e73a302118c",
+      "input_key": "a576795412e7516c35f76ea3d5e02df1207c44d481e22b294c4af8a86250d5c7",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "9ad7ea0ef4cc79f719cf2c46",
+      "input_key": "5d536c1b12317478e2c284938c7145efa66b67b5f769aa3f38e9b3e518207dfd",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "0d4206e1fcc5cd2a7a1af37d",
+      "input_key": "500ec79db45407890ba7e9a5fe5bc9d8913c5908eeb9c80cd4a969bf3a5234ab",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "ff236b7131d140fce4629d73",
+      "input_key": "0035846136e2632225c1169411636f30d915537a93e769d89283e0996b6a7d4b",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "3ab930bc859613013756ad5d",
+      "input_key": "0655a74b36fb2260ba726a6a18511ea4badd615d415dd476185275eecf039939",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "0fad3a37cf65076be52424f3",
+      "input_key": "51b72cfc6f10d8a409747ef344ce54612104e350b593dec1e0d3693362870c39",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "9fadba87f790edff0fd5bf9e",
+      "input_key": "2ca2d27f08d2cf5b834d73bda355a15e0d9178e68bd59918f4f8ba47b6a33a4d",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "ee3236985de0bf21d62a8d8e",
+      "input_key": "bed5819ec10eb52c5be17ffb662ec9627eac0754c027078b385e2bda5b192c7a",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "648eeca3cb9836ede1f8f681",
+      "input_key": "84d2ccde30c9ad4f2a837f4a92d373a2bb30b99de7574225b3165cfd9c8cdea6",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "7936376fdc84a8811da40e1c",
+      "input_key": "9f4190b309a35c8c438c58a3397e6da49d8e28fe708c23859476a17f0e32dc2c",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "28845675df6eb9cb0ce68235",
+      "input_key": "e4283bc2a391a6eed4d4672c7b50d2d90c5fc3ba6904ae43223212cebf487920",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "1e355529a054e195eaa56473",
+      "input_key": "9f1c84288e3a8568352a0546f8e8dfaf5828134c90d7429a8c7ecb923e5a6650",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "52ce98424839bde0e73f1074",
+      "input_key": "0c52a5c900624344396f071fb9ebde6f0dd372c99a2df755cb13080ffb292f2c",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "87d857322c7723a3f67f16ae",
+      "input_key": "c63f25acdebff9af78ae6baadf7c8181b1d49d159c56ca60bb617122bcbe2b03",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "4c19a7dbf3bbea54ab47d42a",
+      "input_key": "7cb42ab626281fac13dfdf8c11359af78ba8b0b7ef964fcf083bc44e11f6594c",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "0c205c9f3066f7c785c768dd",
+      "input_key": "6cd13b656031a59e554d953836e08d32297fbd6089092e58b31c864f3384ac90",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "06ea297fc07e400d7790ab7d",
+      "input_key": "6b3759764bcd86b0e39908c01bd5f64a7386be7902739d1c2b42f69900bccf37",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "2ef4835bd8dafaad43e47be2",
+      "input_key": "d0799a8545ecdccdd285974790d40c5f8742ee732f5ec3fd1547c0dfd9b49762",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "3944db67d2a8417bed05a282",
+      "input_key": "14c983a1994b2e5595c2cf764d6aa8a67e05631e7e2c466a63a984e89daa86f8",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "e7e37114a357eda7a064ad2d",
+      "input_key": "86947810648a4a559f12a4222ed4994a383414b9eff781c20b99dd25e307bbe0",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "423551036f59213a31c3d06c",
+      "input_key": "8a82378bd95a13b9f39399ba94340cd0e4038925f5b31e50a79bedfa4a3fa90f",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "22d58498fbd0058a359a4b11",
+      "input_key": "30d7c359c8460afbf66211aafdd7ca60882b1301ee65074ba03715e9805d4301",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "6cfa092fd424f682d8b305e4",
+      "input_key": "db768d4ef4fec7c75df2f1a381786344e0a02f8d2ceb263db9b95fbd9751f7b9",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "3ad6b5442f94d79b3e486762",
+      "input_key": "ed7df880d422a210ccd17c481672e91c7a66ed5f58e607b8dd790da558422fc3",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "02d049418706a28c9349d340",
+      "input_key": "6af562bd3e1bb02f3786e32f0369b3ae74a74036538bb2c30c9c68c246d89390",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "01eab27ad88d339358c7bd5a",
+      "input_key": "c5bb17e2b4674524344315314ca56bd3cb7e24fe36e505226704f9c6e91db6d0",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "e6068cf8fa79bb9ea83cba0f",
+      "input_key": "31419858a1272c46bacc96dffc95a01736eba04f680a7b41616fe6288064b852",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "84d74064ec19fdd2fef4041d",
+      "input_key": "8d9bdf6154616338b1d1b680d8bb10b5bc1710e50719e90b755a02a3c50d340d",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "a40a309830d6d482c20f57c6",
+      "input_key": "6e96a479ae137699a6c5171e7b235087f8f985e3f6111dad53dd7d781c68505a",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "e279958366eb2f252faf386e",
+      "input_key": "4af6fafceee780e3be9b0995007da9c8408cb93f2e696ce46b9b4ca4009bdc8c",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "1e40aa00d553eee4fe298ddf",
+      "input_key": "449267c974de66208fb2f626ce85514fe8a4b4f5e73e10afb05445bb26ad1daf",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "2e46cb657718f89f0b522cde",
+      "input_key": "a223b7f843ec0b48c8b1e8499fc0687b622fdd1296191d85c409eea16baeda6a",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "8218fe71a14dd658fde32ee3",
+      "input_key": "72e7d41f50d3aa2a5d4b3f1bce79088e3043a452d5120bbc6a37decf1d3bd173",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "58478a3f3ecbfee53281cdef",
+      "input_key": "2e4db827d0ac11365585ee660f59f772368fc926bd01895f5e9bf48f301007c5",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "a76f45c1a3485cf99ed110c7",
+      "input_key": "0863d3ed0e41627f15e31b7e3b26d9581ec055a8f046a0310f3b9ed2ce955e8c",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "dc6392c123194f5459f474f5",
+      "input_key": "68a29c5b8ee682bd3606b5132cba2eb7de07e6115c2927d24c9c7fdbbce81b98",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "a06e04732fa7a444c4d082e4",
+      "input_key": "27f62fd12f554521627ea038b4f11dcbb58800f8dc0d9b920f4c545565946ce6",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "49d6ce95a6be2c6c9835f014",
+      "input_key": "6e9d01628d2df3128158024f4486cb13bcd5f9177b3da39a0aab522939f9fc14",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "4af347eebf5d19a8100aa3ef",
+      "input_key": "ebfcc0a47cbd461313aaced3f1f1404f3b1f54106fd1f09c978e74c476043906",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "af0fdd028c8a107d0258d33c",
+      "input_key": "1b5b9dade7638bc61036d17330c0e93b637e64884d7ed1ccac0882627d851d28",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "32ec40d1c5391f919cf9775f",
+      "input_key": "4fa133cdbee4c0e2abf9100a7497a900ed594881e6ab5a61e7a7f310a42ade19",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "d5794a2e7165706f9c351547",
+      "input_key": "cfa9c356b325f622aa21f973f69f196ea4bed4007144cde408524799038421d2",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "85af07536978e56d861ea7c0",
+      "input_key": "39a221bfbb9e350967113032ff7611ee134966af499a3857704ca80173c64853",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "70e3075db9ba4e6b8854843a",
+      "input_key": "24e8fa7df24b82ac2dc9bf1a609abd6f4d6f8c8481ca35a7658e23431bfc9246",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "f211058b60179c5dabf64a6d",
+      "input_key": "5081bdedb369d6195c2dd46731044dab4b2d02709ee960883fb4c9a6ee2ef7d5",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "0ff01710d547c6844e5dd1a2",
+      "input_key": "f067ce6ad98575184c64320174ff3578ce5f3d27e22daef24c45ab40b946be3b",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "d10e5fed87608c4db768987d",
+      "input_key": "2bb2d8eba7b0ce30a783a13fcc8a5dbc5fbc4ec68fcdb466791f70b9be9a6ff7",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "e2ae820ebd8bae12c6084e50",
+      "input_key": "81cd9b8b19f1a4c34f53fb872e3d5596a8a84bea4e940de92607a78f02f12f4f",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "21b8bda98a419dd43de5bcbd",
+      "input_key": "c68b15a9c22c25b96a5431bf5c367cab1ac39c63d3a24ce9200fb62ec00206ad",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "4601289d221bd531af6088ed",
+      "input_key": "654fa68dfdd4a790f407d41107d3a66c1c4e1e5fc8d999e9aa79f158d21362e6",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "703efc0b6169a9e4bdd9f755",
+      "input_key": "c6bbc07c4c8ba164bbb3f8ce307eaff89384689c449e3e223b3f44289e7b10d7",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "b62f8aff29be9f4d75b36286",
+      "input_key": "d65dd41903dabdc33ed4a06c058930532b3b586e23a3f89e6f9ac4c070829aab",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "32e9240e32b3a941576ee4f9",
+      "input_key": "ce33ceb020df91b6b6528f35e325b1c7ae4f40e6de74fef2c2e1e07865522ef2",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "e77d4789c273c801fe11d27a",
+      "input_key": "92de81693f482f99de1ed3f0bfd38113999b05b202eedc6e4dac43e011e3c561",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "8a98e6bd20de2524244a93f0",
+      "input_key": "f96b22830b612c218a439d595dd8cca211425a86c45787d179731e12bbef61ce",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "a920bd83a8d4919a7e68232a",
+      "input_key": "a6439ae92c20847896ca1d0826a3562bf3688e02d50aaa8d993df71b638d0e85",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "1dcd9b7d922d6fa3bc28ffbb",
+      "input_key": "26b012c19641d3078bd2d8bbb4d761ab09e4cf670f0926160e98109fac9c30af",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "acef546856be5d996fffc190",
+      "input_key": "efe1e1af759e206d1f848145b42a508f5e4b00683b9c6d3d6a41c55eb68292d6",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "3c667da2beabbbab78a7b15f",
+      "input_key": "6d1f62b246ea112175b544c0e00a81312edb97c7f329216be0c49abb71048f11",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "2254cf313753eaff043478dc",
+      "input_key": "5383bcba5c2b83c4c72c0ebf8e1b11c8985a618bb3f28b473e9fc61a5c69e526",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "20a88b1ae29ec227fad7b1b7",
+      "input_key": "dee503cafe3d9aacb73ac210bdcb8b602770e80e98822eb2b5d42af2e292944d",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "ffb62090edc20cb01d9194ed",
+      "input_key": "872bf0500a569a1670e7c1bc15929faceaf91c02adbbb0e05a81533bca4024bc",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "dd86bf04954eb179c1c0d37e",
+      "input_key": "a86958dfc9523f6a5d77e487624de45add03a032105aa9f81d3a9aeaab411e1d",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "96cead7ad23ad0f8c32275c3",
+      "input_key": "6c10ca43c2b9ea788f5723ed4567f4971edafdc9d72125f5cf05cd5a513bffcd",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "8390d566046c24635f1119e1",
+      "input_key": "cd2de32530d10c3440cfa676df07459260b15d84b983d65c50d91d8cfbbeb477",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "1f1defb05af04d4c89b4f112",
+      "input_key": "88ac61d92a8a3a1b44dc26aa7c524f663db1fe4a2d9ee95fa0432c5f4231eea1",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "93ebde37f7eac33dd57ee37b",
+      "input_key": "69edbf14776c79caa4505808ba35dda476ca5559ca1902c58d6fb26d1cd12711",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "e668f837f617a615ffb316d1",
+      "input_key": "657a0e2d3a8c19d9bc58fa3c4be47b14bd73790e17b298535fb21096e49a731c",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "3817c0c4158e794ae8b62fc3",
+      "input_key": "5783abf2d19eeb2188ce3b3f79a6dc9a18c2a4b3d648da48b503a91d73f729e3",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "bc05b7ab47a482a7d542e47b",
+      "input_key": "459b36222dd083d1c5a3d6c8301e641a123081d73f2a2ee61aa6124dd5c66f7b",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "613dd8a0b501da87fe4fc59b",
+      "input_key": "6ba2e6a8b27067167f6faf02ac818d3cb6525c6aa33452a11c32f09f3f40ca6b",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "b6a100e49247e13263e35ea5",
+      "input_key": "3f1f4ca312f14fb17030dd8b42bc4bb8be72437c13a8929b1ed77e71054bda1d",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "8e4a755636df95c7d8ca78a6",
+      "input_key": "99a657e1dc52809597d2ae72d78b8009ae8e9e71ded6dc1ccb487e0c53491fff",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "aba7b0b6c1bd9d384f56b7ab",
+      "input_key": "a3df5a9728b3b5ea7c424575efeb2a51f9c659be257ca2120b74634b7aacf3f6",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "72790c29e37367bd0036143d",
+      "input_key": "c6c76c07c0b9ff56b9b4c714fee2e544dde7f9b8740497333294245bdd6bfc30",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "e655f8b97eb9712d37094130",
+      "input_key": "dd068476f89f4a40418f29edf0e4fb8599189c982c17ab4aa0c44eb15c832fb3",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "6497608c82cec7890a30855f",
+      "input_key": "9413401417e30f5dec7b35d97fd088f5f0759dbba55319ba39203dc189995c25",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "bb1144b1df185e4541a28615",
+      "input_key": "95d0fa490f540b2d7a537b60f44ff6dd3164d28a7a150dd849192bfd543b2713",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "76c4b8c7076e117adad4152f",
+      "input_key": "9c708649bed9e3c17c1e9eb72bf41323ff287523ad350939360f82bc5996c1a7",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "48fd964d35cc52c3e1b9f75f",
+      "input_key": "902ac5481350a377b84e1f16bc45ae52403eabb3f9888ee47ab409a0b69c5d4f",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "444aa16f2988de1b87ab6c8f",
+      "input_key": "fb1e2feaa8bdd1d61de48eea0f90badd2e8c0ff26ee9d537cbf8bdfab704afef",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "32a9203b30e56754a7ded686",
+      "input_key": "5ac505c02b022fecb7b0ab636689d7a2fe5488f4a8934752ffc1a47e1213dcd2",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "dc17e3e1e7904e44241699ce",
+      "input_key": "c2f05cb0be61ffb263ab1f23ee48f356eb21919e3c55a0dbbbb94957b0c98ec9",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "532644c6816eceb02efaa3f1",
+      "input_key": "c0cef0b3cf86a442e2b0772c107b1bfdfcee0291071741815ad1f5846d768d01",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "98031142a58f2dfb001a437d",
+      "input_key": "f4da74c023b5817eb0f0f3de9a84edf20c86915dc51fa2244f3bd1670eed0b5e",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "bfa4d54ce3084f8f5ab2d03a",
+      "input_key": "b42959c8b052d2f160c28f017024ccbe6c8c68feadaf5a9f99c9af5951ab7da7",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "21c81d9cc8c2e32e1dada2fb",
+      "input_key": "6eb8899a7f17decaee4a5e1f13c105f6f1ef5d3146ac676e152758f57782f954",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "e7df840c1b84f80372606526",
+      "input_key": "a46c31b4940441e3453d54c3f61b6d292038d1d2db04fbb10d02621adbd23578",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "881e4fd84ab0db7ef56212cb",
+      "input_key": "824611938a18a4dd189caa4521a494c26937cd1fcb527657796f1e7b4ba5a45e",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "1f58a7adedd483b1fc286c15",
+      "input_key": "39f63cda43c5275befc0b0af9e723069166a46f82a3b7f2e4a0ed268eba900f1",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "3754e3b437fe185f0dd70f28",
+      "input_key": "9e488f050706e975c35f241e9ec265e4b209a5fb7373a472d99b768b1ef46fb6",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "9521b8cd3cab61cbe41c4557",
+      "input_key": "77ba731cb1b4add6952e3077b3cbd923feb20fd634a4c9a06f28b2ecd12a6341",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "8a1f4e0a0f48af7298c2d3ed",
+      "input_key": "334e5c9cd7642772810d1ceba00b6224ca255f43c710bda708c3cf5ac37961ac",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "4084450d98e1a734f19234bf",
+      "input_key": "c4c00f59118cd8be7fe1d405560920e23f715cc4118b1c416c2f5d4e041eb607",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "21c4829c3c604638c8c49332",
+      "input_key": "90e53ea8e166e8b1ddc70742511f8bcb7cae4f3d891750d0c3f3533c06af28ff",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "edf7d764c93727cc84c0c0a2",
+      "input_key": "c3a971de541364fc68ee6cf981baa0a9db35238ad74762162465613b111f0b21",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "42cb8f0b21b16346f8d0f245",
+      "input_key": "35799bb26b9c9945f2796e82285875f7f099dc45f310e3c88a7eef00c2a5e0c1",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "e5c4ee0af43770b75b05b2c6",
+      "input_key": "f7273ed6357c586fa7cc57ca8e84291eac81ea8cb94593f468cbe66adb862a09",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "2a57bae52df81ef36e3b1ac6",
+      "input_key": "e02f59eb667f8e4bd2993d979bf20d45a3878432342a2c106be155ad5dd3d14b",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "a6d8706b747847d3397ba010",
+      "input_key": "00edc4b680ca9b1dfe6b130b65838af615570b6d097655bd71a13fe26e1b6be5",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "81b1ff14828c91c7c0740702",
+      "input_key": "f6a1245b863d9f2fd15ebb812044668a8a849ec614fa71ceeda4bba02fb21ad3",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "98a1811834cc5aff2b78a2eb",
+      "input_key": "93d831a114457097347ba11a3443eaa2d19a44a922eefdad8ed32d72a6b0b6ee",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "86e27de5cab0148b67363329",
+      "input_key": "0ac29c16bc8d413f6a862404e8689469af12805a1fc3487ba9655438477322f7",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "3e9c95fae9a978e4c2406499",
+      "input_key": "a26d6d6a27d715c812c94e2221ee9e3d52d72e7a4f58f6e1594c96eb731a3d27",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "100549d62bd16fb63aa05b75",
+      "input_key": "03219a4224b7a69e2f201214682b914bf1abc3d92e640195baada12a468fb4b8",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "82fe6d18f3afc80c15f7b121",
+      "input_key": "1e8e45f76272625fdae193d565e4601192c685a99991fa223d4d18459057c15b",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "ab88875afa5539a6f8cf876f",
+      "input_key": "1449e875e2f08d4680f086a771e7ea12727739f3b0e560a85e0cc38e9144bc47",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "a9c51989cc2ece1bc4002903",
+      "input_key": "6a223e18ede6c0f77109927730a0ae420b80bfa950bd7b7df399e89688de3fa0",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "6e193269d5be889c479098df",
+      "input_key": "c881b6b394da36574f6b60027e8ab703a72b4c08a4e0f7b635ea9c844669bb50",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "c4d146c55beaafc917c2e89e",
+      "input_key": "a03d88fba3213d253042e1996e87f547be9e1d4445b9bf999edb49ef0f586dd1",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "a66f199ca2e354b9fb17d22f",
+      "input_key": "dbf2d04346b325452418134e03b9678a3f43e64f334a9aaa695cc615622d4f13",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "f3b6509e42c296b4eb11cd84",
+      "input_key": "ffe732b36ce65836c486b689fad96f1a2393d2af16112d148e09f6d9274c777a",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "5f2175e4ae852ef602f24460",
+      "input_key": "646129d57904cfc202e6f9de47f47aa710195395c579a3d69de8aef17c60ed0d",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "887a754e12d2ca5201760446",
+      "input_key": "0f6fa79364460a2091c60150dbc3bd3d22f5e0f9cdd9b9e05bd223a6f8be8c2d",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "56fce2231dbd5e730f2e226e",
+      "input_key": "87d45665d830e47819c39c7095f334e59a515dd341a45b4a2f43260e66292cbf",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "da80d2007282b38d6bc5173d",
+      "input_key": "cc16486256121ebc7b20a24e20a63a57b1059f6eee6733518425715611988946",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "413669220fcffee478049c67",
+      "input_key": "b362578a829549bd11935b246552971e9368eb7e662f459317be6a53814237dd",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "94bb18b6f70ebc95bbcf67a1",
+      "input_key": "c22c78eaa6088bf6de1a5347c8b263623798b07ea72c71c104c8b08e4c72c7b4",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "2e624637b9cf7a5b819844d7",
+      "input_key": "d657b2a68e540c45dfe5e99f2370fc95e1d145b5fc35e6ce673ca2cb07566c74",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "3a51d0f3d2dc35102369c844",
+      "input_key": "a90b1b1cf428ef7614d297086913e3eb674ede7aaf4fc212f570fe5d668d8796",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "1ef489b85755d3643682ab1d",
+      "input_key": "33509ffaa970298b31caeb1fce490ddf0c5cedef20c2b32b2a56e3b424e46654",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "5293e7061f543458ad250f80",
+      "input_key": "223e6e91b65a2ba64d48ef6bd6fbf46d87532a11530ccba00d4183d1d6fee1e8",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "3a352a8c9c5d133a9f46ef3a",
+      "input_key": "90eba83146cf23c7f6e719445e4bf98d5adf8a71a2cc706244901926acc120b0",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "ee6352a7e96ebfef9aefe0ce",
+      "input_key": "e84d80470b98214075f8200238e59f5e02db27a4f654791dc7d0d980c877f1d0",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "ad422ddaa08449f11732cf33",
+      "input_key": "b743ff1741044b2011ec27f58fcdda0bbb61686bf0a8cadaa493190ba445f80f",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "20f9c7d5336d570b1498ad2f",
+      "input_key": "68ec1dc90ea226c35616c85420a786f93fb5dfc00dffcd2ce729915f3c87c42f",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "fb97fa6a82cbd7460d8bce75",
+      "input_key": "517bf9a0ca6ee656f94d39b861c24604dedf620dd341df240022037aa0f06d9b",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "642589aeb87f67d5f4f9d391",
+      "input_key": "f00eefdf0d99be53b97d585f869dba2bdb7384671b102846ed5c70237a9990d3",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "b59f10c8a1b68933f66116f9",
+      "input_key": "206cb50783828bc926c1af05731b4e3649c5f325c894007c0b483ff32f0cd3e2",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "c313489fba183be20bba997a",
+      "input_key": "95c12cc8f5d9486aaa8facaad10fbfb28d30aa76977150115c986d9a23bb8834",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "9209090048d7ffd2b4395948",
+      "input_key": "ea249d798f006b96854e5652459b89a2c300c47cb59194c51a660c57179a0444",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "2a88c38ad99b1a210ca6e9d3",
+      "input_key": "b4ac3cd1a5115be57ee01d27cd82e96790ee106da6825ea77c0ff93480cfa87d",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "4caf479f065c96bc14084bf8",
+      "input_key": "d354d314b8ef490fe319b35228f82105fa6aadd8be60f845de82af8f21bff8c9",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "7caf9c7b8088b1d2b635fa5e",
+      "input_key": "d8eca4e92997f2b4985cc6f01a3fbcd34f94d6a0605912444735327e28df1cc0",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "85e19ff3ac986040ea84481e",
+      "input_key": "0022cdc90ddf4d47106b595b5003089eea0551a31be62baaba59d4e5dfb1446b",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "39a7d84b178b01b03fb450cd",
+      "input_key": "1a042d7da965c5cf93031c6105f5135c3412b63f6940bf9a11b73c4f6b17ca90",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "ec7de30452b005e73020c496",
+      "input_key": "1275ecb7172bc99ce80be4e66813b640cf8eb8040c98b78489f99ad305a15978",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "c5827b970c81e3990d7c73da",
+      "input_key": "3605cf54dfbc7fb6a49585362a41439b92ee9819031b5bca0b6aa4eaed34e438",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "240cbb5c7df378128562ea35",
+      "input_key": "fe134a3d6d5d47fcc245b2409796930f41aa6588fa2adf142c3cd6132c68b995",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "365d350e986d22ac9c837caa",
+      "input_key": "e5f20ba5502a309458ee1b6e130c54c3d91d8b2b11cf49088afd140c0d5d9420",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "318e96855b1db737a732ca07",
+      "input_key": "c2c7a29be76594dc8974719f66f6b7476984330334d61d61aef2500ba8c25f00",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "fe458821d5120c7bc2941979",
+      "input_key": "d52a8b451483d18a986ffdd6b2bdf410089cde5947308671c7767ac60ccefde9",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "22d47ba34545be5504eb1703",
+      "input_key": "1e5af3cb008e814e4f6fc25ccb7fb40bb5d0939509c0a86aae0e04f3577fe423",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "7f217f7f4267f38ba8b0e757",
+      "input_key": "8e963cf7c42143567f13fe28d843968f17cee06fc30fa29299dc311c59dd718e",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "9b6057c400a3233f2684755d",
+      "input_key": "c7b8cbc8bf2cc7e85060092f7392aa28e81d5abf9573b065aa45dff7cb943f96",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "26bf3c6e71e62990a12994bb",
+      "input_key": "2fb49f39e86ba0dd8c5e528b03a4e63423dac3610bb48ae8bf29d91c2a655dca",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "2d7dc2ac6c6f8e0cdd4a9bfb",
+      "input_key": "5efdc52ce9389eff5c4d1ad0c47c219c3775582e8a1621b04b4aa057911a7ae7",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "a39e2c261a3d653bd01e298c",
+      "input_key": "e63d5fd641d7f08ac388e35f8c07bca147b05cae99f0a9dd99dd3eb06ccff14f",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "c3d732af80a380bce82c336c",
+      "input_key": "97e9920d4b60ceeb3d71963a6b06ba4c011b7d650623bb88dff421c02cfe4d2e",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "6727ffa7372201571e076a7a",
+      "input_key": "8b71f2d4af460da30c9732499674eb2442ff4535a2b59169d1516106d5a624b5",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "2d4b36b7960ee9f451dbc4ea",
+      "input_key": "cd80447b1d70cdfba90ddede1399f1d5494ebcacd2fb04f7a055e2b0f86cdb3e",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "ee883bede6e9feb114b42afd",
+      "input_key": "b198a1124f4052cb35f0508f874f360b277abf976fd494ded3d390fada8dc382",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "007b6c67ac98b6f8388e8b81",
+      "input_key": "597e7a4bf7bbad6fd3f91cb2d303b0c98567b337353339416971f76eeffcc85d",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "a053c9556b183688bf6925d3",
+      "input_key": "41b6f73809d2792bd8d787f6c2e3ef099dd128a2bd39dfcaae25873348435b0e",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "0edcb8e3b591cc4cd5fd0314",
+      "input_key": "c88599d8f27a4b8ecdb76ba6ae2e8757eb382374ecb23aa36a28fc842838e5da",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "3f51737c50625f5aa3280734",
+      "input_key": "4c98c60a5aefc7cc85f9d33e6f0a1d80080454bc199cd4e048da17ec431f059f",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "1f944154dd141e929b0254eb",
+      "input_key": "7d2fcd47928b900b7a00f6efdcef7e3270cc35bc424fd9245202e39e6f2a2a56",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "25cc69701ffa580a15a0a868",
+      "input_key": "ff75b1ab19afd29ab54f88aa46eedc853ebf20c2552165afe4998ba4ce256a6f",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "f99367091d318e47b524634c",
+      "input_key": "5a90e10a0ba59a43a4afc60b98a1dc929c8a6f3c670a6a89a8be7735299fb3f2",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "b97ee70095944d90fc2d7a0b",
+      "input_key": "d4b0227b242a06d15b9934a2afb9467c1c157ee76c2966af8603949fead4f310",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "e4fef565bc4e2e68e4879111",
+      "input_key": "e6414b56fcca8a9ffc37514f9a5cbdfb564eeb4bf338a824dc97a3587ecc33b1",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "c15a90a65ad44e28e1b41d8e",
+      "input_key": "3036d96d5b5347c575ae2d75d4dba3425dab2d3678a9c528d17bc143bac25ae8",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "050467aebddcefe08eed87c8",
+      "input_key": "c62e89eac23dd03e73c932f4134a1f71c67663818273e734a13853a39c1dd3fa",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "45ac5205608d2532629130c3",
+      "input_key": "3a4dacf1867b60a6171bf49948a0b23ceb5d94a437c0bb2b1e27e52c1a5b0ac9",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "bc51285e240afaf3401447f7",
+      "input_key": "4990cc8e8db0ebdada6bbb452983c8ad141d94fb92d9098fece1c161e62ed6d1",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "1ac8dcdede729bda207fdb8c",
+      "input_key": "f4007ca0842fb46894f1c9db8fa0ca74e5eb56eaee9685795ff3cc9d1628271a",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "d5b4f3503585b64dff4cbe3d",
+      "input_key": "3f56463e4323b1dd53b16a4cd2b99cd50903a2f549cfd2cc22b85a4c5b68f0dd",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "02ccab93d96c8fc8d0391202",
+      "input_key": "f9ffe1ef2f5b300caa29eb0ed61e6d82eeeede0fc4ab21b287d39cefe4ee63d1",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "15e57e2a7ef2c4232fa32dba",
+      "input_key": "65e2e7cb75e0baa2ff903a211b5a7c92468627ff31139eed911b2d36a183391e",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "4c3d00ee3cfe80a81a6d5970",
+      "input_key": "5e6f32dfa982e417ccc338981a1ca4735045e78e7905989facbaec1002eed82e",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "5a48b6a2f534e3443ae767cd",
+      "input_key": "c1d1bd03acf8f9ca9f79ce035910f04d19699ab426c4d56e9bb4dfed0e4328bf",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "64a7567a784d2d852fedb868",
+      "input_key": "883c895a03f8376c028496401bf997afbe7ef4b16ee152d0e0aec3c2e2dbf2c7",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "8785554a5058f0fe4e9fdc2e",
+      "input_key": "d66efcb12cbe3fb8ff7f27459c1933c9344ba6bd286364ff2a7fb4f291eae97e",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "89ed5d479bb65b1b12ff0d41",
+      "input_key": "3487c2aaf29e36a08b0cbc5338a34a7ef4a22e275eff14f2c49201ada628e5e7",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "2d5b7db5735d623081fac667",
+      "input_key": "55a98dcbcc2d14a9ab7f186b1ba30b6d1a46fc735cc048e2281f228011024c10",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "06c77e5824df51955cf471a8",
+      "input_key": "1996c7b8fb56348d7b3d86f70c9891dda6f62bb11e72c60f2c4a985338c325a3",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "e7766e716f6cdcc5ba33bf87",
+      "input_key": "822f224d0d467832bc1a74fe37d5275928925c726e87060f6b5332b1e9546790",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "e2a0e8446bb08af5ba30fdf0",
+      "input_key": "74a2187ed177a74897099664e2574e957b4ae317df140f9b22988c616d254401",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "e2bc979ccc11b697aeb627af",
+      "input_key": "bda124f650b289e66fd90007e0d7512a8cfc003cc3dfc50e23d8e8c45e735251",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "8637aa18d01be74d5cee45d5",
+      "input_key": "3fb4e8f0238b7e3fc533bca8561f7bca3c4d8d8fc9abda121ff3d0ce900887f3",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "7371a2aaddb2372e5b136348",
+      "input_key": "86a5e50f410b74ba5e06967ff6789b6e3732b686ebe1be1068cff8f26f27f61b",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "f5811a28729a026c5fd52eba",
+      "input_key": "71d405a0014f485368d3c0f698b065a0baf2c3a44f8143122cab9673f959b1d4",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "b42443e96a0c0946ee02f0b4",
+      "input_key": "8976c3946385998444a64ed081192b0007c046c452e38aff21bfdfb27a3bb751",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "1f6f2f2271a018316006f46e",
+      "input_key": "f93ff8189cbde9d92099b0f50fff436c621edc35d0539354475e755aeb841116",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "4bf9d9cb64ee2b16cd3185e2",
+      "input_key": "c3bfc058510585630b6ee0b07beff68ffbbef533d0f1b3c1de84dc3da9089325",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "2cb618da5ecf1b63a4aa984a",
+      "input_key": "528f5796389c6d6332d305d538d6f04efb9056cffcc06cb59afef2c21d69fdc7",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "05ccdd00eb7ca6e547386a39",
+      "input_key": "e8c3bb3ae65892b4ff0ae94a6886b37695b4b5cd49f4b34ca525546ddf81405a",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "160e914ed164182de50d8252",
+      "input_key": "023b7cfa2217985efd7d0575ce57a6fdddee9041b22eb1cff5826eb5041e822f",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "64c415ac0f2908937b076003",
+      "input_key": "f7188ab41acc1dc2a882b8d90605f3847b557244ea7c0aacd272198882babbd1",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "f9e69b91f42cb39736633a70",
+      "input_key": "1061dcdaec4d5351a71650403b6039fffae3f601f2cac20a46d069f1832c90b6",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "deb3ee16e972f98ad1f5decc",
+      "input_key": "3891ba6ad701484500acb465aa7cfa654a4baa05d175e2cf8ce3de1771f68504",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "809fdc53dc44e6f200b48d07",
+      "input_key": "5e9bff85618b8cc6f4991540cb6c470f0822fa2659c3f9188415fa32e8118b49",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "d06354b7723b57370ee33dd6",
+      "input_key": "343c08bd27a9c4ae40b4e39918211b596f73de67383d367d5c0cb54c1f10ed01",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "55d8b86aca977ac764f49b00",
+      "input_key": "4427083faf1ca553f5b6d7fbcdb45369ec219e037c9b117eed10dec4bc710b7d",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "1cb8227d5d700fad510f78bd",
+      "input_key": "f91b52d42c63863a2d0b8cfa1792c7bc7cd94ade55111b6912d2ca5146e5456c",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "83437dbc939af1fca83abed1",
+      "input_key": "78a6c46ad9c55fdfa4d6517862d19d6644a28b8a0adbdc2e874831ab0c8b2632",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "1faf83d708a7712d61fbff14",
+      "input_key": "203713981899ec5c9e126117ade59592759bdbe6dde36de47f3f9218b4520b37",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "18c1e6566ed417414e49014f",
+      "input_key": "a54e14d544bea6cdb9be23d67ba1c63062e64175941f8da0c2cf692613bc4944",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "e6c61781e90cfb58b5e15bc3",
+      "input_key": "26067f2f7968dd2a3e1e1df756872138178eee5df34a5d533b30dac33657f4ab",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "690d0479d254c7bc0beb4c38",
+      "input_key": "7d9578e5e5678bb8f76946d9658fd08a270da550509070e64969f1c6fd69b6f5",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "97af5d134a7539099eda7604",
+      "input_key": "228ef556ead42a0c27e4d73eb5d6d0c7bfe96128ecc9c753e38377831ca52cf6",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "fd80e0116ba03eb1066469cd",
+      "input_key": "e339be78f70748104eaba99d3cee045b6a2d8f5bded952e69b58ac6166c74a6d",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "5fb8723cc2643710037a13bb",
+      "input_key": "9881118dffadc4dfa07c2660d8cb3e3d410e1299334eb20c9f01c490f9a1546f",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "f1cf6d2cc9dd685ba25f562b",
+      "input_key": "ffbb15f77c079255f7265d7ce779d779bf48e56837805e4789ef4710a5d750be",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "4683562cba2a988e693c5aee",
+      "input_key": "4ecaead9efbbf6653e2a6f114826a64620d159d9f46c0e8576911c4d8c426ba2",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "b713a001de6b312aac475d9d",
+      "input_key": "427b085571a3791a7d0a423b6dcd08251d011c7949d103268b1be4315fbed65f",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "cd96ae47811d726d81e10a33",
+      "input_key": "0d4aa59772abdb92ec0d92eb9422693f1c1078c29b8ac592fb14fa9cce680fd2",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "52627998415d2f318e2c5e00",
+      "input_key": "56b4806e560c15bb8b77e6c70e27c3e2f471a9df079d98bbf0af509c082203aa",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "6e0594555740d6b9b77bf98b",
+      "input_key": "085cc0aa6f7a429e90c087a2e062233d4b02c1d9488afe68db7c1d6010891e06",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "05a215467831dcfde4db5ce1",
+      "input_key": "6c479c55fc31d515f1a321d86099ee0f2ff9e060c00c47b18f0e19bb65e47a87",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "c957906e025b4b9a437050f2",
+      "input_key": "f83d56611d21ec2dda8825200542f9c2a8a669057a93f7cd0c650d544804f1a3",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "bb50ea1f17bc69f546c2563e",
+      "input_key": "f1eec82ef5a9e4f91b90ab0e4e75fcbd96b9f6fb3736c85e28a1bcea8504ce3b",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "77579e6e01eaffee5b26d9d6",
+      "input_key": "92dd9651170efa07fdbf9c3f915dac867194e1011dd0364df69f99ad2f4f8e0c",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "99b75abea6cfd20f1a790a22",
+      "input_key": "09af4cf086355d93a18dda0090df8342d7b823ad8f614f27e084871cf67d3f2f",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "503e2a16431e9f7dff7cb135",
+      "input_key": "33ed846b1234dfb2543ec8c72182ccc41250f9b32fb20bdabd9240b36a430a9a",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "ebb56d5ec2a65a3e56b30aeb",
+      "input_key": "e42068db823e804da18d9268a8fe2640a4ea2747baf565e8c7338f8fbf8c4c70",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "3bcd0eb2911876ee85311290",
+      "input_key": "dfb127a0be5f91cf46ea459daa1cf29417dbf116de3bdf8d60e3c5b2a63dc427",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "128fee968095b04bb5ee3b75",
+      "input_key": "a682e2325c70ca9e49830c49f618b2723c39fd34fbd83a2ca13c340fd7eb8b1e",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "392a69615783b4a6e9ef7c3b",
+      "input_key": "8bd590b72df8238db5d3b779a8ece654885d475fcc5d2abbf0a1ec5dca4ea001",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "2f73396808527817d6c43d0e",
+      "input_key": "dd696f298929b6fb3445ce389cc7eb30d5c7bea62e26a169f437e001c9aee949",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "89e536ce8668d19a79d70e5b",
+      "input_key": "2eaad7cc063b805c1898581335506407e055ff96e41ece857db73b4ec359c8c6",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "3b3cfc688067abc16ca73a0f",
+      "input_key": "8d3be949a78e771aba929b030d0730b2596a985050951614606606791bed49ba",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "1d1e0e0969320d280709b36c",
+      "input_key": "8e47324b2feef459ace394e7407d372e788ddaf3b20c544c5a5fdcf69eb490e9",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "0b572a7e68ab5b950cfe53b6",
+      "input_key": "7cb4fb2668591f579c23de2f8c16c9969ecabcac837d209092b3f09c3b9c1c0a",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "2a70b4f753ac45ab8d0f7446",
+      "input_key": "c0561f5c7aa09f076935b1a73b39378baf0b1ee0acb0752d85adb228de44c573",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "b55013360727dc96e3642f62",
+      "input_key": "bc1ee04af86cdb63138c362658e1e7a09e5ccafc587796b798f6ddd68a6381a5",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "49d89c987677530cc24620e8",
+      "input_key": "bd2ac6c424db98fbd8f4fbfa9974e055534016600f54b553ebc11baa4dba051c",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "9def99341c9e871588dd8ffd",
+      "input_key": "3c2ceb6592acdb8a32868b5cb8c8494d3e5bc6d9a7998510784c687232902873",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "accf15ec8fe0179788f1a568",
+      "input_key": "189886fd56bd94113b59fdccb2cc54bf7b4fb904c3c672df04a8b5ca236b533c",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "0b9d15d2350147c02e2070d8",
+      "input_key": "c520fca4f8082e524edb11edaa56696bb004f3b52a22ffa0590dc46da04cb18e",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "3fe40297a125decb8600b500",
+      "input_key": "58ed77fd2d7709f8a1b06a637d85f512df65ef89c7ab8fa2600af1a82d3ce930",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "4d239dd8889924a7160b9b51",
+      "input_key": "340242e5080426f1d84be8b4cee0b3255031f772722f108df42bd5deb17caa6b",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "4942ae66dfb0fa7703c0d7ac",
+      "input_key": "d1a11736d6242892440f8c0b31312eb047726288e93c53c60097b34b6b4e164e",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "d954d447119a3b9f5c2268ea",
+      "input_key": "a516bc1a7b415b7dde64a0a2306d914300ed5282d59352247d5526fdde43df7b",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "3a5e5458592b21eadb472467",
+      "input_key": "aaab781e8359c8037eaa4552e7790dffd19e0c47e147a2b2fb29b1ffb0eedf1b",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "0cd593a836781aafa8362324",
+      "input_key": "090375a9bdb8a63d5fecb574c2225a9fcb0e725cc5a80de99e6226cc3c3b4fa1",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "300231ba00ac39d85d86b52d",
+      "input_key": "efba5ac31a8469707c85f5d97a00026afd61728e4453b08c7200cf06a9718323",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "5b143307acff8b4ff132c8a3",
+      "input_key": "b702207b1bfe3fb925a3b1567e3276fdbc27abc943c9185f5f02465d34d11459",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "8d301e3e8bf56ec164f2d776",
+      "input_key": "d9b5115feea904f9467b08b3ba308b9f110d4310171df820eee8ee0a0119daa3",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "b8604b6b7cbd7f666f625772",
+      "input_key": "091e41269deb1ac87d26b45a9a1520cf97e200699c4d6aecea2f36b905376d61",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "d62f9c5d241cbda1ec0affc2",
+      "input_key": "ba2918e888ef90dd398501787a34bd3378f3e6ce20276d867b275f57cc7906a1",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "6758e4ec10375bc9e652c6b1",
+      "input_key": "29c94c0847eaa02fac796fb2809e7909fee74fc2012da07d7ab3cd27fdf05644",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "27bcd5b8b2ba5ed7839f8726",
+      "input_key": "7e713b549109bb88ffc06d51518f15eea34c475bb079a71d0f6540646ca3c287",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "002a270b12b8b7d46c4e2f5b",
+      "input_key": "41acb9791dda08a8815739b501dcd500def957ad68e971ac26af4622d008ae0f",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "362969f95a7130430bb073e8",
+      "input_key": "1553ecc3c922d8245c2edf284815258b1b90cf2c93927492e198ecbdc812fc79",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "a49a8cb5e2c119fabdfd7091",
+      "input_key": "d52363e62e588b732ec130b2b7a4c5716849262aa042a0d979db808f0c15bef6",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "f0d9ccdbfd1c4f94b4572599",
+      "input_key": "d811446f12c935614093c5121a17fc21f12eea0beb9223a79132e6bdc44442d1",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "d96322b7f56c770e3f3abdcb",
+      "input_key": "3d12587d8459ecee3c413271b488585f4f2ddbe0386a024cfa0a472ef98709b3",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "38676d84d59f87cebe3cd554",
+      "input_key": "b16c089533b7e9e73c1d002204c6d7fd4e3e4e166d6ebe1b47dd0b54802f31d5",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "bce0146093c874af29fb1492",
+      "input_key": "3fdba4333928d6df0dc9de21658af78cf1fd56add072dc1cdd839b4ad21bd4fb",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "813d1bed7dae89fdd2f5f632",
+      "input_key": "87f83f3d898011c6a5fea0496de20e2d0a6162131ecb62431908732de7421214",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "4531b6b4ac1bad14cef8eb51",
+      "input_key": "925208dc8a7e7c9a623c4642f0457140b2ece7532392bd476cd46faa574c09c2",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "1223bb68ee4fca5621088f46",
+      "input_key": "b816fb5693810464b44db233110f81b3627717f19be483ecf6a3cae8ac25cbc2",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "03f59e12ace03c523879bd71",
+      "input_key": "6fa3484a103263ebd8117bc92f170a70a5ccab3063ccdad5945d470f1505061d",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "fa2faaa9599f9db7623981c7",
+      "input_key": "59cc11152bc7641f63ee438f9ca431c85e1a3e18baaf7a60dbfd0022f6d5f6f3",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "20d7f92fabe232dd41eef916",
+      "input_key": "bb074b3b88cbd21141bad047f66b7d52cbfc19f3d845c433c43b33dae46fddfb",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "068b99462c3d2ead77f26818",
+      "input_key": "11c4edb31b758e9432f3e8040f190a32f63abf0dda60226de76efb6fa8e65c87",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "7c23f716510209b8a078e3fa",
+      "input_key": "2023ae337bedb5292152ff51e51764309fdd9871fa97445bf0fa3bea8ddfe511",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "afd6afd1b8656698ff9d3103",
+      "input_key": "453e5b2caf4836180669a542cfb98ce0226912cca650b736b14594557f950904",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "ff04e2cff07430ec5792d3a7",
+      "input_key": "3614a7e552c2a2afd00ad2b4bcb23aa57e592f20082e618d05be7caba7058fcd",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "1dc7c481e7b0d4cff9d2b378",
+      "input_key": "5cf36cd644e632a776613169cd26969e36492cb85e1abe8f669b5d4e4eab635b",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "325290132c3158759e98ca9a",
+      "input_key": "12a32c2b8ba86f06f94a1d8b0023c2c46e76196f9bc125b3b91f7285fcfef06e",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "16077f395656138902d6eef2",
+      "input_key": "464c55d22e8a90a8e22caeaf69a861ad68e3beb7b47c936c209fec6f317315bf",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "dbf096912baa0e4fd1b20cd2",
+      "input_key": "d9e15911187f34f4ad9780217003261db9f7d37af7924c553f2d52ec80f34bf2",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "d4b24fed5bd39cfcb3ea9026",
+      "input_key": "73869b2ed5a3c2671ac3b8d7fca8e859f59dd762874e80ac5ade17b051ae1cd9",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "283e4d85e65978850a2075ed",
+      "input_key": "353fa6c2eacbddb6d31cc7d026f2f09e4723976bae63e3a7932143a5098718d5",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "86438edfbbe22dd13b69de7e",
+      "input_key": "eb71e6ffd6a3c1f91833da28940cb8038ef0bced4628a4b202c69de32fd33a0e",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "59a6a9f7b6b74c9e0efee7bf",
+      "input_key": "9266679e20031ed5bd0ddacd96f9422fbe56c634548d98bca0355730367a2b74",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "9f655252358a0014163b956a",
+      "input_key": "4c23618b48d3592b60a36e39901f28ad993cd5e63952e42078e82140a7741b8a",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "d741a6bbd2cf857e7414fd34",
+      "input_key": "5c5b61d9a291d4f4a5ffebdd52a29b848d515d9c07ff8eaa7490ec480896b6ca",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "f9c6c71a0df166029b5b133c",
+      "input_key": "3a7bc1ebe1a4ba9c2eee4893053f06c7305664b774aecafa0ad806c149615f9c",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "ec11fa607ec32916f9ec54b6",
+      "input_key": "42a3a20f037621165e50fead205b2d150e36333d9de20d5903e43103681fbc32",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "e450c702413dc3c0f574464a",
+      "input_key": "a14301f16e05e5f5bbfec63c76c5598313280e6237aec09d7ff847457f850dbc",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "aa6efa464ebb533c7bf51bc9",
+      "input_key": "474868fccb00460a9a3491c62208075fa821b08a2b8c7f6f2444850f7c94b494",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "40aae5638ba5f9a2d5148fe9",
+      "input_key": "04586c56a285ba2353f25814691e33c2655ce8ad7f5b59971be9f3a7a750957a",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "4d647197fa4bc546c2bee357",
+      "input_key": "18cb5f4446f1d4d69552393ec813b75a3044eee06887b81d03e227f36ca438ff",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "e3514977901afae8b3f29975",
+      "input_key": "f2d02d02434c2d77f12b4939a11893e25283345bf5d468bcaa587aa18c3d2ba0",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "32d3de658d7e61d501cbef93",
+      "input_key": "b958e278ed04ece79c096c8d9dee86b1f2d707673269631a07e78f02c27e199e",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "747e5566ee5f4979c77081df",
+      "input_key": "e816f760d92c982c9a4203694cd2f5ec3302f799d410d403768ec1f67722eb3c",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "446184e66edca0ecbf910021",
+      "input_key": "4fc90ddea166b8ff15fde375f855468a54db33bdb239aea567bf9c7b190cea70",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "9dbc0d448ac64deabff68c20",
+      "input_key": "d6d50f239b5686ad71a0c94b3f8b9fe92e047a4cbb4b1fe2a0e938b8af7499fb",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "c120af245868fa9c9d1c6038",
+      "input_key": "b5c6c2b2eace5d4fefc0d4d99c0bf6b2dc69ab6bcab2fd856fdb65ef621d623a",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "56b9be8ae6c4af7207378486",
+      "input_key": "905dd7e3a8ab3bc758ce0dcc762c461b5971b77b0b2c9208393c65ef6f8208f2",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "d62b4dd3a19100a4aa86bd73",
+      "input_key": "2a3259df15fdfa94d5e926d545effe437315d9f2ac1591c59480a132cf22686a",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "8dd5044f06b2d3dc848374e7",
+      "input_key": "19dafa521d197de36a248baccedca908da6f354506a99a3275da626c169b52a8",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "401a786f01f89e0d3a58c711",
+      "input_key": "de540a490eb4dd4480bd3d5bbecba0a4fc01638750104e3cf10d02f099ff6005",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "d3b3432a99c3d0952b12dbfe",
+      "input_key": "e668ee4cbe987b1dee21e787604ff96bceae3a11924c7bf179eefc0058338148",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "8108f843e456f399d0d6346d",
+      "input_key": "a555228e16a68f91a854339a941c4d77e1242ae82dbf57cadece731635da8aa3",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "b31362d82657d53aae0cec03",
+      "input_key": "9ea8dc25f01cb7783d231809f85a0cc7aeb35ae756a77db34e0e3f286883cdc2",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "c216de6d0f58ab4c39028e04",
+      "input_key": "929d6eb486e55439c7f88044e98b6181f19502efa15fd13c079cc26de413def2",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "c6fd20525e15ee40989efc70",
+      "input_key": "b5b61d89fa04fdeb89469783db8483fc1b42988b42cdeca9ffc0d33aae787165",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "cf5d3e9ee6a2e763eb0c2370",
+      "input_key": "745463b53c60a4714cc20274eba474a358c52fdb01a9e11678eefa3896b2b7a3",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "cf8219d143ec9aa898aac5c8",
+      "input_key": "7c92dc60d11b93fef422fa72bb6888151c998707d0071c69dff71dd494e06c65",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "caf09b43b5bcf153a57f5263",
+      "input_key": "d39fd3d135eed13064570ffc5b6b0c250ea4df93eacd16fdc854a1742b822750",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "55cc7b8d6c20cd34bc2a8184",
+      "input_key": "4ba003bbfdd5aca7331991517b90f6f14f13123388f191ca26a7676a61f13d2d",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "f7449986adf712a232bca9a9",
+      "input_key": "6e487a5cdac646880d3685d5738d0502ec2ce880d0a553979d4e612232c292a2",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "848e3c2bd23275437e552c57",
+      "input_key": "e0bb9920a70eab997202a499db7d45cdce91b5c3baa75c432f6023f53caab391",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "e5d2bbc537949466bdbe3c0e",
+      "input_key": "a88d004081838c742918acb3de0b1641b9ed4f0e5126c18fb046c7aec841d8fc",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "6715529fdb49a24d7c188392",
+      "input_key": "7336cdf8826faf7fc026b8645c3f1ff69838f7653e296288fb311c45c7479fc8",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "239fd9cffe8c7d75c697015a",
+      "input_key": "57fb7ff40cbe61f934ff6865636c358cb26f806757a1f7d5f1bbfc92e2298e14",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "3995109011499b7d458d15a2",
+      "input_key": "738c8641b1dcb0bc02d5a4b6abb3e265ef33384941dfa7f67c90a6cefb67695d",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "3be60b53dc321714a8f23719",
+      "input_key": "3dda6e2ccf39c1853e2bf2338b8dad85306ab6b94810ecfb0b12f4ddd877fc2b",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "15aeb01c8bded8e1e9eb07a8",
+      "input_key": "875b3412ac1b3d6ab23db9f93d8d2276d668b0ae62c498dc20b172ea612196a8",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "85f56c9bc46781768cbb511a",
+      "input_key": "137e48bf7b2270b9ab7943dc04bcaa6f569b4c9833dc34302f9b3ac770a46252",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "fb4defdf184bc84fb9ba07d4",
+      "input_key": "9bf271a39c24afe28d48b71f3f7d55a6b457ba08b59f2ccb5c9da1f9942c6c4a",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "42332bc3e0866b1def9f86b3",
+      "input_key": "8136a67694fd68be21f90cb296a755807a666e50e0af1f95d4b4d1c15e7b2d96",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "c0b740e696475c10df2c473c",
+      "input_key": "ba1b8d3c7d5fd7afc4d353acb2fd7b4c1ab49d890f0df03049700cd49e6a3f6f",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "8a2196c4709807e4639f2f12",
+      "input_key": "a45af15f8fcedd37feaed54b126d2af5e7bc789cfffc47776936fa628fdc8c2a",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "aacb4281eabbcd6287bc342a",
+      "input_key": "f449f68c44b052f46997ac8281577083577ed091bcea72631ba7b6a88ecd87e5",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "90a4ea5634f32de3378f90fa",
+      "input_key": "8c103e134efe7662976c0a4f10975dcc25e9b478c32b20b3ad46f13595419ac4",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "8c344c7c94f09f7381a7bb72",
+      "input_key": "03d18b75df416b799917aa1e1ee07dac9dc1346fc4516760cd5c66e0b9ce48e6",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "58a2ced27d5f902844bfaf8c",
+      "input_key": "d239ec7fceb0994aaf5727077b18625b11cb840c141fc4aba9a64fb348f0e3af",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "276e559291ae219f2b8a5143",
+      "input_key": "c98aa56dbd3f2a238d59614b59eab8bdc3b5ec1b05373d921e5445138502890b",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "aa2432c2a827f9cc1bcde408",
+      "input_key": "d1d8fe15346e7ce80da129754aab72a3c7db87ba6da9cc18f7704ed34e8f0aaf",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "349663a5f4bc2b9e17c5ef4c",
+      "input_key": "0aed94fe88827558e5c5334c8b13543bb90fbc0acf651685d3ef591c9a809449",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "1afc7e6a55dc9f51930fe272",
+      "input_key": "9e9bfb2c2f26e9d5a02f4e6d80a987834211d92b88df1678e2e1ed0798814455",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "86706d6a44e7dee71d0fb7f7",
+      "input_key": "5c259502ad0d484f30051d78f0c2b49fd4266d5f84c0f207fbd2a01b4a5a7d0e",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "cf58289e89656641860ce206",
+      "input_key": "1b0bc678cb6839a24f543aa421f16ac250c273f1f4ef35ab38b91d4419bf1c72",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "1e2982f94fcfc2e9fb971bed",
+      "input_key": "0443798a5f4579fa8be9246026b1a3c7ad6d5965d93e58c37fd6ced7ec28da55",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "c4724ef38614fa04c6f6dd85",
+      "input_key": "3482aa87b88132cf440069bd5d4ec41fc352f493e04cfa5548cf6a1187e5b0ab",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "86bec681bf2264c4a7cd7a08",
+      "input_key": "70ab53b511902f2874cd23a7cc915991ece111d382b831eaa4122f20b6697f1b",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "5f9234e73124be1196957e43",
+      "input_key": "c27f7478aedc86f9f2b278a353859b6a5eb0bfb5ad3d7697191c412928d0711b",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "193db36810aae6a9d0ef955c",
+      "input_key": "5387480fe21b9e7b818097d127812e111e35d8e368200e49e37cb72483d10cb0",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "5ff4bc6e9cb5ff74fb4c997d",
+      "input_key": "fc0c99bb29a25aebf0dbd2b6897e4d65e6a3f52b10df6f66260d0b4bb80f71b3",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "d39b72e2bddf2065b27eb7ef",
+      "input_key": "87d1f77e61be9d8bdea31fc5513680c3457de2a019cfc3dc2469cd80b1c221d9",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "065788943244034eb327e01a",
+      "input_key": "7950a680618e9c15a63b68a6212f0cbe6efb28f1d0632f7545e96e322ee44417",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "215289ffd7fcf8ffcd7e46dc",
+      "input_key": "1d2afc47661d9ab1fc85d4d5bd70fd0564e112c1cf0be260c8acfd292f31392e",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "7fb7bb077b105cc4809c82d0",
+      "input_key": "b6a767b154c3a110595a2988f37ad662dae28d0fbaa30b9bea48a44a412f41a4",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 12,
+      "id": "d32a6c606c4a5cee8aaf98b2",
+      "input_key": "381976f1657d9cdc7c8886723f8465f62774037ba9e8ccc13a59cf0d2f9c1fd0",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "656c33ea1159e9c6107fe0d4",
+      "input_key": "9acc1da44e7c58c8574db8842a19a3530d922b06513d90c7074b7fbbf1f6c4a5",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "169d7a90d4b23d1c796f434c",
+      "input_key": "910aace25f96b9ecbc362da73408ec52bb9a38c436f69ee67bdd6d04f20d9c8c",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "40bcc5f931e9527b13b4ff31",
+      "input_key": "2ff8a00c79e313c9052b39d133aa7376c9c0d818ed0db058a76609e43a913026",
+      "origin": "alloy4fun"
+    },
+    {
+      "draws": 13,
+      "id": "c884cafc9bd38dea5d0df20a",
+      "input_key": "ff16bb4bfc3e704ce2115b48a5ae44799f36c9996431138a7daaeff048f4b829",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "b128258179a0e29078039a53",
+      "input_key": "403d5e880430c26979c1e20fe775e5975ee8cf7841f5d1757ddb573217957e0d",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "178a0782b043d26200a5dcd1",
+      "input_key": "11231f17d05cd3bdb48ebd856d85aaa8e2a24f5ecd2033374d7f3b240763c125",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "387778620014961227c26245",
+      "input_key": "3c3d0f9d27f34822058ea24907ada071853f8a72d564c4c8a6584ec447de530a",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "15bec31b06ef853ea47bc15c",
+      "input_key": "7926109f0c28a626277a7a06e42a4fe7d0156912782ee1d79b7eb5df815f2656",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "32168b0e968017551f3a02c5",
+      "input_key": "24d5a3f41d817013a64785a636dc72a01ec1dc0c1f8cd79f3437489cba3451a2",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "fc00bad0d0f6aed744beb4c8",
+      "input_key": "75731442c78f4b331159e8b7258ef063a25e23c916b4e19631e9194509d28bca",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "c468b4e95850ed2c47fbcbef",
+      "input_key": "a1757ac20af06194028bd51d81446b1cd9edc791601a5aa35a2ecfbf7cf38c54",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "61b3800892489d61e5e83e7b",
+      "input_key": "363eab1162ab0df15438b7cde6890f8f1ac8905666d58640c205e666600c2976",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "951f29c845ab1ec1cb71c8f9",
+      "input_key": "cb164d39d8146183473c1401071c42737952621d0c965cb1467621659fc805db",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "90138553ba28c4293a9b8e62",
+      "input_key": "ea5dd1fdfad8a6e05863086fbd44bdbe560c92ca84c3641e78cdedd0e38f3429",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "c3250ca4a787ef4147eebbc3",
+      "input_key": "31004debdd732fbb40ebd395d23e3de50ee1c340c1f842e2820ad406d50e27bf",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "0f1275357ab6f34d3d43d390",
+      "input_key": "3bee727a4d83a5c5a635b16ab763c44b3fd181015c1e5b78ac5f0461a4e29cd2",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "bdd49ba83217dca2cdcf0271",
+      "input_key": "648b142cf4226f2fcf5bd252f293bdc6f4455aa4d491dcccba02b04f3d5be91d",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "af492e9b40f8ca956d91260f",
+      "input_key": "68dab4893b1df82ae0d4c77760fd6c62f419c3edd4bea7fd743a70af76e2e225",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "75498e0d9d5a33d3654f74cf",
+      "input_key": "9e30c0145a95c1faeced56d5d2c75d43219374f0adafda6db9064defcd43d22c",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "6aad8da4ab126da25b6a3265",
+      "input_key": "68a3baa703c3a841a3ae2a4dec2f198202de6782bbf8f8c0bff7951c224b7ff7",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "b8ac5ff1eb0ed5a6234d1249",
+      "input_key": "309f71f16ab46fd39019a7a6519c3b01b79fc79bf47c9b961ac14e367a600586",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 13,
+      "id": "fa371dcd9eba1c7d8432e76f",
+      "input_key": "d22846dd00c7021c04789234fa6cc782a2d2011f7cdd18c863678edcd9f342c8",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "82a2967cd710c13d75524770",
+      "input_key": "5b6548dbd3448cf9591ebbd618b43fddc612b5878c6caa37e2d8843be58a1c29",
+      "origin": "synthetic"
+    },
+    {
+      "draws": 12,
+      "id": "8d9c314d62d28d67bfe5dbde",
+      "input_key": "a764e3d9b20cf3f498801024d89a0eca8d60332068e391d196b5a8ad78a9a859",
+      "origin": "synthetic"
+    }
+  ],
+  "allocation_seed": 7493,
+  "budget": 5192,
+  "capped": {
+    "all": {
+      "hit_inputs": 205,
+      "rewrites": 1032
+    },
+    "alloy4fun": {
+      "hit_inputs": 71,
+      "rewrites": 380
+    },
+    "synthetic": {
+      "hit_inputs": 134,
+      "rewrites": 652
+    }
+  },
+  "capped_possible": 0,
+  "combined": {
+    "all": {
+      "hit_inputs": 240,
+      "rewrites": 1067
+    },
+    "alloy4fun": {
+      "hit_inputs": 86,
+      "rewrites": 395
+    },
+    "synthetic": {
+      "hit_inputs": 154,
+      "rewrites": 672
+    }
+  },
+  "cpu_draws_sha256": "f6b0d65a2e6cc7fe54e87a8a58d01c383cdea95e82854d39d74aa04b0cdfbba6",
+  "cpu_protocol_sha256": "09af8339583f545731019bf277c565ae2125828a9d15f95ad267180fced8fb4f",
+  "cpu_sat_calls": 108882,
+  "cpu_wall_s": 675.3431924739998,
+  "full_root": {
+    "cost": {
+      "alloy_commands": 1527,
+      "checked_spellings": 275,
+      "discoveries": 35,
+      "gpu_s": 0.0,
+      "inputs_hit": 35,
+      "rewarder_alloy_commands": 222,
+      "rewarder_sat_calls": 970,
+      "sat_calls": 2114,
+      "wall_s": 29.220414033999987
+    },
+    "protocol": {
+      "full_root_cost_sha256": "fb7212497f6c1858602732d933578fbf6e81f23f79dbea22ba9baf72953fef1f",
+      "full_root_inventory_sha256": "8392b1925fbb9dd08faa4c88e80088c82914c467845111e7467f052cdbaefe3c",
+      "full_root_native_sha256": "821e3b0c8bbe60b99e8ea32ec9203b34ff1b3373e1ced0a66658ae4db1d4cec6",
+      "full_root_runner_sha256": "47815bbcc4bf3b01d3f697c79f80b5c90a177ed5f65675d50ce25000ee627a36",
+      "full_root_summary_sha256": "b593d69cb303e090e2d322521b699b883cd88866f21503eb212b21d9d2d6478f",
+      "full_root_verified_sha256": "00042a82a1288871c4ad140dacf3d7edd41d79fea2e8b8813b83fc0183990ea7",
+      "screen_runner_sha256": "fefb88c266f71933dc5bf51f2c4cb6ecb4083c6eb7da1841ef26679ffce88f60",
+      "supplemental_cache_entries": 182,
+      "supplemental_cache_inputs": 54
+    }
+  },
+  "full_root_manifest_sha256": "6afb2830aa02247ba8fda3464374c3b36aeb308bc56826dd5edee0ba62dc3282",
+  "generated_inputs": 192,
+  "human_inputs": 217,
+  "inputs": 649,
+  "menus_manifest_sha256": "9750314fb9d16b6c8caf7fa715d7e5a588f70dcae1ec3e979acb15a4fb6b628d",
+  "residual": 409,
+  "supplemental": {
+    "all": {
+      "hit_inputs": 35,
+      "rewrites": 35
+    },
+    "alloy4fun": {
+      "hit_inputs": 15,
+      "rewrites": 15
+    },
+    "synthetic": {
+      "hit_inputs": 20,
+      "rewrites": 20
+    }
+  }
+}

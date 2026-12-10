@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "attempt": 1,
+      "filename": "allocation.json",
+      "bytes": 60535,
+      "sha256": "02db1310aa30a665f0109f1a6a56b54bebfb918a8a36c16d4032ac47bdc06a4f"
+    },
+    {
+      "attempt": 1,
+      "filename": "draws.partial.gz",
+      "bytes": 1294718,
+      "sha256": "128feae8a9277aab545ee2cee1e76364ae839a9d20b06f10b9237377ce43bd81"
+    },
+    {
+      "attempt": 1,
+      "filename": "protocol.json",
+      "bytes": 4971,
+      "sha256": "40644f6308a1711e63ad959a20bd60b0a12333eb77114e2360e4567237a68c27"
+    },
+    {
+      "attempt": 1,
+      "filename": "7495-rloo-attempt1.log",
+      "bytes": 2540,
+      "sha256": "a80cc7f61113567e962852f5b5f820b6eadead2c9d9741a905621b7ed8f4ea50"
+    },
+    {
+      "attempt": 2,
+      "filename": "allocation.json",
+      "bytes": 60535,
+      "sha256": "02db1310aa30a665f0109f1a6a56b54bebfb918a8a36c16d4032ac47bdc06a4f"
+    },
+    {
+      "attempt": 2,
+      "filename": "draws.partial.gz",
+      "bytes": 1295736,
+      "sha256": "f11e36c0cab7f2f8a04eef57f620981a9f1b8b94fb2549ea41efa74868699a9d"
+    },
+    {
+      "attempt": 2,
+      "filename": "protocol.json",
+      "bytes": 4975,
+      "sha256": "4341332c8a6a278dacd3b52036e25dd654c1aa3d79da991cd95fa541d80e00b5"
+    },
+    {
+      "attempt": 2,
+      "filename": "7495-rloo-attempt2.log",
+      "bytes": 2540,
+      "sha256": "9d29fb6f22cc90b99fdba788590a86cc53848d8b57fc8515479ee956962d4ab8"
+    }
+  ],
+  "retained": [
+    "7495-rloo-incident.json",
+    "7495-rloo-failed-costs.json",
+    "7495-rloo-prefix-attempt1.json",
+    "7495-rloo-prefix-attempt2.json",
+    "7495-rloo-independent-witness.json",
+    "7495-rloo-long-verifier.json"
+  ],
+  "reason": "Both stopped attempts reproduced the same native timeout and their complete action prefix was preserved in compact per-record fingerprints. The replacement full arm is separate."
+}
