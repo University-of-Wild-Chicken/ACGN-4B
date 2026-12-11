@@ -1,0 +1,46 @@
+{
+  "acgn_commit": "f80b6012ba8082c8ec1c8f826276e78a35e8d434",
+  "archive_input_sha256": {
+    "cohort/blind/selected-reward-exclusions.jsonl": "1f97ead5af7c07c0aca719a24eb0a01934a64f39c8e2445103c0cafd4a34a463",
+    "cohort/dataset/examples.jsonl": "110bd2044eb592165fe67b586e5ca8e089b3cafb4a93870e117d11533b64d2f9",
+    "schedules/heldout.jsonl": "4b6f5125798f05734041c1e9f92b6c2c525d5886b78ec936fd7855e7f2c5a4f7",
+    "schedules/train.jsonl": "ec24e019bb44f47019557559bbb9784c6ca30761ac37ff11f57078cdb4a1dccf"
+  },
+  "base_receipt_sha256": "dec07a514468e6ba55cbef7a4ca9de89cc05d54ed0c6c417b3dae374184c6f56",
+  "design_sha256": "314bdbf2a04247068ad478f4568767eac97ebf18d6ecaf3f82831773f7179f6c",
+  "direct_training_code_sha256": {
+    "rl/equality_explorer/conservative_normalization.py": "cb2cb478eebe2062ad71f15974faedead83be2289660b057bd67b92873241330",
+    "rl/equality_explorer/qlora_oracle.py": "16f141033f172295e613a90585104c247da88938f4ced9953937fe08bb1e8810",
+    "rl/equality_explorer/qlora_train.py": "80e6ad4f07b3a0d583d89b1632184048346beafe61ee1f1ce327268ea54add9e",
+    "rl/equality_explorer/score_exclusion.py": "65ead3472ea7aa70de16f74e50915b24359be68d2dab96e07332b17b8417c40a",
+    "scripts/replicate.py": "b3ab670650e5dd50946db464f84b5d50c11cb5d10c15b25bf7e5fc04a65951f0",
+    "scripts/symmetric_rlvr.py": "10dd5a11541b9d0fdef68e1e12f4f8660fcfda58ff3cbd0a321bc7d8a54fe59c",
+    "scripts/v37_train.py": "7a958717a10e71c355c486ed6c1d29006bf2b1e4afd1c640efed0e03025abca2"
+  },
+  "first_sampling_seed": 7674674842596013288,
+  "initialization": "Both arms start with newly initialized LoRA factors attached to the intact frozen NF4 base. The loader records every trainable tensor and requires zero LoRA-B matrices. No parent adapter is loaded.",
+  "native_verifier_build_sha256": "bdfe9c609924c0e0d753323c05fd53cd0aab3d236c271381ba8d34a21922a504",
+  "ordered_inputs_sha256": "bd78d6e1192fba1a00911307c60453d2b4dc3316e1ca20feaf2d3421785a17b3",
+  "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+  "reward_policy": {
+    "escape-all": "candis-escape",
+    "rloo-all": "all-verified"
+  },
+  "settings": {
+    "kl_beta": 0.02,
+    "lr": 1e-06,
+    "max_length": 2048,
+    "max_new_tokens": 96,
+    "rank": 16,
+    "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "samples": 8,
+    "seed": 7493,
+    "stage": "rl",
+    "steps": 706,
+    "temperature": 0.8
+  },
+  "training_input_origins": {
+    "alloy4fun": 279,
+    "synthetic": 427
+  }
+}

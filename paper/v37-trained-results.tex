@@ -1,0 +1,14 @@
+\subsection{Training the policies on CanDis v3.7}
+Both arms started from untuned Qwen3.5-4B and received v3.7 feedback on the same 706 training predicates, with eight draws per update. Evaluation reused the transfer study's inputs, seeds and budgets.
+\begin{table}[t]\centering\small
+\caption{CanDis v3.7 training and search. Post-cardinality rewrites and human coverage on the same residual as Table~\ref{tab:v37matched}.}
+\label{tab:trainedv37}\begin{tabular}{lrrrr}\toprule
+ & \multicolumn{2}{c}{Surviving rewrites} & \multicolumn{2}{c}{Human inputs} \\
+Seed & Standard & Escape & Standard & Escape \\ \midrule
+7494 & 281 & 308 & 30 & 32 \\
+7495 & 298 & 269 & 34 & 32 \\
+7496 & 274 & 297 & 27 & 28 \\
+Mean & 284.3 & 291.3 & 30.3 & 30.7 \\
+\bottomrule\end{tabular}\end{table}
+Table~\ref{tab:trainedv37} shows an escape-minus-standard mean of +7.0 rewrites (95\% paired parent interval [-37.0, +50.7]) and +0.3 human inputs ([-4.3, +5.3]). Across all seeds, typed neural repeat rates were 38.32\% for standard RLOO and 36.80\% for escape RLOO.
+Summed over seeds, direct neural discoveries numbered 209 versus 209 (standard versus escape), and mutation discoveries numbered 644 versus 665.

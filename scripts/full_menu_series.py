@@ -43,9 +43,13 @@ def run(script, args, log):
         )
 
 
-def seal(folder, target, model, mask, *, expected_counts=None):
+def seal(folder, target, model, mask, *, expected_counts=None, adapter_sha256=None, correctness_policy=None):
     if expected_counts is None:
         expected_counts = {12: 86, 13: 320}
+    if adapter_sha256 is None:
+        adapter_sha256 = ADAPTERS[model]
+    if correctness_policy is None:
+        correctness_policy = "candis-escape" if model == "escape-rloo" else "verified"
     summary = read(folder / "summary.json")
     audit = read(folder / "prompt-audit.json")
     protocol = read(folder / "protocol.json")
@@ -61,14 +65,14 @@ def seal(folder, target, model, mask, *, expected_counts=None):
         and counts == expected_counts
         and protocol["cohort"] == summary["inputs"] == sum(expected_counts.values())
         and summary["draws_sha256"] == audit["draws_sha256"] == digest(folder / "draws.jsonl.gz")
-        and meta["adapter_sha256"] == ADAPTERS[model]
+        and meta["adapter_sha256"] == adapter_sha256
         and meta["exclusion"] == mask
         and meta["adapter_algorithm"] == "RLOO"
         and meta["adapter_training_groups"] == meta["adapter_updates"] == 706
-        and meta["correctness_policy"] == ("candis-escape" if model == "escape-rloo" else "verified")
+        and meta["correctness_policy"] == correctness_policy
         and (mask == "discoveries" or audit["repeated_bodies"] == 0)
     ):
-        raise ValueError("Incomplete or mismatched 406-input arm")
+        raise ValueError("Incomplete or mismatched residual search arm")
     checksums = "".join(f"{digest(folder / name)}  {name}\n" for name in sorted(FILES))
     work_manifest = folder / "SHA256SUMS"
     if not work_manifest.exists():

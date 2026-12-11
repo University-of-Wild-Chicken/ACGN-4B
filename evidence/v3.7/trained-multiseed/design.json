@@ -1,0 +1,107 @@
+{
+  "allocation": "Reuse exact v3.7 CPU zero-hit handoff, 284 inputs with 13 neural draws and 125 with 12. Every neural draw has three companion symbolic slots.",
+  "allocation_seed": 7493,
+  "analysis": "Pair standard and escape within search seed. Report all three seed contrasts, means and a paired parent-cluster bootstrap conditional on the seeds and trained checkpoints. Assess sensitivity to prior verified v3.7 counterexamples, and compare both training baselines at the same v3.7 evaluation schedule. Pool known counterexamples on identical input and normalized rewrite for cross-training comparisons.",
+  "arms": {
+    "escape-all": "candis-escape",
+    "rloo-all": "all-verified"
+  },
+  "audit": "Replay the credited spellings against their original declarations, with parser, nonvacuity, SAT scopes 3/4/5, Rewarder and explicit CanDis exclusion. Run all three larger bounds on every credited source or candidate containing a resolved cardinality operator. Pool observed counterexamples by normalized key and input across six fresh runs; evaluate witness sensitivity separately when available.",
+  "baseline_sha256": {
+    "audit/pairs.jsonl.gz": "689696deaf4f29ef3ea1a96d5ed4be44a6bdacba95264b460dea16b03ff00e7b",
+    "audit/stress.jsonl.gz": "a968fd23bc16b364f416705e2a749a6686531127ad55151cbf3d4788981e6bea",
+    "cpu-screen/SHA256SUMS": "2d92bf6585ef5dcc448a6725e216993dbcbdf3dd85dc4b1eeae95826b4921c21",
+    "design.json": "fc852bf24b3dd3c907e08007805ca8b7b0228b4cf75348fc440e5d3091d7b357",
+    "full-root/SHA256SUMS": "6afb2830aa02247ba8fda3464374c3b36aeb308bc56826dd5edee0ba62dc3282",
+    "handoff.json": "61544fa194b00ea45a3f32d74dcf31451332a835e7a066518b0a8e529cacc928",
+    "menus/SHA256SUMS": "9750314fb9d16b6c8caf7fa715d7e5a588f70dcae1ec3e979acb15a4fb6b628d",
+    "retrieval/initial-bank.jsonl.gz": "f3d88206b989857685340264143b3eb127738ce1b96c135cdd5b8d6dce0836d0",
+    "retrieval/training-bank.json": "cca92b83fab7a2fdd26cde7267a538078999190a09e2f37d907bbaaf7078ccb0",
+    "statistics.json": "befb9d977536832388a65ebaf4a243a607fb34cf5a0d9fa5f6babf5e79da0e83"
+  },
+  "draws_per_seed_arm": 5192,
+  "evaluation_baseline": "evidence/v3.7/full-menu-multiseed",
+  "human_residual_predicates": 217,
+  "larger_bounds": [
+    [
+      8,
+      3
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      16,
+      4
+    ]
+  ],
+  "mutation_slots_per_seed_arm": 15576,
+  "pair_order": [
+    [
+      "rloo-all",
+      "escape-all"
+    ],
+    [
+      "escape-all",
+      "rloo-all"
+    ],
+    [
+      "rloo-all",
+      "escape-all"
+    ]
+  ],
+  "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+  "primary": [
+    "Distinct surviving normalized nonteacher rewrites outside v3.7 per full run",
+    "Human Alloy4Fun inputs with at least one surviving rewrite per full run"
+  ],
+  "reference_artifact": "137769d",
+  "registered_utc": "2026-12-11T02:43:33.864417+00:00",
+  "release": {
+    "commit": "f80b6012ba8082c8ec1c8f826276e78a35e8d434",
+    "tag": "v3.7",
+    "tag_object": "6d8f7a3e01447ba2bf27f51e20b6cbe4b251b304",
+    "url": "https://github.com/AlexandervonWu/ACGN.git"
+  },
+  "residual_predicates": 409,
+  "search": "Use the surviving training-only v3.7 BM25 bank, prompt template, warm CPU histories, per-input rolling frontier, all-sampled model mask, full-menu mutation and per-seed decoding used for the transfer comparison.",
+  "secondary": [
+    "Normalized repeats divided by typed neural draws",
+    "Typed neural draws divided by all neural draws",
+    "Separate directly generated from mutation-first discoveries",
+    "Resource cost and normalized pair overlap with the v3.6-trained policies evaluated on v3.7"
+  ],
+  "seeds": [
+    7494,
+    7495,
+    7496
+  ],
+  "timeout_recovery": "All six arms use the same rule after two typed native timeouts. Accept negative credit only on a concrete SAT counterexample at the original scope and bitwidth for the exact endpoints, and otherwise stop for adjudication.",
+  "training": {
+    "base": "Qwen/Qwen3.5-4B",
+    "base_receipt_sha256": "dec07a514468e6ba55cbef7a4ca9de89cc05d54ed0c6c417b3dae374184c6f56",
+    "feedback": "Both arms use the frozen v3.7 parser, normalizer, CanDis, Rewarder and SAT verifier at the historical training scope 3. Syntax, typed-only repeat control, novelty and symmetric group credit retain the previous recipe. The standard arm credits all verifier-accepted outputs for correctness. The escape arm credits correctness only for explicit CanDis nonmembership.",
+    "initialization": "Two separate fresh rank-16 NF4 LoRA policies, both initialized on the same untuned base with training seed 7493, without SFT or adapter warm start.",
+    "known_outputs": "Source and teacher answers inform reward exclusion only. Sampling prompts use the input and its context.",
+    "ordered_input_keys_sha256": "bd78d6e1192fba1a00911307c60453d2b4dc3316e1ca20feaf2d3421785a17b3",
+    "settings": {
+      "kl_beta": 0.02,
+      "lr": 1e-06,
+      "max_length": 2048,
+      "max_new_tokens": 96,
+      "rank": 16,
+      "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+      "samples": 8,
+      "seed": 7493,
+      "stage": "rl",
+      "steps": 706,
+      "temperature": 0.8
+    },
+    "training_origins": {
+      "alloy4fun": 279,
+      "synthetic": 427
+    },
+    "training_schedule_sha256": "ec24e019bb44f47019557559bbb9784c6ca30761ac37ff11f57078cdb4a1dccf"
+  }
+}

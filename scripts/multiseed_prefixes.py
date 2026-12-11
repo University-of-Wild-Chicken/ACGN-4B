@@ -15,7 +15,11 @@ ARMS = ("rloo-all", "escape-all")
 
 def prefix_table(study):
     stats = read(study / "statistics.json")
-    seeds = read(study / "protocol.json")["independent_search_seeds"]
+    design = study / "design.json"
+    if design.is_file():
+        seeds = read(design)["seeds"]
+    else:
+        seeds = read(study / "protocol.json")["independent_search_seeds"]
     stages = {f"{seed}/{a}": defaultdict(list) for seed in seeds for a in ARMS}
     source = study / "audit/pairs.jsonl.gz"
     with gzip.open(source, "rt") as stream:

@@ -264,32 +264,10 @@ def neural_slots(count, smallest):
     ] * (count - 2 * groups)
 
 
-def verify_arm(
-    root, name, seed, inputs, refs, warm, visited, receipts, claims, surfaces
-):
-    folder = root / f"seed-{seed}" / name
-    seal = manifest(folder, SEALED_FILES)
-    s, events = load_draws(folder)
-    p = read(folder / "protocol.json")
+def transfer_policy(root, name, seed, p, receipts):
     g = p["model_metadata"]
+    require(p["registered_protocol_sha256"] == DESIGN, "Wrong transfer registration")
     old = read(PRIOR / f"seed-{seed}" / name / "protocol.json")["model_metadata"]
-    require(
-        s["complete_dataset"]
-        and s["arm"] == name == p["arm"]
-        and p["acgn"] == COMMIT
-        and p["cohort"] == p["all_residual"] == s["inputs"] == len(inputs)
-        and p["registered_protocol_sha256"] == DESIGN
-        and p["seed"] == seed
-        and p["allocation_seed"] == 7493
-        and p["budget"] == 5192
-        and p["cpu_budget"] == 32
-        and p["batch_size"] == 8,
-        "Different comparison or budget",
-    )
-    require(
-        all(p[f] == val for f, val in receipts.items()),
-        "Different inherited surface histories",
-    )
     forward = (
         "adapter_sha256",
         "adapter_updates",
@@ -352,6 +330,47 @@ def verify_arm(
         and (not fallback or runner == RECOVERING_RUNNER and fallback == POLICY),
         "Unknown driver or unreviewed timeout recovery",
     )
+
+
+def verify_arm(
+    root,
+    name,
+    seed,
+    inputs,
+    refs,
+    warm,
+    visited,
+    receipts,
+    claims,
+    surfaces,
+    *,
+    check_policy=None,
+    shared=None,
+):
+    folder = root / f"seed-{seed}" / name
+    seal = manifest(folder, SEALED_FILES)
+    s, events = load_draws(folder)
+    p = read(folder / "protocol.json")
+    g = p["model_metadata"]
+    require(
+        s["complete_dataset"]
+        and s["arm"] == name == p["arm"]
+        and p["acgn"] == COMMIT
+        and p["cohort"] == p["all_residual"] == s["inputs"] == len(inputs)
+        and p["seed"] == seed
+        and p["allocation_seed"] == 7493
+        and p["budget"] == 5192
+        and p["cpu_budget"] == 32
+        and p["batch_size"] == 8,
+        "Different comparison or budget",
+    )
+    require(
+        all(p[f] == val for f, val in receipts.items()),
+        "Different inherited surface histories",
+    )
+    (check_policy or transfer_policy)(root, name, seed, p, receipts)
+    runner = p["multiseed_runner_sha256"]
+    fallback = g.get("strict_timeout_recovery_sha256")
     prompt = read(folder / "prompt-audit.json")
     require(
         prompt["complete"]
@@ -459,7 +478,7 @@ def verify_arm(
             },
             "registered_runner_sha256": runner,
             "strict_timeout_recovery_sha256": fallback,
-            "handoff_sha256": file_hash(root / "handoff.json"),
+            "handoff_sha256": file_hash((shared or root) / "handoff.json"),
         },
     )
 
@@ -568,8 +587,8 @@ def summarize(inputs, claims, stress, tallies, support):
     )
 
 
-def audit(root, out, native):
-    inputs, refs, warm, visited, support, receipts = handoff(root)
+def audit(root, out, native, *, shared=None, check_policy=None):
+    inputs, refs, warm, visited, support, receipts = handoff(shared or root)
     claims = defaultdict(dict)
     surfaces = {}
     tallies = {}
@@ -591,6 +610,8 @@ def audit(root, out, native):
                 receipts,
                 claims,
                 surfaces,
+                check_policy=check_policy,
+                shared=shared,
             )
             require(
                 first is None or first == prompts,

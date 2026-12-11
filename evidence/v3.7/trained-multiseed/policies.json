@@ -1,0 +1,28 @@
+{
+  "acgn_commit": "f80b6012ba8082c8ec1c8f826276e78a35e8d434",
+  "design_sha256": "314bdbf2a04247068ad478f4568767eac97ebf18d6ecaf3f82831773f7179f6c",
+  "policies": {
+    "escape-all": {
+      "adapter_config_sha256": "473230a69302dc636bca4795789aaccdd475d27819aa97edf1cd661b23e1a841",
+      "adapter_sha256": "2da4bdce71f0ab1aca61f897305326caa01e34802423875c190a9f6e1cc20770",
+      "correctness_policy": "candis-escape",
+      "initial_lora_sha256": "91b9d0827017332430fdf57dc9245e4cd02728078ff5d82decc8e44e974ba9d3",
+      "ordered_inputs_sha256": "bd78d6e1192fba1a00911307c60453d2b4dc3316e1ca20feaf2d3421785a17b3",
+      "training_ledger_sha256": "708a7e3d4436c9296a0c613590c08172ec42c3dd1834b0130078505680dbff43",
+      "training_manifest_sha256": "1efbe77a164d957a05c78f57445916c92c6f282b73947bc23c27329fbffda10a",
+      "training_report_sha256": "fe94877369b6053509b45ec694a2905baff67937d2352ef4bfecdf101471a158"
+    },
+    "rloo-all": {
+      "adapter_config_sha256": "473230a69302dc636bca4795789aaccdd475d27819aa97edf1cd661b23e1a841",
+      "adapter_sha256": "31d703ffa1643e93c2ac10dfbbf79a88d64b76edfa285ae0381e777e09b18ed8",
+      "correctness_policy": "all-verified",
+      "initial_lora_sha256": "91b9d0827017332430fdf57dc9245e4cd02728078ff5d82decc8e44e974ba9d3",
+      "ordered_inputs_sha256": "bd78d6e1192fba1a00911307c60453d2b4dc3316e1ca20feaf2d3421785a17b3",
+      "training_ledger_sha256": "0c88a909577ee0c59ee1fb76e0a9f9d428e59a033be0a55fae8659ed4cbb8018",
+      "training_manifest_sha256": "c1e53285e920968901781eecdb7d93a5e06e4805e6550b8269152e055419f830",
+      "training_report_sha256": "dd0a652c82a594e1eb0db3ef08bf9e3ae70ee628793016e4dc8851cec87dfc66"
+    }
+  },
+  "training_baseline": "v3.7",
+  "training_registration_sha256": "5ed52ef176cd657ccda0a043d86f67dfa1981f309c79ae47883de15da856fb7f"
+}

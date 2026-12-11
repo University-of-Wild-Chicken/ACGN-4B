@@ -26,13 +26,13 @@ PRIOR_HASH = "a75acaa0f0f7c83cae83b4e14acdacd5e58f28b774ce82248623c720ffce719b"
 CLEAN = "after_observed_counterexamples"
 
 
-def analyze(study):
+def analyze(study, *, shared=None, adapter_sha256=None, training_baseline="v3.6"):
     design = read(study / "design.json")
     require(
         tuple(design["seeds"]) == SEEDS and design["release"]["commit"] == COMMIT,
         "Different release or seeds",
     )
-    cohort = read(study / "handoff.json")
+    cohort = read((shared or study) / "handoff.json")
     assigned = {x["input_key"]: x["draws"] for x in cohort["allocation"]}
     human = {x["input_key"] for x in cohort["allocation"] if x["origin"] == "alloy4fun"}
     require(
@@ -44,7 +44,7 @@ def analyze(study):
     first = study / f"seed-{SEEDS[0]}" / ARMS[0] / "allocation.json"
     registration = {
         "allocation_sha256": file_hash(first),
-        "adapter_sha256": design["adapter_sha256"],
+        "adapter_sha256": adapter_sha256 or design["adapter_sha256"],
     }
     native = study / "audit/stress.jsonl.gz"
     checked, failed, inconclusive = stress(native)
@@ -154,7 +154,7 @@ def analyze(study):
             "resamples": BOOTSTRAPS,
             "seed": 7493,
             "unit": "eligible parent",
-            "conditional_on": "three matched search seeds and two fixed v3.6-trained checkpoints on the v3.7 residual",
+            "conditional_on": f"three matched search seeds and two fixed {training_baseline}-trained checkpoints on the v3.7 residual",
         },
         "human_subjects_reached": people,
         "human_subjects_never_reached": len(human) - len(people),
@@ -174,7 +174,7 @@ def analyze(study):
             "historical_v36_multiseed": PRIOR_HASH,
             "older_witnesses": HISTORICAL,
             "design": file_hash(study / "design.json"),
-            "handoff": file_hash(study / "handoff.json"),
+            "handoff": file_hash((shared or study) / "handoff.json"),
             "audit": file_hash(study / "audit/SHA256SUMS"),
         },
     }

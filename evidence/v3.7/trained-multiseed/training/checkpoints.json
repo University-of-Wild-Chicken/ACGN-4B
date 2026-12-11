@@ -1,0 +1,158 @@
+{
+  "acgn_commit": "f80b6012ba8082c8ec1c8f826276e78a35e8d434",
+  "arms": {
+    "escape-all": {
+      "actual_positive_correctness_draws": 153,
+      "adapter_config_sha256": "473230a69302dc636bca4795789aaccdd475d27819aa97edf1cd661b23e1a841",
+      "adapter_sha256": "2da4bdce71f0ab1aca61f897305326caa01e34802423875c190a9f6e1cc20770",
+      "base_receipt_sha256": "dec07a514468e6ba55cbef7a4ca9de89cc05d54ed0c6c417b3dae374184c6f56",
+      "base_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+      "compressed_ledger_sha256": "c7b355b18fea8fe231fa344bb7453ccfa10a34e88bcf73d2b23973219f887f42",
+      "first_group_kl": 0.0,
+      "groups": 706,
+      "initial_adapter": {
+        "all_B_zero": true,
+        "lora_A": 128,
+        "lora_B": 128,
+        "sha256": "91b9d0827017332430fdf57dc9245e4cd02728078ff5d82decc8e44e974ba9d3"
+      },
+      "manifest_sha256": "1efbe77a164d957a05c78f57445916c92c6f282b73947bc23c27329fbffda10a",
+      "nonzero_gradient_updates": 706,
+      "outside_candis_correctness_positive_draws": 153,
+      "report_sha256": "fe94877369b6053509b45ec694a2905baff67937d2352ef4bfecdf101471a158",
+      "scope3_novel_discoveries": 81,
+      "strict_accepted_draws": 468,
+      "typed_training_draws": 4129,
+      "typed_training_repeats": 1680
+    },
+    "rloo-all": {
+      "actual_positive_correctness_draws": 621,
+      "adapter_config_sha256": "473230a69302dc636bca4795789aaccdd475d27819aa97edf1cd661b23e1a841",
+      "adapter_sha256": "31d703ffa1643e93c2ac10dfbbf79a88d64b76edfa285ae0381e777e09b18ed8",
+      "base_receipt_sha256": "dec07a514468e6ba55cbef7a4ca9de89cc05d54ed0c6c417b3dae374184c6f56",
+      "base_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+      "compressed_ledger_sha256": "620b74b2d057c16d341c7a558c90b07bb9e1016aad127aa99ea31e3e4fd84da4",
+      "first_group_kl": 0.0,
+      "groups": 706,
+      "initial_adapter": {
+        "all_B_zero": true,
+        "lora_A": 128,
+        "lora_B": 128,
+        "sha256": "91b9d0827017332430fdf57dc9245e4cd02728078ff5d82decc8e44e974ba9d3"
+      },
+      "manifest_sha256": "c1e53285e920968901781eecdb7d93a5e06e4805e6550b8269152e055419f830",
+      "nonzero_gradient_updates": 706,
+      "outside_candis_correctness_positive_draws": 167,
+      "report_sha256": "dd0a652c82a594e1eb0db3ef08bf9e3ae70ee628793016e4dc8851cec87dfc66",
+      "scope3_novel_discoveries": 81,
+      "strict_accepted_draws": 621,
+      "typed_training_draws": 4135,
+      "typed_training_repeats": 1655
+    }
+  },
+  "between_reward_policies_left_standard_right_escape": {
+    "first_different_group": {
+      "advantages": 2,
+      "gradient_norm": 1,
+      "loss": 2,
+      "rewards": 2,
+      "tokens": 3
+    },
+    "first_group": {
+      "gradient_norm": {
+        "left": 24.492029190063477,
+        "right": 24.478626251220703
+      },
+      "kl_sum": {
+        "left": 0.0,
+        "right": 0.0
+      },
+      "loss": {
+        "left": -0.09023959934711456,
+        "right": -0.09023959934711456
+      }
+    },
+    "identical_groups": {
+      "advantages": 154,
+      "gradient_norm": 0,
+      "loss": 1,
+      "rewards": 153,
+      "tokens": 150
+    },
+    "identical_reward_at_same_input_and_draw": 3392,
+    "identical_sampled_token_sequences_at_same_input_and_draw": 4401
+  },
+  "cross_release_same_policy_left_v36_right_v37": {
+    "escape-all": {
+      "first_different_group": {
+        "advantages": 3,
+        "gradient_norm": 1,
+        "loss": 2,
+        "rewards": 3,
+        "tokens": 2
+      },
+      "first_group": {
+        "gradient_norm": {
+          "left": 24.476787567138672,
+          "right": 24.478626251220703
+        },
+        "kl_sum": {
+          "left": 0.0,
+          "right": 0.0
+        },
+        "loss": {
+          "left": -0.09023959934711456,
+          "right": -0.09023959934711456
+        }
+      },
+      "identical_groups": {
+        "advantages": 294,
+        "gradient_norm": 0,
+        "loss": 1,
+        "rewards": 293,
+        "tokens": 254
+      },
+      "identical_reward_at_same_input_and_draw": 4085,
+      "identical_sampled_token_sequences_at_same_input_and_draw": 4911,
+      "old_ledger_sha256": "d8a302115f60670796d9c4d1c76a0895c49127818ceb759ad7a5fc090160d342",
+      "old_report_sha256": "5746aa70eb0b52c78f1117e88bbc7cbd5ee0c46be9d457639f5faba6d11c04ad"
+    },
+    "rloo-all": {
+      "first_different_group": {
+        "advantages": 7,
+        "gradient_norm": 1,
+        "loss": 2,
+        "rewards": 7,
+        "tokens": 3
+      },
+      "first_group": {
+        "gradient_norm": {
+          "left": 24.473007202148438,
+          "right": 24.492029190063477
+        },
+        "kl_sum": {
+          "left": 0.0,
+          "right": 0.0
+        },
+        "loss": {
+          "left": -0.09023959934711456,
+          "right": -0.09023959934711456
+        }
+      },
+      "identical_groups": {
+        "advantages": 334,
+        "gradient_norm": 0,
+        "loss": 1,
+        "rewards": 333,
+        "tokens": 287
+      },
+      "identical_reward_at_same_input_and_draw": 4304,
+      "identical_sampled_token_sequences_at_same_input_and_draw": 5003,
+      "old_ledger_sha256": "61b49b9d996a063d08686992b9e25c306074b5dbba43c1cfb147c67d7ecfe74d",
+      "old_report_sha256": "b8a3b1d811c5b91eedf78e3b3c8c4aa8c230b44d6830e869610eee75fcb7f536"
+    }
+  },
+  "design_sha256": "314bdbf2a04247068ad478f4568767eac97ebf18d6ecaf3f82831773f7179f6c",
+  "interpretation": "The historical comparison fixes model snapshot, training inputs, seeds and optimizer settings. Matching sampled-token or reward fields need not imply matching gradient tensors. Counts compare the same chronological training group and decode slot on each trajectory.",
+  "registration_sha256": "5ed52ef176cd657ccda0a043d86f67dfa1981f309c79ae47883de15da856fb7f"
+}

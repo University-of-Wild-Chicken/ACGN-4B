@@ -8,6 +8,8 @@ ACGN-4B investigates what still escapes a mature Alloy canonicalizer (**frozen A
 
 The matched residual-search replication uses **CanDis v3.7** (commit `f80b6012`). It repeats the CPU screen on all 649 predicates and evaluates both fixed Qwen adapters on the 409 remaining inputs. [v3.7 results and native evidence](evidence/v3.7/full-menu-multiseed/results.md) · [Pinned release](deps/acgn-v3.7.json)
 
+A follow-up trained both RLOO policies from untuned Qwen3.5-4B for 706 updates with v3.7 verifier feedback, then repeated the same 409-input comparison. [Training and held-out results](evidence/v3.7/trained-multiseed/results.md) · [Reproduction guide](docs/v37-trained-rloo.md)
+
 ---
 
 ## Headline Results (Frozen ACGN/CanDis v3.6)

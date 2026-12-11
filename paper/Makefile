@@ -8,10 +8,11 @@ ESCAPE_EVIDENCE = ../evidence/v3.6/escape-study
 FULL_MENU_EVIDENCE = ../evidence/v3.6/full-menu-406
 MATCHED_SEEDS = ../evidence/v3.6/full-menu-multiseed
 V37_STUDY = ../evidence/v3.7/full-menu-multiseed
+V37_TRAINED = ../evidence/v3.7/trained-multiseed
 SOURCES = paper.tex related.tex escape-results.tex references.bib \
 	pipeline-overview.pdf budget-table.tex budget-results.tex \
 	frontier-table.tex frontier-costs.pdf attrition-table.tex \
-	families-table.tex escape-table.tex full-menu-table.tex multiseed-table.tex v37-results.tex
+	families-table.tex escape-table.tex full-menu-table.tex multiseed-table.tex v37-results.tex v37-trained-results.tex
 
 .PHONY: all table archive
 all: paper.pdf
@@ -48,7 +49,10 @@ multiseed-table.tex: render_matched_seeds.py $(MATCHED_SEEDS)/statistics.json $(
 v37-results.tex: render_v37.py render_escape.py $(V37_STUDY)/statistics.json $(V37_STUDY)/version-comparison.json $(V37_STUDY)/cpu-audit/summary.json $(V37_STUDY)/audit/summary.json $(V37_STUDY)/transfer/summary.json $(V37_STUDY)/handoff.json $(V37_STUDY)/retrieval/training-bank.json $(wildcard $(V37_STUDY)/seed-*/*/summary.json)
 	python3 render_v37.py $(V37_STUDY) --tex "$@"
 
-table: pipeline-overview.pdf frontier-table.tex attrition-table.tex families-table.tex escape-table.tex full-menu-table.tex multiseed-table.tex v37-results.tex
+v37-trained-results.tex: render_v37_trained.py render_escape.py $(V37_TRAINED)/statistics.json $(V37_TRAINED)/training-comparison.json $(V37_TRAINED)/prefixes.json $(V37_TRAINED)/audit/summary.json $(V37_TRAINED)/design.json $(wildcard $(V37_TRAINED)/training/*/report.json $(V37_TRAINED)/seed-*/*/summary.json)
+	python3 render_v37_trained.py $(V37_TRAINED) --tex "$@"
+
+table: pipeline-overview.pdf frontier-table.tex attrition-table.tex families-table.tex escape-table.tex full-menu-table.tex multiseed-table.tex v37-results.tex v37-trained-results.tex
 	python3 render_table.py ../evidence/v3.6/exploration-budgets/tables/budget-table.json budget-table.tex
 
 archive: paper.pdf

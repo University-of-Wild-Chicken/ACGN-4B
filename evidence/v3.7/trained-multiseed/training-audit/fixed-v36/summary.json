@@ -1,0 +1,281 @@
+{
+  "acgn_commit": "f80b6012ba8082c8ec1c8f826276e78a35e8d434",
+  "arms": {
+    "escape-all": {
+      "affected_groups": [
+        {
+          "advantage_draws": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "changed_components": {
+            "correctness_reward": 1,
+            "novelty_reward": 0,
+            "repeat_reward": 0,
+            "syntax_reward": 0,
+            "untyped_reward": 0
+          },
+          "input_key": "67dca2fc5aa69b75a92142e113cc32f2387b72de9c828614b94d287f1278197b",
+          "membership_draws": [
+            1
+          ],
+          "origin": "alloy4fun",
+          "reward_draws": [
+            1
+          ],
+          "step": 156
+        },
+        {
+          "advantage_draws": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "changed_components": {
+            "correctness_reward": 1,
+            "novelty_reward": 1,
+            "repeat_reward": 0,
+            "syntax_reward": 0,
+            "untyped_reward": 0
+          },
+          "input_key": "5f13b0b7e7ca46baeb13dcc6167acfe7ad35176f6f7b110b1d7c9f58735a005e",
+          "membership_draws": [
+            2
+          ],
+          "origin": "synthetic",
+          "reward_draws": [
+            2
+          ],
+          "step": 253
+        },
+        {
+          "advantage_draws": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "changed_components": {
+            "correctness_reward": 2,
+            "novelty_reward": 0,
+            "repeat_reward": 0,
+            "syntax_reward": 0,
+            "untyped_reward": 0
+          },
+          "input_key": "c8526f664d7ec3bcb57ac77e8d67f5b49fc5550b54464960dc5bc0aabd579a7e",
+          "membership_draws": [
+            3,
+            4
+          ],
+          "origin": "alloy4fun",
+          "reward_draws": [
+            3,
+            4
+          ],
+          "step": 302
+        },
+        {
+          "advantage_draws": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "changed_components": {
+            "correctness_reward": 1,
+            "novelty_reward": 0,
+            "repeat_reward": 0,
+            "syntax_reward": 0,
+            "untyped_reward": 0
+          },
+          "input_key": "4cda3c8df9e487b66f1921241b0dc07a09a31a818bcd0f551fe3c541f01d9d95",
+          "membership_draws": [
+            3
+          ],
+          "origin": "alloy4fun",
+          "reward_draws": [
+            3
+          ],
+          "step": 534
+        }
+      ],
+      "all": {
+        "acceptance_changes": 0,
+        "affected_reward_groups": 4,
+        "changed_accepted_escape_memberships": 5,
+        "changed_advantages": 32,
+        "changed_controllers": 0,
+        "changed_rewards": 5,
+        "draws": 5648,
+        "groups": 706,
+        "typed_decision_changes": 0
+      },
+      "arm": "escape-all",
+      "by_origin": {
+        "alloy4fun": {
+          "affected_reward_groups": 3,
+          "changed_accepted_escape_memberships": 4,
+          "changed_advantages": 24,
+          "changed_controllers": 0,
+          "changed_rewards": 4,
+          "draws": 2232,
+          "groups": 279
+        },
+        "synthetic": {
+          "affected_reward_groups": 1,
+          "changed_accepted_escape_memberships": 1,
+          "changed_advantages": 8,
+          "changed_controllers": 0,
+          "changed_rewards": 1,
+          "draws": 3416,
+          "groups": 427
+        }
+      },
+      "changed_components": {
+        "correctness_reward": 5,
+        "novelty_reward": 1,
+        "repeat_reward": 0,
+        "syntax_reward": 0,
+        "untyped_reward": 0
+      },
+      "native_replay_sha256": "b271d34c5b591765beb37576e3fb223fc22da5e0e9d64515d0697a89d9bb81d1",
+      "v36_report_sha256": "5746aa70eb0b52c78f1117e88bbc7cbd5ee0c46be9d457639f5faba6d11c04ad"
+    },
+    "rloo-all": {
+      "affected_groups": [
+        {
+          "advantage_draws": [],
+          "changed_components": {
+            "correctness_reward": 0,
+            "novelty_reward": 0,
+            "repeat_reward": 0,
+            "syntax_reward": 0,
+            "untyped_reward": 0
+          },
+          "input_key": "3e3ac0399e804dbedfed26eee84f799d845564fa719bbe9265d351994b20abd2",
+          "membership_draws": [
+            4
+          ],
+          "origin": "alloy4fun",
+          "reward_draws": [],
+          "step": 164
+        },
+        {
+          "advantage_draws": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "changed_components": {
+            "correctness_reward": 0,
+            "novelty_reward": 1,
+            "repeat_reward": 0,
+            "syntax_reward": 0,
+            "untyped_reward": 0
+          },
+          "input_key": "5f13b0b7e7ca46baeb13dcc6167acfe7ad35176f6f7b110b1d7c9f58735a005e",
+          "membership_draws": [
+            2
+          ],
+          "origin": "synthetic",
+          "reward_draws": [
+            2
+          ],
+          "step": 253
+        },
+        {
+          "advantage_draws": [],
+          "changed_components": {
+            "correctness_reward": 0,
+            "novelty_reward": 0,
+            "repeat_reward": 0,
+            "syntax_reward": 0,
+            "untyped_reward": 0
+          },
+          "input_key": "c8526f664d7ec3bcb57ac77e8d67f5b49fc5550b54464960dc5bc0aabd579a7e",
+          "membership_draws": [
+            3,
+            4
+          ],
+          "origin": "alloy4fun",
+          "reward_draws": [],
+          "step": 302
+        }
+      ],
+      "all": {
+        "acceptance_changes": 0,
+        "affected_reward_groups": 1,
+        "changed_accepted_escape_memberships": 4,
+        "changed_advantages": 8,
+        "changed_controllers": 0,
+        "changed_rewards": 1,
+        "draws": 5648,
+        "groups": 706,
+        "typed_decision_changes": 0
+      },
+      "arm": "rloo-all",
+      "by_origin": {
+        "alloy4fun": {
+          "affected_reward_groups": 0,
+          "changed_accepted_escape_memberships": 3,
+          "changed_advantages": 0,
+          "changed_controllers": 0,
+          "changed_rewards": 0,
+          "draws": 2232,
+          "groups": 279
+        },
+        "synthetic": {
+          "affected_reward_groups": 1,
+          "changed_accepted_escape_memberships": 1,
+          "changed_advantages": 8,
+          "changed_controllers": 0,
+          "changed_rewards": 1,
+          "draws": 3416,
+          "groups": 427
+        }
+      },
+      "changed_components": {
+        "correctness_reward": 0,
+        "novelty_reward": 1,
+        "repeat_reward": 0,
+        "syntax_reward": 0,
+        "untyped_reward": 0
+      },
+      "native_replay_sha256": "de3fb748ebaea26cdb7b7dafb74c0290df1e74b400c696b1949dae9c47cc105e",
+      "v36_report_sha256": "b8a3b1d811c5b91eedf78e3b3c8c4aa8c230b44d6830e869610eee75fcb7f536"
+    }
+  },
+  "components": [
+    "syntax_reward",
+    "correctness_reward",
+    "novelty_reward",
+    "repeat_reward",
+    "untyped_reward"
+  ],
+  "interpretation": "Each arm replays its own archived 706 groups with original declarations, completion order, syntax, SAT/Rewarder, novelty, adaptive repeat history and RLOO credit computed under v3.7. No model optimization or generation occurs.",
+  "pipeline": "canonical-alloy-pipeline-v45-projected-support"
+}

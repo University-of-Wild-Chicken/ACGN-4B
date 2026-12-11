@@ -1,0 +1,14 @@
+{
+  "acgn": "f80b6012ba8082c8ec1c8f826276e78a35e8d434",
+  "arms": {
+    "7494/escape-all": [],
+    "7494/rloo-all": [],
+    "7495/escape-all": [],
+    "7495/rloo-all": [],
+    "7496/escape-all": [],
+    "7496/rloo-all": []
+  },
+  "native_witnesses": {},
+  "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+  "policy_sha256": "4ae10182c51ad47ab72a3d6d78d7558868e1a14f6a4c7c06ae9596f438c63f6f"
+}

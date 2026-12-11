@@ -1,0 +1,334 @@
+{
+  "cohort_inputs": 409,
+  "comparison": "For both training releases, replay the three archived pairs of runs on the same v3.7 residual. Reject any input/normalized-candidate pair refuted in either v3.7 cardinality study. Changes are newly v3.7-trained minus earlier v3.6-trained. Parent intervals condition on these trained checkpoints and search seeds.",
+  "distinct_witnessed_pairs": {
+    "v36_trained": 88,
+    "v37_trained": 123
+  },
+  "extra_exclusions_beyond_each_publication": {
+    "v36_trained": {
+      "7494/escape-all": 0,
+      "7494/rloo-all": 0,
+      "7495/escape-all": 0,
+      "7495/rloo-all": 0,
+      "7496/escape-all": 0,
+      "7496/rloo-all": 0
+    },
+    "v37_trained": {
+      "7494/escape-all": 0,
+      "7494/rloo-all": 0,
+      "7495/escape-all": 0,
+      "7495/rloo-all": 0,
+      "7496/escape-all": 0,
+      "7496/rloo-all": 0
+    }
+  },
+  "first_prompts_and_masks_sha256": "aafb4d0d71d868d2cb3c09e28ee337731294ac2e195e2902976127de13c74685",
+  "human_inputs": 217,
+  "matched_search_seeds_sha256": {
+    "7494": "ae2fb483712b6d1cc8d0a9fc41e64a355f86fa2b34299acf6e36eece682d39ef",
+    "7495": "41daa5c956116e72e155dfc96b23d8fe0da5bf876d1ba7a05b05806a74a72551",
+    "7496": "fd46bf066200c61faa4bcd077c81f68c32a3255f8252bcf6423032425cfd59d1"
+  },
+  "paired": {
+    "escape-all": {
+      "human_hits": {
+        "interval95": [
+          -2.3333333333333335,
+          3.6666666666666665
+        ],
+        "losses": 1,
+        "max_difference": 3,
+        "mean_difference": 0.6666666666666666,
+        "mean_new": 30.666666666666668,
+        "mean_old": 30,
+        "min_difference": -3,
+        "parent_clusters": 217,
+        "sign_probability_two_sided": 1.0,
+        "ties": 0,
+        "wins": 2
+      },
+      "rewrites": {
+        "interval95": [
+          -12.333333333333334,
+          50.666666666666664
+        ],
+        "losses": 1,
+        "max_difference": 34,
+        "mean_difference": 18.333333333333332,
+        "mean_new": 291.3333333333333,
+        "mean_old": 273,
+        "min_difference": -12,
+        "parent_clusters": 232,
+        "sign_probability_two_sided": 1.0,
+        "ties": 0,
+        "wins": 2
+      }
+    },
+    "rloo-all": {
+      "human_hits": {
+        "interval95": [
+          -4.666666666666667,
+          1.3333333333333333
+        ],
+        "losses": 2,
+        "max_difference": 0,
+        "mean_difference": -1.6666666666666667,
+        "mean_new": 30.333333333333332,
+        "mean_old": 32,
+        "min_difference": -3,
+        "parent_clusters": 217,
+        "sign_probability_two_sided": 0.5,
+        "ties": 1,
+        "wins": 0
+      },
+      "rewrites": {
+        "interval95": [
+          -24.666666666666668,
+          35.333333333333336
+        ],
+        "losses": 0,
+        "max_difference": 12,
+        "mean_difference": 5,
+        "mean_new": 284.3333333333333,
+        "mean_old": 279.3333333333333,
+        "min_difference": 0,
+        "parent_clusters": 232,
+        "sign_probability_two_sided": 0.5,
+        "ties": 1,
+        "wins": 2
+      }
+    }
+  },
+  "seeds": {
+    "7494": {
+      "escape-all": {
+        "difference": {
+          "all_hits": 1,
+          "human_hits": -3,
+          "human_rewrites": -23,
+          "model_first": -3,
+          "mutation_first": -9,
+          "rewrites": -12
+        },
+        "new_only_pairs": 106,
+        "old_only_pairs": 118,
+        "paired_human": {
+          "both": 28,
+          "gained": 4,
+          "lost": 7,
+          "neither": 178
+        },
+        "shared_pairs": 202,
+        "v36_trained": {
+          "all_hits": 56,
+          "human_hits": 35,
+          "human_rewrites": 203,
+          "model_first": 82,
+          "mutation_first": 238,
+          "rewrites": 320
+        },
+        "v37_trained": {
+          "all_hits": 57,
+          "human_hits": 32,
+          "human_rewrites": 180,
+          "model_first": 79,
+          "mutation_first": 229,
+          "rewrites": 308
+        }
+      },
+      "rloo-all": {
+        "difference": {
+          "all_hits": 0,
+          "human_hits": -2,
+          "human_rewrites": 5,
+          "model_first": 9,
+          "mutation_first": 3,
+          "rewrites": 12
+        },
+        "new_only_pairs": 77,
+        "old_only_pairs": 65,
+        "paired_human": {
+          "both": 27,
+          "gained": 3,
+          "lost": 5,
+          "neither": 182
+        },
+        "shared_pairs": 204,
+        "v36_trained": {
+          "all_hits": 47,
+          "human_hits": 32,
+          "human_rewrites": 189,
+          "model_first": 61,
+          "mutation_first": 208,
+          "rewrites": 269
+        },
+        "v37_trained": {
+          "all_hits": 47,
+          "human_hits": 30,
+          "human_rewrites": 194,
+          "model_first": 70,
+          "mutation_first": 211,
+          "rewrites": 281
+        }
+      }
+    },
+    "7495": {
+      "escape-all": {
+        "difference": {
+          "all_hits": 6,
+          "human_hits": 3,
+          "human_rewrites": 17,
+          "model_first": 6,
+          "mutation_first": 27,
+          "rewrites": 33
+        },
+        "new_only_pairs": 84,
+        "old_only_pairs": 51,
+        "paired_human": {
+          "both": 28,
+          "gained": 4,
+          "lost": 1,
+          "neither": 184
+        },
+        "shared_pairs": 185,
+        "v36_trained": {
+          "all_hits": 46,
+          "human_hits": 29,
+          "human_rewrites": 147,
+          "model_first": 58,
+          "mutation_first": 178,
+          "rewrites": 236
+        },
+        "v37_trained": {
+          "all_hits": 52,
+          "human_hits": 32,
+          "human_rewrites": 164,
+          "model_first": 64,
+          "mutation_first": 205,
+          "rewrites": 269
+        }
+      },
+      "rloo-all": {
+        "difference": {
+          "all_hits": -1,
+          "human_hits": 0,
+          "human_rewrites": 10,
+          "model_first": 2,
+          "mutation_first": 1,
+          "rewrites": 3
+        },
+        "new_only_pairs": 98,
+        "old_only_pairs": 95,
+        "paired_human": {
+          "both": 29,
+          "gained": 5,
+          "lost": 5,
+          "neither": 178
+        },
+        "shared_pairs": 200,
+        "v36_trained": {
+          "all_hits": 52,
+          "human_hits": 34,
+          "human_rewrites": 185,
+          "model_first": 72,
+          "mutation_first": 223,
+          "rewrites": 295
+        },
+        "v37_trained": {
+          "all_hits": 51,
+          "human_hits": 34,
+          "human_rewrites": 195,
+          "model_first": 74,
+          "mutation_first": 224,
+          "rewrites": 298
+        }
+      }
+    },
+    "7496": {
+      "escape-all": {
+        "difference": {
+          "all_hits": 1,
+          "human_hits": 2,
+          "human_rewrites": 43,
+          "model_first": 7,
+          "mutation_first": 27,
+          "rewrites": 34
+        },
+        "new_only_pairs": 105,
+        "old_only_pairs": 71,
+        "paired_human": {
+          "both": 24,
+          "gained": 4,
+          "lost": 2,
+          "neither": 187
+        },
+        "shared_pairs": 192,
+        "v36_trained": {
+          "all_hits": 43,
+          "human_hits": 26,
+          "human_rewrites": 159,
+          "model_first": 59,
+          "mutation_first": 204,
+          "rewrites": 263
+        },
+        "v37_trained": {
+          "all_hits": 44,
+          "human_hits": 28,
+          "human_rewrites": 202,
+          "model_first": 66,
+          "mutation_first": 231,
+          "rewrites": 297
+        }
+      },
+      "rloo-all": {
+        "difference": {
+          "all_hits": -2,
+          "human_hits": -3,
+          "human_rewrites": -20,
+          "model_first": -2,
+          "mutation_first": 2,
+          "rewrites": 0
+        },
+        "new_only_pairs": 70,
+        "old_only_pairs": 70,
+        "paired_human": {
+          "both": 26,
+          "gained": 1,
+          "lost": 4,
+          "neither": 186
+        },
+        "shared_pairs": 204,
+        "v36_trained": {
+          "all_hits": 46,
+          "human_hits": 30,
+          "human_rewrites": 194,
+          "model_first": 67,
+          "mutation_first": 207,
+          "rewrites": 274
+        },
+        "v37_trained": {
+          "all_hits": 44,
+          "human_hits": 27,
+          "human_rewrites": 174,
+          "model_first": 65,
+          "mutation_first": 209,
+          "rewrites": 274
+        }
+      }
+    }
+  },
+  "sources": {
+    "v36_trained": {
+      "audit/SHA256SUMS": "975d63cf91792ee8f84ce33becb13dd92e0dcd8908648f96184524829aa4aacf",
+      "audit/pairs.jsonl.gz": "689696deaf4f29ef3ea1a96d5ed4be44a6bdacba95264b460dea16b03ff00e7b",
+      "audit/stress.jsonl.gz": "a968fd23bc16b364f416705e2a749a6686531127ad55151cbf3d4788981e6bea"
+    },
+    "v37_trained": {
+      "audit/SHA256SUMS": "2631b233661989f5202fa4bc06e144f2b019e7a12f8decd49f811add0741ee37",
+      "audit/pairs.jsonl.gz": "d651377e46fe779bef283e3666bc2413a2f98f02e02e713e5ff5c4db18d580d4",
+      "audit/stress.jsonl.gz": "5aa1da02d24efbed3103c67dbc6dfa20c18bab48570fd69782d044f0d24ba9a1"
+    }
+  },
+  "union_witnessed_pairs": 133
+}
