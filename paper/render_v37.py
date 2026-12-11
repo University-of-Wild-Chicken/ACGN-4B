@@ -116,6 +116,7 @@ def render(root):
             / sum(r["neural_typed"] for r in searches)
         )
     reversals = []
+    reversals_tex = []
     for seed, row in sorted(stats["seeds"].items()):
         standard, escape = (row[arm] for arm in ARMS)
         raw = escape["raw_pairs"] - standard["raw_pairs"]
@@ -123,6 +124,9 @@ def render(root):
         if raw * kept < 0:
             reversals.append(
                 f"On seed {seed}, the escape-minus-standard rewrite difference moved from {raw:+d} before cardinality testing to {kept:+d} afterward."
+            )
+            reversals_tex.append(
+                f"On seed {seed}, the Escape-minus-Standard rewrite difference moved from ${raw:+d}$ before cardinality testing to ${kept:+d}$ afterward."
             )
     reduced = stats["fresh_only"]["rewrites"]["wins"]
     text = [
@@ -191,25 +195,41 @@ def render(root):
         ),
         "[Input-level release comparison](version-comparison.json) · [Registered design](design.json) · [Reproduction guide](../../../docs/v37-replication.md)",
     ]
+    cpu_before = (
+        transfer["cpu/full_root"]["previously_surviving"]["pairs"]
+        + transfer["cpu/multi_hop"]["previously_surviving"]["pairs"]
+    )
+    cpu_after = (
+        transfer["cpu/full_root"]["previously_surviving_with_v37_positive_spelling"]["pairs"]
+        + transfer["cpu/multi_hop"]["previously_surviving_with_v37_positive_spelling"]["pairs"]
+    )
+    cpu_absorbed = cpu_before - cpu_after
+    neural_absorbed = before - after
     latex = [
-        r"\subsection{Transfer to CanDis v3.7}",
-        "We repeated both CPU stages on the same 649 inputs under the released CanDis~v3.7 verifier, holding the two v3.6-trained adapters fixed. "
-        f'The CPU found {cpu["all"]["discoveries"]:,} surviving pairs across {cpu["all"]["hit_inputs"]} inputs. A further {routing["residual"]} inputs remained, including {human} human predicates. '
-        f'The new canonicalizer recognized {before-after} of the {before:,} previously surviving pairs from the six v3.6 residual runs. We rechecked the training demonstrations, retaining {bank["entries"]} of {bank["candidate_examples"]}.',
+        r"\subsection{Transfer to CanDis v3.7 (RexGen Quotient)}",
+        r"\label{sec:v37}",
+        r"CanDis~v3.7 (\texttt{f80b6012}) extends v3.6 by formalizing in Lean~4 and integrating guarded generalizations of the RexGen (ABZ'18) relational-algebra rewrite catalog~\cite{wang2018rexgen}---covering set containment and difference, product/join/converse distribution, closure and transitivity, and carrier-guarded endpoint support---into typed normalization and e-graph saturation. "
+        "We repeated both CPU stages on all 649 inputs under frozen CanDis~v3.7 while holding the two v3.6-trained adapters fixed. "
+        f'CPU search found {cpu["all"]["discoveries"]:,} surviving pairs across {cpu["all"]["hit_inputs"]} inputs ({cpu["alloy4fun"]["hit_inputs"]} human, {routing["cpu_wall_s"]/60:.1f}\\,min, {routing["cpu_sat_calls"]:,} SAT calls, 0 GPU\\,s), absorbing {cpu_absorbed} of {cpu_before:,} old CPU pairs ({100.0 * cpu_absorbed / cpu_before:.1f}\\%) and leaving {routing["residual"]} CPU misses ({human} human). '
+        f'Replaying the six v3.6 neural-residual runs under v3.7 showed that the new relational-algebra quotient absorbed only {neural_absorbed} of {before:,} surviving pairs ({100.0 * neural_absorbed / before:.1f}\\%, on {old_neural["any_recognized_spelling"]["human_inputs"]} human inputs), leaving {after:,} ({100.0 * after / before:.1f}\\%) outside v3.7. Requalifying the BM25 bank retained {bank["entries"]} of {bank["candidate_examples"]} training examples.',
         r"\begin{table}[t]\centering\small",
-        rf"\caption{{Post-cardinality results on the CanDis v3.7 residual. Each arm received 5,192 neural draws and 15,576 mutation slots per seed. Human coverage is out of {human} residual Alloy4Fun inputs.}}",
+        rf"\caption{{Matched residual search on CanDis~v3.7 using the v3.6-trained checkpoints (5,192 neural draws + 15,576 mutations per seed on {routing['residual']} CPU misses; human coverage out of {human}).}}",
         r"\label{tab:v37matched}",
-        r"\begin{tabular}{lrrrr}\toprule",
-        r" & \multicolumn{2}{c}{Surviving pairs} & \multicolumn{2}{c}{Human inputs} \\",
+        r"\begin{tabular}{@{}lrrrr@{}}\toprule",
+        r" & \multicolumn{2}{c}{Surviving rewrites} & \multicolumn{2}{c}{Human / " + str(human) + r"} \\",
+        r"\cmidrule(lr){2-3}\cmidrule(l){4-5}",
         r"Seed & Standard & Escape & Standard & Escape \\ \midrule",
-        *[" & ".join(map(str, row)) + r" \\" for row in science],
+        *[" & ".join(map(str, row)) + r" \\" for row in science[:-1]],
+        r"\midrule",
+        " & ".join(map(str, science[-1])) + r" \\",
         r"\bottomrule\end{tabular}\end{table}",
-        r"Table~\ref{tab:v37matched} reports the full new search, including descendants of neural pivots. "
-        f"The escape-minus-standard mean differences were {metrics[0][1]} surviving pairs and {metrics[1][1]} human inputs. "
-        f"The corresponding 95\\% paired parent-bootstrap intervals were {metrics[0][-1]} and {metrics[1][-1]}, conditional on the three seeds and fixed weights.",
+        r"Table~\ref{tab:v37matched} summarizes the fresh v3.7 residual search across seeds 7494--7496. "
+        f"Escape minus Standard averaged ${metrics[0][1]}$ surviving pairs (95\\% parent-cluster CI $[{stats['fresh_only']['rewrites']['interval95'][0]:+.1f}, {stats['fresh_only']['rewrites']['interval95'][1]:+.1f}]$) and ${metrics[1][1]}$ human inputs ($[{stats['fresh_only']['human_hits']['interval95'][0]:+.1f}, {stats['fresh_only']['human_hits']['interval95'][1]:+.1f}]$; {stats['fresh_only']['rewrites']['wins']} win, {stats['fresh_only']['rewrites']['losses']} losses each). "
+        f"Pooled across the six continuations, Standard RLOO reached {human_by_arm[0]} and Escape RLOO reached {human_by_arm[1]} distinct residual human inputs ({shared} shared, \\textbf{{{union} in total}}), lifting cumulative human coverage with CPU to \\textbf{{{reached_before_search + union}/303}}. "
+        f'Larger-scope checks refuted \\textbf{{all {stress.get("counterexample", 0)} of {stress.get("counterexample", 0)}}} cardinality-bearing spellings ({pooled.get("counterexample", 0)} normalized pairs, zero cleared, zero inconclusive).',
     ]
-    if reversals:
-        latex.append(" ".join(reversals))
+    if reversals_tex:
+        latex.append(" ".join(reversals_tex))
     if (root / "recovery/7495-rloo-incident.json").is_file():
         failed = read(root, "recovery/7495-rloo-failed-costs.json")
         text.append("## Verifier retry on seed 7495")
@@ -219,7 +239,7 @@ def render(root):
             "The published curves measure the six completed arms. [Restart histories, partial effort and native witnesses](recovery/)"
         )
         latex.append(
-            "Standard RLOO on seed 7495 required a restart after a symbolic candidate timed out in CanDis. SAT4J produced a counterexample at scope~3 and bitwidth~3. The cost curves cover completed runs. The artifact records the additional failed-attempt costs."
+            f"On seed 7495, Standard RLOO hit a CanDis~v3.7 graph-construction timeout on a symbolic mutation that SAT4J refuted at scope~3 / bitwidth~3; after two failed attempts ({failed['total_saved_neural_draws']:,} draws, {failed['total_wall_s_lower_bound']/60:.1f}\\,min logged separately), a fail-closed fallback accepted a negative verdict after two typed timeouts only when SAT4J supplied a concrete counterexample."
         )
     return "\n\n".join(text) + "\n", "\n".join(latex) + "\n"
 

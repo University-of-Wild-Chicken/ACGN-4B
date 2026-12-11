@@ -35,7 +35,7 @@ Table~\ref{tab:laws} highlights five concrete patterns verified against isolated
 \subsection{The Bounded Cardinality Wraparound Trap}
 Every pair whose resolved AST contained explicit integer cardinality~(\texttt{\#}) or transitive closure underwent post-hoc stress testing under its \emph{original} declarations (30\,s timeout per query). For closure at scope~8 / bitwidth~4, 20 of 21 pairs remained UNSAT (one timed out, zero counterexamples). For cardinality, however, \textbf{all 24 of 24 pairs} (spanning four human parents, including four direct human off-menu pairs across two inputs) were \textbf{refuted} at scope~8 / bitwidth~3 and at scope~16 / bitwidth~4 (and 3/24 already failed at 8/4). Because Alloy uses signed two's-complement wraparound integers, a relation with eight tuples falsifies \texttt{no R} while wrapping \texttt{\#R} to \texttt{0} at bitwidth~3 (and similarly at 16 tuples for bitwidth~4), slipping silently past scopes 3--5.
 
-\section{CPU-First Residual Search and Multi-Seed Replication (RQ3 \& RQ4)}
+\section{CPU-First Residual Search, Multi-Seed Replication, and CanDis v3.7 Rebasing (RQ3 \& RQ4)}
 \label{sec:residual}
 
 \subsection{Stage~1: Exhausting Zero-GPU Symbolic Search}
@@ -70,7 +70,7 @@ Gating correctness credit on CanDis disagreement suppressed 292 correctness poin
 \label{sec:multiseed}
 \input{multiseed-table}
 
-Keeping both 706-update adapters, CPU histories, and exact per-input draw allocations fixed, we ran both all-sampled arms across three fresh paired search seeds (7494, 7495, 7496) under a pre-registered statistical plan (Table~\ref{tab:multiseed}). Three decisive findings emerged:
+Keeping both 706-update adapters, CPU histories, and exact per-input draw allocations fixed, we evaluated both all-sampled arms across three fresh paired search seeds (7494--7496) under a pre-registered statistical plan (Table~\ref{tab:multiseed}). Three decisive findings emerged:
 
 \begin{enumerate}
   \item \textbf{Single-seed RLVR reward gains did not replicate.} Escape RLOO beat Standard RLOO on only one of three fresh seeds (\(-4\), \(-28\), and \(+49\) surviving rewrites; mean \textbf{+5.7}, 95\% parent-cluster CI \([-36.7,+46.7]\)) and reached fewer human predicates on average (\(-6\), \(-3\), and \(+2\); mean \textbf{\(-2.3\)}, CI \([-6.7,+2.3]\), exact two-sided sign probability \(1.0\)). Attribution explains the volatility: direct neural differences were tiny (\(+4\), \(-3\), \(+2\)), while mutation-descendant swings were massive (\(-8\), \(-25\), \(+47\)). A single lucky early pivot that opens a productive mutation tree easily creates a \(\pm 40\) rewrite swing on one seed.

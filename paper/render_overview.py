@@ -84,13 +84,13 @@ def render(out_path: Path) -> None:
         ax, c1_x, bot_y, c1_w, bot_h,
         "Unrestricted 1-Step Root Pass",
         "Lift 512-pos / 32-tok menu caps on misses\n"
-        "+35 rewrites on 35 inputs in 29s (2.1k SAT)\n"
-        "CPU total: 1,100 rewrites, 243 inputs (87 human)",
+        "+35 rewrites on 35 inputs in 29s (v3.6)\n"
+        "CPU total: 1,100/1,067 pairs, 243/240 inputs",
         fc="#eff6ff", ec="#3b6ea5",
     )
     add_arrow(ax, c1_x + c1_w / 2, top_y - 0.006, c1_x + c1_w / 2, bot_y + bot_h + 0.008, color="#3b6ea5")
-    ax.text(c1_x + c1_w / 2 + 0.010, (top_y + bot_y + bot_h) / 2, "441 zero-hit\ninputs",
-            ha="left", va="center", fontsize=6.7, fontweight="bold", color="#1e3a5f", family="DejaVu Sans")
+    ax.text(c1_x + c1_w / 2 + 0.010, (top_y + bot_y + bot_h) / 2, "441 zero-hit\ninputs (v3.6)",
+            ha="left", va="center", fontsize=6.5, fontweight="bold", color="#1e3a5f", family="DejaVu Sans")
 
     # Stage 2 boxes
     add_box(
@@ -106,7 +106,7 @@ def render(out_path: Path) -> None:
         "Multi-Hop Pivot Expansion",
         "15,576 mutation slots (3 per neural probe)\n"
         "Reaches +48–59 inputs / seed (30–39 human)\n"
-        "63–71 of 216 human misses across 3 seeds",
+        "66–71 residual human hits across 3 seeds (v3.7/v3.6)",
         fc="#fef3e8", ec="#c2591a",
     )
     # Clean gutter connection from Stage 1 bottom to Stage 2 top
@@ -116,7 +116,7 @@ def render(out_path: Path) -> None:
     ax.plot([c1_x + c1_w + 0.004, gx, gx], [y_from, y_from, y_to], color="#9a3412", lw=1.35, zorder=4)
     add_arrow(ax, gx, y_to, c2_x - 0.005, y_to, color="#9a3412")
     ax.text(
-        gx, (top_y + bot_y + bot_h) / 2, "406 misses\n(216 human)", ha="center", va="center", fontsize=6.1,
+        gx, (top_y + bot_y + bot_h) / 2, "406/409 misses\n(216/217 human)", ha="center", va="center", fontsize=5.8,
         fontweight="bold", color="#9a3412", family="DejaVu Sans",
         bbox=dict(boxstyle="round,pad=0.14", fc="white", ec="none", alpha=0.95), zorder=6,
     )
@@ -134,16 +134,16 @@ def render(out_path: Path) -> None:
     # Stage 3 boxes
     add_box(
         ax, c3_x, top_y, c3_w, top_h,
-        "Online Verification Gate (v3.6)",
+        "Online Verification Gate (v3.6 / v3.7)",
         "Parse, type-check & normalize (excl. source/teachers)\n"
-        "Explicit CanDis v3.6 disagreement (171/187 absorbed)\n"
+        "CanDis disagreement (v3.7 adds RexGen algebra)\n"
         "SAT4J scopes 3–5 + polarity witnesses + Rewarder",
         fc="#f6fbf8", ec="#2b7a4b",
     )
     add_box(
         ax, c3_x, bot_y, c3_w, bot_h,
         "Offline Stress Audit & Law Lifting",
-        "Cardinality stress (8/3, 8/4, 16/4): 121/122 refuted\n"
+        "Cardinality stress (8/3, 8/4, 16/4): 376/377 refuted\n"
         "Z3 FOL (666 study): 404 uncond. + 160 decl.-dep.\n"
         "Anti-unifier: 32 + 4 proved schemas; Lean 4 proofs",
         fc="#eaf6ee", ec="#2b7a4b",

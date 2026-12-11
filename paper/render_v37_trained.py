@@ -257,20 +257,31 @@ def render(study):
         "[Training and evaluation protocol](design.json) · [Reproduce the study](../../../docs/v37-trained-rloo.md)",
     ]
     repeat_rate_tex = [row[-1].replace("%", r"\%") for row in agg]
+    p_rw = paired["rewrites"]
+    p_hu = paired["human_hits"]
+    o_std_rw = transfer["paired"]["rloo-all"]["rewrites"]
+    o_esc_rw = transfer["paired"]["escape-all"]["rewrites"]
     tex = [
-        r"\subsection{Training the policies on CanDis v3.7}",
-        "Both arms started from untuned Qwen3.5-4B and received v3.7 feedback on the same 706 training predicates, with eight draws per update. Evaluation reused the transfer study's inputs, seeds and budgets.",
+        r"\subsection{Retraining on CanDis v3.7}",
+        r"\label{sec:v37-trained}",
+        "To test whether adapting weights directly to CanDis~v3.7 changes residual behavior, we trained both Standard RLOO and Escape RLOO from scratch on the untuned Qwen3.5-4B base using v3.7 verifier feedback across the same 706 training predicates (5,648 completions each; both policies tied at exactly 81 distinct scope-3 training discoveries, while Escape RLOO suppressed 315 of 468 accepted correctness points). Evaluation reused the exact v3.7 CPU handoff, 733-example BM25 bank, seeds 7494--7496, and draw budgets.",
         r"\begin{table}[t]\centering\small",
-        r"\caption{CanDis v3.7 training and search. Post-cardinality rewrites and human coverage on the same residual as Table~\ref{tab:v37matched}.}",
-        r"\label{tab:trainedv37}\begin{tabular}{lrrrr}\toprule",
-        r" & \multicolumn{2}{c}{Surviving rewrites} & \multicolumn{2}{c}{Human inputs} \\",
+        r"\caption{Fresh CanDis~v3.7 training and residual search on the same 409 CPU misses (217 human) as Table~\ref{tab:v37matched}.}",
+        r"\label{tab:trainedv37}",
+        r"\begin{tabular}{@{}lrrrr@{}}\toprule",
+        r" & \multicolumn{2}{c}{Surviving rewrites} & \multicolumn{2}{c}{Human / 217} \\",
+        r"\cmidrule(lr){2-3}\cmidrule(l){4-5}",
         r"Seed & Standard & Escape & Standard & Escape \\ \midrule",
-        *[" & ".join(map(str, row)) + r" \\" for row in seed_table],
+        *[" & ".join(map(str, row)) + r" \\" for row in seed_table[:-1]],
+        r"\midrule",
+        " & ".join(map(str, seed_table[-1])) + r" \\",
         r"\bottomrule\end{tabular}\end{table}",
-        rf"Table~\ref{{tab:trainedv37}} shows an escape-minus-standard mean of {pair_table[0][1]} rewrites (95\% paired parent interval {pair_table[0][2]}) and {pair_table[1][1]} human inputs ({pair_table[1][2]}). "
-        f"Across all seeds, typed neural repeat rates were {repeat_rate_tex[0]} for standard RLOO and {repeat_rate_tex[1]} for escape RLOO.",
+        rf"Table~\ref{{tab:trainedv37}} confirms the null result for Escape RLOO: Escape minus Standard averaged ${p_rw['mean_difference']:+.1f}$ rewrites (95\% parent-cluster CI $[{p_rw['interval95'][0]:+.1f}, {p_rw['interval95'][1]:+.1f}]$) and ${p_hu['mean_difference']:+.1f}$ human inputs ($[{p_hu['interval95'][0]:+.1f}, {p_hu['interval95'][1]:+.1f}]$). "
+        f"Typed neural repeat rates remained steady ({repeat_rate_tex[0]} Standard vs.\\ {repeat_rate_tex[1]} Escape), direct neural discoveries tied exactly across all three seeds ({attribution[0]['model_first']} vs.\\ {attribution[1]['model_first']}; mutation {attribution[0]['mutation_first']} vs.\\ {attribution[1]['mutation_first']}), and pooled residual human coverage again reached \\textbf{{{pool}/217}} (152/303 with CPU), with zero verifier timeouts across all six arms. "
+        f'Larger-scope checks again refuted \\textbf{{all {stress.get("counterexample", 0)} of {stress.get("counterexample", 0)}}} cardinality-bearing spellings ({excluded} normalized pairs, zero inconclusive).',
+        f"Comparing v3.7-trained against v3.6-trained weights on the identical v3.7 search showed no significant shift: ${o_std_rw['mean_difference']:+.1f}$ pairs ($[{o_std_rw['interval95'][0]:+.1f}, {o_std_rw['interval95'][1]:+.1f}]$) for Standard RLOO and ${o_esc_rw['mean_difference']:+.1f}$ pairs ($[{o_esc_rw['interval95'][0]:+.1f}, {o_esc_rw['interval95'][1]:+.1f}]$) for Escape RLOO. "
+        f"Rescoring the exact v3.6 training completions under v3.7 explains why: upgrading the canonicalizer changed only {changed[0]} of 5,648 Standard-RLOO rewards and {changed[1]} of 5,648 Escape-RLOO rewards.",
     ]
-    tex.append(f'Summed over seeds, direct neural discoveries numbered {attribution[0]["model_first"]} versus {attribution[1]["model_first"]} (standard versus escape), and mutation discoveries numbered {attribution[0]["mutation_first"]} versus {attribution[1]["mutation_first"]}.')
     return "\n\n".join(report) + "\n", "\n".join(tex) + "\n"
 
 

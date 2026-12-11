@@ -1,14 +1,18 @@
-\subsection{Training the policies on CanDis v3.7}
-Both arms started from untuned Qwen3.5-4B and received v3.7 feedback on the same 706 training predicates, with eight draws per update. Evaluation reused the transfer study's inputs, seeds and budgets.
+\subsection{Retraining on CanDis v3.7}
+\label{sec:v37-trained}
+To test whether adapting weights directly to CanDis~v3.7 changes residual behavior, we trained both Standard RLOO and Escape RLOO from scratch on the untuned Qwen3.5-4B base using v3.7 verifier feedback across the same 706 training predicates (5,648 completions each; both policies tied at exactly 81 distinct scope-3 training discoveries, while Escape RLOO suppressed 315 of 468 accepted correctness points). Evaluation reused the exact v3.7 CPU handoff, 733-example BM25 bank, seeds 7494--7496, and draw budgets.
 \begin{table}[t]\centering\small
-\caption{CanDis v3.7 training and search. Post-cardinality rewrites and human coverage on the same residual as Table~\ref{tab:v37matched}.}
-\label{tab:trainedv37}\begin{tabular}{lrrrr}\toprule
- & \multicolumn{2}{c}{Surviving rewrites} & \multicolumn{2}{c}{Human inputs} \\
+\caption{Fresh CanDis~v3.7 training and residual search on the same 409 CPU misses (217 human) as Table~\ref{tab:v37matched}.}
+\label{tab:trainedv37}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+ & \multicolumn{2}{c}{Surviving rewrites} & \multicolumn{2}{c}{Human / 217} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
 Seed & Standard & Escape & Standard & Escape \\ \midrule
 7494 & 281 & 308 & 30 & 32 \\
 7495 & 298 & 269 & 34 & 32 \\
 7496 & 274 & 297 & 27 & 28 \\
+\midrule
 Mean & 284.3 & 291.3 & 30.3 & 30.7 \\
 \bottomrule\end{tabular}\end{table}
-Table~\ref{tab:trainedv37} shows an escape-minus-standard mean of +7.0 rewrites (95\% paired parent interval [-37.0, +50.7]) and +0.3 human inputs ([-4.3, +5.3]). Across all seeds, typed neural repeat rates were 38.32\% for standard RLOO and 36.80\% for escape RLOO.
-Summed over seeds, direct neural discoveries numbered 209 versus 209 (standard versus escape), and mutation discoveries numbered 644 versus 665.
+Table~\ref{tab:trainedv37} confirms the null result for Escape RLOO: Escape minus Standard averaged $+7.0$ rewrites (95\% parent-cluster CI $[-37.0, +50.7]$) and $+0.3$ human inputs ($[-4.3, +5.3]$). Typed neural repeat rates remained steady (38.32\% Standard vs.\ 36.80\% Escape), direct neural discoveries tied exactly across all three seeds (209 vs.\ 209; mutation 644 vs.\ 665), and pooled residual human coverage again reached \textbf{66/217} (152/303 with CPU), with zero verifier timeouts across all six arms. Larger-scope checks again refuted \textbf{all 147 of 147} cardinality-bearing spellings (123 normalized pairs, zero inconclusive).
+Comparing v3.7-trained against v3.6-trained weights on the identical v3.7 search showed no significant shift: $+5.0$ pairs ($[-24.7, +35.3]$) for Standard RLOO and $+18.3$ pairs ($[-12.3, +50.7]$) for Escape RLOO. Rescoring the exact v3.6 training completions under v3.7 explains why: upgrading the canonicalizer changed only 1 of 5,648 Standard-RLOO rewards and 5 of 5,648 Escape-RLOO rewards.
