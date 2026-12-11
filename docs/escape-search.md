@@ -84,6 +84,8 @@ Holding both frozen adapters, CPU histories, and exact 12–13 probe allocations
 * **Unsaturated human tail:** Across the three fresh seeds, Standard RLOO reached **63 / 216** human CPU misses in ≥ 1 seed (26 in ≥ 2, 16 in all 3), Escape reached **57 / 216**, and their union reached **71 / 216**—bringing cumulative human coverage with CPU (87) to **150–158 / 303**.
 * **99.2% cardinality false-positive rate:** Larger-scope checks refuted **121 of 122** cardinality-bearing credited spellings across the six fresh runs (100 distinct normalized pairs across 7 inputs; only 1 cleared all three bounds).
 
+* **CanDis v3.7 rebase (RexGen relational-algebra quotient):** Upgrading to CanDis v3.7 (`f80b6012`) absorbed 47/1,100 CPU pairs but only 35/1,128 (3.1%) surviving v3.6 neural-residual pairs, leaving 96.9% intact and confirming the null result for Escape RLOO across both fixed-adapter transfer (`−6.3` pairs, `108/108` `#` refuted) and fresh v3.7 retraining (`+7.0` pairs, `147/147` `#` refuted, **66 / 217** pooled residual human = **152 / 303** with CPU). See [v37-replication.md](v37-replication.md) and [v37-trained-rloo.md](v37-trained-rloo.md).
+
 ---
 
 ## 4. Reproduce the Offline & Native Escape Audits

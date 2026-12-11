@@ -31,6 +31,8 @@ scripts/verifier_smoke.sh
 | Normalizer provider (hybrid runs) | `rl/equality_explorer/normalizer_runtime.py` |
 | Fresh build receipt | `build/verifier/build.json` |
 
+> **CanDis v3.7 coexisting build:** For the upgraded **ACGN/CanDis v3.7** verifier (`f80b6012`, adding Lean-proved, guarded generalizations of the RexGen ABZ'18 relational-algebra rewrite catalog under `.deps/acgn-v3.7` and `build/v3.7/`), see [v37-replication.md](v37-replication.md) and [`deps/acgn-v3.7.json`](../deps/acgn-v3.7.json).
+
 > **Historical note:** The pre-v3.6 Qwen experiments archived under `evidence/historical/` used ACGN commit `9551f35d0f011ef1ac2c6382eaf32574d1322ff8` ([docs/results.md](results.md)). Compare historical and v3.6 series separately.
 
 ## What the Smoke Test Checks

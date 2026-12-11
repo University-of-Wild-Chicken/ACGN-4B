@@ -1,10 +1,21 @@
-# Training both RLOO policies on CanDis v3.7
+# Training Both RLOO Policies on CanDis v3.7
 
-The [registration](../evidence/v3.7/trained-multiseed/training/registration.json) binds the original training schedule, base snapshot, training implementation and frozen v3.7 verifier. Both policies start with seed 7493 and newly initialized rank-16 LoRA factors over the same 4-bit NF4 Qwen3.5-4B base. In each arm all 128 LoRA B matrices are zero before optimization. Each of the 706 distinct training inputs produces one eight-completion group and one optimizer step. The inputs include 279 human Alloy4Fun predicates and 427 generated predicates. The held-out search begins after both policies are fixed.
+[← Documentation Index](README.md) · [End-to-End v3.7 Retraining & Evaluation](v37-trained-rloo.md)
 
-## Run on a new workstation
+This guide documents how both **Standard RLOO** (`rloo-all`) and **Escape RLOO** (`escape-all`) are trained from scratch on the untuned `Qwen3.5-4B` snapshot using live **CanDis v3.7** (`f80b6012`) verifier feedback.
 
-Use the GPU environment in [the model replication guide](replication.md) and the native toolchain in [the v3.7 build instructions](v37-replication.md). Set `BASE` to the pinned Qwen3.5-4B snapshot, `WORK` to a fresh writable working directory, and `STUDY` to a fresh evidence directory. The trainer verifies all base-model files. It rechecks the held-out split, deterministic per-input seeds, and every source/teacher exclusion key under the v3.7 normalizer. The reward checker alone receives the source/teacher digest sets. The model receives the masked source and its declarations.
+The [training registration](../evidence/v3.7/trained-multiseed/training/registration.json) pins the 706-input training schedule (279 human Alloy4Fun, 427 synthetic), base model snapshot, QLoRA trainer, and frozen CanDis v3.7 verifier. Both arms start from seed `7493` with newly initialized rank-16 LoRA adapters over the identical 4-bit NF4 `Qwen3.5-4B` base (all 128 LoRA `B` matrices identically zero before step 1). Each of the 706 distinct training predicates generates an eight-completion group and executes one optimizer update (5,648 sampled completions per arm). Held-out search begins only after both adapters are sealed.
+
+## Archived v3.7 Training Summary
+
+| Training Arm | Updates | Completions | Typed | Verifier-Accepted | Awarded Correctness | Scope-3 Discoveries | Adapter SHA-256 Prefix |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| Standard RLOO (`rloo-all`) | 706 | 5,648 | 4,135 | 621 | 621 | **81** | `31d703ffa1643e93` |
+| Escape RLOO (`escape-all`) | 706 | 5,648 | 4,129 | 468 | 153 | **81** | `2da4bdce71f0ab1a` |
+
+## Run on a New Workstation
+
+Set up the GPU environment via [replication.md](replication.md) and build the CanDis v3.7 native verifier via [v37-replication.md](v37-replication.md). Set `BASE` to the pinned `Qwen3.5-4B` snapshot, `WORK` to a fresh scratch directory, and `STUDY` to a fresh evidence directory:
 
 ```bash
 export PYTHONPATH="$PWD:$PWD/scripts"
@@ -17,8 +28,13 @@ python scripts/v37_train.py escape-all --base "$BASE" --work "$WORK" --study "$S
 python scripts/v37_training_receipts.py --study "$STUDY" --write
 ```
 
-The implementation uses direct QLoRA RLVR, AdamW at `1e-6`, temperature `0.8`, a maximum of 96 completion tokens, and exact forward KL with coefficient `0.02` to the adapter-disabled base. Every group uses the same permutation-symmetric credit and leave-one-out advantage calculation in both arms. The standard arm awards correctness for strict verified equivalence. The escape arm awards correctness only if the verification records an explicit CanDis mismatch. Syntax, typed recurrence penalties and first-time normalized nonteacher novelty use the same rules in both arms.
+Before training begins, `v37_train.py` verifies every base-model weight digest, rechecks the train/eval split and deterministic per-input seeds, and recomputes every source and teacher exclusion key under the CanDis v3.7 normalizer. Only the reward checker receives source/teacher digest sets; the policy observes solely the masked declarations and source predicate.
 
-Each completed arm publishes an adapter, full compressed training ledger, report, and SHA-256 manifest under `$STUDY/training/<arm>/`. `report.json` records the initial tensor fingerprint, base revision, native build, reward policy, ordered input hash, trained weight hash, and number of nonzero-gradient steps. A checkpoint saved every 16 groups contains the trainable state, optimizer, adaptive penalty scale and ledger offset. For an interrupted run, use the same arm, paths and command with `--resume`. If training finished and only archiving was interrupted, `--seal-only` revalidates the completed raw run.
+## Objective, Checkpointing & Trajectory Diagnostics
 
-The [paired checkpoint receipt](../evidence/v3.7/trained-multiseed/training/checkpoints.json) documents where each measured sample trajectory diverged from its historical v3.6-trained counterpart. The numerical training trajectory can diverge even with equal sampled tokens and equal rewards at a given update.
+* **RLVR hyperparameters:** Direct rank-16 NF4 QLoRA, AdamW (`lr = 1e-6`), temperature `0.8`, max 96 completion tokens, and exact forward KL penalty (`β = 0.02`) to the adapter-disabled base. Both arms share the exact permutation-symmetric group credit and leave-one-out (RLOO) advantage calculation:
+  * **Standard RLOO (`rloo-all`):** Awards `+1.0` correctness credit for any strict verifier-accepted equivalent.
+  * **Escape RLOO (`escape-all`):** Awards `+1.0` correctness credit **only** when verification records an explicit CanDis v3.7 mismatch.
+  * Syntax (`+0.1` / `-1.0`), adaptive typed-repeat penalties, and first-time normalized nonteacher novelty (`+2.0`) remain identical across arms.
+* **Published outputs & resumption:** Each arm seals its adapter weights, compressed full training ledger (`training.jsonl.gz`), `report.json` (recording initial tensor fingerprint, base revision, native build, reward policy, ordered input hash, final adapter hash, and nonzero-gradient step count), and `SHA256SUMS` under `$STUDY/training/<arm>/`. Checkpoints saved every 16 groups store trainable weights, optimizer state, adaptive penalty scale, and ledger offset. Pass `--resume` with the same command to continue an interrupted run, or `--seal-only` if training completed and only archiving was interrupted.
+* **v3.6 vs. v3.7 trajectory divergence:** The [paired checkpoint receipt](../evidence/v3.7/trained-multiseed/training/checkpoints.json) records where each measured training trajectory diverged from its v3.6-trained counterpart (noting that independent runs can diverge numerically even when sampled tokens and rewards match at an update).
