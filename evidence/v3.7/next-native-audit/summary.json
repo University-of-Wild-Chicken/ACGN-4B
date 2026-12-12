@@ -1,0 +1,35 @@
+{
+  "human_neural": 181,
+  "human_reached": 71,
+  "human_unreached": 146,
+  "neural": 311,
+  "pooled": {
+    "counterexample": 133,
+    "outside_selection": 1416
+  },
+  "run_support": {
+    "1": 633,
+    "10": 14,
+    "11": 4,
+    "12": 25,
+    "2": 393,
+    "3": 122,
+    "4": 138,
+    "5": 28,
+    "6": 24,
+    "7": 11,
+    "8": 14,
+    "9": 10
+  },
+  "search_seed_support": {
+    "1": 1219,
+    "2": 120,
+    "3": 77
+  },
+  "surface_checks": 1780,
+  "surface_status": {
+    "counterexample": 180,
+    "outside_selection": 1600
+  },
+  "survivors": 1416
+}

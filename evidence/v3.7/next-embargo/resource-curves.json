@@ -1,0 +1,14 @@
+[
+  {
+    "cuda_s": 0,
+    "inputs": 0,
+    "sat_calls": 0,
+    "wall_s": 0
+  },
+  {
+    "cuda_s": 0,
+    "inputs": 3568,
+    "sat_calls": 6418,
+    "wall_s": 15.325246446000165
+  }
+]

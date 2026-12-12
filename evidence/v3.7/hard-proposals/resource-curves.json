@@ -1,0 +1,2306 @@
+[
+  {
+    "cuda_stream_s": 5.8576025390625,
+    "draws": 8,
+    "sat_calls": 0,
+    "wall_s": 14.97297808499934
+  },
+  {
+    "cuda_stream_s": 8.31795751953125,
+    "draws": 16,
+    "sat_calls": 0,
+    "wall_s": 17.433911944999636
+  },
+  {
+    "cuda_stream_s": 11.07639282226562,
+    "draws": 24,
+    "sat_calls": 0,
+    "wall_s": 20.19297462599934
+  },
+  {
+    "cuda_stream_s": 13.797887451171876,
+    "draws": 32,
+    "sat_calls": 0,
+    "wall_s": 22.915382590999798
+  },
+  {
+    "cuda_stream_s": 17.241133789062502,
+    "draws": 40,
+    "sat_calls": 0,
+    "wall_s": 26.359459683999376
+  },
+  {
+    "cuda_stream_s": 19.867472656250015,
+    "draws": 48,
+    "sat_calls": 0,
+    "wall_s": 28.986827364999044
+  },
+  {
+    "cuda_stream_s": 22.59006909179689,
+    "draws": 56,
+    "sat_calls": 0,
+    "wall_s": 31.71065977499893
+  },
+  {
+    "cuda_stream_s": 25.022663085937523,
+    "draws": 64,
+    "sat_calls": 0,
+    "wall_s": 34.14429882100012
+  },
+  {
+    "cuda_stream_s": 28.06856713867191,
+    "draws": 72,
+    "sat_calls": 0,
+    "wall_s": 37.28926891300034
+  },
+  {
+    "cuda_stream_s": 31.02427050781253,
+    "draws": 80,
+    "sat_calls": 0,
+    "wall_s": 40.24599529099942
+  },
+  {
+    "cuda_stream_s": 34.448225585937536,
+    "draws": 88,
+    "sat_calls": 0,
+    "wall_s": 43.67075533499883
+  },
+  {
+    "cuda_stream_s": 38.403415283203145,
+    "draws": 96,
+    "sat_calls": 0,
+    "wall_s": 47.6268148629988
+  },
+  {
+    "cuda_stream_s": 42.25538745117191,
+    "draws": 104,
+    "sat_calls": 0,
+    "wall_s": 51.479986407999604
+  },
+  {
+    "cuda_stream_s": 45.72967407226568,
+    "draws": 112,
+    "sat_calls": 0,
+    "wall_s": 54.955251965999196
+  },
+  {
+    "cuda_stream_s": 49.64526684570316,
+    "draws": 120,
+    "sat_calls": 0,
+    "wall_s": 58.871962633000294
+  },
+  {
+    "cuda_stream_s": 53.6712927246094,
+    "draws": 128,
+    "sat_calls": 0,
+    "wall_s": 62.89942061199872
+  },
+  {
+    "cuda_stream_s": 57.86326245117189,
+    "draws": 136,
+    "sat_calls": 0,
+    "wall_s": 67.18017938999947
+  },
+  {
+    "cuda_stream_s": 60.7375517578125,
+    "draws": 144,
+    "sat_calls": 0,
+    "wall_s": 70.05517887099995
+  },
+  {
+    "cuda_stream_s": 63.18916210937502,
+    "draws": 152,
+    "sat_calls": 0,
+    "wall_s": 72.50782878899918
+  },
+  {
+    "cuda_stream_s": 66.16253955078125,
+    "draws": 160,
+    "sat_calls": 0,
+    "wall_s": 75.48200751999866
+  },
+  {
+    "cuda_stream_s": 69.03666894531247,
+    "draws": 168,
+    "sat_calls": 0,
+    "wall_s": 78.35701301500012
+  },
+  {
+    "cuda_stream_s": 73.21909326171871,
+    "draws": 176,
+    "sat_calls": 0,
+    "wall_s": 82.54040540599999
+  },
+  {
+    "cuda_stream_s": 76.73279345703119,
+    "draws": 184,
+    "sat_calls": 0,
+    "wall_s": 86.05559199500021
+  },
+  {
+    "cuda_stream_s": 79.35209301757808,
+    "draws": 192,
+    "sat_calls": 0,
+    "wall_s": 88.67599543899996
+  },
+  {
+    "cuda_stream_s": 83.51465161132805,
+    "draws": 200,
+    "sat_calls": 0,
+    "wall_s": 92.93196330799947
+  },
+  {
+    "cuda_stream_s": 87.45329174804678,
+    "draws": 208,
+    "sat_calls": 0,
+    "wall_s": 96.87167219599905
+  },
+  {
+    "cuda_stream_s": 90.40672558593744,
+    "draws": 216,
+    "sat_calls": 0,
+    "wall_s": 99.8258621419991
+  },
+  {
+    "cuda_stream_s": 94.42830737304686,
+    "draws": 224,
+    "sat_calls": 0,
+    "wall_s": 103.84832261100019
+  },
+  {
+    "cuda_stream_s": 98.43034082031247,
+    "draws": 232,
+    "sat_calls": 0,
+    "wall_s": 107.85163620799904
+  },
+  {
+    "cuda_stream_s": 102.46155883789058,
+    "draws": 240,
+    "sat_calls": 0,
+    "wall_s": 111.88389364499926
+  },
+  {
+    "cuda_stream_s": 106.56154614257807,
+    "draws": 248,
+    "sat_calls": 0,
+    "wall_s": 115.98504258399953
+  },
+  {
+    "cuda_stream_s": 110.6493144531249,
+    "draws": 256,
+    "sat_calls": 0,
+    "wall_s": 120.0743322950002
+  },
+  {
+    "cuda_stream_s": 113.98065405273425,
+    "draws": 264,
+    "sat_calls": 0,
+    "wall_s": 123.4846910870001
+  },
+  {
+    "cuda_stream_s": 117.92400170898426,
+    "draws": 272,
+    "sat_calls": 0,
+    "wall_s": 127.42876411199904
+  },
+  {
+    "cuda_stream_s": 120.98294628906237,
+    "draws": 280,
+    "sat_calls": 0,
+    "wall_s": 130.48888911599897
+  },
+  {
+    "cuda_stream_s": 124.80156445312488,
+    "draws": 288,
+    "sat_calls": 0,
+    "wall_s": 134.30839527900025
+  },
+  {
+    "cuda_stream_s": 127.85172680664047,
+    "draws": 296,
+    "sat_calls": 0,
+    "wall_s": 137.35946093799976
+  },
+  {
+    "cuda_stream_s": 131.770430908203,
+    "draws": 304,
+    "sat_calls": 0,
+    "wall_s": 141.27944038799978
+  },
+  {
+    "cuda_stream_s": 134.3873491210936,
+    "draws": 312,
+    "sat_calls": 0,
+    "wall_s": 143.89756286400007
+  },
+  {
+    "cuda_stream_s": 138.382745361328,
+    "draws": 320,
+    "sat_calls": 0,
+    "wall_s": 147.89409700000033
+  },
+  {
+    "cuda_stream_s": 142.14379443359368,
+    "draws": 328,
+    "sat_calls": 0,
+    "wall_s": 151.73727964499994
+  },
+  {
+    "cuda_stream_s": 145.35469189453121,
+    "draws": 336,
+    "sat_calls": 0,
+    "wall_s": 154.94889947299998
+  },
+  {
+    "cuda_stream_s": 148.53163305664063,
+    "draws": 344,
+    "sat_calls": 0,
+    "wall_s": 158.12664697000037
+  },
+  {
+    "cuda_stream_s": 152.29394995117192,
+    "draws": 352,
+    "sat_calls": 0,
+    "wall_s": 161.8901647549992
+  },
+  {
+    "cuda_stream_s": 156.05491601562514,
+    "draws": 360,
+    "sat_calls": 0,
+    "wall_s": 165.6521419519995
+  },
+  {
+    "cuda_stream_s": 159.83286645507835,
+    "draws": 368,
+    "sat_calls": 0,
+    "wall_s": 169.43124482699932
+  },
+  {
+    "cuda_stream_s": 163.1491391601564,
+    "draws": 376,
+    "sat_calls": 0,
+    "wall_s": 172.74915118599893
+  },
+  {
+    "cuda_stream_s": 166.97072802734394,
+    "draws": 384,
+    "sat_calls": 0,
+    "wall_s": 176.57208234999962
+  },
+  {
+    "cuda_stream_s": 169.8901728515627,
+    "draws": 392,
+    "sat_calls": 0,
+    "wall_s": 179.57730144499874
+  },
+  {
+    "cuda_stream_s": 173.16834423828138,
+    "draws": 400,
+    "sat_calls": 0,
+    "wall_s": 182.85653675699905
+  },
+  {
+    "cuda_stream_s": 176.05160229492205,
+    "draws": 408,
+    "sat_calls": 0,
+    "wall_s": 185.7405176029988
+  },
+  {
+    "cuda_stream_s": 178.76910498046888,
+    "draws": 416,
+    "sat_calls": 0,
+    "wall_s": 188.45883561200026
+  },
+  {
+    "cuda_stream_s": 182.31699731445335,
+    "draws": 424,
+    "sat_calls": 0,
+    "wall_s": 192.00792458700016
+  },
+  {
+    "cuda_stream_s": 185.08586767578137,
+    "draws": 432,
+    "sat_calls": 0,
+    "wall_s": 194.77779885499876
+  },
+  {
+    "cuda_stream_s": 187.7613745117189,
+    "draws": 440,
+    "sat_calls": 0,
+    "wall_s": 197.4544757629992
+  },
+  {
+    "cuda_stream_s": 190.5735954589845,
+    "draws": 448,
+    "sat_calls": 0,
+    "wall_s": 200.26818901299885
+  },
+  {
+    "cuda_stream_s": 192.95645434570335,
+    "draws": 456,
+    "sat_calls": 0,
+    "wall_s": 202.7378283300004
+  },
+  {
+    "cuda_stream_s": 196.00519287109407,
+    "draws": 464,
+    "sat_calls": 0,
+    "wall_s": 205.78726087699943
+  },
+  {
+    "cuda_stream_s": 198.41931127929726,
+    "draws": 472,
+    "sat_calls": 0,
+    "wall_s": 208.20237923199966
+  },
+  {
+    "cuda_stream_s": 201.55553100585982,
+    "draws": 480,
+    "sat_calls": 0,
+    "wall_s": 211.3393332229989
+  },
+  {
+    "cuda_stream_s": 204.32721020507867,
+    "draws": 488,
+    "sat_calls": 0,
+    "wall_s": 214.11185254299926
+  },
+  {
+    "cuda_stream_s": 207.82942993164122,
+    "draws": 496,
+    "sat_calls": 0,
+    "wall_s": 217.61545329900036
+  },
+  {
+    "cuda_stream_s": 210.88936499023495,
+    "draws": 504,
+    "sat_calls": 0,
+    "wall_s": 220.6763791960002
+  },
+  {
+    "cuda_stream_s": 213.86983203125052,
+    "draws": 512,
+    "sat_calls": 0,
+    "wall_s": 223.65796734600008
+  },
+  {
+    "cuda_stream_s": 216.18507812500044,
+    "draws": 520,
+    "sat_calls": 0,
+    "wall_s": 226.05308703599985
+  },
+  {
+    "cuda_stream_s": 219.20513500976605,
+    "draws": 528,
+    "sat_calls": 0,
+    "wall_s": 229.07415119899997
+  },
+  {
+    "cuda_stream_s": 221.91064550781286,
+    "draws": 536,
+    "sat_calls": 0,
+    "wall_s": 231.78035172599994
+  },
+  {
+    "cuda_stream_s": 224.79991845703168,
+    "draws": 544,
+    "sat_calls": 0,
+    "wall_s": 234.67036435599948
+  },
+  {
+    "cuda_stream_s": 228.29393847656294,
+    "draws": 552,
+    "sat_calls": 0,
+    "wall_s": 238.16550972199911
+  },
+  {
+    "cuda_stream_s": 231.99901538085984,
+    "draws": 560,
+    "sat_calls": 0,
+    "wall_s": 241.87152081599925
+  },
+  {
+    "cuda_stream_s": 235.14625488281305,
+    "draws": 568,
+    "sat_calls": 0,
+    "wall_s": 245.01981671300018
+  },
+  {
+    "cuda_stream_s": 237.4273254394536,
+    "draws": 576,
+    "sat_calls": 0,
+    "wall_s": 247.30221450600038
+  },
+  {
+    "cuda_stream_s": 241.06098095703166,
+    "draws": 584,
+    "sat_calls": 0,
+    "wall_s": 251.02285945199947
+  },
+  {
+    "cuda_stream_s": 244.7060124511722,
+    "draws": 592,
+    "sat_calls": 0,
+    "wall_s": 254.66864557499866
+  },
+  {
+    "cuda_stream_s": 248.6228310546878,
+    "draws": 600,
+    "sat_calls": 0,
+    "wall_s": 258.58657658799893
+  },
+  {
+    "cuda_stream_s": 252.3681408691409,
+    "draws": 608,
+    "sat_calls": 0,
+    "wall_s": 262.33275469599903
+  },
+  {
+    "cuda_stream_s": 256.0383952636721,
+    "draws": 616,
+    "sat_calls": 0,
+    "wall_s": 266.0040483519988
+  },
+  {
+    "cuda_stream_s": 258.87499560546894,
+    "draws": 624,
+    "sat_calls": 0,
+    "wall_s": 268.84218226699886
+  },
+  {
+    "cuda_stream_s": 262.278077636719,
+    "draws": 632,
+    "sat_calls": 0,
+    "wall_s": 272.2465648819998
+  },
+  {
+    "cuda_stream_s": 266.33290795898483,
+    "draws": 640,
+    "sat_calls": 0,
+    "wall_s": 276.3027414749995
+  },
+  {
+    "cuda_stream_s": 269.0926013183598,
+    "draws": 648,
+    "sat_calls": 0,
+    "wall_s": 279.1565439999995
+  },
+  {
+    "cuda_stream_s": 271.89268115234427,
+    "draws": 656,
+    "sat_calls": 0,
+    "wall_s": 281.9573152939993
+  },
+  {
+    "cuda_stream_s": 274.7042521972662,
+    "draws": 664,
+    "sat_calls": 0,
+    "wall_s": 284.7695956970001
+  },
+  {
+    "cuda_stream_s": 277.38600830078167,
+    "draws": 672,
+    "sat_calls": 0,
+    "wall_s": 287.45259412999985
+  },
+  {
+    "cuda_stream_s": 279.98016699218806,
+    "draws": 680,
+    "sat_calls": 0,
+    "wall_s": 290.04759533499964
+  },
+  {
+    "cuda_stream_s": 282.4151577148441,
+    "draws": 688,
+    "sat_calls": 0,
+    "wall_s": 292.4835226409996
+  },
+  {
+    "cuda_stream_s": 285.09080151367243,
+    "draws": 696,
+    "sat_calls": 0,
+    "wall_s": 295.1604475690001
+  },
+  {
+    "cuda_stream_s": 287.6818967285162,
+    "draws": 704,
+    "sat_calls": 0,
+    "wall_s": 297.7526498269999
+  },
+  {
+    "cuda_stream_s": 291.43442919921927,
+    "draws": 712,
+    "sat_calls": 0,
+    "wall_s": 301.6068179769991
+  },
+  {
+    "cuda_stream_s": 294.81368701171914,
+    "draws": 720,
+    "sat_calls": 0,
+    "wall_s": 304.9871224139988
+  },
+  {
+    "cuda_stream_s": 298.36628027343795,
+    "draws": 728,
+    "sat_calls": 0,
+    "wall_s": 308.5404946569997
+  },
+  {
+    "cuda_stream_s": 301.9867365722662,
+    "draws": 736,
+    "sat_calls": 0,
+    "wall_s": 312.1618047789998
+  },
+  {
+    "cuda_stream_s": 305.39329296875076,
+    "draws": 744,
+    "sat_calls": 0,
+    "wall_s": 315.56929589100037
+  },
+  {
+    "cuda_stream_s": 309.49010107421964,
+    "draws": 752,
+    "sat_calls": 0,
+    "wall_s": 319.66743023100025
+  },
+  {
+    "cuda_stream_s": 313.5504528808601,
+    "draws": 760,
+    "sat_calls": 0,
+    "wall_s": 323.7288996339994
+  },
+  {
+    "cuda_stream_s": 317.8344279785165,
+    "draws": 768,
+    "sat_calls": 0,
+    "wall_s": 328.01443696800015
+  },
+  {
+    "cuda_stream_s": 320.7099008789073,
+    "draws": 776,
+    "sat_calls": 0,
+    "wall_s": 330.9825144919996
+  },
+  {
+    "cuda_stream_s": 324.6161000976572,
+    "draws": 784,
+    "sat_calls": 0,
+    "wall_s": 334.88943508599914
+  },
+  {
+    "cuda_stream_s": 327.4368068847666,
+    "draws": 792,
+    "sat_calls": 0,
+    "wall_s": 337.71086524599923
+  },
+  {
+    "cuda_stream_s": 331.43285131836046,
+    "draws": 800,
+    "sat_calls": 0,
+    "wall_s": 341.70802517599986
+  },
+  {
+    "cuda_stream_s": 334.4049455566419,
+    "draws": 808,
+    "sat_calls": 0,
+    "wall_s": 344.6809529210004
+  },
+  {
+    "cuda_stream_s": 338.3049140625012,
+    "draws": 816,
+    "sat_calls": 0,
+    "wall_s": 348.581898946999
+  },
+  {
+    "cuda_stream_s": 342.36021948242296,
+    "draws": 824,
+    "sat_calls": 0,
+    "wall_s": 352.63862757399875
+  },
+  {
+    "cuda_stream_s": 345.1119621582043,
+    "draws": 832,
+    "sat_calls": 0,
+    "wall_s": 355.3913797289988
+  },
+  {
+    "cuda_stream_s": 348.81582519531366,
+    "draws": 840,
+    "sat_calls": 0,
+    "wall_s": 359.18662009199943
+  },
+  {
+    "cuda_stream_s": 352.6116069335949,
+    "draws": 848,
+    "sat_calls": 0,
+    "wall_s": 362.98347688099966
+  },
+  {
+    "cuda_stream_s": 356.4162224121105,
+    "draws": 856,
+    "sat_calls": 0,
+    "wall_s": 366.7888776159998
+  },
+  {
+    "cuda_stream_s": 360.1868781738294,
+    "draws": 864,
+    "sat_calls": 0,
+    "wall_s": 370.56046520999917
+  },
+  {
+    "cuda_stream_s": 363.971520263673,
+    "draws": 872,
+    "sat_calls": 0,
+    "wall_s": 374.3464114170001
+  },
+  {
+    "cuda_stream_s": 367.80987524414195,
+    "draws": 880,
+    "sat_calls": 0,
+    "wall_s": 378.1858925839988
+  },
+  {
+    "cuda_stream_s": 371.60747900390743,
+    "draws": 888,
+    "sat_calls": 0,
+    "wall_s": 381.98467827199966
+  },
+  {
+    "cuda_stream_s": 375.38963134765754,
+    "draws": 896,
+    "sat_calls": 0,
+    "wall_s": 385.7684461009994
+  },
+  {
+    "cuda_stream_s": 377.9125178222671,
+    "draws": 904,
+    "sat_calls": 0,
+    "wall_s": 388.37519764699937
+  },
+  {
+    "cuda_stream_s": 380.35415747070465,
+    "draws": 912,
+    "sat_calls": 0,
+    "wall_s": 390.8175610979997
+  },
+  {
+    "cuda_stream_s": 383.8165971679705,
+    "draws": 920,
+    "sat_calls": 0,
+    "wall_s": 394.28103715199904
+  },
+  {
+    "cuda_stream_s": 387.2373308105484,
+    "draws": 928,
+    "sat_calls": 0,
+    "wall_s": 397.70251780499893
+  },
+  {
+    "cuda_stream_s": 390.5452653808611,
+    "draws": 936,
+    "sat_calls": 0,
+    "wall_s": 401.0113316299994
+  },
+  {
+    "cuda_stream_s": 394.1603330078142,
+    "draws": 944,
+    "sat_calls": 0,
+    "wall_s": 404.62767652099865
+  },
+  {
+    "cuda_stream_s": 397.76410253906397,
+    "draws": 952,
+    "sat_calls": 0,
+    "wall_s": 408.2325801070001
+  },
+  {
+    "cuda_stream_s": 401.41939648437665,
+    "draws": 960,
+    "sat_calls": 0,
+    "wall_s": 411.88901430999977
+  },
+  {
+    "cuda_stream_s": 403.8542272949235,
+    "draws": 968,
+    "sat_calls": 0,
+    "wall_s": 414.40737238099973
+  },
+  {
+    "cuda_stream_s": 407.64448559570474,
+    "draws": 976,
+    "sat_calls": 0,
+    "wall_s": 418.198307699
+  },
+  {
+    "cuda_stream_s": 410.4201445312515,
+    "draws": 984,
+    "sat_calls": 0,
+    "wall_s": 420.9746906469991
+  },
+  {
+    "cuda_stream_s": 412.8411206054702,
+    "draws": 992,
+    "sat_calls": 0,
+    "wall_s": 423.3969358809991
+  },
+  {
+    "cuda_stream_s": 415.17259106445454,
+    "draws": 1000,
+    "sat_calls": 0,
+    "wall_s": 425.72927614499895
+  },
+  {
+    "cuda_stream_s": 418.8340227050794,
+    "draws": 1008,
+    "sat_calls": 0,
+    "wall_s": 429.3917140169997
+  },
+  {
+    "cuda_stream_s": 421.25125317382935,
+    "draws": 1016,
+    "sat_calls": 0,
+    "wall_s": 431.80996097299976
+  },
+  {
+    "cuda_stream_s": 423.6021025390637,
+    "draws": 1024,
+    "sat_calls": 0,
+    "wall_s": 434.16220871599944
+  },
+  {
+    "cuda_stream_s": 426.207511718751,
+    "draws": 1032,
+    "sat_calls": 0,
+    "wall_s": 436.76849686399873
+  },
+  {
+    "cuda_stream_s": 428.7922165527352,
+    "draws": 1040,
+    "sat_calls": 0,
+    "wall_s": 439.3538172259996
+  },
+  {
+    "cuda_stream_s": 431.3821936035165,
+    "draws": 1048,
+    "sat_calls": 0,
+    "wall_s": 441.9447917439993
+  },
+  {
+    "cuda_stream_s": 433.76882739257917,
+    "draws": 1056,
+    "sat_calls": 0,
+    "wall_s": 444.3322138980002
+  },
+  {
+    "cuda_stream_s": 436.14321948242286,
+    "draws": 1064,
+    "sat_calls": 0,
+    "wall_s": 446.707432231
+  },
+  {
+    "cuda_stream_s": 438.53782983398514,
+    "draws": 1072,
+    "sat_calls": 0,
+    "wall_s": 449.1032150049996
+  },
+  {
+    "cuda_stream_s": 440.86440576171935,
+    "draws": 1080,
+    "sat_calls": 0,
+    "wall_s": 451.4307371039995
+  },
+  {
+    "cuda_stream_s": 443.34360839843794,
+    "draws": 1088,
+    "sat_calls": 0,
+    "wall_s": 453.91097122300016
+  },
+  {
+    "cuda_stream_s": 446.6101538085941,
+    "draws": 1096,
+    "sat_calls": 0,
+    "wall_s": 457.17835796799955
+  },
+  {
+    "cuda_stream_s": 449.8760913085939,
+    "draws": 1104,
+    "sat_calls": 0,
+    "wall_s": 460.44501852899884
+  },
+  {
+    "cuda_stream_s": 453.15588964843755,
+    "draws": 1112,
+    "sat_calls": 0,
+    "wall_s": 463.7256967029989
+  },
+  {
+    "cuda_stream_s": 456.4263940429687,
+    "draws": 1120,
+    "sat_calls": 0,
+    "wall_s": 466.9974071409997
+  },
+  {
+    "cuda_stream_s": 459.69580834960925,
+    "draws": 1128,
+    "sat_calls": 0,
+    "wall_s": 470.26784167999904
+  },
+  {
+    "cuda_stream_s": 462.9824541015623,
+    "draws": 1136,
+    "sat_calls": 0,
+    "wall_s": 473.5556182709988
+  },
+  {
+    "cuda_stream_s": 466.2690322265621,
+    "draws": 1144,
+    "sat_calls": 0,
+    "wall_s": 476.8436817519996
+  },
+  {
+    "cuda_stream_s": 469.3166586914058,
+    "draws": 1152,
+    "sat_calls": 0,
+    "wall_s": 479.89258895499916
+  },
+  {
+    "cuda_stream_s": 471.92503466796825,
+    "draws": 1160,
+    "sat_calls": 0,
+    "wall_s": 482.5014912869992
+  },
+  {
+    "cuda_stream_s": 474.3107973632809,
+    "draws": 1168,
+    "sat_calls": 0,
+    "wall_s": 484.88831608599867
+  },
+  {
+    "cuda_stream_s": 476.8916962890621,
+    "draws": 1176,
+    "sat_calls": 0,
+    "wall_s": 487.4699128889988
+  },
+  {
+    "cuda_stream_s": 480.25256738281223,
+    "draws": 1184,
+    "sat_calls": 0,
+    "wall_s": 490.83160661500006
+  },
+  {
+    "cuda_stream_s": 482.58137744140595,
+    "draws": 1192,
+    "sat_calls": 0,
+    "wall_s": 493.16130000799967
+  },
+  {
+    "cuda_stream_s": 485.94393115234334,
+    "draws": 1200,
+    "sat_calls": 0,
+    "wall_s": 496.52507333599897
+  },
+  {
+    "cuda_stream_s": 489.30421630859337,
+    "draws": 1208,
+    "sat_calls": 0,
+    "wall_s": 499.8864245189998
+  },
+  {
+    "cuda_stream_s": 492.6628610839839,
+    "draws": 1216,
+    "sat_calls": 0,
+    "wall_s": 503.24621204199866
+  },
+  {
+    "cuda_stream_s": 495.9948088378901,
+    "draws": 1224,
+    "sat_calls": 0,
+    "wall_s": 506.57893666400014
+  },
+  {
+    "cuda_stream_s": 499.44580371093707,
+    "draws": 1232,
+    "sat_calls": 0,
+    "wall_s": 510.0306451609995
+  },
+  {
+    "cuda_stream_s": 502.7923647460934,
+    "draws": 1240,
+    "sat_calls": 0,
+    "wall_s": 513.3780270890002
+  },
+  {
+    "cuda_stream_s": 506.2248933105466,
+    "draws": 1248,
+    "sat_calls": 0,
+    "wall_s": 516.8118109139996
+  },
+  {
+    "cuda_stream_s": 509.5894838867184,
+    "draws": 1256,
+    "sat_calls": 0,
+    "wall_s": 520.1774363789991
+  },
+  {
+    "cuda_stream_s": 513.0005434570307,
+    "draws": 1264,
+    "sat_calls": 0,
+    "wall_s": 523.5896161299988
+  },
+  {
+    "cuda_stream_s": 516.3932280273434,
+    "draws": 1272,
+    "sat_calls": 0,
+    "wall_s": 526.9838794379993
+  },
+  {
+    "cuda_stream_s": 519.7890866699213,
+    "draws": 1280,
+    "sat_calls": 0,
+    "wall_s": 530.3810685289991
+  },
+  {
+    "cuda_stream_s": 522.7385771484373,
+    "draws": 1288,
+    "sat_calls": 0,
+    "wall_s": 533.3310829499987
+  },
+  {
+    "cuda_stream_s": 526.1388054199219,
+    "draws": 1296,
+    "sat_calls": 0,
+    "wall_s": 536.7322913979988
+  },
+  {
+    "cuda_stream_s": 529.4689335937496,
+    "draws": 1304,
+    "sat_calls": 0,
+    "wall_s": 540.0632239329989
+  },
+  {
+    "cuda_stream_s": 531.7694426269532,
+    "draws": 1312,
+    "sat_calls": 0,
+    "wall_s": 542.3646757099996
+  },
+  {
+    "cuda_stream_s": 534.5979653320314,
+    "draws": 1320,
+    "sat_calls": 0,
+    "wall_s": 545.194565795
+  },
+  {
+    "cuda_stream_s": 538.0079704589848,
+    "draws": 1328,
+    "sat_calls": 0,
+    "wall_s": 548.6055857419997
+  },
+  {
+    "cuda_stream_s": 541.0976794433595,
+    "draws": 1336,
+    "sat_calls": 0,
+    "wall_s": 551.696470896999
+  },
+  {
+    "cuda_stream_s": 543.7846564941406,
+    "draws": 1344,
+    "sat_calls": 0,
+    "wall_s": 554.384901374
+  },
+  {
+    "cuda_stream_s": 546.8492529296877,
+    "draws": 1352,
+    "sat_calls": 0,
+    "wall_s": 557.4500160339994
+  },
+  {
+    "cuda_stream_s": 550.1037243652349,
+    "draws": 1360,
+    "sat_calls": 0,
+    "wall_s": 560.7051473150004
+  },
+  {
+    "cuda_stream_s": 553.3560278320315,
+    "draws": 1368,
+    "sat_calls": 0,
+    "wall_s": 563.9585868550002
+  },
+  {
+    "cuda_stream_s": 556.6064643554687,
+    "draws": 1376,
+    "sat_calls": 0,
+    "wall_s": 567.2099391119991
+  },
+  {
+    "cuda_stream_s": 559.7601269531247,
+    "draws": 1384,
+    "sat_calls": 0,
+    "wall_s": 570.3646641140003
+  },
+  {
+    "cuda_stream_s": 562.8164624023434,
+    "draws": 1392,
+    "sat_calls": 0,
+    "wall_s": 573.4224000739996
+  },
+  {
+    "cuda_stream_s": 565.9678139648436,
+    "draws": 1400,
+    "sat_calls": 0,
+    "wall_s": 576.5750267120002
+  },
+  {
+    "cuda_stream_s": 569.2103225097658,
+    "draws": 1408,
+    "sat_calls": 0,
+    "wall_s": 579.8188566779991
+  },
+  {
+    "cuda_stream_s": 571.7809775390629,
+    "draws": 1416,
+    "sat_calls": 0,
+    "wall_s": 582.3902888499997
+  },
+  {
+    "cuda_stream_s": 574.3671884765631,
+    "draws": 1424,
+    "sat_calls": 0,
+    "wall_s": 584.9771233920001
+  },
+  {
+    "cuda_stream_s": 576.8711230468757,
+    "draws": 1432,
+    "sat_calls": 0,
+    "wall_s": 587.4818310190003
+  },
+  {
+    "cuda_stream_s": 579.276446044923,
+    "draws": 1440,
+    "sat_calls": 0,
+    "wall_s": 589.8883237419996
+  },
+  {
+    "cuda_stream_s": 581.8054736328136,
+    "draws": 1448,
+    "sat_calls": 0,
+    "wall_s": 592.4182792319989
+  },
+  {
+    "cuda_stream_s": 584.3787353515631,
+    "draws": 1456,
+    "sat_calls": 0,
+    "wall_s": 594.9925397619991
+  },
+  {
+    "cuda_stream_s": 586.7925893554698,
+    "draws": 1464,
+    "sat_calls": 0,
+    "wall_s": 597.4077119049998
+  },
+  {
+    "cuda_stream_s": 589.2111652832041,
+    "draws": 1472,
+    "sat_calls": 0,
+    "wall_s": 599.82746701
+  },
+  {
+    "cuda_stream_s": 591.8043395996106,
+    "draws": 1480,
+    "sat_calls": 0,
+    "wall_s": 602.4211552380002
+  },
+  {
+    "cuda_stream_s": 593.9773569335953,
+    "draws": 1488,
+    "sat_calls": 0,
+    "wall_s": 604.5952687979989
+  },
+  {
+    "cuda_stream_s": 596.0919592285168,
+    "draws": 1496,
+    "sat_calls": 0,
+    "wall_s": 606.7106094659994
+  },
+  {
+    "cuda_stream_s": 598.6111457519542,
+    "draws": 1504,
+    "sat_calls": 0,
+    "wall_s": 609.2306081579991
+  },
+  {
+    "cuda_stream_s": 600.85354248047,
+    "draws": 1512,
+    "sat_calls": 0,
+    "wall_s": 611.473887664999
+  },
+  {
+    "cuda_stream_s": 603.7071921386728,
+    "draws": 1520,
+    "sat_calls": 0,
+    "wall_s": 614.3287558989996
+  },
+  {
+    "cuda_stream_s": 605.9745078125011,
+    "draws": 1528,
+    "sat_calls": 0,
+    "wall_s": 616.5970882339989
+  },
+  {
+    "cuda_stream_s": 608.2918029785164,
+    "draws": 1536,
+    "sat_calls": 0,
+    "wall_s": 618.9154268820002
+  },
+  {
+    "cuda_stream_s": 610.6183908691414,
+    "draws": 1544,
+    "sat_calls": 0,
+    "wall_s": 621.2428147379997
+  },
+  {
+    "cuda_stream_s": 613.8920903320318,
+    "draws": 1552,
+    "sat_calls": 0,
+    "wall_s": 624.5171214139991
+  },
+  {
+    "cuda_stream_s": 616.544984863282,
+    "draws": 1560,
+    "sat_calls": 0,
+    "wall_s": 627.1707856699995
+  },
+  {
+    "cuda_stream_s": 618.9434704589853,
+    "draws": 1568,
+    "sat_calls": 0,
+    "wall_s": 629.5704303319999
+  },
+  {
+    "cuda_stream_s": 622.398587158204,
+    "draws": 1576,
+    "sat_calls": 0,
+    "wall_s": 633.0264984149999
+  },
+  {
+    "cuda_stream_s": 625.8450529785164,
+    "draws": 1584,
+    "sat_calls": 0,
+    "wall_s": 636.4739902130004
+  },
+  {
+    "cuda_stream_s": 629.2810893554692,
+    "draws": 1592,
+    "sat_calls": 0,
+    "wall_s": 639.911384695999
+  },
+  {
+    "cuda_stream_s": 632.7159968261726,
+    "draws": 1600,
+    "sat_calls": 0,
+    "wall_s": 643.347446067999
+  },
+  {
+    "cuda_stream_s": 636.2777094726566,
+    "draws": 1608,
+    "sat_calls": 0,
+    "wall_s": 646.9097020509998
+  },
+  {
+    "cuda_stream_s": 639.850276123047,
+    "draws": 1616,
+    "sat_calls": 0,
+    "wall_s": 650.4833062329999
+  },
+  {
+    "cuda_stream_s": 642.499024169922,
+    "draws": 1624,
+    "sat_calls": 0,
+    "wall_s": 653.132893005999
+  },
+  {
+    "cuda_stream_s": 645.8620761718753,
+    "draws": 1632,
+    "sat_calls": 0,
+    "wall_s": 656.4968675780001
+  },
+  {
+    "cuda_stream_s": 648.5542512207035,
+    "draws": 1640,
+    "sat_calls": 0,
+    "wall_s": 659.190320533
+  },
+  {
+    "cuda_stream_s": 652.1453815917971,
+    "draws": 1648,
+    "sat_calls": 0,
+    "wall_s": 662.7825731470002
+  },
+  {
+    "cuda_stream_s": 655.7275166015629,
+    "draws": 1656,
+    "sat_calls": 0,
+    "wall_s": 666.3659008359991
+  },
+  {
+    "cuda_stream_s": 659.294824462891,
+    "draws": 1664,
+    "sat_calls": 0,
+    "wall_s": 669.9349501630004
+  },
+  {
+    "cuda_stream_s": 661.6218144531254,
+    "draws": 1672,
+    "sat_calls": 0,
+    "wall_s": 672.2624524009989
+  },
+  {
+    "cuda_stream_s": 663.9459804687508,
+    "draws": 1680,
+    "sat_calls": 0,
+    "wall_s": 674.5872792619994
+  },
+  {
+    "cuda_stream_s": 666.2343278808598,
+    "draws": 1688,
+    "sat_calls": 0,
+    "wall_s": 676.8767049609996
+  },
+  {
+    "cuda_stream_s": 669.4717871093758,
+    "draws": 1696,
+    "sat_calls": 0,
+    "wall_s": 680.1150289439993
+  },
+  {
+    "cuda_stream_s": 671.9858156738287,
+    "draws": 1704,
+    "sat_calls": 0,
+    "wall_s": 682.6299973149999
+  },
+  {
+    "cuda_stream_s": 674.2940112304691,
+    "draws": 1712,
+    "sat_calls": 0,
+    "wall_s": 684.9392181059993
+  },
+  {
+    "cuda_stream_s": 676.599794921875,
+    "draws": 1720,
+    "sat_calls": 0,
+    "wall_s": 687.2464533339989
+  },
+  {
+    "cuda_stream_s": 678.9249365234377,
+    "draws": 1728,
+    "sat_calls": 0,
+    "wall_s": 689.5727957599993
+  },
+  {
+    "cuda_stream_s": 681.881864257813,
+    "draws": 1736,
+    "sat_calls": 0,
+    "wall_s": 692.5302510389993
+  },
+  {
+    "cuda_stream_s": 684.9912446289068,
+    "draws": 1744,
+    "sat_calls": 0,
+    "wall_s": 695.640623203999
+  },
+  {
+    "cuda_stream_s": 688.6343334960943,
+    "draws": 1752,
+    "sat_calls": 0,
+    "wall_s": 699.284479684
+  },
+  {
+    "cuda_stream_s": 691.6142145996096,
+    "draws": 1760,
+    "sat_calls": 0,
+    "wall_s": 702.2652331110003
+  },
+  {
+    "cuda_stream_s": 695.2287753906253,
+    "draws": 1768,
+    "sat_calls": 0,
+    "wall_s": 705.8810580659992
+  },
+  {
+    "cuda_stream_s": 698.350465332032,
+    "draws": 1776,
+    "sat_calls": 0,
+    "wall_s": 709.0038255159998
+  },
+  {
+    "cuda_stream_s": 701.9667863769541,
+    "draws": 1784,
+    "sat_calls": 0,
+    "wall_s": 712.6213458269995
+  },
+  {
+    "cuda_stream_s": 705.5855791015633,
+    "draws": 1792,
+    "sat_calls": 0,
+    "wall_s": 716.2417632799988
+  },
+  {
+    "cuda_stream_s": 708.769481445313,
+    "draws": 1800,
+    "sat_calls": 0,
+    "wall_s": 719.4261838949988
+  },
+  {
+    "cuda_stream_s": 711.2294443359383,
+    "draws": 1808,
+    "sat_calls": 0,
+    "wall_s": 721.8867851819996
+  },
+  {
+    "cuda_stream_s": 714.5509099121105,
+    "draws": 1816,
+    "sat_calls": 0,
+    "wall_s": 725.2094876760002
+  },
+  {
+    "cuda_stream_s": 717.3637900390636,
+    "draws": 1824,
+    "sat_calls": 0,
+    "wall_s": 728.0231993519992
+  },
+  {
+    "cuda_stream_s": 720.5252385253921,
+    "draws": 1832,
+    "sat_calls": 0,
+    "wall_s": 731.185570399999
+  },
+  {
+    "cuda_stream_s": 723.9744934082041,
+    "draws": 1840,
+    "sat_calls": 0,
+    "wall_s": 734.6360726909988
+  },
+  {
+    "cuda_stream_s": 726.7261191406265,
+    "draws": 1848,
+    "sat_calls": 0,
+    "wall_s": 737.3887736599991
+  },
+  {
+    "cuda_stream_s": 729.940703613283,
+    "draws": 1856,
+    "sat_calls": 0,
+    "wall_s": 740.6044941700002
+  },
+  {
+    "cuda_stream_s": 733.5739853515638,
+    "draws": 1864,
+    "sat_calls": 0,
+    "wall_s": 744.2386380979988
+  },
+  {
+    "cuda_stream_s": 737.1839780273453,
+    "draws": 1872,
+    "sat_calls": 0,
+    "wall_s": 747.8493621059988
+  },
+  {
+    "cuda_stream_s": 740.7967546386731,
+    "draws": 1880,
+    "sat_calls": 0,
+    "wall_s": 751.4630062439992
+  },
+  {
+    "cuda_stream_s": 744.4094284667976,
+    "draws": 1888,
+    "sat_calls": 0,
+    "wall_s": 755.0769450349999
+  },
+  {
+    "cuda_stream_s": 748.0429482421882,
+    "draws": 1896,
+    "sat_calls": 0,
+    "wall_s": 758.7115216519996
+  },
+  {
+    "cuda_stream_s": 751.6757263183604,
+    "draws": 1904,
+    "sat_calls": 0,
+    "wall_s": 762.3455015359996
+  },
+  {
+    "cuda_stream_s": 755.1930854492198,
+    "draws": 1912,
+    "sat_calls": 0,
+    "wall_s": 765.8644242070004
+  },
+  {
+    "cuda_stream_s": 758.8075671386728,
+    "draws": 1920,
+    "sat_calls": 0,
+    "wall_s": 769.4802854930003
+  },
+  {
+    "cuda_stream_s": 760.9642521972669,
+    "draws": 1928,
+    "sat_calls": 0,
+    "wall_s": 771.6374926299995
+  },
+  {
+    "cuda_stream_s": 763.1042307128923,
+    "draws": 1936,
+    "sat_calls": 0,
+    "wall_s": 773.7780749829999
+  },
+  {
+    "cuda_stream_s": 765.5291125488297,
+    "draws": 1944,
+    "sat_calls": 0,
+    "wall_s": 776.2040014079994
+  },
+  {
+    "cuda_stream_s": 768.4138720703145,
+    "draws": 1952,
+    "sat_calls": 0,
+    "wall_s": 779.0895666409997
+  },
+  {
+    "cuda_stream_s": 771.5641611328142,
+    "draws": 1960,
+    "sat_calls": 0,
+    "wall_s": 782.2407339829988
+  },
+  {
+    "cuda_stream_s": 773.7450827636735,
+    "draws": 1968,
+    "sat_calls": 0,
+    "wall_s": 784.4228793080001
+  },
+  {
+    "cuda_stream_s": 776.1765332031268,
+    "draws": 1976,
+    "sat_calls": 0,
+    "wall_s": 786.8553398429995
+  },
+  {
+    "cuda_stream_s": 779.4350034179702,
+    "draws": 1984,
+    "sat_calls": 0,
+    "wall_s": 790.1149206159989
+  },
+  {
+    "cuda_stream_s": 781.754954589845,
+    "draws": 1992,
+    "sat_calls": 0,
+    "wall_s": 792.4358291529988
+  },
+  {
+    "cuda_stream_s": 784.9723361816418,
+    "draws": 2000,
+    "sat_calls": 0,
+    "wall_s": 795.6538239719994
+  },
+  {
+    "cuda_stream_s": 787.0531965332043,
+    "draws": 2008,
+    "sat_calls": 0,
+    "wall_s": 797.735396524
+  },
+  {
+    "cuda_stream_s": 789.1312326660168,
+    "draws": 2016,
+    "sat_calls": 0,
+    "wall_s": 799.8145640330004
+  },
+  {
+    "cuda_stream_s": 791.3575388183604,
+    "draws": 2024,
+    "sat_calls": 0,
+    "wall_s": 802.0417393509997
+  },
+  {
+    "cuda_stream_s": 793.8802861328136,
+    "draws": 2032,
+    "sat_calls": 0,
+    "wall_s": 804.5654649989992
+  },
+  {
+    "cuda_stream_s": 796.9656770019542,
+    "draws": 2040,
+    "sat_calls": 0,
+    "wall_s": 807.6518738430004
+  },
+  {
+    "cuda_stream_s": 800.1889663085944,
+    "draws": 2048,
+    "sat_calls": 0,
+    "wall_s": 810.8765451669988
+  },
+  {
+    "cuda_stream_s": 802.5532622070318,
+    "draws": 2056,
+    "sat_calls": 0,
+    "wall_s": 813.241779258
+  },
+  {
+    "cuda_stream_s": 805.1360832519536,
+    "draws": 2064,
+    "sat_calls": 0,
+    "wall_s": 815.825180075999
+  },
+  {
+    "cuda_stream_s": 807.6466704101563,
+    "draws": 2072,
+    "sat_calls": 0,
+    "wall_s": 818.3368200419991
+  },
+  {
+    "cuda_stream_s": 810.0217380371091,
+    "draws": 2080,
+    "sat_calls": 0,
+    "wall_s": 820.7126848529988
+  },
+  {
+    "cuda_stream_s": 812.3899851074216,
+    "draws": 2088,
+    "sat_calls": 0,
+    "wall_s": 823.0817577050002
+  },
+  {
+    "cuda_stream_s": 815.6444892578124,
+    "draws": 2096,
+    "sat_calls": 0,
+    "wall_s": 826.3374439569998
+  },
+  {
+    "cuda_stream_s": 818.0346850585934,
+    "draws": 2104,
+    "sat_calls": 0,
+    "wall_s": 828.7286099939993
+  },
+  {
+    "cuda_stream_s": 820.6564687499999,
+    "draws": 2112,
+    "sat_calls": 0,
+    "wall_s": 831.3514567379989
+  },
+  {
+    "cuda_stream_s": 823.9186420898436,
+    "draws": 2120,
+    "sat_calls": 0,
+    "wall_s": 834.6144621619987
+  },
+  {
+    "cuda_stream_s": 826.8641088867184,
+    "draws": 2128,
+    "sat_calls": 0,
+    "wall_s": 837.5605751029998
+  },
+  {
+    "cuda_stream_s": 829.8846540527343,
+    "draws": 2136,
+    "sat_calls": 0,
+    "wall_s": 840.5819075759991
+  },
+  {
+    "cuda_stream_s": 833.0439606933592,
+    "draws": 2144,
+    "sat_calls": 0,
+    "wall_s": 843.7423915859999
+  },
+  {
+    "cuda_stream_s": 835.994830322265,
+    "draws": 2152,
+    "sat_calls": 0,
+    "wall_s": 846.694227037
+  },
+  {
+    "cuda_stream_s": 839.2663603515616,
+    "draws": 2160,
+    "sat_calls": 0,
+    "wall_s": 849.9668015400002
+  },
+  {
+    "cuda_stream_s": 842.5353811035152,
+    "draws": 2168,
+    "sat_calls": 0,
+    "wall_s": 853.2373491959988
+  },
+  {
+    "cuda_stream_s": 845.3319907226555,
+    "draws": 2176,
+    "sat_calls": 0,
+    "wall_s": 856.0351164109998
+  },
+  {
+    "cuda_stream_s": 847.8378808593739,
+    "draws": 2184,
+    "sat_calls": 0,
+    "wall_s": 858.5415314809998
+  },
+  {
+    "cuda_stream_s": 850.1247219238271,
+    "draws": 2192,
+    "sat_calls": 0,
+    "wall_s": 860.8293352669989
+  },
+  {
+    "cuda_stream_s": 852.7093146972643,
+    "draws": 2200,
+    "sat_calls": 0,
+    "wall_s": 863.4146862569996
+  },
+  {
+    "cuda_stream_s": 855.0983562011702,
+    "draws": 2208,
+    "sat_calls": 0,
+    "wall_s": 865.8045484079994
+  },
+  {
+    "cuda_stream_s": 858.4603896484355,
+    "draws": 2216,
+    "sat_calls": 0,
+    "wall_s": 869.1677677110001
+  },
+  {
+    "cuda_stream_s": 861.8291477050757,
+    "draws": 2224,
+    "sat_calls": 0,
+    "wall_s": 872.5375478770002
+  },
+  {
+    "cuda_stream_s": 864.2144899902319,
+    "draws": 2232,
+    "sat_calls": 0,
+    "wall_s": 874.9239799989991
+  },
+  {
+    "cuda_stream_s": 866.7735654296853,
+    "draws": 2240,
+    "sat_calls": 0,
+    "wall_s": 877.4844851500002
+  },
+  {
+    "cuda_stream_s": 870.2054843749979,
+    "draws": 2248,
+    "sat_calls": 0,
+    "wall_s": 880.9169232860004
+  },
+  {
+    "cuda_stream_s": 873.5486064453103,
+    "draws": 2256,
+    "sat_calls": 0,
+    "wall_s": 884.2607579819996
+  },
+  {
+    "cuda_stream_s": 876.9090336914037,
+    "draws": 2264,
+    "sat_calls": 0,
+    "wall_s": 887.6223491869987
+  },
+  {
+    "cuda_stream_s": 880.3632028808565,
+    "draws": 2272,
+    "sat_calls": 0,
+    "wall_s": 891.0774311749992
+  },
+  {
+    "cuda_stream_s": 883.8060825195284,
+    "draws": 2280,
+    "sat_calls": 0,
+    "wall_s": 894.5213819540004
+  },
+  {
+    "cuda_stream_s": 887.2413405761695,
+    "draws": 2288,
+    "sat_calls": 0,
+    "wall_s": 897.9580175209994
+  },
+  {
+    "cuda_stream_s": 890.6752416992163,
+    "draws": 2296,
+    "sat_calls": 0,
+    "wall_s": 901.3930893249999
+  },
+  {
+    "cuda_stream_s": 893.9998222656227,
+    "draws": 2304,
+    "sat_calls": 0,
+    "wall_s": 904.7190471409995
+  },
+  {
+    "cuda_stream_s": 896.7422424316387,
+    "draws": 2312,
+    "sat_calls": 0,
+    "wall_s": 907.4622827129988
+  },
+  {
+    "cuda_stream_s": 900.0422395019509,
+    "draws": 2320,
+    "sat_calls": 0,
+    "wall_s": 910.762895939999
+  },
+  {
+    "cuda_stream_s": 903.4287397460917,
+    "draws": 2328,
+    "sat_calls": 0,
+    "wall_s": 914.1501725149992
+  },
+  {
+    "cuda_stream_s": 906.0836394042949,
+    "draws": 2336,
+    "sat_calls": 0,
+    "wall_s": 916.8064260709998
+  },
+  {
+    "cuda_stream_s": 909.4723806152329,
+    "draws": 2344,
+    "sat_calls": 0,
+    "wall_s": 920.1961659999997
+  },
+  {
+    "cuda_stream_s": 912.633229003905,
+    "draws": 2352,
+    "sat_calls": 0,
+    "wall_s": 923.3581179079993
+  },
+  {
+    "cuda_stream_s": 916.0393596191393,
+    "draws": 2360,
+    "sat_calls": 0,
+    "wall_s": 926.765702961
+  },
+  {
+    "cuda_stream_s": 918.6781862792955,
+    "draws": 2368,
+    "sat_calls": 0,
+    "wall_s": 929.4058752509991
+  },
+  {
+    "cuda_stream_s": 921.4652434082013,
+    "draws": 2376,
+    "sat_calls": 0,
+    "wall_s": 932.1934599269989
+  },
+  {
+    "cuda_stream_s": 924.2572297363263,
+    "draws": 2384,
+    "sat_calls": 0,
+    "wall_s": 934.986368758
+  },
+  {
+    "cuda_stream_s": 926.8066230468735,
+    "draws": 2392,
+    "sat_calls": 0,
+    "wall_s": 937.5365402059997
+  },
+  {
+    "cuda_stream_s": 929.3472126464826,
+    "draws": 2400,
+    "sat_calls": 0,
+    "wall_s": 940.0780314069998
+  },
+  {
+    "cuda_stream_s": 932.5919267578106,
+    "draws": 2408,
+    "sat_calls": 0,
+    "wall_s": 943.3239823439999
+  },
+  {
+    "cuda_stream_s": 935.4065273437477,
+    "draws": 2416,
+    "sat_calls": 0,
+    "wall_s": 946.1397114319989
+  },
+  {
+    "cuda_stream_s": 938.6577023925761,
+    "draws": 2424,
+    "sat_calls": 0,
+    "wall_s": 949.3920787959996
+  },
+  {
+    "cuda_stream_s": 941.9408073730451,
+    "draws": 2432,
+    "sat_calls": 0,
+    "wall_s": 952.6768093199989
+  },
+  {
+    "cuda_stream_s": 944.5802114257799,
+    "draws": 2440,
+    "sat_calls": 0,
+    "wall_s": 955.3167332880003
+  },
+  {
+    "cuda_stream_s": 946.9952441406235,
+    "draws": 2448,
+    "sat_calls": 0,
+    "wall_s": 957.7324376710003
+  },
+  {
+    "cuda_stream_s": 949.4038977050764,
+    "draws": 2456,
+    "sat_calls": 0,
+    "wall_s": 960.1418933819987
+  },
+  {
+    "cuda_stream_s": 951.9775485839823,
+    "draws": 2464,
+    "sat_calls": 0,
+    "wall_s": 962.7167485619993
+  },
+  {
+    "cuda_stream_s": 954.6520717773415,
+    "draws": 2472,
+    "sat_calls": 0,
+    "wall_s": 965.392241857
+  },
+  {
+    "cuda_stream_s": 957.0578735351542,
+    "draws": 2480,
+    "sat_calls": 0,
+    "wall_s": 967.7991011880003
+  },
+  {
+    "cuda_stream_s": 959.4879201660137,
+    "draws": 2488,
+    "sat_calls": 0,
+    "wall_s": 970.2305749749994
+  },
+  {
+    "cuda_stream_s": 961.8792507324201,
+    "draws": 2496,
+    "sat_calls": 0,
+    "wall_s": 972.6231403389993
+  },
+  {
+    "cuda_stream_s": 964.1110332031235,
+    "draws": 2504,
+    "sat_calls": 0,
+    "wall_s": 974.8554547099993
+  },
+  {
+    "cuda_stream_s": 966.3759519042956,
+    "draws": 2512,
+    "sat_calls": 0,
+    "wall_s": 977.1214728710002
+  },
+  {
+    "cuda_stream_s": 968.8994379882802,
+    "draws": 2520,
+    "sat_calls": 0,
+    "wall_s": 979.6456898019987
+  },
+  {
+    "cuda_stream_s": 972.1680751953113,
+    "draws": 2528,
+    "sat_calls": 0,
+    "wall_s": 982.9151527539998
+  },
+  {
+    "cuda_stream_s": 975.0239416503896,
+    "draws": 2536,
+    "sat_calls": 0,
+    "wall_s": 985.7721879090004
+  },
+  {
+    "cuda_stream_s": 977.3182404785143,
+    "draws": 2544,
+    "sat_calls": 0,
+    "wall_s": 988.0674590569997
+  },
+  {
+    "cuda_stream_s": 979.7429885253891,
+    "draws": 2552,
+    "sat_calls": 0,
+    "wall_s": 990.4932963339998
+  },
+  {
+    "cuda_stream_s": 981.830811035155,
+    "draws": 2560,
+    "sat_calls": 0,
+    "wall_s": 992.5822668849996
+  },
+  {
+    "cuda_stream_s": 984.1496120605457,
+    "draws": 2568,
+    "sat_calls": 0,
+    "wall_s": 994.9018881470001
+  },
+  {
+    "cuda_stream_s": 986.6873732910149,
+    "draws": 2576,
+    "sat_calls": 0,
+    "wall_s": 997.4402585789994
+  },
+  {
+    "cuda_stream_s": 989.0146289062491,
+    "draws": 2584,
+    "sat_calls": 0,
+    "wall_s": 999.7682256529988
+  },
+  {
+    "cuda_stream_s": 991.7821540527334,
+    "draws": 2592,
+    "sat_calls": 0,
+    "wall_s": 1002.5368526820002
+  },
+  {
+    "cuda_stream_s": 994.54793017578,
+    "draws": 2600,
+    "sat_calls": 0,
+    "wall_s": 1005.3035170519997
+  },
+  {
+    "cuda_stream_s": 997.9835151367174,
+    "draws": 2608,
+    "sat_calls": 0,
+    "wall_s": 1008.7400952440003
+  },
+  {
+    "cuda_stream_s": 1000.9353693847647,
+    "draws": 2616,
+    "sat_calls": 0,
+    "wall_s": 1011.6932846899999
+  },
+  {
+    "cuda_stream_s": 1004.3785815429678,
+    "draws": 2624,
+    "sat_calls": 0,
+    "wall_s": 1015.1376247600001
+  },
+  {
+    "cuda_stream_s": 1007.7737634277332,
+    "draws": 2632,
+    "sat_calls": 0,
+    "wall_s": 1018.5333587940004
+  },
+  {
+    "cuda_stream_s": 1010.5428749999987,
+    "draws": 2640,
+    "sat_calls": 0,
+    "wall_s": 1021.303504731999
+  },
+  {
+    "cuda_stream_s": 1013.2415727539051,
+    "draws": 2648,
+    "sat_calls": 0,
+    "wall_s": 1024.0030010279988
+  },
+  {
+    "cuda_stream_s": 1016.5665034179679,
+    "draws": 2656,
+    "sat_calls": 0,
+    "wall_s": 1027.3289113869996
+  },
+  {
+    "cuda_stream_s": 1020.0321149902334,
+    "draws": 2664,
+    "sat_calls": 0,
+    "wall_s": 1030.7960269199993
+  },
+  {
+    "cuda_stream_s": 1023.3610764160144,
+    "draws": 2672,
+    "sat_calls": 0,
+    "wall_s": 1034.1261231400003
+  },
+  {
+    "cuda_stream_s": 1026.9421848144516,
+    "draws": 2680,
+    "sat_calls": 0,
+    "wall_s": 1037.7085951579993
+  },
+  {
+    "cuda_stream_s": 1030.5269521484365,
+    "draws": 2688,
+    "sat_calls": 0,
+    "wall_s": 1041.2950016169998
+  },
+  {
+    "cuda_stream_s": 1032.8790849609372,
+    "draws": 2696,
+    "sat_calls": 0,
+    "wall_s": 1043.6476459699988
+  },
+  {
+    "cuda_stream_s": 1035.6924357910152,
+    "draws": 2704,
+    "sat_calls": 0,
+    "wall_s": 1046.4616530719995
+  },
+  {
+    "cuda_stream_s": 1038.0097968749992,
+    "draws": 2712,
+    "sat_calls": 0,
+    "wall_s": 1048.7801058289988
+  },
+  {
+    "cuda_stream_s": 1041.2423112792962,
+    "draws": 2720,
+    "sat_calls": 0,
+    "wall_s": 1052.0135183879993
+  },
+  {
+    "cuda_stream_s": 1043.546653076171,
+    "draws": 2728,
+    "sat_calls": 0,
+    "wall_s": 1054.3188676739992
+  },
+  {
+    "cuda_stream_s": 1045.945235107421,
+    "draws": 2736,
+    "sat_calls": 0,
+    "wall_s": 1056.7187683419997
+  },
+  {
+    "cuda_stream_s": 1048.309898925781,
+    "draws": 2744,
+    "sat_calls": 0,
+    "wall_s": 1059.0845800539992
+  },
+  {
+    "cuda_stream_s": 1050.772533691406,
+    "draws": 2752,
+    "sat_calls": 0,
+    "wall_s": 1061.548499696999
+  },
+  {
+    "cuda_stream_s": 1053.7513681640626,
+    "draws": 2760,
+    "sat_calls": 0,
+    "wall_s": 1064.527868616
+  },
+  {
+    "cuda_stream_s": 1057.3906713867195,
+    "draws": 2768,
+    "sat_calls": 0,
+    "wall_s": 1068.168192654999
+  },
+  {
+    "cuda_stream_s": 1060.3724753417969,
+    "draws": 2776,
+    "sat_calls": 0,
+    "wall_s": 1071.1508872020004
+  },
+  {
+    "cuda_stream_s": 1063.9613452148437,
+    "draws": 2784,
+    "sat_calls": 0,
+    "wall_s": 1074.7407187749996
+  },
+  {
+    "cuda_stream_s": 1067.5790454101566,
+    "draws": 2792,
+    "sat_calls": 0,
+    "wall_s": 1078.3597636719987
+  },
+  {
+    "cuda_stream_s": 1071.1905292968745,
+    "draws": 2800,
+    "sat_calls": 0,
+    "wall_s": 1081.9723742639999
+  },
+  {
+    "cuda_stream_s": 1074.8314008789052,
+    "draws": 2808,
+    "sat_calls": 0,
+    "wall_s": 1085.6144860530003
+  },
+  {
+    "cuda_stream_s": 1078.2055541992172,
+    "draws": 2816,
+    "sat_calls": 0,
+    "wall_s": 1088.990184401
+  },
+  {
+    "cuda_stream_s": 1080.6495102539043,
+    "draws": 2824,
+    "sat_calls": 0,
+    "wall_s": 1091.434662624999
+  },
+  {
+    "cuda_stream_s": 1083.1139804687477,
+    "draws": 2832,
+    "sat_calls": 0,
+    "wall_s": 1093.8997561399992
+  },
+  {
+    "cuda_stream_s": 1086.552185791013,
+    "draws": 2840,
+    "sat_calls": 0,
+    "wall_s": 1097.3391983889996
+  },
+  {
+    "cuda_stream_s": 1090.011304443356,
+    "draws": 2848,
+    "sat_calls": 0,
+    "wall_s": 1100.799160737999
+  },
+  {
+    "cuda_stream_s": 1093.4622993164026,
+    "draws": 2856,
+    "sat_calls": 0,
+    "wall_s": 1104.2511044969997
+  },
+  {
+    "cuda_stream_s": 1096.09943481445,
+    "draws": 2864,
+    "sat_calls": 0,
+    "wall_s": 1106.889518959999
+  },
+  {
+    "cuda_stream_s": 1098.5444653320278,
+    "draws": 2872,
+    "sat_calls": 0,
+    "wall_s": 1109.3356764769997
+  },
+  {
+    "cuda_stream_s": 1101.3110373535123,
+    "draws": 2880,
+    "sat_calls": 0,
+    "wall_s": 1112.1034188689991
+  },
+  {
+    "cuda_stream_s": 1104.9449484863248,
+    "draws": 2888,
+    "sat_calls": 0,
+    "wall_s": 1115.7381999199988
+  },
+  {
+    "cuda_stream_s": 1108.461215087887,
+    "draws": 2896,
+    "sat_calls": 0,
+    "wall_s": 1119.2552159979987
+  },
+  {
+    "cuda_stream_s": 1112.0758034667938,
+    "draws": 2904,
+    "sat_calls": 0,
+    "wall_s": 1122.8706937569987
+  },
+  {
+    "cuda_stream_s": 1115.687562499997,
+    "draws": 2912,
+    "sat_calls": 0,
+    "wall_s": 1126.4837627889992
+  },
+  {
+    "cuda_stream_s": 1119.3027985839813,
+    "draws": 2920,
+    "sat_calls": 0,
+    "wall_s": 1130.1001134540002
+  },
+  {
+    "cuda_stream_s": 1122.9388759765602,
+    "draws": 2928,
+    "sat_calls": 0,
+    "wall_s": 1133.7373758430003
+  },
+  {
+    "cuda_stream_s": 1126.5773903808563,
+    "draws": 2936,
+    "sat_calls": 0,
+    "wall_s": 1137.3774560129987
+  },
+  {
+    "cuda_stream_s": 1130.192179199215,
+    "draws": 2944,
+    "sat_calls": 0,
+    "wall_s": 1140.9935925560003
+  },
+  {
+    "cuda_stream_s": 1132.4398215331998,
+    "draws": 2952,
+    "sat_calls": 0,
+    "wall_s": 1143.2417524800003
+  },
+  {
+    "cuda_stream_s": 1134.6329362792944,
+    "draws": 2960,
+    "sat_calls": 0,
+    "wall_s": 1145.435828751999
+  },
+  {
+    "cuda_stream_s": 1137.8886325683575,
+    "draws": 2968,
+    "sat_calls": 0,
+    "wall_s": 1148.6922668429997
+  },
+  {
+    "cuda_stream_s": 1140.0765947265604,
+    "draws": 2976,
+    "sat_calls": 0,
+    "wall_s": 1150.8810717239994
+  },
+  {
+    "cuda_stream_s": 1143.3188601074194,
+    "draws": 2984,
+    "sat_calls": 0,
+    "wall_s": 1154.1245754439988
+  },
+  {
+    "cuda_stream_s": 1146.5697316894507,
+    "draws": 2992,
+    "sat_calls": 0,
+    "wall_s": 1157.3765344229996
+  },
+  {
+    "cuda_stream_s": 1149.822467041014,
+    "draws": 3000,
+    "sat_calls": 0,
+    "wall_s": 1160.6304407810003
+  },
+  {
+    "cuda_stream_s": 1151.9881809082012,
+    "draws": 3008,
+    "sat_calls": 0,
+    "wall_s": 1162.79777259
+  },
+  {
+    "cuda_stream_s": 1154.06525097656,
+    "draws": 3016,
+    "sat_calls": 0,
+    "wall_s": 1164.8753096309993
+  },
+  {
+    "cuda_stream_s": 1156.1018013915996,
+    "draws": 3024,
+    "sat_calls": 0,
+    "wall_s": 1166.9124615389992
+  },
+  {
+    "cuda_stream_s": 1158.8353795166,
+    "draws": 3032,
+    "sat_calls": 0,
+    "wall_s": 1169.6468259599988
+  },
+  {
+    "cuda_stream_s": 1161.6261202392557,
+    "draws": 3040,
+    "sat_calls": 0,
+    "wall_s": 1172.4387918289995
+  },
+  {
+    "cuda_stream_s": 1164.2188734130846,
+    "draws": 3048,
+    "sat_calls": 0,
+    "wall_s": 1175.032459827
+  },
+  {
+    "cuda_stream_s": 1167.4400631103504,
+    "draws": 3056,
+    "sat_calls": 0,
+    "wall_s": 1178.2546980200004
+  },
+  {
+    "cuda_stream_s": 1169.7199595947254,
+    "draws": 3064,
+    "sat_calls": 0,
+    "wall_s": 1180.536017848999
+  },
+  {
+    "cuda_stream_s": 1172.2298131103503,
+    "draws": 3072,
+    "sat_calls": 0,
+    "wall_s": 1183.0470626719998
+  }
+]

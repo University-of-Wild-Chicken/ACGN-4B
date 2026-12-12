@@ -1,0 +1,55 @@
+{
+  "draws_sha256": "8e333004252221eb360193e61b4780a330507351eb6e8835e01a23594e23cbb8",
+  "unsupported": [
+    {
+      "candidate": "( ( all V0 : S0 | ( all V1 : V0 . F0 | V1 != V0 . F0 ) ) )",
+      "id": "40bcc5f931e9527b13b4ff31",
+      "input_key": "2ff8a00c79e313c9052b39d133aa7376c9c0d818ed0db058a76609e43a913026",
+      "ordinal": 49,
+      "residual_slot": 17,
+      "stage": "model",
+      "verification": {
+        "accepted": false,
+        "bitwidth": 3,
+        "candidate_ast_sha256": "50c4824c3440f5dc61d636860b11e10712b0352721ed71415c3856203f7e41e8",
+        "canonical_equal": null,
+        "canonical_status": "CANONICAL_ERROR",
+        "correctness_reward": 0,
+        "detail": "ErrorType: Analysis cannot be performed since it requires higher-order quantification that could not be skolemized.",
+        "fallback_guard_sha256": "fbc11798a74c7568c88789bd2ecde4a3d8c3cd90f3b184a9648af4e93f291c9c",
+        "fallback_original_status": "SOLVER_ERROR",
+        "id": 7007,
+        "maxseq": 3,
+        "pinned_candis_error": {
+          "accepted": false,
+          "bitwidth": 3,
+          "candidate_ast_sha256": "50c4824c3440f5dc61d636860b11e10712b0352721ed71415c3856203f7e41e8",
+          "canonical_equal": null,
+          "correctness_reward": 0,
+          "detail": "IllegalStateException: A bound variable occurrence has incompatible declaration type evidence",
+          "id": 7007,
+          "maxseq": 3,
+          "reward": 0.1,
+          "rewarder_score": null,
+          "scope": 3,
+          "source_ast_sha256": "2216efa9a1cad32eca4606a06f4203f5a790dfdbb9a020b23da636fe5805ea64",
+          "status": "CANONICAL_ERROR",
+          "syntax_reward": 0.1,
+          "typed": true
+        },
+        "reward": 0.1,
+        "rewarder_score": null,
+        "scope": 3,
+        "source_ast_sha256": "2216efa9a1cad32eca4606a06f4203f5a790dfdbb9a020b23da636fe5805ea64",
+        "status": "HIGHER_ORDER_UNSUPPORTED",
+        "syntax_reward": 0.1,
+        "typed": true
+      }
+    }
+  ],
+  "verified_prefix": {
+    "neural": 4913,
+    "sha256": "13c3965bc7f34db613994ca933d6a592a0b70fdcf8ad33841d40871daa284210",
+    "slots": 19643
+  }
+}

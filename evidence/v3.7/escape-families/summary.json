@@ -1,0 +1,118 @@
+{
+  "all": {
+    "candidate_regions": 19307,
+    "certified_shared_subterm_templates": 304,
+    "classification": {
+      "declaration_guarded": 573,
+      "unconditional": 843
+    },
+    "deletion_minimal": 1416,
+    "excluded": 1107,
+    "flags_overlapping": {
+      "declaration_tautology_splice": 343,
+      "vacuous_guard": 503,
+      "vacuous_or_singleton_binder": 475
+    },
+    "inputs": 124,
+    "outside_in_isolation": 309,
+    "pairs": 1416,
+    "proposed_patterns": {
+      "declaration_guarded_valid": 28,
+      "refuted_generalization": 691,
+      "unconditionally_valid": 23,
+      "unsupported_pattern": 470
+    },
+    "proved": 1416,
+    "relaxed_counterexamples": 573,
+    "retained": 309,
+    "retained_categories": {
+      "declaration_guarded": 89,
+      "unconditional": 220
+    },
+    "retained_exact_edit_shapes": 306,
+    "retained_inputs": 45,
+    "retained_parents": 44,
+    "retained_with_certified_pattern": 2,
+    "retained_with_shared_subterm_template": 306
+  },
+  "direct": {
+    "classification": {
+      "declaration_guarded": 128,
+      "unconditional": 183
+    },
+    "deletion_minimal": 311,
+    "excluded": 241,
+    "flags_overlapping": {
+      "declaration_tautology_splice": 84,
+      "vacuous_guard": 114,
+      "vacuous_or_singleton_binder": 98
+    },
+    "inputs": 124,
+    "outside_in_isolation": 70,
+    "pairs": 311,
+    "proved": 311,
+    "relaxed_counterexamples": 128,
+    "retained": 70,
+    "retained_categories": {
+      "declaration_guarded": 21,
+      "unconditional": 49
+    },
+    "retained_exact_edit_shapes": 67,
+    "retained_inputs": 45,
+    "retained_parents": 44
+  },
+  "human_direct": {
+    "candidate_regions": 245,
+    "certified_shared_subterm_templates": 53,
+    "classification": {
+      "declaration_guarded": 66,
+      "unconditional": 115
+    },
+    "deletion_minimal": 181,
+    "excluded": 126,
+    "flags_overlapping": {
+      "declaration_tautology_splice": 37,
+      "vacuous_guard": 44,
+      "vacuous_or_singleton_binder": 73
+    },
+    "inputs": 71,
+    "outside_in_isolation": 55,
+    "pairs": 181,
+    "proposed_patterns": {
+      "declaration_guarded_valid": 7,
+      "refuted_generalization": 57,
+      "unconditionally_valid": 1,
+      "unsupported_pattern": 28
+    },
+    "proved": 181,
+    "relaxed_counterexamples": 66,
+    "retained": 55,
+    "retained_categories": {
+      "declaration_guarded": 16,
+      "unconditional": 39
+    },
+    "retained_exact_edit_shapes": 52,
+    "retained_inputs": 33,
+    "retained_parents": 33,
+    "retained_with_certified_pattern": 2,
+    "retained_with_shared_subterm_template": 55
+  },
+  "mining_seconds": {
+    "all": 11.327850341000158,
+    "human_direct": 1.4501899700003378
+  },
+  "native_cost": {
+    "alloy_commands": 3583,
+    "cuda_stream_seconds": 0,
+    "isolated": 309,
+    "pairs": 1416,
+    "rewarder_alloy_commands": 618,
+    "rewarder_sat_calls": 1840,
+    "sat_calls": 4631,
+    "wall_seconds": 32.137910793000174
+  },
+  "obligations": {
+    "sat": 983,
+    "unsat": 2696
+  }
+}

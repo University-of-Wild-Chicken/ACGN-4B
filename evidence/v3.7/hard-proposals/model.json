@@ -1,0 +1,49 @@
+{
+  "adapter_algorithm": "untuned",
+  "adapter_report_sha256": null,
+  "adapter_sha256": null,
+  "adapter_training_groups": 0,
+  "adapter_updates": 0,
+  "bank_sha256": "6d1854e1527d3df042e536461ccfac1950cc1dfc1437669f0eddaa8754c4eb60",
+  "base_receipt_sha256": "dec07a514468e6ba55cbef7a4ca9de89cc05d54ed0c6c417b3dae374184c6f56",
+  "base_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "condition": "frontier",
+  "context": 2048,
+  "correctness_policy": null,
+  "cuda_runtime": "13.0",
+  "decoder_sha256": "577283ea012fb09b2b60e9ac870bf7706e17316629daa604591fe4a5e48bc26b",
+  "eos_ids": [
+    248044,
+    248046
+  ],
+  "exclusion": "all-sampled",
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "gpu_allocation_start_offset_s": 8.939207097999315,
+  "gpu_seconds_definition": "CUDA stream elapsed during generation, divided equally among batch members. Startup is measured separately.",
+  "horizon": 96,
+  "model_info": {
+    "adapter_target_names": [],
+    "adapter_targets": {},
+    "device": "NVIDIA GeForce RTX 5080",
+    "eos_token_id": 248046,
+    "quantization": "bitsandbytes NF4, double quantization, BF16 compute",
+    "quantized_linears": 248,
+    "trainable_parameters": 0
+  },
+  "model_loader_sha256": "80e6ad4f07b3a0d583d89b1632184048346beafe61ee1f1ce327268ea54add9e",
+  "packages": {
+    "bitsandbytes": "0.50.2",
+    "peft": "0.20.0",
+    "torch": "2.11.0",
+    "transformers": "5.5.0"
+  },
+  "pivot_reserve": 144,
+  "policy_sha256": "4f6c2dd54e10563ceef0dba7a2c223f31ca437717b5a0753130243534087867c",
+  "prompt_builder_sha256": "b731c07489286fd715a96e1af30215b3a8d64d2abdf850fb0eb277e4c2e29519",
+  "retrieval": "source-first BM25",
+  "retrieval_sha256": "12483f9499bbb5f70dfb9ca44c6bf097564df5cdb8103694e67a920f78471d90",
+  "startup_gpu_s": 3.021595458984375,
+  "startup_wall_s": 12.036574943998858,
+  "temperature": 0.8,
+  "validation_wall_s": 8.93866730300033
+}

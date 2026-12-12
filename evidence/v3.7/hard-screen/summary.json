@@ -1,0 +1,34 @@
+{
+  "cuda_stream_s": 0,
+  "hard_descendants": 5310,
+  "incidents": 0,
+  "inputs": 3568,
+  "outcomes": {
+    "outside_selection": 6739,
+    "passed_all_stress_bounds": 324
+  },
+  "pairs": 7063,
+  "rescanned_after_stress": 0,
+  "sat_calls": 885337,
+  "slots": 114176,
+  "status": {
+    "all": {
+      "dead": 2226,
+      "easy": 244,
+      "multihop": 1098
+    },
+    "alloy4fun": {
+      "dead": 1236,
+      "easy": 63,
+      "multihop": 418
+    },
+    "synthetic": {
+      "dead": 990,
+      "easy": 181,
+      "multihop": 680
+    }
+  },
+  "supplemental_spellings": 3664,
+  "train_rows": 3708,
+  "worker_wall_s": 9951.752413195998
+}

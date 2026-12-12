@@ -1,0 +1,39 @@
+{
+  "adapter_sha256": null,
+  "algorithm": "Prioritize unique offline model completions, then source-only elementary identities. Three shuffled passes interleave root and pivot expansions, each stopping at two approved candidates or its slot budget. Each input shares one visited key set. Up to four additional probes can supply a verified CanDis-collapsed transition.",
+  "budget": 6,
+  "code_sha256": {
+    "replication/qwen3.5-4b.json": "dec07a514468e6ba55cbef7a4ca9de89cc05d54ed0c6c417b3dae374184c6f56",
+    "rl/equality_explorer/proposals.py": "4c19a2adf60c727486760b8662733346f4827f1b82adc6e313159c2fba3b8ded",
+    "scripts/audit_pivot32.py": "7bed6c5a843f542f34be0d646617193baff64f361dafcc9c63a502af05910936",
+    "scripts/escape_families/EscapeTerms.java": "038eb538f5318b0ecfcf692f3f2e7d8db68e2174afbfa18cd87605577753f350",
+    "scripts/escape_families/classify.py": "a73e69a3770e28e8e062baf4caec86cb6e422746f1c7a4aea1581085382a9db5",
+    "scripts/escape_families/logic.py": "383449682582f65c620228d2e82dd4c3641031cb8cc2fdfa26b5172d0815b384",
+    "scripts/escape_families/stress.py": "4729fec70e7506a17d2bc7f1b97958e16a46ad09f5238cf1a49fae1e752ed5a1",
+    "scripts/frontier_feedback_audit.py": "e340f1b0dfffda8ce551430f44d793403383e1aa3716c002c01bebb91257dc03",
+    "scripts/frontier_meter.py": "30b70cf08556d26b775bd09741ff663ea59f51d41782a06b48524e8c07700aac",
+    "scripts/fullmenu406_verify.py": "4fdc7f426c3b271844b735d867573c004b4f35668c2ab1ffe2e3ff64780bd37a",
+    "scripts/v37_audit_native.py": "eea975a9f977757ba6efc4b3ad5d87ff5ce3e9cacc3720d8014cfff8dc28bcf7",
+    "scripts/v37_embargo.py": "39e776390834f72e7ba6d5210d44cf70254a6e88f5687599227681f8971c5e05",
+    "scripts/v37_hard_experts.py": "aab48324d84f86ba1b8b8e5f093b74309447e4e1a5f3d625adf82693590c3013",
+    "scripts/v37_hard_screen.py": "5fcd60501872e3bf874af5a9d76be6196cc5d736fb298abcba9474839c246897",
+    "scripts/v37_law_quality.py": "29b0921aecc3e10337f209aadf469a2dea9906caf1ed70b5c1279b76dc7c29fc",
+    "scripts/v37_next_native.py": "47db3e15d7ec60a64177753e7763c7bcde5d841cbfc710308dcf2bb8a743bd58",
+    "scripts/v37_timeout.py": "4ae10182c51ad47ab72a3d6d78d7558868e1a14f6a4c7c06ae9596f438c63f6f"
+  },
+  "commit": "f80b6012ba8082c8ec1c8f826276e78a35e8d434",
+  "demonstrations": "Require at least two retained normalized keys per input. Prefer model proposals, then varied templates. Alternate direct and collapsed-attempt conditions when available. Targets fit 96 Qwen tokens including EOS. No held-out catalogs or templates enter search.",
+  "filters": "Retain only distinct new nonteacher, nonidentity keys outside the resolved root menu and discovered CPU keys. Verify strict v3.7 outside, SAT4J 3\u20135, Z3 nontriviality and 8/3, 8/4, 16/4 stress on any cardinality. Fresh workers and independent AST checks for every target before release. Mask all scoped held-out endpoints and teachers.",
+  "hard_screen_sha256": "d75e2c66e12d4c3266d998ef144205c31a4e2fce0d1670eb9f19f6682c7ea4e3",
+  "inputs": "Every train-only CPU-dead or verified multihop key in the sealed hard screen except bare test-source matches.",
+  "max_targets": 4,
+  "optional_proposal_manifest": "6c01e936baa0ba67bb038b1ded29aa222d61eaebac49207b1e8707d7f1a39089",
+  "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+  "seeds": [
+    18731,
+    18732,
+    18733
+  ],
+  "shards": 24,
+  "timeout": "60 s native workers. v37_timeout policy, log all retries. No credit on unresolved results."
+}

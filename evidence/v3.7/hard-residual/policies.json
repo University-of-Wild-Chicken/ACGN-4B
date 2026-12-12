@@ -1,0 +1,53 @@
+{
+  "acgn_commit": "f80b6012ba8082c8ec1c8f826276e78a35e8d434",
+  "base_receipt_sha256": "dec07a514468e6ba55cbef7a4ca9de89cc05d54ed0c6c417b3dae374184c6f56",
+  "design_sha256": "da17b59f66dae8c763c4c75643d7a9c1cea08091e2f22fb2812380d059e75fec",
+  "driver_sha256": "aed5eda5594dff3258282a2c510da1738a46bc851983f9ee8c74c2fcfbcd5b75",
+  "embargo_sha256": "d5fd79641da9ab4c5111a17ac11c685ec436fccf56a429ae107cb9ad8df93b20",
+  "policies": {
+    "hard-a": {
+      "adapter": "evidence/v3.7/hard-residual/training/hard-a/adapter",
+      "adapter_algorithm": "RLOO",
+      "adapter_config_sha256": "1e484ff7f889167da4f7ddd054460641be0a44a8917f305e848f64bc27cf1cc8",
+      "adapter_sha256": "ef01d570ab18ed954a9c3c6805cd8a77a86fbd559ea32838931c3d38bb666bd6",
+      "adapter_training_groups": 706,
+      "adapter_updates": 706,
+      "correctness_policy": "verified-z3-tiered",
+      "training_baseline": "v3.7",
+      "training_report_sha256": "9e2aed600f206049814c39fbb1cc0eaf6cfc349912fd04347ccd65ec2ae2ff9c"
+    },
+    "hard-b": {
+      "adapter": "evidence/v3.7/hard-residual/training/hard-b/adapter",
+      "adapter_algorithm": "RLOO",
+      "adapter_config_sha256": "1e484ff7f889167da4f7ddd054460641be0a44a8917f305e848f64bc27cf1cc8",
+      "adapter_sha256": "7b909e62a7251259925fdc8ef15037383b1baa0c44089ed9db5cce58493f66e0",
+      "adapter_training_groups": 706,
+      "adapter_updates": 706,
+      "correctness_policy": "verified-z3-tiered",
+      "training_baseline": "v3.7",
+      "training_report_sha256": "b369ddd811dbb4557628302386368f12b015101471e5477e718a1c5b3104381f"
+    },
+    "rloo-all": {
+      "adapter": "evidence/v3.7/trained-multiseed/training/rloo-all/adapter",
+      "adapter_algorithm": "RLOO",
+      "adapter_config_sha256": "473230a69302dc636bca4795789aaccdd475d27819aa97edf1cd661b23e1a841",
+      "adapter_sha256": "31d703ffa1643e93c2ac10dfbbf79a88d64b76edfa285ae0381e777e09b18ed8",
+      "adapter_training_groups": 706,
+      "adapter_updates": 706,
+      "correctness_policy": "all-verified",
+      "training_baseline": "v3.7",
+      "training_report_sha256": "dd0a652c82a594e1eb0db3ef08bf9e3ae70ee628793016e4dc8851cec87dfc66"
+    },
+    "untuned": {
+      "adapter": null,
+      "adapter_algorithm": "untuned",
+      "adapter_config_sha256": null,
+      "adapter_sha256": null,
+      "adapter_training_groups": 0,
+      "adapter_updates": 0,
+      "correctness_policy": null,
+      "training_baseline": "untuned",
+      "training_report_sha256": null
+    }
+  }
+}

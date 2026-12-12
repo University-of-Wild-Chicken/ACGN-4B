@@ -1,0 +1,11 @@
+{
+  "alloy_commands": 20810,
+  "cuda_stream_s": 0,
+  "incidents": 0,
+  "inputs": 136,
+  "rewarder_alloy_commands": 3666,
+  "rewarder_sat_calls": 11450,
+  "sat_calls": 27517,
+  "stage": "independent-audit",
+  "wall_s": 276.65116711300107
+}

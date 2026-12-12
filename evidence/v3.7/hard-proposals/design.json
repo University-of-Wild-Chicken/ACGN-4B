@@ -1,0 +1,813 @@
+{
+  "adapter_sha256": null,
+  "allocation": [
+    {
+      "id": "196538daf4e61a05a090896d",
+      "input_key": "aed3c21d65cc93904a3d0c5e1bcf5c13640deb5906e1f30d907951239a5eaf7a",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "13c114a957d7c0d19a7d16ea",
+      "input_key": "3a0c3fd7b1b11ea2b83cb144cc0206882ad79bd028b8083a87e4ca6e9834cf69",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "3340f451ee47c2218ee1fe3d",
+      "input_key": "0eabc32aa98400eeeb5a2e4e310b219ef1908e3dad5c84c6c61f1191092c1746",
+      "origin": "alloy4fun",
+      "status": "multihop"
+    },
+    {
+      "id": "085541dab18f1e49d0fa70a2",
+      "input_key": "935cdceade5db3b7ee922832ffff87b50faaff0faad5bbc63fe16d5d8239b26b",
+      "origin": "synthetic",
+      "status": "multihop"
+    },
+    {
+      "id": "9bc5f3845da567d25473db88",
+      "input_key": "d3ff775029bd6d2bb4a82e3d930422647750bbae5803669bf116dffd874e7bde",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "20769c5479f6ea283c00da71",
+      "input_key": "3730cfaa221c87aa578b1759dbaaf04b50bcd960610aedff3f7ad106cc7e8199",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "534e03e49450246fc44a45b0",
+      "input_key": "22ca6cbc7a1558320aef69cdf977bb39fb3de0f748eeab61a6dbe16108282e3d",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "06407a71734ac9ad01a51033",
+      "input_key": "4fad1ac530babe3fe933c81a392b61da326d10633007cb30259239b22e7a1e3b",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "f0a05b459cb47775d7533e22",
+      "input_key": "c1507bf289f00424caeb49c4268dfdd3e3e68483c1108236f0bee35a3faa3322",
+      "origin": "synthetic",
+      "status": "multihop"
+    },
+    {
+      "id": "33d8d5d8b511fb3eba3bac8a",
+      "input_key": "2f611d8766c62c96fbad2970f29def2f04e08e502c926bf29c38e95d2f5397ba",
+      "origin": "alloy4fun",
+      "status": "multihop"
+    },
+    {
+      "id": "d984bc127488d5ccca8bd24a",
+      "input_key": "5b7aab9803236fcdde13f50346c0c0c6f6f6ffe7b630f16af506cc64e7a70b5d",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "059bca2a6dd76c65911e063a",
+      "input_key": "e5612645f4358990c021102699abf8af7a8d817b3865e32af36381b05c43900a",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "baa23472ae22e52467ead89f",
+      "input_key": "fe68620ece2d6ddb852d80bbcecdacf6e341a58c147b180aa5f9c78f0b71de58",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "d911dc276277790e9e234e15",
+      "input_key": "6651a27f6713bbdc0b1a41e9ef1b9e4409814f87fdf4a95c6c23560d88c8a5c9",
+      "origin": "alloy4fun",
+      "status": "multihop"
+    },
+    {
+      "id": "7390ffadcd181aea66f55bc3",
+      "input_key": "9717ead3174f0f30e611fb67158b82f36c8dd85ccffabf561218d77455efdb36",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "6ccba32ad492b117701968eb",
+      "input_key": "487762210c6a531cbfedabcaafd39ba0b8484afa8dee55ed33a2812e76120fe4",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "5d4f27708fbd203520969e44",
+      "input_key": "7aaf44ffd10f89afd9efa185e0494fa1a20d64ec7e4a12aa9fde0b05465e4a1b",
+      "origin": "alloy4fun",
+      "status": "multihop"
+    },
+    {
+      "id": "8c140ecbf1e08c6fa98d76df",
+      "input_key": "ee1096cc4d6fc2036e232f25068804bf82bdb3da9b9a7185a140c6a779494be0",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "a13a358aeee17f58564900b4",
+      "input_key": "ba4c71b518bd14ba89ecd5cac882ad8b02e10cc2066085e7c0836f4668037a5a",
+      "origin": "synthetic",
+      "status": "multihop"
+    },
+    {
+      "id": "671523524596ac3338390be2",
+      "input_key": "38f625c275eb7cc49c62e55938472d3f9d63f99009c2daece66a27c2467d3e90",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "96b8da51991d2bd8e4301d9c",
+      "input_key": "e55ba97a7ad69c945836fd9ec8cbdf59b2de85a0738769f87ea7a9b4bd6ba09a",
+      "origin": "alloy4fun",
+      "status": "multihop"
+    },
+    {
+      "id": "417a7f302a7237a69af456c4",
+      "input_key": "1d1877465d0da77cd0e3d5adbb9f55b19d75243bfb083f3b21137b3eff07d5c6",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "a0460538e4754c772154daf6",
+      "input_key": "3734629561e2776a25264902d76812c69c3665a832f5a7ddd27b493042719fc1",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "17001d32abe50be8e2d001bf",
+      "input_key": "8f2ededf9d08b626c678eebd74afff75756a25d4621b16b1806169310146e0f4",
+      "origin": "synthetic",
+      "status": "multihop"
+    },
+    {
+      "id": "ec50047eb9173600fa6a990f",
+      "input_key": "2c07a804cc075676a79716208ec3436a1db66a1ad93acf3ceacc4e2b54093062",
+      "origin": "alloy4fun",
+      "status": "multihop"
+    },
+    {
+      "id": "7b72e9778526421d36f59bc8",
+      "input_key": "ae4ae5c6e176be30758e4c1fe0b695213bd57b6945833b1b28724af8d527a76b",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "204125ae24f2e3e900e731f1",
+      "input_key": "c40f81a2d1695dda64e3f30cfec484ca5e7b667f7c113a9adf22ced60b451574",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "6b365cee1f9ada18c8eed86d",
+      "input_key": "d2a3d2d35f16bb625fdbb8cd4bf1b6b2572c1081ff1d4a2ab3b9a9144294d6c5",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "b32d9bc15668eb24a3eb4343",
+      "input_key": "e4fe77107b1c2ee7a46ef871700610c93df7ffea783a97b657becf04174f0b61",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "263adb69ec71351687404c25",
+      "input_key": "092864870979a5693f31b02d4cdf25f9c0e830541afc68ab668faf5f54e205f7",
+      "origin": "synthetic",
+      "status": "multihop"
+    },
+    {
+      "id": "5e2afcc6f1db22c870c6a35d",
+      "input_key": "d3a21a4deec5d881b624c27f44a91f94d72cf08cf5c079a93024e4990900985e",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "5c334099523948c58cdf9928",
+      "input_key": "616719cdba73af0e31526cdc441313f5fec4af76b9700ffd02e22be29e606743",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "9412eae75e460682d0f92d93",
+      "input_key": "fc34ec8f932c27c4cd6d9f09c8196d2f65f41d73e3ca96d32af801ec2b655e11",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "46e56cb9e7f6ca00907f3f95",
+      "input_key": "8cd3a51042ab213df4510f4bc7771265d51071792eb45b3397a66ac5cbc26109",
+      "origin": "alloy4fun",
+      "status": "multihop"
+    },
+    {
+      "id": "c6308d6c91e095cdb495b4f7",
+      "input_key": "59b98cf4e1b258792b3f67da2701371fda4fbd1eeb1109da6d67240cedb02a9d",
+      "origin": "synthetic",
+      "status": "multihop"
+    },
+    {
+      "id": "06ff3e6c79f40ed767856d2c",
+      "input_key": "ed0f5c01083cc5dcb2da507e45ea498d3ae88ff518e57978c5329280c72ba612",
+      "origin": "synthetic",
+      "status": "multihop"
+    },
+    {
+      "id": "6e2e1272289c3131355851eb",
+      "input_key": "f9b32e2a31d81e3e823a94a2e116dad406badd68a2d1a88763cce5d88dbf6cce",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "687ed87bf231ae7476549eab",
+      "input_key": "31b180e81c81f4a5fa1cbedaf8f75f4b4e1d6f56a70966038395c5ea89ab3148",
+      "origin": "synthetic",
+      "status": "multihop"
+    },
+    {
+      "id": "46fa27b356290f14df0e1437",
+      "input_key": "410e5fca7117cad2d345408a0d9d709d925380db3ee8fc57fe6f04f94c5bc3be",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "faba537c13d82b5f7655b21d",
+      "input_key": "3aebd7e9c7ed7923e8955c1005f8570c212201fd5a36468caeff1f0ad8601291",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "5c7891a2254c69b4dbe96a29",
+      "input_key": "afade44293877b70aacce7c96a94193f8e2e51993ddfa685bc253ca6bba2667c",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "f19b1e4c25833073c5fe7847",
+      "input_key": "3bad2bd6077279f6b1e572d144a2ac61f75d0c68dccfae537ed2a6012db3f46e",
+      "origin": "alloy4fun",
+      "status": "multihop"
+    },
+    {
+      "id": "5e50bb18425306822a013c09",
+      "input_key": "55a38879f22de7673298c62afd483257399eea151e4c583022574b9952486e57",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "43bd4ad08902e472618ee5b5",
+      "input_key": "c3787118786d2d3324e7410caf1cde9c29d824f165ae30a002e04ae527c9b802",
+      "origin": "synthetic",
+      "status": "multihop"
+    },
+    {
+      "id": "9a66fcabe8373aecbde8d5a2",
+      "input_key": "6bf1838b1ac4b2d013fb74b0ed86e7dc2d21c1665c3c61e4c2521faf606b7be2",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "1baa6eb608a1bee98937dbac",
+      "input_key": "0cc802ddf1f2708c25dc86f374c528905dc6f999d3d2af5105a2097ddbfee1b3",
+      "origin": "alloy4fun",
+      "status": "multihop"
+    },
+    {
+      "id": "fa88146e2a3c58e30a9af3bc",
+      "input_key": "2be5dce81625ba67d6cb1e4f359654b8e5738f5f705503f0902e4292b9b0cff7",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "6a2ac8e5df8d1bbca6deacc3",
+      "input_key": "a1c534228ec8daa81c723298f635922b1bff91c95a83f8cc2a5b40446c7eb181",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "41f30bd7e53ee4c8a90a0eca",
+      "input_key": "dd8ea22b7f0bf386fdedbcdf1fa51b53296701feed674cfe7995b04428274161",
+      "origin": "synthetic",
+      "status": "multihop"
+    },
+    {
+      "id": "08362da754f139e47fb470a7",
+      "input_key": "5ce69ed2d48c4f2ca485b77e8da43f55483877a3086668b99e4ad81fbee03451",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "1478740e670b8bc113316da2",
+      "input_key": "f130634124f9200c2c8413d9340b9049847dfd8da59fd9d6c0c6a61d3067fb17",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "24d3d48f853ff9f4f77bce2a",
+      "input_key": "9dc55e40adb9519025b84a88ad5e2829aca2d71391c861bb05ea929ee957bcb2",
+      "origin": "alloy4fun",
+      "status": "multihop"
+    },
+    {
+      "id": "24d6e0a8fd0159a6bb52adc1",
+      "input_key": "db25577607d8435c6e9846b9ff5a5974422749d14696b48ccfbc169bc397c4b6",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "3ecdc5fe604f0b75fbbbf716",
+      "input_key": "eeb65fee0e9ee69ec27347fa4b06766f19a86151314ec31d52d193d4c352db3d",
+      "origin": "synthetic",
+      "status": "multihop"
+    },
+    {
+      "id": "543be467fe87b222ac389d6f",
+      "input_key": "5b1b63251cb887df0b2ef2bf63d6eafd8b5ccce7c94892e887a4ba8974ecef90",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "eea37fb2b2363ce6ea9b1282",
+      "input_key": "5b125790f759be15c42b860b83cf213bf2010b6a5b422f10242fefeda18e55c9",
+      "origin": "synthetic",
+      "status": "multihop"
+    },
+    {
+      "id": "8ec28dab7bda7b9448614cf9",
+      "input_key": "fdc85e26278dd5549c0ebd4f99644b89e13fda5fceb4468845ffbda738f7ee88",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "241e6b4991a71e7d5539ca39",
+      "input_key": "d8e718dc45c15d671ead69e4130bf997c8796cafde02c228e9dcdede61c16402",
+      "origin": "alloy4fun",
+      "status": "multihop"
+    },
+    {
+      "id": "cc795bf49c7336897e19e213",
+      "input_key": "c2417d909f2ffaca1f391795713b6c147f4e21010cebc25a23f3247ec39da455",
+      "origin": "synthetic",
+      "status": "multihop"
+    },
+    {
+      "id": "96c50f7d132b081f275f5fbd",
+      "input_key": "95aa8a125c085ed804fad2088be4ef1aff025c80d5ca6820270930efebec9382",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "2eb3813a17184f544547f334",
+      "input_key": "413eac9ef7a24eeeb3381fa0e12a507ed2039315b1d827ad7fd855396cad50ff",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "71c75698e9c85122bed52a36",
+      "input_key": "8d1acfef2ffc13dc0a46f0919314aa8ea04ed2dcb7a6560d9d6bdaed4b9308f5",
+      "origin": "synthetic",
+      "status": "multihop"
+    },
+    {
+      "id": "da04620028097c3e71567470",
+      "input_key": "2d4692b64fda113b120fbd875642346dbf4994b19516989db5459d9623f1e9a0",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "50fb4576e391f0c91daab672",
+      "input_key": "54c17157dd6ea1bf0bbee020d6bd64f57487ae4098351042958683ad18000208",
+      "origin": "alloy4fun",
+      "status": "multihop"
+    },
+    {
+      "id": "cc3968770da4f6436b45c46d",
+      "input_key": "215a8e9a1a53524f0df17130ceccd0e012d04ac3e702db14ec02286edf4e836a",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "29fe9f5048e234b5da281241",
+      "input_key": "760d0f8ac00f749d5e20f444537d7fad660f354e537ab9f759ccbe026ebd3775",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "fb28877ac6cb64d4ecc9e2a5",
+      "input_key": "6833e9018794091c56d066f37119a7bdade09bdd6953a596e53c4481be2bb44c",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "0c6a9dacd331181bfb614aab",
+      "input_key": "f4944746295500d409c1a2cd61b605ddea6bafe9d56abb0a16fa0caf071386c7",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "15986cae1825e4ca21903338",
+      "input_key": "b3549a6487a3cdc435a0d9fdcc0bb3fadb599b096c7b84eb971804d7fa5ae309",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "12d253fcf95b43cac5198652",
+      "input_key": "c6d0a522711906f3e1b2db048884b08d35fd79d5440057d2461d9589e223be12",
+      "origin": "alloy4fun",
+      "status": "multihop"
+    },
+    {
+      "id": "4bf8d2e652e38133804fe064",
+      "input_key": "58e92355d910217fb634609346ea1c1cf2519a3e785d3f18ee8c0a6130aeb2dd",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "d13bc09ffa4d0a2812acee1f",
+      "input_key": "4437971f4cdc09e141d8723cd9ae4cca2a6626a528076d22e909fbbf1e2509aa",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "2137cf16b400501a45c03822",
+      "input_key": "474e9f2ae656604f36e691e3148b1aa8606c8d9246c850af92329270e2d92deb",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "f4a2579e7d15f84658e874a3",
+      "input_key": "b8714629a0990773e144f4262860097d79d9616c4924b769a1981f1b0fca42af",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "4631af3a00fa9d395af2a77d",
+      "input_key": "27eb39269e50c1c52f5b29c573d5a778cf0e1de8962b08808afdac0b90fd0470",
+      "origin": "alloy4fun",
+      "status": "multihop"
+    },
+    {
+      "id": "e589c4cffa799957c3c0ae7b",
+      "input_key": "47b661b6ab1c5ac75b40e4ddf8bb3db1ed53820a3579bb84f8b725be09b37940",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "0e8b76cf77ca64d20e7bb947",
+      "input_key": "09afec32f42c167a27f342cb66a379985b2c56ef58e157e366843667bce4619b",
+      "origin": "alloy4fun",
+      "status": "multihop"
+    },
+    {
+      "id": "596c016e82d4d84442491c37",
+      "input_key": "2a82bc9f9667379d54498ca3ffa4031a6a8f6a16b7aea6ca489e4524d859448e",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "b4838842f8489a14a3cd1032",
+      "input_key": "a3d157bc273f6dd413c0d16f98e82da30a891a0b1ba5f154173f9a3a725f69f1",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "850921bd0a4344f2049cbf24",
+      "input_key": "d6d2125a8c5f7e654a5d83c338ee61e97c18c49c5b30135d4c82b6dfc8af2037",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "df7a86fb547d904fb7492c29",
+      "input_key": "5fae4dae4e3ee4e0b0b56493ce7c86a56c96c69759f8adbf7e94f8e7427b92ec",
+      "origin": "synthetic",
+      "status": "multihop"
+    },
+    {
+      "id": "a9ed71d1158db6b00716b43b",
+      "input_key": "45cc15ad8dfda42745a6592570e58166d3c3a56ac18671912efdc840af4c01b4",
+      "origin": "alloy4fun",
+      "status": "multihop"
+    },
+    {
+      "id": "75f73c20ac4e7269736840ea",
+      "input_key": "09e4756e05c2cb91952db5c95d99ed548fa4087d856b5ecc06fa60271fb409c3",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "056848c3e36ea3e1231b28a1",
+      "input_key": "796f2121ef054889436c7c4c6d23b5ebc2b6103c4633d0fec9759223bc28a8f0",
+      "origin": "synthetic",
+      "status": "multihop"
+    },
+    {
+      "id": "e1f646cfdb3c6f575ac17f64",
+      "input_key": "47dd10c318b02f173253cdbf5a71891c3813315fffacd7120647ae6804baa50a",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "7108f8e9d5b6e873d6cafe4d",
+      "input_key": "c556dec5d8f43521a42299299a28dc9f693e1f1dd8bbb0fea7cd1bbee5d43036",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "6b3a62b250e4e771f9b5aa35",
+      "input_key": "fa063939dc118823bd49c47574dac5a5f1c2a335ddc2132703968e25ffd61be6",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "6c17a84a5508ce711dc6cd94",
+      "input_key": "5f8abf931efdb31e0835a86886f94f6b375dbd5582f138879085f0b57124be9d",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "668f53efa14717d887f18ffd",
+      "input_key": "d6b17768c336a13d04f64770379ba2980aaa800955313271f3b7310f4f856ceb",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "0a73d97548e8503652d1f30e",
+      "input_key": "040741f46dacab4d1a2ca94dc7aa04229480d68b77d8a47136a017ebfce71382",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "00242d1f5dd69b190dfd4a29",
+      "input_key": "004588427cef1689d3adf85865f04010271218e2dfc95819ed74976184cab6ca",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "ce84b5de66f2195e8884bc2b",
+      "input_key": "1c9557a4313e6c1ce21c603df07805b6a4579219eebc2d2258af380ef3cd75b8",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "e6a73a2f8dab7716e32e08de",
+      "input_key": "332d79354d53165c63c2fc38722f823aee70930323d24583010134f2849f6f38",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "647805679fd6e1f7a08c5349",
+      "input_key": "68c25f93b3b98d90e2ecd476c07c8c1049fb0320f79969a1da830b17af45f127",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "eb926e4816ef3cba8c6b21c4",
+      "input_key": "dd8bd46d04ba77fab56c8a6597cc0c263ac9c473694c11274f285300cbf77987",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "74c025c3878cf89b8200dda3",
+      "input_key": "19ffc6f4d255604bd637cd38a91bdb69fc8552f7e3f0be80763f918085769687",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "f7ccad3945d499503446b389",
+      "input_key": "f8c5e80475344d56d8c455d53ff1c62519a81be9eb91a23a4401eb14a19323a9",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "8ce34127c3ec54dbecdd194e",
+      "input_key": "92d7e2f94919788b3a0d698fc64802bf83dcde415c9496e71b130c1c24948a52",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "c42ae84d59aaac26053bb92e",
+      "input_key": "fecefc7081c04bea86af26903742384629cb787713002eb2c3952f3d63470047",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "7bbc77f090d9e6fe51fdda39",
+      "input_key": "4cd21614ed0cbc5c10efd64636412a72bd5e1258bd27425096bd21a6209952f5",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "dba6b3d6a342b0817f2b4960",
+      "input_key": "4f90a2fdde85592d710bf0c96f15df44d42804a7051d79882e9e451bbdef9763",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "36cad58565dffb9a9420f21c",
+      "input_key": "dc9a0584cc6532ea3d22096661c1acdad9bf4de01cee63fc1d8e189073196f56",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "20601a49c3cd82875b4f46b9",
+      "input_key": "f036d42b0c8704f3d7d72c29685740b2ec07cd8c5f55a486c4257fe03073448d",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "24b30fa8481d085f795841a1",
+      "input_key": "be26e957c639b35fc0ea0e459ad435389858d76753ead05ffa0c7ae3e85680cb",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "f63cbae2cee1862c2efeab88",
+      "input_key": "e8f2a4ed6ad50ac0833682e81fcf21756039bd042ce8581f005fb7fbf3339360",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "6f69e483a04d4cf6596235c4",
+      "input_key": "41cbf2a758016a41db7d29adbaf2f5d298e30360be2465b7fcab8a6b9e21025c",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "5a455f32686614e9d4398499",
+      "input_key": "ce2b5089fffd3797e9032dfbd376add66046ab63cc46d059207a49b85dc57720",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "f843abfa756523b198b0cc68",
+      "input_key": "9864a3f9ed3866f464532194be46cd270665d7af4f6e5c42e7ecbb603f0a4edf",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "ffa623b851ba8593b23cc467",
+      "input_key": "328b74e22df4f46e9d1c67b47e350fb76bf7fb098b7f9d9dfb0f81db84327e26",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "956d5a7411ca7389c4eb8cd4",
+      "input_key": "5b2c65176ec5a6c4ed586e6e723298f1b3cdedb867c421b4781ad29b1b371d2d",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "2d4efac2b8cbe95f4d0270c9",
+      "input_key": "e2e2f7980952ade5902866c3b9c35d0a9335dddfadc90f08bb532ff8884ba7fc",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "802318a9915793f5f70f5209",
+      "input_key": "4e5cb73c799f6728aed4cce5b52b9aa3f9a2abc001a562f168366579e7e6c515",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "856e0c308299c75720bcbecb",
+      "input_key": "03e6ed140c4e9ae81d9357221e235e798c3052c2af9b8a9f64c99b0adcb0b68c",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "f2ff8e26013c9ea970f8f5b8",
+      "input_key": "cc4d5770662bec1265451f9ed8316f8ddcc5db80f4f42a7af423976c1b94a9a1",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "71854b1b66bd5734acb2859e",
+      "input_key": "2a1a6b6316708bb2391dcb89f1d8a1332f570f578649ce6f75bba2b1a3bebf69",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "6081c8a28cf97491a4f962cc",
+      "input_key": "8d41b0d7095c03409444c8dc7fc63618b3ac94630d2441727db53a76e19e9dbb",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "d8ab824b5722c7d4aeedc8b1",
+      "input_key": "f60d944ffd1d3ba58b75a2c53ef83d3162e9daafbbf6cab11a2d089db216ee04",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "dfa56e4e971604c4188455e4",
+      "input_key": "7b4247b7081b30e03bfa2d36963ca6fd7178e5d4040bb911fb73adafbfc9572b",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "b776b57d8fbb065704093154",
+      "input_key": "f4b8d5ba31a920aa3127992ec5253f94a2388457ba72596caf892c8562c91a3b",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "90b74f51e359f335e38e4cfd",
+      "input_key": "fe0073803c989ecec8623a24c62d599ba1cdf6952fb36dd2c6bb12ebc657cf24",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "30a1d28d4746392cf8965118",
+      "input_key": "1d6d07975eefd0d95a5fc6e125612564363df24bfdd317891961f5edf078109f",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "e524ac029d982a464fe8945b",
+      "input_key": "d85b3de654bd2708b44e429a5453594baf47886367f9dac7692740a33a5c6380",
+      "origin": "alloy4fun",
+      "status": "dead"
+    },
+    {
+      "id": "ee2cd8b63e5117e67dafbd06",
+      "input_key": "7901d3b857fad81d06b273a585213bfe01df5e3828e88033f81647fd6a93f5f2",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "262e216b15aa523a465748b7",
+      "input_key": "b6cd564f4e68ac5fc19644d4815708a05588e8e2e8e1066d6cbbb55ea53efdb7",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "24e3ab1b013d7a22ccbd1d1f",
+      "input_key": "66f67238d145e1325f7266f6db00a11f5e1be150bcaf7fe5346c02f4ed3d4421",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "b7940019db457e251b0ff787",
+      "input_key": "14deaadb2381e6279744f478484fc35620da4863c57166375548470f89babd75",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "24e13543a3ac6f30867a04bb",
+      "input_key": "35f0b31403b6e0a0b6fa76272a0377c9baf679dd0c614b5b8ce5a932a1737154",
+      "origin": "synthetic",
+      "status": "dead"
+    },
+    {
+      "id": "41f9b247b68cdd34f28c9050",
+      "input_key": "ae36fada4ed1ee7b4fa217ce79c5facb6f9a137d89648fa1a72753c6b0dc1167",
+      "origin": "synthetic",
+      "status": "dead"
+    }
+  ],
+  "batch": 8,
+  "draws": 8,
+  "number_of_inputs": 128,
+  "population": "96 dead and 32 multihop training inputs, half human per stratum when available. Fill shortfalls with hash-ordered hard inputs. Remove duplicate contextual normal forms and bare source matches to the test set.",
+  "procedure": "Untuned NF4 Qwen. Same frozen BM25 prompt, all sampled bodies blocked independently for each input and seed, no promotion. These strings are proposals only. Expert selection must recheck all positive targets.",
+  "screen_sha256": "d75e2c66e12d4c3266d998ef144205c31a4e2fce0d1670eb9f19f6682c7ea4e3",
+  "search": {
+    "base": "Qwen/Qwen3.5-4B",
+    "base_receipt_sha256": "dec07a514468e6ba55cbef7a4ca9de89cc05d54ed0c6c417b3dae374184c6f56",
+    "batch_size": 8,
+    "condition": "frontier",
+    "context": 2048,
+    "embargo_sha256": "d5fd79641da9ab4c5111a17ac11c685ec436fccf56a429ae107cb9ad8df93b20",
+    "entries": 733,
+    "exclusion": "all-sampled",
+    "horizon": 96,
+    "pivot_reserve": 144,
+    "reference_protocol_sha256": "3d79b738dc948a570e0eda861caa27037492a5267b74ef46c6158853044c4e59",
+    "retrieval": "source-first BM25",
+    "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "source_sha256": {
+      "scripts/frontier_feedback_audit.py": "e340f1b0dfffda8ce551430f44d793403383e1aa3716c002c01bebb91257dc03",
+      "scripts/full_menu_series.py": "182493bba1ad589855e51c7889d6ec174db4b8506b5d97c441365d06c51cafdc",
+      "scripts/replicate.py": "b3ab670650e5dd50946db464f84b5d50c11cb5d10c15b25bf7e5fc04a65951f0",
+      "scripts/residual_feedback_audit.py": "65468d2a4ce8d027a5d46e77b27ed8e67d2d83ecd59e06ed523039165d2e940b",
+      "scripts/v37_cpu.py": "47815bbcc4bf3b01d3f697c79f80b5c90a177ed5f65675d50ce25000ee627a36",
+      "scripts/v37_model.py": "07fdc59a7070445b8b4eb27e8b9e1263c3bedcb3d9aa9ae89df6409f887b8e7d",
+      "scripts/v37_next_search.py": "aed5eda5594dff3258282a2c510da1738a46bc851983f9ee8c74c2fcfbcd5b75",
+      "scripts/v37_timeout.py": "4ae10182c51ad47ab72a3d6d78d7558868e1a14f6a4c7c06ae9596f438c63f6f",
+      "scripts/v37_trained_search.py": "c621a0e2bce5d1cac428df6f784690d52f1dc6d87447197d1b04dd91c73449f8"
+    },
+    "temperature": 0.8,
+    "timeout_recovery_sha256": "4ae10182c51ad47ab72a3d6d78d7558868e1a14f6a4c7c06ae9596f438c63f6f"
+  },
+  "seeds": [
+    18731,
+    18732,
+    18733
+  ],
+  "source_sha256": "4aa6164df486c92b70b32755f666fe2653998695b7373bda71e0ccc645dc4f94"
+}

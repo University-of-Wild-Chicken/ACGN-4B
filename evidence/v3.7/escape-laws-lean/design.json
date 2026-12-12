@@ -1,0 +1,212 @@
+{
+  "acgn_commit": "f80b6012ba8082c8ec1c8f826276e78a35e8d434",
+  "archive_manifest_sha256": {
+    "full-menu-multiseed": "b4a1672219a1f7c295a0bd20212c5ac20b4222a325f85dcac305b8d8025b69d6",
+    "trained-multiseed": "8489f22fb89968ddbbdf1daa3530e6fea9396de62fce6f3c4a2b746eae834bdc"
+  },
+  "archived_adapter_sha256": {
+    "full-menu-multiseed": {
+      "escape-all": "0e67048d14170dd48a4f0c39da3e6a093d50fb0dc08d77d7bcaa3b4ae87ddafe",
+      "rloo-all": "72441ebdd86a1587fb0714dc29090f9b6fd5f358b8ff7535fa1d798499cde91f"
+    },
+    "trained-multiseed": {
+      "escape-all": "2da4bdce71f0ab1aca61f897305326caa01e34802423875c190a9f6e1cc20770",
+      "rloo-all": "31d703ffa1643e93c2ac10dfbbf79a88d64b76edfa285ae0381e777e09b18ed8"
+    }
+  },
+  "cases": {
+    "addOnRight": {
+      "archive_arm": "full-menu-multiseed/7494/rloo-all",
+      "candidate": "((S0 - S2) in (S1 + S2))",
+      "contexts": {
+        "isolated": "sig S3 {} sig S0 in S3 {} sig S1 in S3 {} sig S2 in S3 {}",
+        "original": "sig S0 { F0 : set S0 } sig S1 in S0 { } sig S2 in S0 { }"
+      },
+      "id": "afd6afd1b8656698ff9d3103",
+      "input_key": "453e5b2caf4836180669a542cfb98ce0226912cca650b736b14594557f950904",
+      "normalized_candidate": "3c2b6e185a4f37b63b2266884e5aa9d5071deab0c4801ddc390b1c507d20aa94",
+      "origin": "alloy4fun",
+      "source": "((S0 - S2) in S1)"
+    },
+    "carrierCover": {
+      "archive_arm": "full-menu-multiseed/7494/rloo-all",
+      "candidate": "((S1 + S2) = S0)",
+      "contexts": {
+        "isolated": "sig S3 {} sig S0 in S3 {} sig S1 in S0 {} sig S2 in S0 {}",
+        "omit-S1": "sig S3 {} sig S0 in S3 {} sig S1 in S3 {} sig S2 in S0 {}",
+        "omit-S2": "sig S3 {} sig S0 in S3 {} sig S1 in S0 {} sig S2 in S3 {}",
+        "original": "sig S0 { F0 : set S0 } sig S1 in S0 { } sig S2 in S0 { }"
+      },
+      "id": "afd6afd1b8656698ff9d3103",
+      "input_key": "453e5b2caf4836180669a542cfb98ce0226912cca650b736b14594557f950904",
+      "normalized_candidate": "5d8a58d9e15dec3f9a88aef360ef6cdded2a40d16ad4c72d6700a0d4f2aed563",
+      "origin": "alloy4fun",
+      "source": "((S0 - S2) in S1)"
+    },
+    "carrierCoverInter": {
+      "archive_arm": "trained-multiseed/7496/escape-all",
+      "candidate": "((S1 + S2) = S0)",
+      "contexts": {
+        "isolated": "sig S3 {} sig S0 in S3 {} sig S1 in S0 {} sig S2 in S0 {}",
+        "omit-S1": "sig S3 {} sig S0 in S3 {} sig S1 in S3 {} sig S2 in S0 {}",
+        "omit-S2": "sig S3 {} sig S0 in S3 {} sig S1 in S0 {} sig S2 in S3 {}",
+        "original": "sig S0 { F0 : set S0 } sig S1 in S0 { } sig S2 in S0 { }"
+      },
+      "id": "e2bc979ccc11b697aeb627af",
+      "input_key": "bda124f650b289e66fd90007e0d7512a8cfc003cc3dfc50e23d8e8c45e735251",
+      "normalized_candidate": "5d8a58d9e15dec3f9a88aef360ef6cdded2a40d16ad4c72d6700a0d4f2aed563",
+      "origin": "alloy4fun",
+      "source": "((S0 - (S0 & S2)) in S1)"
+    },
+    "disjointImage": {
+      "archive_arm": "full-menu-multiseed/7495/escape-all",
+      "candidate": "(all V0 : S0 | no ((V0 . F0) & S1))",
+      "contexts": {
+        "isolated": "sig S3 { F0 : set S3 } sig S0 in S3 {} sig S1 in S3 {}",
+        "original": "sig S0 { F0 : set S0 } sig S1 in S0 { } sig S2 in S0 { }"
+      },
+      "id": "4af347eebf5d19a8100aa3ef",
+      "input_key": "ebfcc0a47cbd461313aaced3f1f1404f3b1f54106fd1f09c978e74c476043906",
+      "normalized_candidate": "c0d8402223fac965bea2c88242c773628bbf83dd3d733d7f60d171ea9a226c46",
+      "origin": "alloy4fun",
+      "source": "(no ((S0 . F0) & S1))"
+    },
+    "emptyImage": {
+      "archive_arm": "full-menu-multiseed/7494/rloo-all",
+      "candidate": "(no F0)",
+      "contexts": {
+        "isolated": "sig S3 {} sig S0 in S3 { F0 : set S3 }",
+        "omit-domain": "sig S3 { F0 : set S3 } sig S0 in S3 {}",
+        "original": "sig S0 { F0 : set S0 } sig S1 in S0 { } sig S2 in S0 { }"
+      },
+      "id": "18c1e6566ed417414e49014f",
+      "input_key": "a54e14d544bea6cdb9be23d67ba1c63062e64175941f8da0c2cf692613bc4944",
+      "normalized_candidate": "8086c8f14a82c088849c3672d42adcaf322f2172f3f024897c446fb5a853473f",
+      "origin": "alloy4fun",
+      "source": "(no (S0 . F0))"
+    },
+    "forbiddenRow": {
+      "archive_arm": "full-menu-multiseed/7494/escape-all",
+      "candidate": "(all V0, V1 : S0 | (((V0 -> V1) in F0) => (all V2 : S1 | not ((V0 -> V2) in F0))))",
+      "contexts": {
+        "isolated": "sig S3 { F0 : set S3 } sig S0 in S3 {} sig S1 in S0 {}",
+        "isolated-range": "sig S3 { F0 : set S0 } sig S0 in S3 {} sig S1 in S3 {}",
+        "omit-target-bound": "sig S3 { F0 : set S3 } sig S0 in S3 {} sig S1 in S3 {}",
+        "original": "sig S0 { F0 : set S0 } sig S1 in S0 { } sig S2 in S0 { }"
+      },
+      "id": "aa2432c2a827f9cc1bcde408",
+      "input_key": "d1d8fe15346e7ce80da129754aab72a3c7db87ba6da9cc18f7704ed34e8f0aaf",
+      "normalized_candidate": "5d05585ffbdc972729b2689179bcce493f5b1a544e4268b505f4798d809d4c19",
+      "origin": "alloy4fun",
+      "source": "(all V0, V1 : S0 | (((V0 -> V1) in F0) => (V1 !in S1)))"
+    },
+    "imageAsExcludedPairs": {
+      "archive_arm": "full-menu-multiseed/7496/rloo-all",
+      "candidate": "(all V0 : S0 | (all V1 : S1 | (V1 !in (V0 . F0))))",
+      "contexts": {
+        "isolated": "sig S3 { F0 : set S3 } sig S0 in S3 {} sig S1 in S3 {}",
+        "original": "sig S0 { F0 : set S0 } sig S1 in S0 { } sig S2 in S0 { }"
+      },
+      "id": "a9c51989cc2ece1bc4002903",
+      "input_key": "6a223e18ede6c0f77109927730a0ae420b80bfa950bd7b7df399e89688de3fa0",
+      "normalized_candidate": "d760cba08b044992b21724998c232b257a709704ce17773e889e1cc9f02e5575",
+      "origin": "alloy4fun",
+      "source": "(all V0 : (S0 . F0) | (V0 !in S1))"
+    },
+    "imageAsNoWitness": {
+      "archive_arm": "full-menu-multiseed/7496/rloo-all",
+      "candidate": "(all V0 : S0 | (no V1 : S1 | (V1 in (V0 . F0))))",
+      "contexts": {
+        "isolated": "sig S3 { F0 : set S3 } sig S0 in S3 {} sig S1 in S3 {}",
+        "original": "sig S0 { F0 : set S0 } sig S1 in S0 { } sig S2 in S0 { }"
+      },
+      "id": "a9c51989cc2ece1bc4002903",
+      "input_key": "6a223e18ede6c0f77109927730a0ae420b80bfa950bd7b7df399e89688de3fa0",
+      "normalized_candidate": "17c97e1d44460b058709191263a3a54c5e41e1697b111c6e41ec823f7f590869",
+      "origin": "alloy4fun",
+      "source": "(all V0 : (S0 . F0) | (V0 !in S1))"
+    },
+    "liftRows": {
+      "archive_arm": "full-menu-multiseed/7494/rloo-all",
+      "candidate": "(all V0 : S0 | ((V0 in S1) => ((S1 . (^ F0)) in S1)))",
+      "contexts": {
+        "isolated": "sig S3 { F0 : set S3 } sig S0 in S3 {} sig S1 in S0 {}",
+        "omit-S1": "sig S3 { F0 : set S3 } sig S0 in S3 {} sig S1 in S3 {}",
+        "original": "sig S0 { F0 : set S0 } sig S1 in S0 { } sig S2 in S0 { }"
+      },
+      "id": "e668f837f617a615ffb316d1",
+      "input_key": "657a0e2d3a8c19d9bc58fa3c4be47b14bd73790e17b298535fb21096e49a731c",
+      "normalized_candidate": "cd4aec68bcbbf2769e29c014b91d162d43c6e92d49ebaebaf0e8cfdf46e6453b",
+      "origin": "alloy4fun",
+      "source": "(all V0 : S0 | ((V0 in S1) => ((V0 . (^ F0)) in S1)))"
+    },
+    "missingProduct": {
+      "archive_arm": "full-menu-multiseed/7495/rloo-all",
+      "candidate": "(all V0 : S0, V1 : S0 | one ( ( ( V0 -> V1 ) ) - ( F0 ) ))",
+      "contexts": {
+        "isolated": "sig S3 { F0 : set S3 } sig S0 in S3 {}",
+        "original": "sig S0 { F0 : set S0 } sig S1 in S0 { } sig S2 in S0 { }"
+      },
+      "id": "83437dbc939af1fca83abed1",
+      "input_key": "78a6c46ad9c55fdfa4d6517862d19d6644a28b8a0adbdc2e874831ab0c8b2632",
+      "normalized_candidate": "b6b8653eee472eb9cef6714b6e04d5847cf356cc0f44cebd3657ccf6797f02bb",
+      "origin": "alloy4fun",
+      "source": "(all V0 : S0, V1 : S0 | ((V0 -> V1) !in F0))"
+    },
+    "subtractOnRight": {
+      "archive_arm": "full-menu-multiseed/7495/escape-all",
+      "candidate": "((S0 - S2) in (S1 - S2))",
+      "contexts": {
+        "isolated": "sig S3 {} sig S0 in S3 {} sig S1 in S3 {} sig S2 in S3 {}",
+        "original": "sig S0 { F0 : set S0 } sig S1 in S0 { } sig S2 in S0 { }"
+      },
+      "id": "afd6afd1b8656698ff9d3103",
+      "input_key": "453e5b2caf4836180669a542cfb98ce0226912cca650b736b14594557f950904",
+      "normalized_candidate": "17403d57931357a71103eba532ae06e73f7f93fc4eb8d98e102253ca64834838",
+      "origin": "alloy4fun",
+      "source": "((S0 - S2) in S1)"
+    },
+    "subtractTwice": {
+      "archive_arm": "full-menu-multiseed/7496/rloo-all",
+      "candidate": "(((S0 - S1) - S2) in S1)",
+      "contexts": {
+        "isolated": "sig S3 {} sig S0 in S3 {} sig S1 in S3 {} sig S2 in S3 {}",
+        "original": "sig S0 { F0 : set S0 } sig S1 in S0 { } sig S2 in S0 { }"
+      },
+      "id": "afd6afd1b8656698ff9d3103",
+      "input_key": "453e5b2caf4836180669a542cfb98ce0226912cca650b736b14594557f950904",
+      "normalized_candidate": "f28ad28932c82ae9dc16ddfb344d509cc1490f87f34e445b4903932138b5b737",
+      "origin": "alloy4fun",
+      "source": "((S0 - S2) in S1)"
+    },
+    "subtractUnion": {
+      "archive_arm": "full-menu-multiseed/7494/escape-all",
+      "candidate": "((S0 - (S1 + S2)) in S1)",
+      "contexts": {
+        "isolated": "sig S3 {} sig S0 in S3 {} sig S1 in S3 {} sig S2 in S3 {}",
+        "original": "sig S0 { F0 : set S0 } sig S1 in S0 { } sig S2 in S0 { }"
+      },
+      "id": "afd6afd1b8656698ff9d3103",
+      "input_key": "453e5b2caf4836180669a542cfb98ce0226912cca650b736b14594557f950904",
+      "normalized_candidate": "cb858e5c0a54bac6ee43ca96042a0929d125ef857157508b998995f090b568ae",
+      "origin": "alloy4fun",
+      "source": "((S0 - S2) in S1)"
+    }
+  },
+  "gates": "For original and isolated controls require distinct CanDis keys, no command rules, Rewarder 1, SAT4J nonconstant equivalence at 3/3, 4/4, 5/4 and no mismatch at 8/3, 8/4, 16/4 even without #.",
+  "inference_or_training": false,
+  "omission": "Drop one specified premise. Require a concrete SAT4J mismatch at 3/3.",
+  "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+  "selection": "Manual examples from 181 human direct pivots in the 1416-pair union. No yield estimate.",
+  "sources": {
+    "evidence/v3.7/next-native-audit/pairs.jsonl.gz": "5cc189b4f2ff702ed6cff2528cedf6021c60b0b28bf62eb22e4cd899867f126a",
+    "proofs/EscapeLawsV37.lean": "26f7ba4e29915e0b8b5f440c78b37673a5b38d7cb1c5836042bdf81c1a6c7b58",
+    "replication/inputs/schedules/heldout.jsonl.gz": "f1c655c9458c3ec70003987a194dc8655f3996061cdc6d5fd71afa5beedd8efc",
+    "scripts/escape_families/EscapeTerms.java": "038eb538f5318b0ecfcf692f3f2e7d8db68e2174afbfa18cd87605577753f350",
+    "scripts/frontier_meter.py": "30b70cf08556d26b775bd09741ff663ea59f51d41782a06b48524e8c07700aac",
+    "scripts/instrumentation/SatCounter.java": "0926ae95f61f360b3b2b6bde03b77a31e66813596f9e5023e430ec7c19416f69",
+    "scripts/v37_audit_native.py": "eea975a9f977757ba6efc4b3ad5d87ff5ce3e9cacc3720d8014cfff8dc28bcf7",
+    "scripts/v37_escape_lean.py": "7d04922ef8e3b2737b971866a8686fdd194d09fe37277df65785f541834735dc",
+    "scripts/v37_timeout.py": "4ae10182c51ad47ab72a3d6d78d7558868e1a14f6a4c7c06ae9596f438c63f6f"
+  }
+}

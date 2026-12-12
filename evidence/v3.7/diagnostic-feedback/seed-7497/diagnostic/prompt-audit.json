@@ -1,0 +1,28 @@
+{
+  "complete": true,
+  "arm": "diagnostic",
+  "cpu_draws_sha256": "f6b0d65a2e6cc7fe54e87a8a58d01c383cdea95e82854d39d74aa04b0cdfbba6",
+  "draws_sha256": "38714ffd65de7268038b8345fc75f49c59a530e89e94502ea27891397b9738d2",
+  "draws_with_extra_sampled_masks": 1707,
+  "neural_draws": 1854,
+  "repeated_bodies": 0,
+  "conditioned": 88,
+  "decoded_batches": 247,
+  "decode_gpu_s": 675.8497227172858,
+  "feedback_modes": {
+    "base": 168,
+    "feedback": 1620,
+    "feedback-with-pivot": 66
+  },
+  "feedback_tags": {
+    "SAT counterexample": 657,
+    "unverified attempt": 41,
+    "known rewrite": 9,
+    "invalid predicate": 728,
+    "same as the input": 155,
+    "collapsed by CanDis": 61,
+    "repeated attempt": 35
+  },
+  "unconditional_first": 146,
+  "original_prompts_sha256": "998dcba2c55a9df62c9a7200556936a1f8d039aedfd05722708db6c350a6dd1d"
+}

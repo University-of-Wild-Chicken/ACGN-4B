@@ -1,0 +1,9 @@
+{
+  "design_sha256": "515ac4bf146726f2ad6ce062bf793d056329588e46719e487e598c3b55340976",
+  "historical_archive_sha256": {
+    "full-menu-multiseed": "b4a1672219a1f7c295a0bd20212c5ac20b4222a325f85dcac305b8d8025b69d6",
+    "trained-multiseed": "8489f22fb89968ddbbdf1daa3530e6fea9396de62fce6f3c4a2b746eae834bdc"
+  },
+  "model": "tokenizer only",
+  "selection": "Compare the 146 historical misses with 71 historically reached humans before new sampling. Overlapping indicators include source >96 tokens, closure, at least two joins, at least two binders, no eligible BM25 match, no shared alpha-source trigram with either shown demo, and all of at least three distinct, strictly accepted nonteacher keys recognized by CanDis. These are descriptive associations. Neither the minimum output length nor rigidity is proved."
+}

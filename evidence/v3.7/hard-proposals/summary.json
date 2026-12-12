@@ -1,0 +1,13 @@
+{
+  "distinct_token_bodies_per_group": 8,
+  "input_status": {
+    "dead": 96,
+    "multihop": 32
+  },
+  "inputs": 128,
+  "origin": {
+    "alloy4fun": 64,
+    "synthetic": 64
+  },
+  "proposals": 3072
+}

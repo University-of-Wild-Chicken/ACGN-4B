@@ -1,0 +1,28 @@
+{
+  "adapters": {
+    "hard-a": "ef01d570ab18ed954a9c3c6805cd8a77a86fbd559ea32838931c3d38bb666bd6",
+    "hard-b": "7b909e62a7251259925fdc8ef15037383b1baa0c44089ed9db5cce58493f66e0",
+    "rloo-all": "31d703ffa1643e93c2ac10dfbbf79a88d64b76edfa285ae0381e777e09b18ed8",
+    "untuned": null
+  },
+  "arms": [
+    "untuned",
+    "rloo-all",
+    "hard-a",
+    "hard-b"
+  ],
+  "costs": "At each common percentage of the smallest observed final budget over 12 runs, read only cumulative events already reached. No interpolation.",
+  "parent_studies": {
+    "hard-residual": "13e247d7f2d862cdf4c39c6bcad20f54afc8acdfd9a1dc890982ec747c4a1e8b",
+    "next-native-audit": "71db3f288eca0c0b43c30a765c48db0e2a1dc174c46a581c7c11cb7f74913f1e"
+  },
+  "post_hoc": true,
+  "rule": "Remove whole-endpoint containment, purely propositional identities beneath identical outer binder prefixes, and truth tables with >16 independent atoms. Direct human coverage counts one per original input. No new SAT or model calls.",
+  "seeds": [
+    7497,
+    7498,
+    7499
+  ],
+  "source": "0234995c15d508e67932780b87fcab23e110d6652b73d162114a47add32c956f",
+  "uncertainty": "Paired bootstrap of eligible human parents, fixing all three seeds and four policies, 10000 resamples, RNG 7493."
+}

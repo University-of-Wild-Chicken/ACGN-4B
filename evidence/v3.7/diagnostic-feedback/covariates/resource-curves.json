@@ -1,0 +1,1304 @@
+[
+  {
+    "cuda_stream_s": 0,
+    "inputs": 1,
+    "sat_calls": 0,
+    "wall_s": 4.881418428005418
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 2,
+    "sat_calls": 0,
+    "wall_s": 4.90004104100808
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 3,
+    "sat_calls": 0,
+    "wall_s": 4.919916088008904
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 4,
+    "sat_calls": 0,
+    "wall_s": 4.939031032001367
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 5,
+    "sat_calls": 0,
+    "wall_s": 4.95230409099895
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 6,
+    "sat_calls": 0,
+    "wall_s": 4.971507365000434
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 7,
+    "sat_calls": 0,
+    "wall_s": 4.986906809004722
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 8,
+    "sat_calls": 0,
+    "wall_s": 5.007252117007738
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 9,
+    "sat_calls": 0,
+    "wall_s": 5.022383540999726
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 10,
+    "sat_calls": 0,
+    "wall_s": 5.040621562002343
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 11,
+    "sat_calls": 0,
+    "wall_s": 5.057015758997295
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 12,
+    "sat_calls": 0,
+    "wall_s": 5.070694948008168
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 13,
+    "sat_calls": 0,
+    "wall_s": 5.085124700010056
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 14,
+    "sat_calls": 0,
+    "wall_s": 5.105578907998279
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 15,
+    "sat_calls": 0,
+    "wall_s": 5.12288037801045
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 16,
+    "sat_calls": 0,
+    "wall_s": 5.136933368004975
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 17,
+    "sat_calls": 0,
+    "wall_s": 5.151594650000334
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 18,
+    "sat_calls": 0,
+    "wall_s": 5.171547637000913
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 19,
+    "sat_calls": 0,
+    "wall_s": 5.190106849011499
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 20,
+    "sat_calls": 0,
+    "wall_s": 5.208332271999097
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 21,
+    "sat_calls": 0,
+    "wall_s": 5.224174517003121
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 22,
+    "sat_calls": 0,
+    "wall_s": 5.240366543002892
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 23,
+    "sat_calls": 0,
+    "wall_s": 5.256182477998664
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 24,
+    "sat_calls": 0,
+    "wall_s": 5.266699458006769
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 25,
+    "sat_calls": 0,
+    "wall_s": 5.283476326003438
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 26,
+    "sat_calls": 0,
+    "wall_s": 5.301729427999817
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 27,
+    "sat_calls": 0,
+    "wall_s": 5.321447775000706
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 28,
+    "sat_calls": 0,
+    "wall_s": 5.338109622010961
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 29,
+    "sat_calls": 0,
+    "wall_s": 5.355962953006383
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 30,
+    "sat_calls": 0,
+    "wall_s": 5.370981276006205
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 31,
+    "sat_calls": 0,
+    "wall_s": 5.383375171004445
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 32,
+    "sat_calls": 0,
+    "wall_s": 5.400917102000676
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 33,
+    "sat_calls": 0,
+    "wall_s": 5.415806874007103
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 34,
+    "sat_calls": 0,
+    "wall_s": 5.425991163006984
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 35,
+    "sat_calls": 0,
+    "wall_s": 5.4398561530106235
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 36,
+    "sat_calls": 0,
+    "wall_s": 5.455796668000403
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 37,
+    "sat_calls": 0,
+    "wall_s": 5.470437110008788
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 38,
+    "sat_calls": 0,
+    "wall_s": 5.487730849999934
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 39,
+    "sat_calls": 0,
+    "wall_s": 5.504549097997369
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 40,
+    "sat_calls": 0,
+    "wall_s": 5.519717011004104
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 41,
+    "sat_calls": 0,
+    "wall_s": 5.5352535160054686
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 42,
+    "sat_calls": 0,
+    "wall_s": 5.552943806003896
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 43,
+    "sat_calls": 0,
+    "wall_s": 5.566434054999263
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 44,
+    "sat_calls": 0,
+    "wall_s": 5.583670935011469
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 45,
+    "sat_calls": 0,
+    "wall_s": 5.598520997009473
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 46,
+    "sat_calls": 0,
+    "wall_s": 5.609172338008648
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 47,
+    "sat_calls": 0,
+    "wall_s": 5.6263853770069545
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 48,
+    "sat_calls": 0,
+    "wall_s": 5.6442600680020405
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 49,
+    "sat_calls": 0,
+    "wall_s": 5.6613081070099724
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 50,
+    "sat_calls": 0,
+    "wall_s": 5.676401970005827
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 51,
+    "sat_calls": 0,
+    "wall_s": 5.6887887560005765
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 52,
+    "sat_calls": 0,
+    "wall_s": 5.704379820002941
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 53,
+    "sat_calls": 0,
+    "wall_s": 5.716735756010166
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 54,
+    "sat_calls": 0,
+    "wall_s": 5.7302366140065715
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 55,
+    "sat_calls": 0,
+    "wall_s": 5.74930303900328
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 56,
+    "sat_calls": 0,
+    "wall_s": 5.763321649006684
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 57,
+    "sat_calls": 0,
+    "wall_s": 5.780727129007573
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 58,
+    "sat_calls": 0,
+    "wall_s": 5.793379045004258
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 59,
+    "sat_calls": 0,
+    "wall_s": 5.811255746011739
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 60,
+    "sat_calls": 0,
+    "wall_s": 5.828168065010686
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 61,
+    "sat_calls": 0,
+    "wall_s": 5.842189725008211
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 62,
+    "sat_calls": 0,
+    "wall_s": 5.855953033998958
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 63,
+    "sat_calls": 0,
+    "wall_s": 5.876046001998475
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 64,
+    "sat_calls": 0,
+    "wall_s": 5.89266212900111
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 65,
+    "sat_calls": 0,
+    "wall_s": 5.912082474998897
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 66,
+    "sat_calls": 0,
+    "wall_s": 5.930006426002365
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 67,
+    "sat_calls": 0,
+    "wall_s": 5.946223532999284
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 68,
+    "sat_calls": 0,
+    "wall_s": 5.962531409008079
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 69,
+    "sat_calls": 0,
+    "wall_s": 5.978678256011335
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 70,
+    "sat_calls": 0,
+    "wall_s": 5.996827378010494
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 71,
+    "sat_calls": 0,
+    "wall_s": 6.011456129999715
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 72,
+    "sat_calls": 0,
+    "wall_s": 6.025796971007367
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 73,
+    "sat_calls": 0,
+    "wall_s": 6.042243458010489
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 74,
+    "sat_calls": 0,
+    "wall_s": 6.05686938999861
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 75,
+    "sat_calls": 0,
+    "wall_s": 6.074106448999373
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 76,
+    "sat_calls": 0,
+    "wall_s": 6.0864272540056845
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 77,
+    "sat_calls": 0,
+    "wall_s": 6.103124072003993
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 78,
+    "sat_calls": 0,
+    "wall_s": 6.119805089998408
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 79,
+    "sat_calls": 0,
+    "wall_s": 6.133759219999774
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 80,
+    "sat_calls": 0,
+    "wall_s": 6.145247403008398
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 81,
+    "sat_calls": 0,
+    "wall_s": 6.161499649009784
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 82,
+    "sat_calls": 0,
+    "wall_s": 6.17633343100897
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 83,
+    "sat_calls": 0,
+    "wall_s": 6.190151211005286
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 84,
+    "sat_calls": 0,
+    "wall_s": 6.20252737699775
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 85,
+    "sat_calls": 0,
+    "wall_s": 6.2134422280068975
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 86,
+    "sat_calls": 0,
+    "wall_s": 6.227577558005578
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 87,
+    "sat_calls": 0,
+    "wall_s": 6.246969904008438
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 88,
+    "sat_calls": 0,
+    "wall_s": 6.2616036660037935
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 89,
+    "sat_calls": 0,
+    "wall_s": 6.274424932998954
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 90,
+    "sat_calls": 0,
+    "wall_s": 6.286371777008753
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 91,
+    "sat_calls": 0,
+    "wall_s": 6.297635749011533
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 92,
+    "sat_calls": 0,
+    "wall_s": 6.31094387700432
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 93,
+    "sat_calls": 0,
+    "wall_s": 6.328068975999486
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 94,
+    "sat_calls": 0,
+    "wall_s": 6.341101473008166
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 95,
+    "sat_calls": 0,
+    "wall_s": 6.3584311730082845
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 96,
+    "sat_calls": 0,
+    "wall_s": 6.374150497998926
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 97,
+    "sat_calls": 0,
+    "wall_s": 6.391117956998642
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 98,
+    "sat_calls": 0,
+    "wall_s": 6.404744626008323
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 99,
+    "sat_calls": 0,
+    "wall_s": 6.423313999010134
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 100,
+    "sat_calls": 0,
+    "wall_s": 6.439654386005714
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 101,
+    "sat_calls": 0,
+    "wall_s": 6.455876371997874
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 102,
+    "sat_calls": 0,
+    "wall_s": 6.467754236000474
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 103,
+    "sat_calls": 0,
+    "wall_s": 6.481389716005651
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 104,
+    "sat_calls": 0,
+    "wall_s": 6.496784340008162
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 105,
+    "sat_calls": 0,
+    "wall_s": 6.513487657997757
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 106,
+    "sat_calls": 0,
+    "wall_s": 6.525704283005325
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 107,
+    "sat_calls": 0,
+    "wall_s": 6.540844626011676
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 108,
+    "sat_calls": 0,
+    "wall_s": 6.554178594000405
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 109,
+    "sat_calls": 0,
+    "wall_s": 6.566616740004974
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 110,
+    "sat_calls": 0,
+    "wall_s": 6.580729510998935
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 111,
+    "sat_calls": 0,
+    "wall_s": 6.5928133060078835
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 112,
+    "sat_calls": 0,
+    "wall_s": 6.607087746000616
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 113,
+    "sat_calls": 0,
+    "wall_s": 6.620614685001783
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 114,
+    "sat_calls": 0,
+    "wall_s": 6.631671777009615
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 115,
+    "sat_calls": 0,
+    "wall_s": 6.643496081000194
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 116,
+    "sat_calls": 0,
+    "wall_s": 6.655071424000198
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 117,
+    "sat_calls": 0,
+    "wall_s": 6.6662845960090635
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 118,
+    "sat_calls": 0,
+    "wall_s": 6.678206800002954
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 119,
+    "sat_calls": 0,
+    "wall_s": 6.6947985279985005
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 120,
+    "sat_calls": 0,
+    "wall_s": 6.70939473999897
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 121,
+    "sat_calls": 0,
+    "wall_s": 6.728151614006492
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 122,
+    "sat_calls": 0,
+    "wall_s": 6.741168861000915
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 123,
+    "sat_calls": 0,
+    "wall_s": 6.753890008010785
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 124,
+    "sat_calls": 0,
+    "wall_s": 6.7706855360011104
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 125,
+    "sat_calls": 0,
+    "wall_s": 6.785473739000736
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 126,
+    "sat_calls": 0,
+    "wall_s": 6.7978876840061275
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 127,
+    "sat_calls": 0,
+    "wall_s": 6.816914328999701
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 128,
+    "sat_calls": 0,
+    "wall_s": 6.834876189997885
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 129,
+    "sat_calls": 0,
+    "wall_s": 6.848806070003775
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 130,
+    "sat_calls": 0,
+    "wall_s": 6.864952367002843
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 131,
+    "sat_calls": 0,
+    "wall_s": 6.8784834560065065
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 132,
+    "sat_calls": 0,
+    "wall_s": 6.890760491005494
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 133,
+    "sat_calls": 0,
+    "wall_s": 6.900045047004824
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 134,
+    "sat_calls": 0,
+    "wall_s": 6.913300505999359
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 135,
+    "sat_calls": 0,
+    "wall_s": 6.924715268003638
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 136,
+    "sat_calls": 0,
+    "wall_s": 6.941022305007209
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 137,
+    "sat_calls": 0,
+    "wall_s": 6.956808721006382
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 138,
+    "sat_calls": 0,
+    "wall_s": 6.973458908003522
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 139,
+    "sat_calls": 0,
+    "wall_s": 6.991853521001758
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 140,
+    "sat_calls": 0,
+    "wall_s": 7.012394900011714
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 141,
+    "sat_calls": 0,
+    "wall_s": 7.0305748020036845
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 142,
+    "sat_calls": 0,
+    "wall_s": 7.045128573998227
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 143,
+    "sat_calls": 0,
+    "wall_s": 7.057209719001548
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 144,
+    "sat_calls": 0,
+    "wall_s": 7.069616453998606
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 145,
+    "sat_calls": 0,
+    "wall_s": 7.082907282005181
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 146,
+    "sat_calls": 0,
+    "wall_s": 7.0920183490088675
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 147,
+    "sat_calls": 0,
+    "wall_s": 7.105362907008384
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 148,
+    "sat_calls": 0,
+    "wall_s": 7.120957992010517
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 149,
+    "sat_calls": 0,
+    "wall_s": 7.136150025005918
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 150,
+    "sat_calls": 0,
+    "wall_s": 7.152243190997979
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 151,
+    "sat_calls": 0,
+    "wall_s": 7.168215997007792
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 152,
+    "sat_calls": 0,
+    "wall_s": 7.181195455006673
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 153,
+    "sat_calls": 0,
+    "wall_s": 7.1967338690010365
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 154,
+    "sat_calls": 0,
+    "wall_s": 7.213380517001497
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 155,
+    "sat_calls": 0,
+    "wall_s": 7.2243280690017855
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 156,
+    "sat_calls": 0,
+    "wall_s": 7.237743937002961
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 157,
+    "sat_calls": 0,
+    "wall_s": 7.252899511004216
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 158,
+    "sat_calls": 0,
+    "wall_s": 7.265154116001213
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 159,
+    "sat_calls": 0,
+    "wall_s": 7.280594220006606
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 160,
+    "sat_calls": 0,
+    "wall_s": 7.296360824999283
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 161,
+    "sat_calls": 0,
+    "wall_s": 7.308974491999834
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 162,
+    "sat_calls": 0,
+    "wall_s": 7.324214425010723
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 163,
+    "sat_calls": 0,
+    "wall_s": 7.338137775004725
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 164,
+    "sat_calls": 0,
+    "wall_s": 7.349895578998257
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 165,
+    "sat_calls": 0,
+    "wall_s": 7.364815032007755
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 166,
+    "sat_calls": 0,
+    "wall_s": 7.381231528997887
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 167,
+    "sat_calls": 0,
+    "wall_s": 7.39297658301075
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 168,
+    "sat_calls": 0,
+    "wall_s": 7.409159279006417
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 169,
+    "sat_calls": 0,
+    "wall_s": 7.422888359011267
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 170,
+    "sat_calls": 0,
+    "wall_s": 7.435818195997854
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 171,
+    "sat_calls": 0,
+    "wall_s": 7.444283390010241
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 172,
+    "sat_calls": 0,
+    "wall_s": 7.461980460997438
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 173,
+    "sat_calls": 0,
+    "wall_s": 7.477804727008333
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 174,
+    "sat_calls": 0,
+    "wall_s": 7.493105611007195
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 175,
+    "sat_calls": 0,
+    "wall_s": 7.509225657006027
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 176,
+    "sat_calls": 0,
+    "wall_s": 7.52321862700046
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 177,
+    "sat_calls": 0,
+    "wall_s": 7.536360545011121
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 178,
+    "sat_calls": 0,
+    "wall_s": 7.5455600319983205
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 179,
+    "sat_calls": 0,
+    "wall_s": 7.558638759001042
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 180,
+    "sat_calls": 0,
+    "wall_s": 7.570014802011428
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 181,
+    "sat_calls": 0,
+    "wall_s": 7.584259403010947
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 182,
+    "sat_calls": 0,
+    "wall_s": 7.59846360400843
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 183,
+    "sat_calls": 0,
+    "wall_s": 7.617500279011438
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 184,
+    "sat_calls": 0,
+    "wall_s": 7.634629578009481
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 185,
+    "sat_calls": 0,
+    "wall_s": 7.652099208004074
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 186,
+    "sat_calls": 0,
+    "wall_s": 7.670320981007535
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 187,
+    "sat_calls": 0,
+    "wall_s": 7.688997625009506
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 188,
+    "sat_calls": 0,
+    "wall_s": 7.704451349010924
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 189,
+    "sat_calls": 0,
+    "wall_s": 7.715940972004319
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 190,
+    "sat_calls": 0,
+    "wall_s": 7.732852471002843
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 191,
+    "sat_calls": 0,
+    "wall_s": 7.747250882006483
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 192,
+    "sat_calls": 0,
+    "wall_s": 7.7634488490002695
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 193,
+    "sat_calls": 0,
+    "wall_s": 7.778211862008902
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 194,
+    "sat_calls": 0,
+    "wall_s": 7.790625577006722
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 195,
+    "sat_calls": 0,
+    "wall_s": 7.8060095609980635
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 196,
+    "sat_calls": 0,
+    "wall_s": 7.8200476320052985
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 197,
+    "sat_calls": 0,
+    "wall_s": 7.83893782600353
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 198,
+    "sat_calls": 0,
+    "wall_s": 7.855120483000064
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 199,
+    "sat_calls": 0,
+    "wall_s": 7.86956586400629
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 200,
+    "sat_calls": 0,
+    "wall_s": 7.884345627011498
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 201,
+    "sat_calls": 0,
+    "wall_s": 7.897536985008628
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 202,
+    "sat_calls": 0,
+    "wall_s": 7.91293902900361
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 203,
+    "sat_calls": 0,
+    "wall_s": 7.92979806799849
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 204,
+    "sat_calls": 0,
+    "wall_s": 7.94063562899828
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 205,
+    "sat_calls": 0,
+    "wall_s": 7.954982650000602
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 206,
+    "sat_calls": 0,
+    "wall_s": 7.969116551001207
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 207,
+    "sat_calls": 0,
+    "wall_s": 7.984207334011444
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 208,
+    "sat_calls": 0,
+    "wall_s": 7.996431849998771
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 209,
+    "sat_calls": 0,
+    "wall_s": 8.009251297000446
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 210,
+    "sat_calls": 0,
+    "wall_s": 8.020236338008544
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 211,
+    "sat_calls": 0,
+    "wall_s": 8.033770057008951
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 212,
+    "sat_calls": 0,
+    "wall_s": 8.055775710003218
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 213,
+    "sat_calls": 0,
+    "wall_s": 8.07266951900965
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 214,
+    "sat_calls": 0,
+    "wall_s": 8.088262853998458
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 215,
+    "sat_calls": 0,
+    "wall_s": 8.10288749600295
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 216,
+    "sat_calls": 0,
+    "wall_s": 8.11857239100209
+  },
+  {
+    "cuda_stream_s": 0,
+    "inputs": 217,
+    "sat_calls": 0,
+    "wall_s": 8.131902420005645
+  }
+]

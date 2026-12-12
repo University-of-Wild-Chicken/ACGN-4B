@@ -1,0 +1,50 @@
+{
+  "adapters": {
+    "full-menu-multiseed/7494/escape-all": "0e67048d14170dd48a4f0c39da3e6a093d50fb0dc08d77d7bcaa3b4ae87ddafe",
+    "full-menu-multiseed/7494/rloo-all": "72441ebdd86a1587fb0714dc29090f9b6fd5f358b8ff7535fa1d798499cde91f",
+    "full-menu-multiseed/7495/escape-all": "0e67048d14170dd48a4f0c39da3e6a093d50fb0dc08d77d7bcaa3b4ae87ddafe",
+    "full-menu-multiseed/7495/rloo-all": "72441ebdd86a1587fb0714dc29090f9b6fd5f358b8ff7535fa1d798499cde91f",
+    "full-menu-multiseed/7496/escape-all": "0e67048d14170dd48a4f0c39da3e6a093d50fb0dc08d77d7bcaa3b4ae87ddafe",
+    "full-menu-multiseed/7496/rloo-all": "72441ebdd86a1587fb0714dc29090f9b6fd5f358b8ff7535fa1d798499cde91f",
+    "trained-multiseed/7494/escape-all": "2da4bdce71f0ab1aca61f897305326caa01e34802423875c190a9f6e1cc20770",
+    "trained-multiseed/7494/rloo-all": "31d703ffa1643e93c2ac10dfbbf79a88d64b76edfa285ae0381e777e09b18ed8",
+    "trained-multiseed/7495/escape-all": "2da4bdce71f0ab1aca61f897305326caa01e34802423875c190a9f6e1cc20770",
+    "trained-multiseed/7495/rloo-all": "31d703ffa1643e93c2ac10dfbbf79a88d64b76edfa285ae0381e777e09b18ed8",
+    "trained-multiseed/7496/escape-all": "2da4bdce71f0ab1aca61f897305326caa01e34802423875c190a9f6e1cc20770",
+    "trained-multiseed/7496/rloo-all": "31d703ffa1643e93c2ac10dfbbf79a88d64b76edfa285ae0381e777e09b18ed8"
+  },
+  "anti_unification": "Refit v3.7 StructuralAntiUnifier separately on both cohorts. Require independent parent IDs. Separately abstract shared subterms of retained pairs, allowing single-parent hypotheses. Keep UNSAT schemas only as certified.",
+  "cohorts": {
+    "all": 1416,
+    "human_direct": 181
+  },
+  "commit": "f80b6012ba8082c8ec1c8f826276e78a35e8d434",
+  "isolated": "Retest every retained original pair after erasing all but the sufficient signature and field premises. Require strict v45 and SAT4J scopes 3, 4, 5. No eligible original surface contains #.",
+  "minimality": "Irredundant relative to the selected declaration vocabulary and Z3 abstraction, not globally weakest. Try a finite-domain SAT witness for unknown deletions.",
+  "native_manifest_sha256": "71db3f288eca0c0b43c30a765c48db0e2a1dc174c46a581c7c11cb7f74913f1e",
+  "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+  "quality": "Z3 UNSAT over arbitrary nonempty universes without declarations or with deletion-minimized premises. Exclude neutral splices, vacuous guards, new unused or singleton quantifier slots and identical let expansions.",
+  "representative": "Model-stage first, then lexicographically smallest verified spelling.",
+  "rlimit": 100000,
+  "sha256": {
+    "replication/inputs/cohort/dataset/examples.jsonl.gz": "5ac59d5f766c0534f03f23b178319b3adebe788bbaf858d5d22592e509af89ac",
+    "replication/inputs/schedules/heldout.jsonl.gz": "f1c655c9458c3ec70003987a194dc8655f3996061cdc6d5fd71afa5beedd8efc",
+    "rl/equality_explorer/verifier.py": "4662a6489ca5f258d4bd454abd3a8e12b3de5a82f32d2880a36d9b08eb9fb181",
+    "scripts/audit_pivot32.py": "7bed6c5a843f542f34be0d646617193baff64f361dafcc9c63a502af05910936",
+    "scripts/escape_families/EscapeTerms.java": "038eb538f5318b0ecfcf692f3f2e7d8db68e2174afbfa18cd87605577753f350",
+    "scripts/escape_families/abstraction.py": "872f21148c70a1ebf3277d0c612162387f7dd33eb91cc95fe6c9b6bb5c23cadb",
+    "scripts/escape_families/classify.py": "a73e69a3770e28e8e062baf4caec86cb6e422746f1c7a4aea1581085382a9db5",
+    "scripts/escape_families/cluster.py": "18070c2cce13bbcf0c6f324100c7f5eff32654dfa45f6477fb821e316ba78624",
+    "scripts/escape_families/cohort.py": "558d4c1e313829c0040bf4b3047a8993e0ecdc977adb0b57e92c01f9a8e79649",
+    "scripts/escape_families/logic.py": "383449682582f65c620228d2e82dd4c3641031cb8cc2fdfa26b5172d0815b384",
+    "scripts/escape_families/report.py": "65fc8b2c833bad5ee24e629a0cc28d9195148127b6f73f883ec335f5bc91e35a",
+    "scripts/escape_families/run.py": "269c0d426e729dff74042173e771bdd7b8364525fc7fe96166bbb35a59e30ef0",
+    "scripts/escape_families/stress.py": "4729fec70e7506a17d2bc7f1b97958e16a46ad09f5238cf1a49fae1e752ed5a1",
+    "scripts/frontier_meter.py": "30b70cf08556d26b775bd09741ff663ea59f51d41782a06b48524e8c07700aac",
+    "scripts/instrumentation/CounterProbe.java": "b93c322df7003a7bbb38e08cd44d50e1c4cd359fce8a2b0a1a41e59bd0aae625",
+    "scripts/instrumentation/SatCounter.java": "0926ae95f61f360b3b2b6bde03b77a31e66813596f9e5023e430ec7c19416f69",
+    "scripts/v37_law_quality.py": "29b0921aecc3e10337f209aadf469a2dea9906caf1ed70b5c1279b76dc7c29fc",
+    "scripts/v37_laws.py": "cd96dfe84304a8c0519b4155df8f583c27afbc3bd302ca9cbc34f2e08a9e15bc"
+  },
+  "z3": "4.15.4"
+}

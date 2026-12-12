@@ -1,0 +1,18 @@
+{
+  "complete": true,
+  "arm": "control",
+  "cpu_draws_sha256": "f6b0d65a2e6cc7fe54e87a8a58d01c383cdea95e82854d39d74aa04b0cdfbba6",
+  "draws_sha256": "f18a470e3b27d50de6fe76613cc433b47bd2c58d5f47e9d4b8363be169866b01",
+  "draws_with_extra_sampled_masks": 1707,
+  "neural_draws": 1854,
+  "repeated_bodies": 0,
+  "conditioned": 64,
+  "decoded_batches": 247,
+  "decode_gpu_s": 647.4740063476562,
+  "feedback_modes": {
+    "base": 1854
+  },
+  "feedback_tags": {},
+  "unconditional_first": 146,
+  "original_prompts_sha256": "998dcba2c55a9df62c9a7200556936a1f8d039aedfd05722708db6c350a6dd1d"
+}

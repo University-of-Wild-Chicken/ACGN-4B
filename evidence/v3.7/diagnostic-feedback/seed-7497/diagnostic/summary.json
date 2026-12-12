@@ -1,0 +1,53 @@
+{
+  "complete": true,
+  "complete_dataset": true,
+  "arm": "diagnostic",
+  "inputs": 146,
+  "slots": 7416,
+  "model_draws": 1854,
+  "executed": 2213,
+  "discoveries": 102,
+  "possible": 0,
+  "typed": 1399,
+  "typed_repeats": 304,
+  "inputs_hit": 22,
+  "sat_calls": 11253,
+  "alloy_commands": 6742,
+  "rewarder_sat_calls": 5608,
+  "rewarder_alloy_commands": 906,
+  "draws_sha256": "38714ffd65de7268038b8345fc75f49c59a530e89e94502ea27891397b9738d2",
+  "protocol_sha256": "0c56a6949c65f89561d32d6a8f233d8301818e14361fcd0e14e663cdd898039f",
+  "gpu_s": 675.8497227172858,
+  "inclusive_gpu_s": 678.5336985473639,
+  "reserved_gpu_s": 752.6443591059942,
+  "actual_elapsed_wall_s": 748.9241711979994,
+  "inclusive_startup_wall_s": 8.48214559799817,
+  "startup_gpu_s": 2.683975830078125,
+  "inclusive_elapsed_wall_s": 757.4063167959976,
+  "cpu_screen": {
+    "wall_s": 646.1227784399998,
+    "sat_calls": 106768,
+    "gpu_s": 0.0,
+    "discoveries": 1032,
+    "inputs_hit": 205
+  },
+  "end_to_end": {
+    "allocated_slots": 28459,
+    "wall_s": 1432.7495092699974,
+    "sat_calls": 120135,
+    "gpu_s": 678.5336985473639,
+    "discoveries": 1169,
+    "inputs_hit": 262
+  },
+  "full_root_screen": {
+    "checked_spellings": 275,
+    "discoveries": 35,
+    "inputs_hit": 35,
+    "wall_s": 29.220414033999987,
+    "gpu_s": 0.0,
+    "sat_calls": 2114,
+    "alloy_commands": 1527,
+    "rewarder_sat_calls": 970,
+    "rewarder_alloy_commands": 222
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "acgn_commit": "f80b6012ba8082c8ec1c8f826276e78a35e8d434",
+  "base_receipt_sha256": "dec07a514468e6ba55cbef7a4ca9de89cc05d54ed0c6c417b3dae374184c6f56",
+  "design_sha256": "515ac4bf146726f2ad6ce062bf793d056329588e46719e487e598c3b55340976",
+  "driver_sha256": "10884325c6c6479fc58f244e27cdd8d8126887b273eda1234604390a622c126d",
+  "embargo_sha256": "d5fd79641da9ab4c5111a17ac11c685ec436fccf56a429ae107cb9ad8df93b20",
+  "policies": {
+    "control": {
+      "adapter": null,
+      "adapter_algorithm": "untuned",
+      "adapter_config_sha256": null,
+      "adapter_sha256": null,
+      "adapter_training_groups": 0,
+      "adapter_updates": 0,
+      "correctness_policy": null,
+      "training_baseline": "untuned",
+      "training_report_sha256": null
+    },
+    "diagnostic": {
+      "adapter": null,
+      "adapter_algorithm": "untuned",
+      "adapter_config_sha256": null,
+      "adapter_sha256": null,
+      "adapter_training_groups": 0,
+      "adapter_updates": 0,
+      "correctness_policy": null,
+      "training_baseline": "untuned",
+      "training_report_sha256": null
+    }
+  }
+}

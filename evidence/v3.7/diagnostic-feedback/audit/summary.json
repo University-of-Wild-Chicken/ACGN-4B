@@ -1,0 +1,450 @@
+{
+  "adapters": {
+    "control": null,
+    "diagnostic": null
+  },
+  "bootstrap": {
+    "coverage": "pointwise percentile, conditional on these policies, search seeds and ledger time allocation",
+    "replicates": 10000,
+    "seed": 7493,
+    "unit": "eligible human parent retaining variants, all seeds and arms"
+  },
+  "borderline": [],
+  "estimates": {
+    "fresh": {
+      "control": {
+        "clean": {
+          "interval95": [
+            2.0,
+            17.666666666666668
+          ],
+          "mean": 9.0,
+          "parents": 146,
+          "per_seed": [
+            13.0,
+            6.0,
+            8.0
+          ]
+        },
+        "cuda_stream_s": {
+          "interval95": [
+            629.1095157451824,
+            661.3852890340132
+          ],
+          "mean": 645.1096830851237,
+          "parents": 146,
+          "per_seed": [
+            650.3361560058594,
+            637.0179123535161,
+            647.9749808959956
+          ]
+        },
+        "direct": {
+          "interval95": [
+            4.0,
+            11.666666666666666
+          ],
+          "mean": 7.666666666666667,
+          "parents": 146,
+          "per_seed": [
+            12.0,
+            9.0,
+            2.0
+          ]
+        },
+        "human_direct": {
+          "interval95": [
+            4.0,
+            11.666666666666666
+          ],
+          "mean": 7.666666666666667,
+          "parents": 146,
+          "per_seed": [
+            12.0,
+            9.0,
+            2.0
+          ]
+        },
+        "human_hits": {
+          "interval95": [
+            3.666666666666666,
+            9.333333333333334
+          ],
+          "mean": 6.333333333333333,
+          "parents": 146,
+          "per_seed": [
+            10.0,
+            7.0,
+            2.0
+          ]
+        },
+        "pairs": {
+          "interval95": [
+            18.666666666666664,
+            57.0
+          ],
+          "mean": 36.333333333333336,
+          "parents": 146,
+          "per_seed": [
+            51.0,
+            46.0,
+            12.0
+          ]
+        },
+        "sat_calls": {
+          "interval95": [
+            7526.983333333334,
+            9835.350000000004
+          ],
+          "mean": 8628.0,
+          "parents": 146,
+          "per_seed": [
+            9258.0,
+            8740.0,
+            7886.0
+          ]
+        },
+        "wall_s": {
+          "interval95": [
+            674.4394072239226,
+            708.8331073983336
+          ],
+          "mean": 691.4286685466653,
+          "parents": 146,
+          "per_seed": [
+            705.8296734269967,
+            681.1658593549944,
+            687.2904728580045
+          ]
+        }
+      },
+      "diagnostic": {
+        "clean": {
+          "interval95": [
+            22.333333333333336,
+            60.66666666666666
+          ],
+          "mean": 40.333333333333336,
+          "parents": 146,
+          "per_seed": [
+            68.0,
+            29.0,
+            24.0
+          ]
+        },
+        "cuda_stream_s": {
+          "interval95": [
+            653.5979927491859,
+            684.0359560780494
+          ],
+          "mean": 668.1268763224285,
+          "parents": 146,
+          "per_seed": [
+            678.5336985473642,
+            656.6685180664062,
+            669.1784123535151
+          ]
+        },
+        "direct": {
+          "interval95": [
+            11.333333333333334,
+            21.666666666666668
+          ],
+          "mean": 16.333333333333332,
+          "parents": 146,
+          "per_seed": [
+            24.0,
+            16.0,
+            9.0
+          ]
+        },
+        "human_direct": {
+          "interval95": [
+            11.333333333333334,
+            21.666666666666668
+          ],
+          "mean": 16.333333333333332,
+          "parents": 146,
+          "per_seed": [
+            24.0,
+            16.0,
+            9.0
+          ]
+        },
+        "human_hits": {
+          "interval95": [
+            10.333333333333332,
+            18.666666666666668
+          ],
+          "mean": 14.333333333333334,
+          "parents": 146,
+          "per_seed": [
+            21.0,
+            14.0,
+            8.0
+          ]
+        },
+        "pairs": {
+          "interval95": [
+            48.333333333333336,
+            102.33333333333334
+          ],
+          "mean": 74.0,
+          "parents": 146,
+          "per_seed": [
+            96.0,
+            81.0,
+            45.0
+          ]
+        },
+        "sat_calls": {
+          "interval95": [
+            9423.324999999999,
+            12414.683333333334
+          ],
+          "mean": 10840.333333333334,
+          "parents": 146,
+          "per_seed": [
+            11253.0,
+            11521.0,
+            9747.0
+          ]
+        },
+        "wall_s": {
+          "interval95": [
+            710.0081560328251,
+            753.2378813067777
+          ],
+          "mean": 730.3034630049948,
+          "parents": 146,
+          "per_seed": [
+            757.4063167959971,
+            714.0397599279956,
+            719.4643122909915
+          ]
+        }
+      },
+      "diagnostic minus control": {
+        "clean": {
+          "interval95": [
+            10.999999999999998,
+            52.99999999999999
+          ],
+          "mean": 31.333333333333332,
+          "parents": 146,
+          "per_seed": [
+            55.0,
+            23.0,
+            16.0
+          ]
+        },
+        "cuda_stream_s": {
+          "interval95": [
+            17.076017181124143,
+            29.092125918120257
+          ],
+          "mean": 23.017193237304824,
+          "parents": 146,
+          "per_seed": [
+            28.197542541504532,
+            19.65060571289071,
+            21.203431457519233
+          ]
+        },
+        "direct": {
+          "interval95": [
+            3.0,
+            14.333333333333336
+          ],
+          "mean": 8.666666666666666,
+          "parents": 146,
+          "per_seed": [
+            12.0,
+            7.0,
+            7.0
+          ]
+        },
+        "human_direct": {
+          "interval95": [
+            3.0,
+            14.333333333333336
+          ],
+          "mean": 8.666666666666666,
+          "parents": 146,
+          "per_seed": [
+            12,
+            7,
+            7
+          ]
+        },
+        "human_hits": {
+          "interval95": [
+            3.333333333333333,
+            12.666666666666668
+          ],
+          "mean": 8.0,
+          "parents": 146,
+          "per_seed": [
+            11,
+            7,
+            6
+          ]
+        },
+        "pairs": {
+          "interval95": [
+            8.333333333333332,
+            68.0
+          ],
+          "mean": 37.666666666666664,
+          "parents": 146,
+          "per_seed": [
+            45.0,
+            35.0,
+            33.0
+          ]
+        },
+        "sat_calls": {
+          "interval95": [
+            737.0,
+            3672.7083333333335
+          ],
+          "mean": 2212.3333333333335,
+          "parents": 146,
+          "per_seed": [
+            1995.0,
+            2781.0,
+            1861.0
+          ]
+        },
+        "wall_s": {
+          "interval95": [
+            26.332063094075593,
+            55.374990012752725
+          ],
+          "mean": 38.87479445833015,
+          "parents": 146,
+          "per_seed": [
+            51.5766433690005,
+            32.87390057300214,
+            32.173839432987805
+          ]
+        }
+      }
+    }
+  },
+  "incidents": 0,
+  "runs": {
+    "7497/control": {
+      "clean": 13,
+      "clean_direct": 3,
+      "clean_edit_templates": 13,
+      "clean_human_hits": 3,
+      "cuda_stream_s": 650.3361560058594,
+      "direct": 12,
+      "human_direct": 12,
+      "human_hits": 10,
+      "pairs": 51,
+      "sat_calls": 9258.0,
+      "typed": 1092,
+      "typed_rate": 0.5889967637540453,
+      "typed_repeat_rate": 0.3342490842490842,
+      "typed_repeats": 365,
+      "wall_s": 705.829673426997
+    },
+    "7497/diagnostic": {
+      "clean": 68,
+      "clean_direct": 16,
+      "clean_edit_templates": 68,
+      "clean_human_hits": 13,
+      "cuda_stream_s": 678.533698547364,
+      "direct": 24,
+      "human_direct": 24,
+      "human_hits": 21,
+      "pairs": 96,
+      "sat_calls": 11253.0,
+      "typed": 1040,
+      "typed_rate": 0.5609492988133765,
+      "typed_repeat_rate": 0.2923076923076923,
+      "typed_repeats": 304,
+      "wall_s": 757.4063167959976
+    },
+    "7498/control": {
+      "clean": 6,
+      "clean_direct": 2,
+      "clean_edit_templates": 6,
+      "clean_human_hits": 2,
+      "cuda_stream_s": 637.0179123535155,
+      "direct": 9,
+      "human_direct": 9,
+      "human_hits": 7,
+      "pairs": 46,
+      "sat_calls": 8740.0,
+      "typed": 1102,
+      "typed_rate": 0.5943905070118662,
+      "typed_repeat_rate": 0.3602540834845735,
+      "typed_repeats": 397,
+      "wall_s": 681.1658593549946
+    },
+    "7498/diagnostic": {
+      "clean": 29,
+      "clean_direct": 9,
+      "clean_edit_templates": 29,
+      "clean_human_hits": 7,
+      "cuda_stream_s": 656.6685180664062,
+      "direct": 16,
+      "human_direct": 16,
+      "human_hits": 14,
+      "pairs": 81,
+      "sat_calls": 11521.0,
+      "typed": 1080,
+      "typed_rate": 0.5825242718446602,
+      "typed_repeat_rate": 0.29259259259259257,
+      "typed_repeats": 316,
+      "wall_s": 714.0397599279968
+    },
+    "7499/control": {
+      "clean": 8,
+      "clean_direct": 1,
+      "clean_edit_templates": 8,
+      "clean_human_hits": 1,
+      "cuda_stream_s": 647.9749808959959,
+      "direct": 2,
+      "human_direct": 2,
+      "human_hits": 2,
+      "pairs": 12,
+      "sat_calls": 7886.0,
+      "typed": 1053,
+      "typed_rate": 0.5679611650485437,
+      "typed_repeat_rate": 0.34283000949667614,
+      "typed_repeats": 361,
+      "wall_s": 687.2904728580033
+    },
+    "7499/diagnostic": {
+      "clean": 24,
+      "clean_direct": 4,
+      "clean_edit_templates": 24,
+      "clean_human_hits": 4,
+      "cuda_stream_s": 669.1784123535152,
+      "direct": 9,
+      "human_direct": 9,
+      "human_hits": 8,
+      "pairs": 45,
+      "sat_calls": 9747.0,
+      "typed": 1077,
+      "typed_rate": 0.580906148867314,
+      "typed_repeat_rate": 0.28690807799442897,
+      "typed_repeats": 309,
+      "wall_s": 719.4643122909911
+    }
+  },
+  "sources": {
+    "evidence/v3.7/diagnostic-feedback/design.json": "515ac4bf146726f2ad6ce062bf793d056329588e46719e487e598c3b55340976",
+    "evidence/v3.7/next-native-audit/SHA256SUMS": "71db3f288eca0c0b43c30a765c48db0e2a1dc174c46a581c7c11cb7f74913f1e",
+    "scripts/v37_law_quality.py": "29b0921aecc3e10337f209aadf469a2dea9906caf1ed70b5c1279b76dc7c29fc",
+    "scripts/v37_next_compare.py": "1030808dedff23ce612b3acd3eadf313b7f8b4709210240ff9c2eaf45ba38738"
+  },
+  "verdicts": {
+    "counterexample": 70,
+    "outside_selection": 311
+  }
+}

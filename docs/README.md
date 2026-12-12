@@ -4,6 +4,8 @@ This directory contains all technical guides for understanding, auditing, and re
 
 ## Choose Your Path
 
+* **Studying the hard v3.7 residual?** Start with the [four-phase results](../evidence/v3.7/next-round/), [reproduction instructions](v37-next-round.md) and [verifier feedback protocol](v37-diagnostic.md).
+
 * **Want the complete research narrative?** Read the [anonymous ACM manuscript](../paper/paper.pdf) ([build guide](../paper/README.md)) or start with [escape-search.md](escape-search.md), [human-pivots.md](human-pivots.md), and the [v3.7 transfer](../evidence/v3.7/full-menu-multiseed/results.md) / [v3.7 retrained](../evidence/v3.7/trained-multiseed/results.md) reports.
 * **Want to verify claims on CPU (no GPU)?** Build the v3.6 verifier via [verifier.md](verifier.md) (or add v3.7 via [v37-replication.md](v37-replication.md)), run the Z3/anti-unifier replay in [escape-families.md](escape-families.md), or replay archived ledgers via [results.md](results.md).
 * **Want to reproduce v3.6 GPU training or residual search?** Set up the GPU stack and pinned `Qwen3.5-4B` base via [replication.md](replication.md), then follow [symmetric-rlvr.md](symmetric-rlvr.md), [full-menu-406-run.md](full-menu-406-run.md), and [full-menu-multiseed-run.md](full-menu-multiseed-run.md).

@@ -1,0 +1,308 @@
+[
+  {
+    "alloy_commands": 14,
+    "case": "carrierCover/original",
+    "cuda_stream_s": 0,
+    "rewarder_alloy_commands": 2,
+    "rewarder_sat_calls": 6,
+    "sat_calls": 18,
+    "wall_s": 2.6831499720001375
+  },
+  {
+    "alloy_commands": 28,
+    "case": "carrierCover/isolated",
+    "cuda_stream_s": 0,
+    "rewarder_alloy_commands": 4,
+    "rewarder_sat_calls": 12,
+    "sat_calls": 36,
+    "wall_s": 2.802603445999921
+  },
+  {
+    "alloy_commands": 29,
+    "case": "carrierCover/omit-S1",
+    "cuda_stream_s": 0,
+    "rewarder_alloy_commands": 4,
+    "rewarder_sat_calls": 12,
+    "sat_calls": 37,
+    "wall_s": 2.809019702000114
+  },
+  {
+    "alloy_commands": 30,
+    "case": "carrierCover/omit-S2",
+    "cuda_stream_s": 0,
+    "rewarder_alloy_commands": 4,
+    "rewarder_sat_calls": 12,
+    "sat_calls": 38,
+    "wall_s": 2.8138871070000278
+  },
+  {
+    "alloy_commands": 44,
+    "case": "carrierCoverInter/original",
+    "cuda_stream_s": 0,
+    "rewarder_alloy_commands": 6,
+    "rewarder_sat_calls": 18,
+    "sat_calls": 56,
+    "wall_s": 2.92479455900002
+  },
+  {
+    "alloy_commands": 58,
+    "case": "carrierCoverInter/isolated",
+    "cuda_stream_s": 0,
+    "rewarder_alloy_commands": 8,
+    "rewarder_sat_calls": 24,
+    "sat_calls": 74,
+    "wall_s": 3.0140212470000733
+  },
+  {
+    "alloy_commands": 59,
+    "case": "carrierCoverInter/omit-S1",
+    "cuda_stream_s": 0,
+    "rewarder_alloy_commands": 8,
+    "rewarder_sat_calls": 24,
+    "sat_calls": 75,
+    "wall_s": 3.0189990530002433
+  },
+  {
+    "alloy_commands": 60,
+    "case": "carrierCoverInter/omit-S2",
+    "cuda_stream_s": 0,
+    "rewarder_alloy_commands": 8,
+    "rewarder_sat_calls": 24,
+    "sat_calls": 76,
+    "wall_s": 3.0241055090000373
+  },
+  {
+    "alloy_commands": 74,
+    "case": "subtractOnRight/original",
+    "cuda_stream_s": 0,
+    "rewarder_alloy_commands": 10,
+    "rewarder_sat_calls": 30,
+    "sat_calls": 94,
+    "wall_s": 3.136850285000037
+  },
+  {
+    "alloy_commands": 88,
+    "case": "subtractOnRight/isolated",
+    "cuda_stream_s": 0,
+    "rewarder_alloy_commands": 12,
+    "rewarder_sat_calls": 36,
+    "sat_calls": 112,
+    "wall_s": 3.221918563000145
+  },
+  {
+    "alloy_commands": 102,
+    "case": "addOnRight/original",
+    "cuda_stream_s": 0,
+    "rewarder_alloy_commands": 14,
+    "rewarder_sat_calls": 42,
+    "sat_calls": 130,
+    "wall_s": 3.3237319509998997
+  },
+  {
+    "alloy_commands": 116,
+    "case": "addOnRight/isolated",
+    "cuda_stream_s": 0,
+    "rewarder_alloy_commands": 16,
+    "rewarder_sat_calls": 48,
+    "sat_calls": 148,
+    "wall_s": 3.4124756149999484
+  },
+  {
+    "alloy_commands": 130,
+    "case": "subtractUnion/original",
+    "cuda_stream_s": 0,
+    "rewarder_alloy_commands": 18,
+    "rewarder_sat_calls": 54,
+    "sat_calls": 166,
+    "wall_s": 3.492571388000215
+  },
+  {
+    "alloy_commands": 144,
+    "case": "subtractUnion/isolated",
+    "cuda_stream_s": 0,
+    "rewarder_alloy_commands": 20,
+    "rewarder_sat_calls": 60,
+    "sat_calls": 184,
+    "wall_s": 3.5571705800002746
+  },
+  {
+    "alloy_commands": 158,
+    "case": "subtractTwice/original",
+    "cuda_stream_s": 0,
+    "rewarder_alloy_commands": 22,
+    "rewarder_sat_calls": 66,
+    "sat_calls": 202,
+    "wall_s": 3.6238415759999043
+  },
+  {
+    "alloy_commands": 172,
+    "case": "subtractTwice/isolated",
+    "cuda_stream_s": 0,
+    "rewarder_alloy_commands": 24,
+    "rewarder_sat_calls": 72,
+    "sat_calls": 220,
+    "wall_s": 3.6781456240000807
+  },
+  {
+    "alloy_commands": 186,
+    "case": "liftRows/original",
+    "cuda_stream_s": 0,
+    "rewarder_alloy_commands": 26,
+    "rewarder_sat_calls": 78,
+    "sat_calls": 238,
+    "wall_s": 3.833528054999988
+  },
+  {
+    "alloy_commands": 200,
+    "case": "liftRows/isolated",
+    "cuda_stream_s": 0,
+    "rewarder_alloy_commands": 28,
+    "rewarder_sat_calls": 84,
+    "sat_calls": 256,
+    "wall_s": 3.979501858000276
+  },
+  {
+    "alloy_commands": 201,
+    "case": "liftRows/omit-S1",
+    "cuda_stream_s": 0,
+    "rewarder_alloy_commands": 28,
+    "rewarder_sat_calls": 84,
+    "sat_calls": 257,
+    "wall_s": 3.983555156999955
+  },
+  {
+    "alloy_commands": 215,
+    "case": "emptyImage/original",
+    "cuda_stream_s": 0,
+    "rewarder_alloy_commands": 30,
+    "rewarder_sat_calls": 90,
+    "sat_calls": 275,
+    "wall_s": 4.0410610980002275
+  },
+  {
+    "alloy_commands": 229,
+    "case": "emptyImage/isolated",
+    "cuda_stream_s": 0,
+    "rewarder_alloy_commands": 32,
+    "rewarder_sat_calls": 96,
+    "sat_calls": 293,
+    "wall_s": 4.096273933000248
+  },
+  {
+    "alloy_commands": 230,
+    "case": "emptyImage/omit-domain",
+    "cuda_stream_s": 0,
+    "rewarder_alloy_commands": 32,
+    "rewarder_sat_calls": 96,
+    "sat_calls": 294,
+    "wall_s": 4.099368945000151
+  },
+  {
+    "alloy_commands": 245,
+    "case": "disjointImage/original",
+    "cuda_stream_s": 0,
+    "rewarder_alloy_commands": 34,
+    "rewarder_sat_calls": 102,
+    "sat_calls": 313,
+    "wall_s": 4.281744009000249
+  },
+  {
+    "alloy_commands": 260,
+    "case": "disjointImage/isolated",
+    "cuda_stream_s": 0,
+    "rewarder_alloy_commands": 36,
+    "rewarder_sat_calls": 108,
+    "sat_calls": 332,
+    "wall_s": 4.409967075000168
+  },
+  {
+    "alloy_commands": 274,
+    "case": "imageAsExcludedPairs/original",
+    "cuda_stream_s": 0,
+    "rewarder_alloy_commands": 38,
+    "rewarder_sat_calls": 114,
+    "sat_calls": 350,
+    "wall_s": 4.526400456999909
+  },
+  {
+    "alloy_commands": 288,
+    "case": "imageAsExcludedPairs/isolated",
+    "cuda_stream_s": 0,
+    "rewarder_alloy_commands": 40,
+    "rewarder_sat_calls": 120,
+    "sat_calls": 368,
+    "wall_s": 4.628592948000005
+  },
+  {
+    "alloy_commands": 302,
+    "case": "imageAsNoWitness/original",
+    "cuda_stream_s": 0,
+    "rewarder_alloy_commands": 42,
+    "rewarder_sat_calls": 126,
+    "sat_calls": 386,
+    "wall_s": 4.725246279000203
+  },
+  {
+    "alloy_commands": 316,
+    "case": "imageAsNoWitness/isolated",
+    "cuda_stream_s": 0,
+    "rewarder_alloy_commands": 44,
+    "rewarder_sat_calls": 132,
+    "sat_calls": 404,
+    "wall_s": 4.841571830000248
+  },
+  {
+    "alloy_commands": 330,
+    "case": "forbiddenRow/original",
+    "cuda_stream_s": 0,
+    "rewarder_alloy_commands": 46,
+    "rewarder_sat_calls": 138,
+    "sat_calls": 422,
+    "wall_s": 5.016827443000238
+  },
+  {
+    "alloy_commands": 344,
+    "case": "forbiddenRow/isolated",
+    "cuda_stream_s": 0,
+    "rewarder_alloy_commands": 48,
+    "rewarder_sat_calls": 144,
+    "sat_calls": 440,
+    "wall_s": 5.194895964999887
+  },
+  {
+    "alloy_commands": 358,
+    "case": "forbiddenRow/isolated-range",
+    "cuda_stream_s": 0,
+    "rewarder_alloy_commands": 50,
+    "rewarder_sat_calls": 150,
+    "sat_calls": 458,
+    "wall_s": 5.367911472000287
+  },
+  {
+    "alloy_commands": 359,
+    "case": "forbiddenRow/omit-target-bound",
+    "cuda_stream_s": 0,
+    "rewarder_alloy_commands": 50,
+    "rewarder_sat_calls": 150,
+    "sat_calls": 459,
+    "wall_s": 5.37204623100024
+  },
+  {
+    "alloy_commands": 373,
+    "case": "missingProduct/original",
+    "cuda_stream_s": 0,
+    "rewarder_alloy_commands": 52,
+    "rewarder_sat_calls": 156,
+    "sat_calls": 471,
+    "wall_s": 5.442058202000226
+  },
+  {
+    "alloy_commands": 387,
+    "case": "missingProduct/isolated",
+    "cuda_stream_s": 0,
+    "rewarder_alloy_commands": 54,
+    "rewarder_sat_calls": 162,
+    "sat_calls": 483,
+    "wall_s": 5.5450636880000275
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "bank": 733,
+  "bank_bare_candidate_overlap": 1,
+  "bank_bare_source_overlap": 2,
+  "bare_formula_overlap": 22,
+  "contextual_alpha_overlap": 0,
+  "heldout_families": [
+    "lts",
+    "trash"
+  ],
+  "heldout_inputs": 649,
+  "normalized_contextual_endpoint_overlap": 0,
+  "train_inputs": 3568,
+  "train_origins": {
+    "alloy4fun": 1717,
+    "synthetic": 1851
+  },
+  "train_rows": 3708,
+  "training_families": {
+    "classroom": 954,
+    "cv": 168,
+    "graphs": 320,
+    "productionLine": 788,
+    "socialMedia": 856,
+    "trainStation": 622
+  }
+}

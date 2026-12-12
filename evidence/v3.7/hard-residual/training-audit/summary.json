@@ -1,0 +1,24 @@
+{
+  "hard-a": {
+    "credited_keys": 59,
+    "draws": 5648,
+    "failed_stress": 61,
+    "groups_with_credit": 52,
+    "nontrivial_keys": 20,
+    "positive_advantages": 61,
+    "positive_rejected_after_cap": 0,
+    "positive_rejected_before_cap": 2943,
+    "stress_tested": 69
+  },
+  "hard-b": {
+    "credited_keys": 195,
+    "draws": 5648,
+    "failed_stress": 17,
+    "groups_with_credit": 166,
+    "nontrivial_keys": 163,
+    "positive_advantages": 210,
+    "positive_rejected_after_cap": 0,
+    "positive_rejected_before_cap": 2445,
+    "stress_tested": 36
+  }
+}

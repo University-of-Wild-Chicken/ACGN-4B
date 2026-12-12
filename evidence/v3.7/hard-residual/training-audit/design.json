@@ -1,0 +1,9 @@
+{
+  "adapters": {
+    "hard-a": "ef01d570ab18ed954a9c3c6805cd8a77a86fbd559ea32838931c3d38bb666bd6",
+    "hard-b": "7b909e62a7251259925fdc8ef15037383b1baa0c44089ed9db5cce58493f66e0"
+  },
+  "scope": "Fresh replay of every training surface that earned positive law credit. Check all rejection floors, identities, callback verdicts and counters.",
+  "source": "d8dcf29fdd5f3027f22edc005617a7678e76db9611fccb708d180a711957f4c7",
+  "training_design": "da17b59f66dae8c763c4c75643d7a9c1cea08091e2f22fb2812380d059e75fec"
+}

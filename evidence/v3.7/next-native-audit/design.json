@@ -1,0 +1,30 @@
+{
+  "adapters": {
+    "full-menu-multiseed/7494/escape-all": "0e67048d14170dd48a4f0c39da3e6a093d50fb0dc08d77d7bcaa3b4ae87ddafe",
+    "full-menu-multiseed/7494/rloo-all": "72441ebdd86a1587fb0714dc29090f9b6fd5f358b8ff7535fa1d798499cde91f",
+    "full-menu-multiseed/7495/escape-all": "0e67048d14170dd48a4f0c39da3e6a093d50fb0dc08d77d7bcaa3b4ae87ddafe",
+    "full-menu-multiseed/7495/rloo-all": "72441ebdd86a1587fb0714dc29090f9b6fd5f358b8ff7535fa1d798499cde91f",
+    "full-menu-multiseed/7496/escape-all": "0e67048d14170dd48a4f0c39da3e6a093d50fb0dc08d77d7bcaa3b4ae87ddafe",
+    "full-menu-multiseed/7496/rloo-all": "72441ebdd86a1587fb0714dc29090f9b6fd5f358b8ff7535fa1d798499cde91f",
+    "trained-multiseed/7494/escape-all": "2da4bdce71f0ab1aca61f897305326caa01e34802423875c190a9f6e1cc20770",
+    "trained-multiseed/7494/rloo-all": "31d703ffa1643e93c2ac10dfbbf79a88d64b76edfa285ae0381e777e09b18ed8",
+    "trained-multiseed/7495/escape-all": "2da4bdce71f0ab1aca61f897305326caa01e34802423875c190a9f6e1cc20770",
+    "trained-multiseed/7495/rloo-all": "31d703ffa1643e93c2ac10dfbbf79a88d64b76edfa285ae0381e777e09b18ed8",
+    "trained-multiseed/7496/escape-all": "2da4bdce71f0ab1aca61f897305326caa01e34802423875c190a9f6e1cc20770",
+    "trained-multiseed/7496/rloo-all": "31d703ffa1643e93c2ac10dfbbf79a88d64b76edfa285ae0381e777e09b18ed8"
+  },
+  "archives": {
+    "full-menu-multiseed": "b4a1672219a1f7c295a0bd20212c5ac20b4222a325f85dcac305b8d8025b69d6",
+    "trained-multiseed": "8489f22fb89968ddbbdf1daa3530e6fea9396de62fce6f3c4a2b746eae834bdc"
+  },
+  "commit": "f80b6012ba8082c8ec1c8f826276e78a35e8d434",
+  "inputs": "all credited spellings including pre-stress rejects, exact original endpoints",
+  "membership": "First credited surface by arm. Direct if any such record has model stage.",
+  "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+  "selection": "Strict v45 plus SAT4J 3/3, 4/4, 5/4. AST # in either endpoint also requires 8/3,8/4,16/4. Any refutation or unresolved verdict vetoes normalized pair.",
+  "source": {
+    "fullmenu406_verify.py": "4fdc7f426c3b271844b735d867573c004b4f35668c2ab1ffe2e3ff64780bd37a",
+    "v37_audit_native.py": "eea975a9f977757ba6efc4b3ad5d87ff5ce3e9cacc3720d8014cfff8dc28bcf7",
+    "v37_next_native.py": "47db3e15d7ec60a64177753e7763c7bcde5d841cbfc710308dcf2bb8a743bd58"
+  }
+}

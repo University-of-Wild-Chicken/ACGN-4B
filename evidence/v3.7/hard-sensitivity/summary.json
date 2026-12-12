@@ -1,0 +1,580 @@
+{
+  "distinct_old_misses_across_three": {
+    "hard-a": {
+      "old_miss_hit": 19,
+      "old_miss_strict_direct": 6
+    },
+    "hard-b": {
+      "old_miss_hit": 78,
+      "old_miss_strict_direct": 51
+    },
+    "rloo-all": {
+      "old_miss_hit": 12,
+      "old_miss_strict_direct": 4
+    },
+    "untuned": {
+      "old_miss_hit": 19,
+      "old_miss_strict_direct": 6
+    }
+  },
+  "estimates": {
+    "filtered": {
+      "hard-a": {
+        "estimate": 71.33333333333333,
+        "interval95": [
+          45.666666666666664,
+          100.33333333333333
+        ],
+        "parents": 232,
+        "per_seed": [
+          46,
+          92,
+          76
+        ]
+      },
+      "hard-b": {
+        "estimate": 297.3333333333333,
+        "interval95": [
+          245.66666666666669,
+          353.3333333333333
+        ],
+        "parents": 232,
+        "per_seed": [
+          247,
+          351,
+          294
+        ]
+      },
+      "hard-b minus hard-a": {
+        "estimate": 226.0,
+        "interval95": [
+          174.33333333333331,
+          280.3333333333333
+        ],
+        "parents": 232,
+        "per_seed": [
+          201,
+          259,
+          218
+        ]
+      },
+      "hard-b minus rloo-all": {
+        "estimate": 235.33333333333334,
+        "interval95": [
+          183.0,
+          291.66666666666663
+        ],
+        "parents": 232,
+        "per_seed": [
+          180,
+          296,
+          230
+        ]
+      },
+      "hard-b minus untuned": {
+        "estimate": 247.66666666666666,
+        "interval95": [
+          195.99166666666667,
+          304.3333333333333
+        ],
+        "parents": 232,
+        "per_seed": [
+          195,
+          321,
+          227
+        ]
+      },
+      "rloo-all": {
+        "estimate": 62.0,
+        "interval95": [
+          37.33333333333333,
+          90.33333333333333
+        ],
+        "parents": 232,
+        "per_seed": [
+          67,
+          55,
+          64
+        ]
+      },
+      "untuned": {
+        "estimate": 49.666666666666664,
+        "interval95": [
+          30.33333333333333,
+          72.33333333333333
+        ],
+        "parents": 232,
+        "per_seed": [
+          52,
+          30,
+          67
+        ]
+      }
+    },
+    "old_miss_hit": {
+      "hard-a": {
+        "estimate": 6.333333333333333,
+        "interval95": [
+          3.666666666666667,
+          9.0
+        ],
+        "parents": 146,
+        "per_seed": [
+          7,
+          7,
+          5
+        ]
+      },
+      "hard-b": {
+        "estimate": 39.666666666666664,
+        "interval95": [
+          32.666666666666664,
+          47.0
+        ],
+        "parents": 146,
+        "per_seed": [
+          41,
+          39,
+          39
+        ]
+      },
+      "hard-b minus hard-a": {
+        "estimate": 33.333333333333336,
+        "interval95": [
+          25.666666666666668,
+          41.33333333333333
+        ],
+        "parents": 146,
+        "per_seed": [
+          34,
+          32,
+          34
+        ]
+      },
+      "hard-b minus rloo-all": {
+        "estimate": 35.333333333333336,
+        "interval95": [
+          28.0,
+          42.99999999999999
+        ],
+        "parents": 146,
+        "per_seed": [
+          36,
+          35,
+          35
+        ]
+      },
+      "hard-b minus untuned": {
+        "estimate": 32.666666666666664,
+        "interval95": [
+          25.333333333333332,
+          40.33333333333333
+        ],
+        "parents": 146,
+        "per_seed": [
+          31,
+          33,
+          34
+        ]
+      },
+      "rloo-all": {
+        "estimate": 4.333333333333333,
+        "interval95": [
+          2.0,
+          7.0
+        ],
+        "parents": 146,
+        "per_seed": [
+          5,
+          4,
+          4
+        ]
+      },
+      "untuned": {
+        "estimate": 7.0,
+        "interval95": [
+          4.0,
+          10.333333333333332
+        ],
+        "parents": 146,
+        "per_seed": [
+          10,
+          6,
+          5
+        ]
+      }
+    },
+    "old_miss_strict_direct": {
+      "hard-a": {
+        "estimate": 2.0,
+        "interval95": [
+          0.6666666666666666,
+          3.6666666666666665
+        ],
+        "parents": 146,
+        "per_seed": [
+          2,
+          2,
+          2
+        ]
+      },
+      "hard-b": {
+        "estimate": 21.333333333333332,
+        "interval95": [
+          16.333333333333332,
+          26.666666666666664
+        ],
+        "parents": 146,
+        "per_seed": [
+          20,
+          25,
+          19
+        ]
+      },
+      "hard-b minus hard-a": {
+        "estimate": 19.333333333333332,
+        "interval95": [
+          13.999999999999998,
+          25.0
+        ],
+        "parents": 146,
+        "per_seed": [
+          18,
+          23,
+          17
+        ]
+      },
+      "hard-b minus rloo-all": {
+        "estimate": 20.0,
+        "interval95": [
+          14.666666666666668,
+          25.333333333333336
+        ],
+        "parents": 146,
+        "per_seed": [
+          19,
+          24,
+          17
+        ]
+      },
+      "hard-b minus untuned": {
+        "estimate": 19.333333333333332,
+        "interval95": [
+          14.0,
+          25.0
+        ],
+        "parents": 146,
+        "per_seed": [
+          17,
+          23,
+          18
+        ]
+      },
+      "rloo-all": {
+        "estimate": 1.3333333333333333,
+        "interval95": [
+          0.3333333333333333,
+          2.6666666666666665
+        ],
+        "parents": 146,
+        "per_seed": [
+          1,
+          1,
+          2
+        ]
+      },
+      "untuned": {
+        "estimate": 2.0,
+        "interval95": [
+          0.6666666666666666,
+          3.6666666666666665
+        ],
+        "parents": 146,
+        "per_seed": [
+          3,
+          2,
+          1
+        ]
+      }
+    },
+    "strict": {
+      "hard-a": {
+        "estimate": 62.666666666666664,
+        "interval95": [
+          39.0,
+          90.0
+        ],
+        "parents": 232,
+        "per_seed": [
+          38,
+          85,
+          65
+        ]
+      },
+      "hard-b": {
+        "estimate": 258.3333333333333,
+        "interval95": [
+          212.66666666666669,
+          308.66666666666663
+        ],
+        "parents": 232,
+        "per_seed": [
+          207,
+          318,
+          250
+        ]
+      },
+      "hard-b minus hard-a": {
+        "estimate": 195.66666666666666,
+        "interval95": [
+          149.0,
+          244.33333333333334
+        ],
+        "parents": 232,
+        "per_seed": [
+          169,
+          233,
+          185
+        ]
+      },
+      "hard-b minus rloo-all": {
+        "estimate": 207.33333333333334,
+        "interval95": [
+          161.99166666666665,
+          256.0
+        ],
+        "parents": 232,
+        "per_seed": [
+          151,
+          266,
+          205
+        ]
+      },
+      "hard-b minus untuned": {
+        "estimate": 213.0,
+        "interval95": [
+          167.33333333333331,
+          262.3416666666666
+        ],
+        "parents": 232,
+        "per_seed": [
+          158,
+          291,
+          190
+        ]
+      },
+      "rloo-all": {
+        "estimate": 51.0,
+        "interval95": [
+          30.333333333333332,
+          74.66666666666666
+        ],
+        "parents": 232,
+        "per_seed": [
+          56,
+          52,
+          45
+        ]
+      },
+      "untuned": {
+        "estimate": 45.333333333333336,
+        "interval95": [
+          26.666666666666664,
+          67.0
+        ],
+        "parents": 232,
+        "per_seed": [
+          49,
+          27,
+          60
+        ]
+      }
+    },
+    "strict_human_direct": {
+      "hard-a": {
+        "estimate": 11.666666666666666,
+        "interval95": [
+          6.999999999999999,
+          17.0
+        ],
+        "parents": 217,
+        "per_seed": [
+          11,
+          12,
+          12
+        ]
+      },
+      "hard-b": {
+        "estimate": 47.0,
+        "interval95": [
+          37.666666666666664,
+          56.67499999999989
+        ],
+        "parents": 217,
+        "per_seed": [
+          43,
+          64,
+          34
+        ]
+      },
+      "hard-b minus hard-a": {
+        "estimate": 35.333333333333336,
+        "interval95": [
+          25.0,
+          46.0
+        ],
+        "parents": 217,
+        "per_seed": [
+          32,
+          52,
+          22
+        ]
+      },
+      "hard-b minus rloo-all": {
+        "estimate": 34.666666666666664,
+        "interval95": [
+          23.333333333333336,
+          45.67499999999988
+        ],
+        "parents": 217,
+        "per_seed": [
+          26,
+          55,
+          23
+        ]
+      },
+      "hard-b minus untuned": {
+        "estimate": 39.0,
+        "interval95": [
+          29.666666666666664,
+          49.0
+        ],
+        "parents": 217,
+        "per_seed": [
+          32,
+          57,
+          28
+        ]
+      },
+      "rloo-all": {
+        "estimate": 12.333333333333334,
+        "interval95": [
+          6.0,
+          20.0
+        ],
+        "parents": 217,
+        "per_seed": [
+          17,
+          9,
+          11
+        ]
+      },
+      "untuned": {
+        "estimate": 8.0,
+        "interval95": [
+          4.333333333333333,
+          12.333333333333332
+        ],
+        "parents": 217,
+        "per_seed": [
+          11,
+          7,
+          6
+        ]
+      }
+    },
+    "strict_human_direct_hits": {
+      "hard-a": {
+        "estimate": 10.333333333333334,
+        "interval95": [
+          6.0,
+          15.333333333333332
+        ],
+        "parents": 217,
+        "per_seed": [
+          11,
+          11,
+          9
+        ]
+      },
+      "hard-b": {
+        "estimate": 37.666666666666664,
+        "interval95": [
+          30.666666666666664,
+          45.0
+        ],
+        "parents": 217,
+        "per_seed": [
+          38,
+          42,
+          33
+        ]
+      },
+      "hard-b minus hard-a": {
+        "estimate": 27.333333333333332,
+        "interval95": [
+          19.333333333333332,
+          35.333333333333336
+        ],
+        "parents": 217,
+        "per_seed": [
+          27,
+          31,
+          24
+        ]
+      },
+      "hard-b minus rloo-all": {
+        "estimate": 29.333333333333332,
+        "interval95": [
+          21.333333333333332,
+          37.33333333333333
+        ],
+        "parents": 217,
+        "per_seed": [
+          30,
+          34,
+          24
+        ]
+      },
+      "hard-b minus untuned": {
+        "estimate": 29.666666666666668,
+        "interval95": [
+          22.0,
+          37.333333333333336
+        ],
+        "parents": 217,
+        "per_seed": [
+          27,
+          35,
+          27
+        ]
+      },
+      "rloo-all": {
+        "estimate": 8.333333333333334,
+        "interval95": [
+          4.333333333333333,
+          13.33333333333333
+        ],
+        "parents": 217,
+        "per_seed": [
+          8,
+          8,
+          9
+        ]
+      },
+      "untuned": {
+        "estimate": 8.0,
+        "interval95": [
+          4.333333333333333,
+          12.333333333333332
+        ],
+        "parents": 217,
+        "per_seed": [
+          11,
+          7,
+          6
+        ]
+      }
+    }
+  }
+}

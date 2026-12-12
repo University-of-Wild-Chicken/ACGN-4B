@@ -1,0 +1,60 @@
+{
+  "reached": {
+    "inputs": 71,
+    "means": {
+      "binders": 0.8309859154929577,
+      "closures": 0.04225352112676056,
+      "collapsed_keys": 1.4225352112676057,
+      "distinct_accepted_keys": 4.859154929577465,
+      "eligible_neighbors": 563.0,
+      "joins": 0.4084507042253521,
+      "nodes": 9.366197183098592,
+      "quantifier_depth": 0.6619718309859155,
+      "shared_trigrams": 5.112676056338028,
+      "source_tokens": 19.577464788732396,
+      "top_bm25": 85.6700116657016
+    },
+    "overlapping_flags": {
+      "closure": 3,
+      "multiple_binders": 15,
+      "multiple_joins": 2,
+      "other": 51
+    },
+    "prior_draws": {
+      "horizon": 307,
+      "neural": 10836,
+      "sat_counterexamples": 4830,
+      "typed": 7657
+    }
+  },
+  "unreached": {
+    "inputs": 146,
+    "means": {
+      "binders": 0.863013698630137,
+      "closures": 0.0684931506849315,
+      "collapsed_keys": 1.0273972602739727,
+      "distinct_accepted_keys": 1.1164383561643836,
+      "eligible_neighbors": 562.986301369863,
+      "joins": 0.773972602739726,
+      "nodes": 10.54109589041096,
+      "quantifier_depth": 0.547945205479452,
+      "shared_trigrams": 4.623287671232877,
+      "source_tokens": 22.45205479452055,
+      "top_bm25": 84.60216516986223
+    },
+    "overlapping_flags": {
+      "all_observed_keys_collapsed": 28,
+      "closure": 7,
+      "multiple_binders": 36,
+      "multiple_joins": 23,
+      "no_shared_source_trigram": 2,
+      "other": 80
+    },
+    "prior_draws": {
+      "horizon": 1425,
+      "neural": 22248,
+      "sat_counterexamples": 8767,
+      "typed": 12943
+    }
+  }
+}

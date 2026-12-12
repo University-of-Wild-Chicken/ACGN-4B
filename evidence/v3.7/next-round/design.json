@@ -1,0 +1,42 @@
+{
+  "adapters": {
+    "hard-a": "ef01d570ab18ed954a9c3c6805cd8a77a86fbd559ea32838931c3d38bb666bd6",
+    "hard-b": "7b909e62a7251259925fdc8ef15037383b1baa0c44089ed9db5cce58493f66e0",
+    "rloo-all": "31d703ffa1643e93c2ac10dfbbf79a88d64b76edfa285ae0381e777e09b18ed8",
+    "untuned": null
+  },
+  "dependencies": {
+    "diagnostic-feedback": "b8aac064604d9943709aa0bfc038172ee49bcc80361eb0ac9eb09993433f2435",
+    "escape-families": "69381ed9d99d99df37c647fecb4f24da11fdc293a881d96a0b26cb70ed75d032",
+    "escape-laws-lean": "14885dfd4b9488fbbce32e115d1fa6207e94c57ed1d5a6bb72d29e472434b727",
+    "full-menu-multiseed": "b4a1672219a1f7c295a0bd20212c5ac20b4222a325f85dcac305b8d8025b69d6",
+    "hard-experts": "c79654c2a4cba53e90c04387292c4f9d8806504737ae929556558b2e5ca1c105",
+    "hard-proposals": "6c01e936baa0ba67bb038b1ded29aa222d61eaebac49207b1e8707d7f1a39089",
+    "hard-residual": "13e247d7f2d862cdf4c39c6bcad20f54afc8acdfd9a1dc890982ec747c4a1e8b",
+    "hard-screen": "d75e2c66e12d4c3266d998ef144205c31a4e2fce0d1670eb9f19f6682c7ea4e3",
+    "hard-sensitivity": "2bed2f0d5a7549ac726259bfd5a54b296a883a109ec886fa419e70f5eaae6d6e",
+    "next-embargo": "d5fd79641da9ab4c5111a17ac11c685ec436fccf56a429ae107cb9ad8df93b20",
+    "next-native-audit": "71db3f288eca0c0b43c30a765c48db0e2a1dc174c46a581c7c11cb7f74913f1e",
+    "trained-multiseed": "8489f22fb89968ddbbdf1daa3530e6fea9396de62fce6f3c4a2b746eae834bdc",
+    "untuned-residual": "aea63b4cc32490e3899d5d5df94691668499ac22bd27e9f224935c6999de25c3"
+  },
+  "pooled": "An input counts once across three seeds. Column values in the TSV count successful seeds (0 to 3). NA means the predicate was ineligible.",
+  "post_hoc": "Historical-miss and problem-group breakdowns are descriptive.",
+  "registered_contrasts": "See the parent study audit/summary.json files for paired intervals on means per seed.",
+  "resource_curves": {
+    "diagnostic-feedback/audit/resource-curves.jsonl.gz": "928fd9a55ffcc48f878d9743d7fb79c0bca244cbab0351ecf4f25430a4b20000",
+    "hard-residual/audit/resource-curves.jsonl.gz": "7d93e9126bb735b2ffecb5c296d806bca34cf39868a90e24300fe29fadc8bfba",
+    "hard-sensitivity/resource-curves.json": "6ef179f8aa16bc332ea782aa06c052db5e0ebad6c08ded5ca7bc3ea0b7091bb7"
+  },
+  "seeds": [
+    7497,
+    7498,
+    7499
+  ],
+  "selection": "Fresh seeds on human predicates. Grade using the pooled veto within each registered study. Do not compare the two budgets as matched arms.",
+  "sources": {
+    "scripts/v37_next_figure.py": "763c0b4f06815e4c1eb71a228492122fa66b5eba36efdbfa3868ccdf45b0b47e",
+    "scripts/v37_next_overview.py": "c55e20334508731daff3be34c1944a7cbb91473fcf080994af88e1962388e4ad"
+  },
+  "synthesis_only": true
+}

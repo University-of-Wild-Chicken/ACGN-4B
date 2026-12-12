@@ -1,0 +1,36 @@
+{
+  "source_sha256": "26f7ba4e29915e0b8b5f440c78b37673a5b38d7cb1c5836042bdf81c1a6c7b58",
+  "theorem_axioms": {
+    "addOnRight": [],
+    "carrierCover": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "carrierCoverInter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "disjointImage": [],
+    "emptyImage": [],
+    "forbiddenRow": [],
+    "imageAsExcludedPairs": [],
+    "imageAsNoWitness": [],
+    "liftRows": [],
+    "missingProduct": [],
+    "missingTuple": [],
+    "subtractOnRight": [],
+    "subtractTwice": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "subtractUnion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "version": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)"
+}

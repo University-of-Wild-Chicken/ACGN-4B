@@ -1,0 +1,3917 @@
+{
+  "addOnRight/isolated": {
+    "normalized_candidate": "3c2b6e185a4f37b63b2266884e5aa9d5071deab0c4801ddc390b1c507d20aa94",
+    "scope3": {
+      "accepted": true,
+      "bitwidth": 3,
+      "candidate_ast_sha256": "3c2b6e185a4f37b63b2266884e5aa9d5071deab0c4801ddc390b1c507d20aa94",
+      "candidate_canonical": "6bc8b95e38bf5b7b78f0aa6e70b200da69a1f71f60c070f817b38048e1299667",
+      "canonical_equal": false,
+      "carrier_bounds": {
+        "Int": 8,
+        "seq/Int": 3,
+        "this/S3": 3
+      },
+      "command_rules": [],
+      "correctness_reward": 1,
+      "counterexample": false,
+      "id": 8,
+      "maxseq": 3,
+      "negative_sat": true,
+      "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+      "positive_sat": true,
+      "reward": 1.1,
+      "rewarder_score": 1,
+      "scope": 3,
+      "solver": "sat4j",
+      "source_ast_sha256": "9c09bc31f99184c5d76a7f9126a9d0ad2284d80e65fef51ba1048a00e924008f",
+      "source_canonical": "80bd7be5ef4ebd69fe32aa8fdf191e6e62d53c64c342283712ce3c2ac76aeeed",
+      "status": "BOUNDED_EQUIVALENT",
+      "syntax_reward": 0.1,
+      "typed": true
+    },
+    "scopes4_5": [
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 4,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 4,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      },
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 5,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 5,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      }
+    ],
+    "stress": [
+      {
+        "bitwidth": 3,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 16,
+        "solver": "sat4j"
+      }
+    ],
+    "trees": {
+      "candidate": {
+        "sha256": "3c2b6e185a4f37b63b2266884e5aa9d5071deab0c4801ddc390b1c507d20aa94",
+        "tree": [
+          "IN",
+          [
+            "MINUS",
+            [
+              "sig:this/S0"
+            ],
+            [
+              "sig:this/S2"
+            ]
+          ],
+          [
+            "PLUS",
+            [
+              "sig:this/S1"
+            ],
+            [
+              "sig:this/S2"
+            ]
+          ]
+        ]
+      },
+      "source": {
+        "sha256": "9c09bc31f99184c5d76a7f9126a9d0ad2284d80e65fef51ba1048a00e924008f",
+        "tree": [
+          "IN",
+          [
+            "MINUS",
+            [
+              "sig:this/S0"
+            ],
+            [
+              "sig:this/S2"
+            ]
+          ],
+          [
+            "sig:this/S1"
+          ]
+        ]
+      }
+    },
+    "unresolved": []
+  },
+  "addOnRight/original": {
+    "normalized_candidate": "3c2b6e185a4f37b63b2266884e5aa9d5071deab0c4801ddc390b1c507d20aa94",
+    "scope3": {
+      "accepted": true,
+      "bitwidth": 3,
+      "candidate_ast_sha256": "3c2b6e185a4f37b63b2266884e5aa9d5071deab0c4801ddc390b1c507d20aa94",
+      "candidate_canonical": "a513086078ddf254515bb259204eca29e4ed4b3027bb94dbce0e41188b047c43",
+      "canonical_equal": false,
+      "carrier_bounds": {
+        "Int": 8,
+        "seq/Int": 3,
+        "this/S0": 3
+      },
+      "command_rules": [],
+      "correctness_reward": 1,
+      "counterexample": false,
+      "id": 7,
+      "maxseq": 3,
+      "negative_sat": true,
+      "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+      "positive_sat": true,
+      "reward": 1.1,
+      "rewarder_score": 1,
+      "scope": 3,
+      "solver": "sat4j",
+      "source_ast_sha256": "9c09bc31f99184c5d76a7f9126a9d0ad2284d80e65fef51ba1048a00e924008f",
+      "source_canonical": "cf446412e26df4b355d9c9e0485a2a4f1b6d16b780b336328cc7644dd2374e05",
+      "status": "BOUNDED_EQUIVALENT",
+      "syntax_reward": 0.1,
+      "typed": true
+    },
+    "scopes4_5": [
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 4,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 4,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      },
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 5,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 5,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      }
+    ],
+    "stress": [
+      {
+        "bitwidth": 3,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 16,
+        "solver": "sat4j"
+      }
+    ],
+    "trees": {
+      "candidate": {
+        "sha256": "3c2b6e185a4f37b63b2266884e5aa9d5071deab0c4801ddc390b1c507d20aa94",
+        "tree": [
+          "IN",
+          [
+            "MINUS",
+            [
+              "sig:this/S0"
+            ],
+            [
+              "sig:this/S2"
+            ]
+          ],
+          [
+            "PLUS",
+            [
+              "sig:this/S1"
+            ],
+            [
+              "sig:this/S2"
+            ]
+          ]
+        ]
+      },
+      "source": {
+        "sha256": "9c09bc31f99184c5d76a7f9126a9d0ad2284d80e65fef51ba1048a00e924008f",
+        "tree": [
+          "IN",
+          [
+            "MINUS",
+            [
+              "sig:this/S0"
+            ],
+            [
+              "sig:this/S2"
+            ]
+          ],
+          [
+            "sig:this/S1"
+          ]
+        ]
+      }
+    },
+    "unresolved": []
+  },
+  "carrierCover/isolated": {
+    "normalized_candidate": "5d8a58d9e15dec3f9a88aef360ef6cdded2a40d16ad4c72d6700a0d4f2aed563",
+    "scope3": {
+      "accepted": true,
+      "bitwidth": 3,
+      "candidate_ast_sha256": "5d8a58d9e15dec3f9a88aef360ef6cdded2a40d16ad4c72d6700a0d4f2aed563",
+      "candidate_canonical": "f0b8fe9d4ae3aba4369bee7429701ccefe5e3e77a3cf62052376c465aa8b6ad2",
+      "canonical_equal": false,
+      "carrier_bounds": {
+        "Int": 8,
+        "seq/Int": 3,
+        "this/S3": 3
+      },
+      "command_rules": [],
+      "correctness_reward": 1,
+      "counterexample": false,
+      "id": 2,
+      "maxseq": 3,
+      "negative_sat": true,
+      "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+      "positive_sat": true,
+      "reward": 1.1,
+      "rewarder_score": 1,
+      "scope": 3,
+      "solver": "sat4j",
+      "source_ast_sha256": "9c09bc31f99184c5d76a7f9126a9d0ad2284d80e65fef51ba1048a00e924008f",
+      "source_canonical": "80bd7be5ef4ebd69fe32aa8fdf191e6e62d53c64c342283712ce3c2ac76aeeed",
+      "status": "BOUNDED_EQUIVALENT",
+      "syntax_reward": 0.1,
+      "typed": true
+    },
+    "scopes4_5": [
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 4,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 4,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      },
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 5,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 5,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      }
+    ],
+    "stress": [
+      {
+        "bitwidth": 3,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 16,
+        "solver": "sat4j"
+      }
+    ],
+    "trees": {
+      "candidate": {
+        "sha256": "5d8a58d9e15dec3f9a88aef360ef6cdded2a40d16ad4c72d6700a0d4f2aed563",
+        "tree": [
+          "EQUALS",
+          [
+            "PLUS",
+            [
+              "sig:this/S1"
+            ],
+            [
+              "sig:this/S2"
+            ]
+          ],
+          [
+            "sig:this/S0"
+          ]
+        ]
+      },
+      "source": {
+        "sha256": "9c09bc31f99184c5d76a7f9126a9d0ad2284d80e65fef51ba1048a00e924008f",
+        "tree": [
+          "IN",
+          [
+            "MINUS",
+            [
+              "sig:this/S0"
+            ],
+            [
+              "sig:this/S2"
+            ]
+          ],
+          [
+            "sig:this/S1"
+          ]
+        ]
+      }
+    },
+    "unresolved": []
+  },
+  "carrierCover/omit-S1": {
+    "assignments": {
+      "this/S0": [
+        [
+          "S3$1"
+        ]
+      ],
+      "this/S1": [
+        [
+          "S3$0"
+        ]
+      ],
+      "this/S2": [
+        [
+          "S3$1"
+        ]
+      ],
+      "this/S3": [
+        [
+          "S3$0"
+        ],
+        [
+          "S3$1"
+        ]
+      ]
+    },
+    "bitwidth": 3,
+    "candidate": false,
+    "mismatch": true,
+    "scope": 3,
+    "solver": "sat4j",
+    "source": true
+  },
+  "carrierCover/omit-S2": {
+    "assignments": {
+      "this/S0": [
+        [
+          "S3$1"
+        ]
+      ],
+      "this/S1": [
+        [
+          "S3$1"
+        ]
+      ],
+      "this/S2": [
+        [
+          "S3$0"
+        ]
+      ],
+      "this/S3": [
+        [
+          "S3$0"
+        ],
+        [
+          "S3$1"
+        ]
+      ]
+    },
+    "bitwidth": 3,
+    "candidate": false,
+    "mismatch": true,
+    "scope": 3,
+    "solver": "sat4j",
+    "source": true
+  },
+  "carrierCover/original": {
+    "normalized_candidate": "5d8a58d9e15dec3f9a88aef360ef6cdded2a40d16ad4c72d6700a0d4f2aed563",
+    "scope3": {
+      "accepted": true,
+      "bitwidth": 3,
+      "candidate_ast_sha256": "5d8a58d9e15dec3f9a88aef360ef6cdded2a40d16ad4c72d6700a0d4f2aed563",
+      "candidate_canonical": "1dbb5f7799dee415e27037610578980f74cb4ccafd68004c7ec020c04445b5b4",
+      "canonical_equal": false,
+      "carrier_bounds": {
+        "Int": 8,
+        "seq/Int": 3,
+        "this/S0": 3
+      },
+      "command_rules": [],
+      "correctness_reward": 1,
+      "counterexample": false,
+      "id": 1,
+      "maxseq": 3,
+      "negative_sat": true,
+      "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+      "positive_sat": true,
+      "reward": 1.1,
+      "rewarder_score": 1,
+      "scope": 3,
+      "solver": "sat4j",
+      "source_ast_sha256": "9c09bc31f99184c5d76a7f9126a9d0ad2284d80e65fef51ba1048a00e924008f",
+      "source_canonical": "cf446412e26df4b355d9c9e0485a2a4f1b6d16b780b336328cc7644dd2374e05",
+      "status": "BOUNDED_EQUIVALENT",
+      "syntax_reward": 0.1,
+      "typed": true
+    },
+    "scopes4_5": [
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 4,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 4,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      },
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 5,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 5,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      }
+    ],
+    "stress": [
+      {
+        "bitwidth": 3,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 16,
+        "solver": "sat4j"
+      }
+    ],
+    "trees": {
+      "candidate": {
+        "sha256": "5d8a58d9e15dec3f9a88aef360ef6cdded2a40d16ad4c72d6700a0d4f2aed563",
+        "tree": [
+          "EQUALS",
+          [
+            "PLUS",
+            [
+              "sig:this/S1"
+            ],
+            [
+              "sig:this/S2"
+            ]
+          ],
+          [
+            "sig:this/S0"
+          ]
+        ]
+      },
+      "source": {
+        "sha256": "9c09bc31f99184c5d76a7f9126a9d0ad2284d80e65fef51ba1048a00e924008f",
+        "tree": [
+          "IN",
+          [
+            "MINUS",
+            [
+              "sig:this/S0"
+            ],
+            [
+              "sig:this/S2"
+            ]
+          ],
+          [
+            "sig:this/S1"
+          ]
+        ]
+      }
+    },
+    "unresolved": []
+  },
+  "carrierCoverInter/isolated": {
+    "normalized_candidate": "5d8a58d9e15dec3f9a88aef360ef6cdded2a40d16ad4c72d6700a0d4f2aed563",
+    "scope3": {
+      "accepted": true,
+      "bitwidth": 3,
+      "candidate_ast_sha256": "5d8a58d9e15dec3f9a88aef360ef6cdded2a40d16ad4c72d6700a0d4f2aed563",
+      "candidate_canonical": "f0b8fe9d4ae3aba4369bee7429701ccefe5e3e77a3cf62052376c465aa8b6ad2",
+      "canonical_equal": false,
+      "carrier_bounds": {
+        "Int": 8,
+        "seq/Int": 3,
+        "this/S3": 3
+      },
+      "command_rules": [],
+      "correctness_reward": 1,
+      "counterexample": false,
+      "id": 4,
+      "maxseq": 3,
+      "negative_sat": true,
+      "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+      "positive_sat": true,
+      "reward": 1.1,
+      "rewarder_score": 1,
+      "scope": 3,
+      "solver": "sat4j",
+      "source_ast_sha256": "f77c06a1a4bb265f279e03a9561cd8d55afce11c32a7570a33ea8d27544cccc7",
+      "source_canonical": "80bd7be5ef4ebd69fe32aa8fdf191e6e62d53c64c342283712ce3c2ac76aeeed",
+      "status": "BOUNDED_EQUIVALENT",
+      "syntax_reward": 0.1,
+      "typed": true
+    },
+    "scopes4_5": [
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 4,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 4,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      },
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 5,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 5,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      }
+    ],
+    "stress": [
+      {
+        "bitwidth": 3,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 16,
+        "solver": "sat4j"
+      }
+    ],
+    "trees": {
+      "candidate": {
+        "sha256": "5d8a58d9e15dec3f9a88aef360ef6cdded2a40d16ad4c72d6700a0d4f2aed563",
+        "tree": [
+          "EQUALS",
+          [
+            "PLUS",
+            [
+              "sig:this/S1"
+            ],
+            [
+              "sig:this/S2"
+            ]
+          ],
+          [
+            "sig:this/S0"
+          ]
+        ]
+      },
+      "source": {
+        "sha256": "f77c06a1a4bb265f279e03a9561cd8d55afce11c32a7570a33ea8d27544cccc7",
+        "tree": [
+          "IN",
+          [
+            "MINUS",
+            [
+              "sig:this/S0"
+            ],
+            [
+              "INTERSECT",
+              [
+                "sig:this/S0"
+              ],
+              [
+                "sig:this/S2"
+              ]
+            ]
+          ],
+          [
+            "sig:this/S1"
+          ]
+        ]
+      }
+    },
+    "unresolved": []
+  },
+  "carrierCoverInter/omit-S1": {
+    "assignments": {
+      "this/S0": [
+        [
+          "S3$1"
+        ]
+      ],
+      "this/S1": [
+        [
+          "S3$0"
+        ]
+      ],
+      "this/S2": [
+        [
+          "S3$1"
+        ]
+      ],
+      "this/S3": [
+        [
+          "S3$0"
+        ],
+        [
+          "S3$1"
+        ]
+      ]
+    },
+    "bitwidth": 3,
+    "candidate": false,
+    "mismatch": true,
+    "scope": 3,
+    "solver": "sat4j",
+    "source": true
+  },
+  "carrierCoverInter/omit-S2": {
+    "assignments": {
+      "this/S0": [
+        [
+          "S3$1"
+        ]
+      ],
+      "this/S1": [
+        [
+          "S3$1"
+        ]
+      ],
+      "this/S2": [
+        [
+          "S3$0"
+        ]
+      ],
+      "this/S3": [
+        [
+          "S3$0"
+        ],
+        [
+          "S3$1"
+        ]
+      ]
+    },
+    "bitwidth": 3,
+    "candidate": false,
+    "mismatch": true,
+    "scope": 3,
+    "solver": "sat4j",
+    "source": true
+  },
+  "carrierCoverInter/original": {
+    "normalized_candidate": "5d8a58d9e15dec3f9a88aef360ef6cdded2a40d16ad4c72d6700a0d4f2aed563",
+    "scope3": {
+      "accepted": true,
+      "bitwidth": 3,
+      "candidate_ast_sha256": "5d8a58d9e15dec3f9a88aef360ef6cdded2a40d16ad4c72d6700a0d4f2aed563",
+      "candidate_canonical": "1dbb5f7799dee415e27037610578980f74cb4ccafd68004c7ec020c04445b5b4",
+      "canonical_equal": false,
+      "carrier_bounds": {
+        "Int": 8,
+        "seq/Int": 3,
+        "this/S0": 3
+      },
+      "command_rules": [],
+      "correctness_reward": 1,
+      "counterexample": false,
+      "id": 3,
+      "maxseq": 3,
+      "negative_sat": true,
+      "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+      "positive_sat": true,
+      "reward": 1.1,
+      "rewarder_score": 1,
+      "scope": 3,
+      "solver": "sat4j",
+      "source_ast_sha256": "f77c06a1a4bb265f279e03a9561cd8d55afce11c32a7570a33ea8d27544cccc7",
+      "source_canonical": "cf446412e26df4b355d9c9e0485a2a4f1b6d16b780b336328cc7644dd2374e05",
+      "status": "BOUNDED_EQUIVALENT",
+      "syntax_reward": 0.1,
+      "typed": true
+    },
+    "scopes4_5": [
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 4,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 4,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      },
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 5,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 5,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      }
+    ],
+    "stress": [
+      {
+        "bitwidth": 3,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 16,
+        "solver": "sat4j"
+      }
+    ],
+    "trees": {
+      "candidate": {
+        "sha256": "5d8a58d9e15dec3f9a88aef360ef6cdded2a40d16ad4c72d6700a0d4f2aed563",
+        "tree": [
+          "EQUALS",
+          [
+            "PLUS",
+            [
+              "sig:this/S1"
+            ],
+            [
+              "sig:this/S2"
+            ]
+          ],
+          [
+            "sig:this/S0"
+          ]
+        ]
+      },
+      "source": {
+        "sha256": "f77c06a1a4bb265f279e03a9561cd8d55afce11c32a7570a33ea8d27544cccc7",
+        "tree": [
+          "IN",
+          [
+            "MINUS",
+            [
+              "sig:this/S0"
+            ],
+            [
+              "INTERSECT",
+              [
+                "sig:this/S0"
+              ],
+              [
+                "sig:this/S2"
+              ]
+            ]
+          ],
+          [
+            "sig:this/S1"
+          ]
+        ]
+      }
+    },
+    "unresolved": []
+  },
+  "disjointImage/isolated": {
+    "normalized_candidate": "2a15eef51b15f6247edbff54ef121fd411bb910aba6d3f529cd125381958ed9f",
+    "scope3": {
+      "accepted": true,
+      "bitwidth": 3,
+      "candidate_ast_sha256": "2a15eef51b15f6247edbff54ef121fd411bb910aba6d3f529cd125381958ed9f",
+      "candidate_canonical": "ca308ee02e31ddbc5080abff804fdadffcfd2a09baad12be2457d8823fb972ab",
+      "canonical_equal": false,
+      "carrier_bounds": {
+        "Int": 8,
+        "seq/Int": 3,
+        "this/S3": 3
+      },
+      "command_rules": [],
+      "correctness_reward": 1,
+      "counterexample": false,
+      "id": 18,
+      "maxseq": 3,
+      "negative_sat": true,
+      "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+      "positive_sat": true,
+      "reward": 1.1,
+      "rewarder_score": 1,
+      "scope": 3,
+      "solver": "sat4j",
+      "source_ast_sha256": "c75cc74e3206605aa6a1b3dc9c7e544f716a55a4b8aa8d3c272d4224d8e763a4",
+      "source_canonical": "de96a35f9be90c0276c8750530a6011e31473cba1520cd4140f2717445012546",
+      "status": "BOUNDED_EQUIVALENT",
+      "syntax_reward": 0.1,
+      "typed": true
+    },
+    "scopes4_5": [
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 4,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 4,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      },
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 5,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 5,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      }
+    ],
+    "stress": [
+      {
+        "bitwidth": 3,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 16,
+        "solver": "sat4j"
+      }
+    ],
+    "trees": {
+      "candidate": {
+        "sha256": "2a15eef51b15f6247edbff54ef121fd411bb910aba6d3f529cd125381958ed9f",
+        "tree": [
+          "qt:ALL",
+          [
+            "decl:1:false:false:false",
+            [
+              "ONEOF",
+              [
+                "sig:this/S0"
+              ]
+            ]
+          ],
+          [
+            "NO",
+            [
+              "INTERSECT",
+              [
+                "JOIN",
+                [
+                  "bound:1"
+                ],
+                [
+                  "field:this/S3/F0"
+                ]
+              ],
+              [
+                "sig:this/S1"
+              ]
+            ]
+          ]
+        ]
+      },
+      "source": {
+        "sha256": "c75cc74e3206605aa6a1b3dc9c7e544f716a55a4b8aa8d3c272d4224d8e763a4",
+        "tree": [
+          "NO",
+          [
+            "INTERSECT",
+            [
+              "JOIN",
+              [
+                "sig:this/S0"
+              ],
+              [
+                "field:this/S3/F0"
+              ]
+            ],
+            [
+              "sig:this/S1"
+            ]
+          ]
+        ]
+      }
+    },
+    "unresolved": []
+  },
+  "disjointImage/original": {
+    "normalized_candidate": "c0d8402223fac965bea2c88242c773628bbf83dd3d733d7f60d171ea9a226c46",
+    "scope3": {
+      "accepted": true,
+      "bitwidth": 3,
+      "candidate_ast_sha256": "c0d8402223fac965bea2c88242c773628bbf83dd3d733d7f60d171ea9a226c46",
+      "candidate_canonical": "c2ac984bcb193125c3dff955ddaebd1efd28a8cacf1e8edac826a7883bc61a71",
+      "canonical_equal": false,
+      "carrier_bounds": {
+        "Int": 8,
+        "seq/Int": 3,
+        "this/S0": 3
+      },
+      "command_rules": [],
+      "correctness_reward": 1,
+      "counterexample": false,
+      "id": 17,
+      "maxseq": 3,
+      "negative_sat": true,
+      "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+      "positive_sat": true,
+      "reward": 1.1,
+      "rewarder_score": 1,
+      "scope": 3,
+      "solver": "sat4j",
+      "source_ast_sha256": "ec97481eaff303654cae87f4f0e8a149124555d318d9a78c54c0d27453f6704f",
+      "source_canonical": "3cc134269ac397ed8610be4df2a7d6ad7c7ff326e64f6cd1e917621559d3a061",
+      "status": "BOUNDED_EQUIVALENT",
+      "syntax_reward": 0.1,
+      "typed": true
+    },
+    "scopes4_5": [
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 4,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 4,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      },
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 5,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 5,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      }
+    ],
+    "stress": [
+      {
+        "bitwidth": 3,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 16,
+        "solver": "sat4j"
+      }
+    ],
+    "trees": {
+      "candidate": {
+        "sha256": "c0d8402223fac965bea2c88242c773628bbf83dd3d733d7f60d171ea9a226c46",
+        "tree": [
+          "qt:ALL",
+          [
+            "decl:1:false:false:false",
+            [
+              "ONEOF",
+              [
+                "sig:this/S0"
+              ]
+            ]
+          ],
+          [
+            "NO",
+            [
+              "INTERSECT",
+              [
+                "JOIN",
+                [
+                  "bound:1"
+                ],
+                [
+                  "field:this/S0/F0"
+                ]
+              ],
+              [
+                "sig:this/S1"
+              ]
+            ]
+          ]
+        ]
+      },
+      "source": {
+        "sha256": "ec97481eaff303654cae87f4f0e8a149124555d318d9a78c54c0d27453f6704f",
+        "tree": [
+          "NO",
+          [
+            "INTERSECT",
+            [
+              "JOIN",
+              [
+                "sig:this/S0"
+              ],
+              [
+                "field:this/S0/F0"
+              ]
+            ],
+            [
+              "sig:this/S1"
+            ]
+          ]
+        ]
+      }
+    },
+    "unresolved": []
+  },
+  "emptyImage/isolated": {
+    "normalized_candidate": "8086c8f14a82c088849c3672d42adcaf322f2172f3f024897c446fb5a853473f",
+    "scope3": {
+      "accepted": true,
+      "bitwidth": 3,
+      "candidate_ast_sha256": "8086c8f14a82c088849c3672d42adcaf322f2172f3f024897c446fb5a853473f",
+      "candidate_canonical": "9bf41ee4a535a3a299b73621f682cb4ca08d4616483593a18e7d3cf97814688d",
+      "canonical_equal": false,
+      "carrier_bounds": {
+        "Int": 8,
+        "seq/Int": 3,
+        "this/S3": 3
+      },
+      "command_rules": [],
+      "correctness_reward": 1,
+      "counterexample": false,
+      "id": 16,
+      "maxseq": 3,
+      "negative_sat": true,
+      "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+      "positive_sat": true,
+      "reward": 1.1,
+      "rewarder_score": 1,
+      "scope": 3,
+      "solver": "sat4j",
+      "source_ast_sha256": "3eb712c3260e7a2d842453278552e390356ec4909222e988afb413d07029a8bc",
+      "source_canonical": "ec5fbd5ebcd46e88d9aaf240431257d3b39628b0e277150c5fc3a3157a6fa174",
+      "status": "BOUNDED_EQUIVALENT",
+      "syntax_reward": 0.1,
+      "typed": true
+    },
+    "scopes4_5": [
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 4,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 4,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      },
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 5,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 5,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      }
+    ],
+    "stress": [
+      {
+        "bitwidth": 3,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 16,
+        "solver": "sat4j"
+      }
+    ],
+    "trees": {
+      "candidate": {
+        "sha256": "8086c8f14a82c088849c3672d42adcaf322f2172f3f024897c446fb5a853473f",
+        "tree": [
+          "NO",
+          [
+            "field:this/S0/F0"
+          ]
+        ]
+      },
+      "source": {
+        "sha256": "3eb712c3260e7a2d842453278552e390356ec4909222e988afb413d07029a8bc",
+        "tree": [
+          "NO",
+          [
+            "JOIN",
+            [
+              "sig:this/S0"
+            ],
+            [
+              "field:this/S0/F0"
+            ]
+          ]
+        ]
+      }
+    },
+    "unresolved": []
+  },
+  "emptyImage/omit-domain": {
+    "assignments": {
+      "F0": [
+        [
+          "S3$0",
+          "S3$0"
+        ]
+      ],
+      "this/S0": [],
+      "this/S3": [
+        [
+          "S3$0"
+        ]
+      ]
+    },
+    "bitwidth": 3,
+    "candidate": false,
+    "mismatch": true,
+    "scope": 3,
+    "solver": "sat4j",
+    "source": true
+  },
+  "emptyImage/original": {
+    "normalized_candidate": "8086c8f14a82c088849c3672d42adcaf322f2172f3f024897c446fb5a853473f",
+    "scope3": {
+      "accepted": true,
+      "bitwidth": 3,
+      "candidate_ast_sha256": "8086c8f14a82c088849c3672d42adcaf322f2172f3f024897c446fb5a853473f",
+      "candidate_canonical": "f19da8d94164c06f72d2150f51340412e82554fd4f3eae390efafb4eab43b65f",
+      "canonical_equal": false,
+      "carrier_bounds": {
+        "Int": 8,
+        "seq/Int": 3,
+        "this/S0": 3
+      },
+      "command_rules": [],
+      "correctness_reward": 1,
+      "counterexample": false,
+      "id": 15,
+      "maxseq": 3,
+      "negative_sat": true,
+      "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+      "positive_sat": true,
+      "reward": 1.1,
+      "rewarder_score": 1,
+      "scope": 3,
+      "solver": "sat4j",
+      "source_ast_sha256": "3eb712c3260e7a2d842453278552e390356ec4909222e988afb413d07029a8bc",
+      "source_canonical": "c3370a076476af208a10c78353847daa719221920f2db4ccd6553eff32a831dc",
+      "status": "BOUNDED_EQUIVALENT",
+      "syntax_reward": 0.1,
+      "typed": true
+    },
+    "scopes4_5": [
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 4,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 4,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      },
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 5,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 5,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      }
+    ],
+    "stress": [
+      {
+        "bitwidth": 3,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 16,
+        "solver": "sat4j"
+      }
+    ],
+    "trees": {
+      "candidate": {
+        "sha256": "8086c8f14a82c088849c3672d42adcaf322f2172f3f024897c446fb5a853473f",
+        "tree": [
+          "NO",
+          [
+            "field:this/S0/F0"
+          ]
+        ]
+      },
+      "source": {
+        "sha256": "3eb712c3260e7a2d842453278552e390356ec4909222e988afb413d07029a8bc",
+        "tree": [
+          "NO",
+          [
+            "JOIN",
+            [
+              "sig:this/S0"
+            ],
+            [
+              "field:this/S0/F0"
+            ]
+          ]
+        ]
+      }
+    },
+    "unresolved": []
+  },
+  "forbiddenRow/isolated": {
+    "normalized_candidate": "e28de425e15955c18e228226f85fd76c36a7f3a6e4084ef393a72e1206c7c28c",
+    "scope3": {
+      "accepted": true,
+      "bitwidth": 3,
+      "candidate_ast_sha256": "e28de425e15955c18e228226f85fd76c36a7f3a6e4084ef393a72e1206c7c28c",
+      "candidate_canonical": "a8a1974965f769701386080a2ad146075b9ced13ecd8ba9793d9da97aa89cc55",
+      "canonical_equal": false,
+      "carrier_bounds": {
+        "Int": 8,
+        "seq/Int": 3,
+        "this/S3": 3
+      },
+      "command_rules": [],
+      "correctness_reward": 1,
+      "counterexample": false,
+      "id": 24,
+      "maxseq": 3,
+      "negative_sat": true,
+      "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+      "positive_sat": true,
+      "reward": 1.1,
+      "rewarder_score": 1,
+      "scope": 3,
+      "solver": "sat4j",
+      "source_ast_sha256": "67f29e53b81331e9277a913420507800d03089628ce9680714809aeb806b6203",
+      "source_canonical": "6671cd037b646ba4d00a4aaa6e7340355c377674ca916cf02b86f54ce87dabc9",
+      "status": "BOUNDED_EQUIVALENT",
+      "syntax_reward": 0.1,
+      "typed": true
+    },
+    "scopes4_5": [
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 4,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 4,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      },
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 5,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 5,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      }
+    ],
+    "stress": [
+      {
+        "bitwidth": 3,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 16,
+        "solver": "sat4j"
+      }
+    ],
+    "trees": {
+      "candidate": {
+        "sha256": "e28de425e15955c18e228226f85fd76c36a7f3a6e4084ef393a72e1206c7c28c",
+        "tree": [
+          "qt:ALL",
+          [
+            "decl:2:false:false:false",
+            [
+              "ONEOF",
+              [
+                "sig:this/S0"
+              ]
+            ]
+          ],
+          [
+            "IMPLIES",
+            [
+              "IN",
+              [
+                "ARROW",
+                [
+                  "bound:2"
+                ],
+                [
+                  "bound:1"
+                ]
+              ],
+              [
+                "field:this/S3/F0"
+              ]
+            ],
+            [
+              "qt:ALL",
+              [
+                "decl:1:false:false:false",
+                [
+                  "ONEOF",
+                  [
+                    "sig:this/S1"
+                  ]
+                ]
+              ],
+              [
+                "NOT",
+                [
+                  "IN",
+                  [
+                    "ARROW",
+                    [
+                      "bound:3"
+                    ],
+                    [
+                      "bound:1"
+                    ]
+                  ],
+                  [
+                    "field:this/S3/F0"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "source": {
+        "sha256": "67f29e53b81331e9277a913420507800d03089628ce9680714809aeb806b6203",
+        "tree": [
+          "qt:ALL",
+          [
+            "decl:2:false:false:false",
+            [
+              "ONEOF",
+              [
+                "sig:this/S0"
+              ]
+            ]
+          ],
+          [
+            "IMPLIES",
+            [
+              "IN",
+              [
+                "ARROW",
+                [
+                  "bound:2"
+                ],
+                [
+                  "bound:1"
+                ]
+              ],
+              [
+                "field:this/S3/F0"
+              ]
+            ],
+            [
+              "NOT_IN",
+              [
+                "bound:1"
+              ],
+              [
+                "sig:this/S1"
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    "unresolved": []
+  },
+  "forbiddenRow/isolated-range": {
+    "normalized_candidate": "e28de425e15955c18e228226f85fd76c36a7f3a6e4084ef393a72e1206c7c28c",
+    "scope3": {
+      "accepted": true,
+      "bitwidth": 3,
+      "candidate_ast_sha256": "e28de425e15955c18e228226f85fd76c36a7f3a6e4084ef393a72e1206c7c28c",
+      "candidate_canonical": "a8a1974965f769701386080a2ad146075b9ced13ecd8ba9793d9da97aa89cc55",
+      "canonical_equal": false,
+      "carrier_bounds": {
+        "Int": 8,
+        "seq/Int": 3,
+        "this/S3": 3
+      },
+      "command_rules": [],
+      "correctness_reward": 1,
+      "counterexample": false,
+      "id": 25,
+      "maxseq": 3,
+      "negative_sat": true,
+      "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+      "positive_sat": true,
+      "reward": 1.1,
+      "rewarder_score": 1,
+      "scope": 3,
+      "solver": "sat4j",
+      "source_ast_sha256": "67f29e53b81331e9277a913420507800d03089628ce9680714809aeb806b6203",
+      "source_canonical": "6671cd037b646ba4d00a4aaa6e7340355c377674ca916cf02b86f54ce87dabc9",
+      "status": "BOUNDED_EQUIVALENT",
+      "syntax_reward": 0.1,
+      "typed": true
+    },
+    "scopes4_5": [
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 4,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 4,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      },
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 5,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 5,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      }
+    ],
+    "stress": [
+      {
+        "bitwidth": 3,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 16,
+        "solver": "sat4j"
+      }
+    ],
+    "trees": {
+      "candidate": {
+        "sha256": "e28de425e15955c18e228226f85fd76c36a7f3a6e4084ef393a72e1206c7c28c",
+        "tree": [
+          "qt:ALL",
+          [
+            "decl:2:false:false:false",
+            [
+              "ONEOF",
+              [
+                "sig:this/S0"
+              ]
+            ]
+          ],
+          [
+            "IMPLIES",
+            [
+              "IN",
+              [
+                "ARROW",
+                [
+                  "bound:2"
+                ],
+                [
+                  "bound:1"
+                ]
+              ],
+              [
+                "field:this/S3/F0"
+              ]
+            ],
+            [
+              "qt:ALL",
+              [
+                "decl:1:false:false:false",
+                [
+                  "ONEOF",
+                  [
+                    "sig:this/S1"
+                  ]
+                ]
+              ],
+              [
+                "NOT",
+                [
+                  "IN",
+                  [
+                    "ARROW",
+                    [
+                      "bound:3"
+                    ],
+                    [
+                      "bound:1"
+                    ]
+                  ],
+                  [
+                    "field:this/S3/F0"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "source": {
+        "sha256": "67f29e53b81331e9277a913420507800d03089628ce9680714809aeb806b6203",
+        "tree": [
+          "qt:ALL",
+          [
+            "decl:2:false:false:false",
+            [
+              "ONEOF",
+              [
+                "sig:this/S0"
+              ]
+            ]
+          ],
+          [
+            "IMPLIES",
+            [
+              "IN",
+              [
+                "ARROW",
+                [
+                  "bound:2"
+                ],
+                [
+                  "bound:1"
+                ]
+              ],
+              [
+                "field:this/S3/F0"
+              ]
+            ],
+            [
+              "NOT_IN",
+              [
+                "bound:1"
+              ],
+              [
+                "sig:this/S1"
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    "unresolved": []
+  },
+  "forbiddenRow/omit-target-bound": {
+    "assignments": {
+      "F0": [
+        [
+          "S3$0",
+          "S3$0"
+        ],
+        [
+          "S3$0",
+          "S3$1"
+        ],
+        [
+          "S3$1",
+          "S3$0"
+        ],
+        [
+          "S3$1",
+          "S3$1"
+        ]
+      ],
+      "this/S0": [
+        [
+          "S3$1"
+        ]
+      ],
+      "this/S1": [
+        [
+          "S3$0"
+        ]
+      ],
+      "this/S3": [
+        [
+          "S3$0"
+        ],
+        [
+          "S3$1"
+        ]
+      ]
+    },
+    "bitwidth": 3,
+    "candidate": false,
+    "mismatch": true,
+    "scope": 3,
+    "solver": "sat4j",
+    "source": true
+  },
+  "forbiddenRow/original": {
+    "normalized_candidate": "5d05585ffbdc972729b2689179bcce493f5b1a544e4268b505f4798d809d4c19",
+    "scope3": {
+      "accepted": true,
+      "bitwidth": 3,
+      "candidate_ast_sha256": "5d05585ffbdc972729b2689179bcce493f5b1a544e4268b505f4798d809d4c19",
+      "candidate_canonical": "30c3f33f3065c2037909b7484f3f51d5b96214ca5c7c61e9e3057430be88696f",
+      "canonical_equal": false,
+      "carrier_bounds": {
+        "Int": 8,
+        "seq/Int": 3,
+        "this/S0": 3
+      },
+      "command_rules": [],
+      "correctness_reward": 1,
+      "counterexample": false,
+      "id": 23,
+      "maxseq": 3,
+      "negative_sat": true,
+      "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+      "positive_sat": true,
+      "reward": 1.1,
+      "rewarder_score": 1,
+      "scope": 3,
+      "solver": "sat4j",
+      "source_ast_sha256": "bec2a5d786e15979a503ce5d50967c678a462e491e7f68201b82de2997847c80",
+      "source_canonical": "2771d5fd6dd646732d906c857e6e774b0ebcbf4a7bb6ae91955ff29a296d8476",
+      "status": "BOUNDED_EQUIVALENT",
+      "syntax_reward": 0.1,
+      "typed": true
+    },
+    "scopes4_5": [
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 4,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 4,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      },
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 5,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 5,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      }
+    ],
+    "stress": [
+      {
+        "bitwidth": 3,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 16,
+        "solver": "sat4j"
+      }
+    ],
+    "trees": {
+      "candidate": {
+        "sha256": "5d05585ffbdc972729b2689179bcce493f5b1a544e4268b505f4798d809d4c19",
+        "tree": [
+          "qt:ALL",
+          [
+            "decl:2:false:false:false",
+            [
+              "ONEOF",
+              [
+                "sig:this/S0"
+              ]
+            ]
+          ],
+          [
+            "IMPLIES",
+            [
+              "IN",
+              [
+                "ARROW",
+                [
+                  "bound:2"
+                ],
+                [
+                  "bound:1"
+                ]
+              ],
+              [
+                "field:this/S0/F0"
+              ]
+            ],
+            [
+              "qt:ALL",
+              [
+                "decl:1:false:false:false",
+                [
+                  "ONEOF",
+                  [
+                    "sig:this/S1"
+                  ]
+                ]
+              ],
+              [
+                "NOT",
+                [
+                  "IN",
+                  [
+                    "ARROW",
+                    [
+                      "bound:3"
+                    ],
+                    [
+                      "bound:1"
+                    ]
+                  ],
+                  [
+                    "field:this/S0/F0"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "source": {
+        "sha256": "bec2a5d786e15979a503ce5d50967c678a462e491e7f68201b82de2997847c80",
+        "tree": [
+          "qt:ALL",
+          [
+            "decl:2:false:false:false",
+            [
+              "ONEOF",
+              [
+                "sig:this/S0"
+              ]
+            ]
+          ],
+          [
+            "IMPLIES",
+            [
+              "IN",
+              [
+                "ARROW",
+                [
+                  "bound:2"
+                ],
+                [
+                  "bound:1"
+                ]
+              ],
+              [
+                "field:this/S0/F0"
+              ]
+            ],
+            [
+              "NOT_IN",
+              [
+                "bound:1"
+              ],
+              [
+                "sig:this/S1"
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    "unresolved": []
+  },
+  "imageAsExcludedPairs/isolated": {
+    "normalized_candidate": "9d7983d9d7b45cb80a08b4cfbdfe7c3f0b28d7c009f7fa378ed01ce6f7509ed6",
+    "scope3": {
+      "accepted": true,
+      "bitwidth": 3,
+      "candidate_ast_sha256": "9d7983d9d7b45cb80a08b4cfbdfe7c3f0b28d7c009f7fa378ed01ce6f7509ed6",
+      "candidate_canonical": "ca308ee02e31ddbc5080abff804fdadffcfd2a09baad12be2457d8823fb972ab",
+      "canonical_equal": false,
+      "carrier_bounds": {
+        "Int": 8,
+        "seq/Int": 3,
+        "this/S3": 3
+      },
+      "command_rules": [],
+      "correctness_reward": 1,
+      "counterexample": false,
+      "id": 20,
+      "maxseq": 3,
+      "negative_sat": true,
+      "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+      "positive_sat": true,
+      "reward": 1.1,
+      "rewarder_score": 1,
+      "scope": 3,
+      "solver": "sat4j",
+      "source_ast_sha256": "cf131c4b67b639859a440e5b14fecdd561bc3dc6d0765305abe091a81f591eac",
+      "source_canonical": "de96a35f9be90c0276c8750530a6011e31473cba1520cd4140f2717445012546",
+      "status": "BOUNDED_EQUIVALENT",
+      "syntax_reward": 0.1,
+      "typed": true
+    },
+    "scopes4_5": [
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 4,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 4,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      },
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 5,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 5,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      }
+    ],
+    "stress": [
+      {
+        "bitwidth": 3,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 16,
+        "solver": "sat4j"
+      }
+    ],
+    "trees": {
+      "candidate": {
+        "sha256": "9d7983d9d7b45cb80a08b4cfbdfe7c3f0b28d7c009f7fa378ed01ce6f7509ed6",
+        "tree": [
+          "qt:ALL",
+          [
+            "decl:1:false:false:false",
+            [
+              "ONEOF",
+              [
+                "sig:this/S0"
+              ]
+            ]
+          ],
+          [
+            "qt:ALL",
+            [
+              "decl:1:false:false:false",
+              [
+                "ONEOF",
+                [
+                  "sig:this/S1"
+                ]
+              ]
+            ],
+            [
+              "NOT_IN",
+              [
+                "bound:1"
+              ],
+              [
+                "JOIN",
+                [
+                  "bound:2"
+                ],
+                [
+                  "field:this/S3/F0"
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "source": {
+        "sha256": "cf131c4b67b639859a440e5b14fecdd561bc3dc6d0765305abe091a81f591eac",
+        "tree": [
+          "qt:ALL",
+          [
+            "decl:1:false:false:false",
+            [
+              "ONEOF",
+              [
+                "JOIN",
+                [
+                  "sig:this/S0"
+                ],
+                [
+                  "field:this/S3/F0"
+                ]
+              ]
+            ]
+          ],
+          [
+            "NOT_IN",
+            [
+              "bound:1"
+            ],
+            [
+              "sig:this/S1"
+            ]
+          ]
+        ]
+      }
+    },
+    "unresolved": []
+  },
+  "imageAsExcludedPairs/original": {
+    "normalized_candidate": "d760cba08b044992b21724998c232b257a709704ce17773e889e1cc9f02e5575",
+    "scope3": {
+      "accepted": true,
+      "bitwidth": 3,
+      "candidate_ast_sha256": "d760cba08b044992b21724998c232b257a709704ce17773e889e1cc9f02e5575",
+      "candidate_canonical": "c2ac984bcb193125c3dff955ddaebd1efd28a8cacf1e8edac826a7883bc61a71",
+      "canonical_equal": false,
+      "carrier_bounds": {
+        "Int": 8,
+        "seq/Int": 3,
+        "this/S0": 3
+      },
+      "command_rules": [],
+      "correctness_reward": 1,
+      "counterexample": false,
+      "id": 19,
+      "maxseq": 3,
+      "negative_sat": true,
+      "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+      "positive_sat": true,
+      "reward": 1.1,
+      "rewarder_score": 1,
+      "scope": 3,
+      "solver": "sat4j",
+      "source_ast_sha256": "14f7a8645e760b3e8c3c600e89195792ad1c3ab028ba7f30f9821155967cbdcd",
+      "source_canonical": "3cc134269ac397ed8610be4df2a7d6ad7c7ff326e64f6cd1e917621559d3a061",
+      "status": "BOUNDED_EQUIVALENT",
+      "syntax_reward": 0.1,
+      "typed": true
+    },
+    "scopes4_5": [
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 4,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 4,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      },
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 5,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 5,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      }
+    ],
+    "stress": [
+      {
+        "bitwidth": 3,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 16,
+        "solver": "sat4j"
+      }
+    ],
+    "trees": {
+      "candidate": {
+        "sha256": "d760cba08b044992b21724998c232b257a709704ce17773e889e1cc9f02e5575",
+        "tree": [
+          "qt:ALL",
+          [
+            "decl:1:false:false:false",
+            [
+              "ONEOF",
+              [
+                "sig:this/S0"
+              ]
+            ]
+          ],
+          [
+            "qt:ALL",
+            [
+              "decl:1:false:false:false",
+              [
+                "ONEOF",
+                [
+                  "sig:this/S1"
+                ]
+              ]
+            ],
+            [
+              "NOT_IN",
+              [
+                "bound:1"
+              ],
+              [
+                "JOIN",
+                [
+                  "bound:2"
+                ],
+                [
+                  "field:this/S0/F0"
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "source": {
+        "sha256": "14f7a8645e760b3e8c3c600e89195792ad1c3ab028ba7f30f9821155967cbdcd",
+        "tree": [
+          "qt:ALL",
+          [
+            "decl:1:false:false:false",
+            [
+              "ONEOF",
+              [
+                "JOIN",
+                [
+                  "sig:this/S0"
+                ],
+                [
+                  "field:this/S0/F0"
+                ]
+              ]
+            ]
+          ],
+          [
+            "NOT_IN",
+            [
+              "bound:1"
+            ],
+            [
+              "sig:this/S1"
+            ]
+          ]
+        ]
+      }
+    },
+    "unresolved": []
+  },
+  "imageAsNoWitness/isolated": {
+    "normalized_candidate": "1e9408f1d9815b0e97fb9879083e4303fbde93e0b099c8b3b207f5fb20025b77",
+    "scope3": {
+      "accepted": true,
+      "bitwidth": 3,
+      "candidate_ast_sha256": "1e9408f1d9815b0e97fb9879083e4303fbde93e0b099c8b3b207f5fb20025b77",
+      "candidate_canonical": "ca308ee02e31ddbc5080abff804fdadffcfd2a09baad12be2457d8823fb972ab",
+      "canonical_equal": false,
+      "carrier_bounds": {
+        "Int": 8,
+        "seq/Int": 3,
+        "this/S3": 3
+      },
+      "command_rules": [],
+      "correctness_reward": 1,
+      "counterexample": false,
+      "id": 22,
+      "maxseq": 3,
+      "negative_sat": true,
+      "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+      "positive_sat": true,
+      "reward": 1.1,
+      "rewarder_score": 1,
+      "scope": 3,
+      "solver": "sat4j",
+      "source_ast_sha256": "cf131c4b67b639859a440e5b14fecdd561bc3dc6d0765305abe091a81f591eac",
+      "source_canonical": "de96a35f9be90c0276c8750530a6011e31473cba1520cd4140f2717445012546",
+      "status": "BOUNDED_EQUIVALENT",
+      "syntax_reward": 0.1,
+      "typed": true
+    },
+    "scopes4_5": [
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 4,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 4,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      },
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 5,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 5,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      }
+    ],
+    "stress": [
+      {
+        "bitwidth": 3,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 16,
+        "solver": "sat4j"
+      }
+    ],
+    "trees": {
+      "candidate": {
+        "sha256": "1e9408f1d9815b0e97fb9879083e4303fbde93e0b099c8b3b207f5fb20025b77",
+        "tree": [
+          "qt:ALL",
+          [
+            "decl:1:false:false:false",
+            [
+              "ONEOF",
+              [
+                "sig:this/S0"
+              ]
+            ]
+          ],
+          [
+            "qt:NO",
+            [
+              "decl:1:false:false:false",
+              [
+                "ONEOF",
+                [
+                  "sig:this/S1"
+                ]
+              ]
+            ],
+            [
+              "IN",
+              [
+                "bound:1"
+              ],
+              [
+                "JOIN",
+                [
+                  "bound:2"
+                ],
+                [
+                  "field:this/S3/F0"
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "source": {
+        "sha256": "cf131c4b67b639859a440e5b14fecdd561bc3dc6d0765305abe091a81f591eac",
+        "tree": [
+          "qt:ALL",
+          [
+            "decl:1:false:false:false",
+            [
+              "ONEOF",
+              [
+                "JOIN",
+                [
+                  "sig:this/S0"
+                ],
+                [
+                  "field:this/S3/F0"
+                ]
+              ]
+            ]
+          ],
+          [
+            "NOT_IN",
+            [
+              "bound:1"
+            ],
+            [
+              "sig:this/S1"
+            ]
+          ]
+        ]
+      }
+    },
+    "unresolved": []
+  },
+  "imageAsNoWitness/original": {
+    "normalized_candidate": "17c97e1d44460b058709191263a3a54c5e41e1697b111c6e41ec823f7f590869",
+    "scope3": {
+      "accepted": true,
+      "bitwidth": 3,
+      "candidate_ast_sha256": "17c97e1d44460b058709191263a3a54c5e41e1697b111c6e41ec823f7f590869",
+      "candidate_canonical": "c2ac984bcb193125c3dff955ddaebd1efd28a8cacf1e8edac826a7883bc61a71",
+      "canonical_equal": false,
+      "carrier_bounds": {
+        "Int": 8,
+        "seq/Int": 3,
+        "this/S0": 3
+      },
+      "command_rules": [],
+      "correctness_reward": 1,
+      "counterexample": false,
+      "id": 21,
+      "maxseq": 3,
+      "negative_sat": true,
+      "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+      "positive_sat": true,
+      "reward": 1.1,
+      "rewarder_score": 1,
+      "scope": 3,
+      "solver": "sat4j",
+      "source_ast_sha256": "14f7a8645e760b3e8c3c600e89195792ad1c3ab028ba7f30f9821155967cbdcd",
+      "source_canonical": "3cc134269ac397ed8610be4df2a7d6ad7c7ff326e64f6cd1e917621559d3a061",
+      "status": "BOUNDED_EQUIVALENT",
+      "syntax_reward": 0.1,
+      "typed": true
+    },
+    "scopes4_5": [
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 4,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 4,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      },
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 5,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 5,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      }
+    ],
+    "stress": [
+      {
+        "bitwidth": 3,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 16,
+        "solver": "sat4j"
+      }
+    ],
+    "trees": {
+      "candidate": {
+        "sha256": "17c97e1d44460b058709191263a3a54c5e41e1697b111c6e41ec823f7f590869",
+        "tree": [
+          "qt:ALL",
+          [
+            "decl:1:false:false:false",
+            [
+              "ONEOF",
+              [
+                "sig:this/S0"
+              ]
+            ]
+          ],
+          [
+            "qt:NO",
+            [
+              "decl:1:false:false:false",
+              [
+                "ONEOF",
+                [
+                  "sig:this/S1"
+                ]
+              ]
+            ],
+            [
+              "IN",
+              [
+                "bound:1"
+              ],
+              [
+                "JOIN",
+                [
+                  "bound:2"
+                ],
+                [
+                  "field:this/S0/F0"
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "source": {
+        "sha256": "14f7a8645e760b3e8c3c600e89195792ad1c3ab028ba7f30f9821155967cbdcd",
+        "tree": [
+          "qt:ALL",
+          [
+            "decl:1:false:false:false",
+            [
+              "ONEOF",
+              [
+                "JOIN",
+                [
+                  "sig:this/S0"
+                ],
+                [
+                  "field:this/S0/F0"
+                ]
+              ]
+            ]
+          ],
+          [
+            "NOT_IN",
+            [
+              "bound:1"
+            ],
+            [
+              "sig:this/S1"
+            ]
+          ]
+        ]
+      }
+    },
+    "unresolved": []
+  },
+  "liftRows/isolated": {
+    "normalized_candidate": "95f8109e8fc050c67e5d4bcdec9121301e05f743793579763b65a722ac872e12",
+    "scope3": {
+      "accepted": true,
+      "bitwidth": 3,
+      "candidate_ast_sha256": "95f8109e8fc050c67e5d4bcdec9121301e05f743793579763b65a722ac872e12",
+      "candidate_canonical": "6ea3df950d4974d149e681a788673f6d2b20e4c9527671980ea4ef4d9a97a762",
+      "canonical_equal": false,
+      "carrier_bounds": {
+        "Int": 8,
+        "seq/Int": 3,
+        "this/S3": 3
+      },
+      "command_rules": [],
+      "correctness_reward": 1,
+      "counterexample": false,
+      "id": 14,
+      "maxseq": 3,
+      "negative_sat": true,
+      "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+      "positive_sat": true,
+      "reward": 1.1,
+      "rewarder_score": 1,
+      "scope": 3,
+      "solver": "sat4j",
+      "source_ast_sha256": "efc34ee0099ef4972a3c0a3d10fc55cfbbfde167e810bd6abcfb2f56f6d02eef",
+      "source_canonical": "022a3e871ccb633d367319982d05566a8d2e88ab40692bacbeaf0a2df604c477",
+      "status": "BOUNDED_EQUIVALENT",
+      "syntax_reward": 0.1,
+      "typed": true
+    },
+    "scopes4_5": [
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 4,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 4,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      },
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 5,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 5,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      }
+    ],
+    "stress": [
+      {
+        "bitwidth": 3,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 16,
+        "solver": "sat4j"
+      }
+    ],
+    "trees": {
+      "candidate": {
+        "sha256": "95f8109e8fc050c67e5d4bcdec9121301e05f743793579763b65a722ac872e12",
+        "tree": [
+          "qt:ALL",
+          [
+            "decl:1:false:false:false",
+            [
+              "ONEOF",
+              [
+                "sig:this/S0"
+              ]
+            ]
+          ],
+          [
+            "IMPLIES",
+            [
+              "IN",
+              [
+                "bound:1"
+              ],
+              [
+                "sig:this/S1"
+              ]
+            ],
+            [
+              "IN",
+              [
+                "JOIN",
+                [
+                  "sig:this/S1"
+                ],
+                [
+                  "CLOSURE",
+                  [
+                    "field:this/S3/F0"
+                  ]
+                ]
+              ],
+              [
+                "sig:this/S1"
+              ]
+            ]
+          ]
+        ]
+      },
+      "source": {
+        "sha256": "efc34ee0099ef4972a3c0a3d10fc55cfbbfde167e810bd6abcfb2f56f6d02eef",
+        "tree": [
+          "qt:ALL",
+          [
+            "decl:1:false:false:false",
+            [
+              "ONEOF",
+              [
+                "sig:this/S0"
+              ]
+            ]
+          ],
+          [
+            "IMPLIES",
+            [
+              "IN",
+              [
+                "bound:1"
+              ],
+              [
+                "sig:this/S1"
+              ]
+            ],
+            [
+              "IN",
+              [
+                "JOIN",
+                [
+                  "bound:1"
+                ],
+                [
+                  "CLOSURE",
+                  [
+                    "field:this/S3/F0"
+                  ]
+                ]
+              ],
+              [
+                "sig:this/S1"
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    "unresolved": []
+  },
+  "liftRows/omit-S1": {
+    "assignments": {
+      "F0": [
+        [
+          "S3$0",
+          "S3$1"
+        ]
+      ],
+      "this/S0": [
+        [
+          "S3$1"
+        ],
+        [
+          "S3$2"
+        ]
+      ],
+      "this/S1": [
+        [
+          "S3$0"
+        ],
+        [
+          "S3$2"
+        ]
+      ],
+      "this/S3": [
+        [
+          "S3$0"
+        ],
+        [
+          "S3$1"
+        ],
+        [
+          "S3$2"
+        ]
+      ]
+    },
+    "bitwidth": 3,
+    "candidate": false,
+    "mismatch": true,
+    "scope": 3,
+    "solver": "sat4j",
+    "source": true
+  },
+  "liftRows/original": {
+    "normalized_candidate": "cd4aec68bcbbf2769e29c014b91d162d43c6e92d49ebaebaf0e8cfdf46e6453b",
+    "scope3": {
+      "accepted": true,
+      "bitwidth": 3,
+      "candidate_ast_sha256": "cd4aec68bcbbf2769e29c014b91d162d43c6e92d49ebaebaf0e8cfdf46e6453b",
+      "candidate_canonical": "972cbca13d21cdc9d0b96cf390a10437cf3915c049633d669ee3ab4ead773671",
+      "canonical_equal": false,
+      "carrier_bounds": {
+        "Int": 8,
+        "seq/Int": 3,
+        "this/S0": 3
+      },
+      "command_rules": [],
+      "correctness_reward": 1,
+      "counterexample": false,
+      "id": 13,
+      "maxseq": 3,
+      "negative_sat": true,
+      "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+      "positive_sat": true,
+      "reward": 1.1,
+      "rewarder_score": 1,
+      "scope": 3,
+      "solver": "sat4j",
+      "source_ast_sha256": "fc2f44b876bd8cd65daf731ab8508894da3a567f0f22f761e5ea09390dd5594f",
+      "source_canonical": "b5ab1930034e452d65789671c96284f50668bf4bb5003febf1ef119b5644e3da",
+      "status": "BOUNDED_EQUIVALENT",
+      "syntax_reward": 0.1,
+      "typed": true
+    },
+    "scopes4_5": [
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 4,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 4,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      },
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 5,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 5,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      }
+    ],
+    "stress": [
+      {
+        "bitwidth": 3,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 16,
+        "solver": "sat4j"
+      }
+    ],
+    "trees": {
+      "candidate": {
+        "sha256": "cd4aec68bcbbf2769e29c014b91d162d43c6e92d49ebaebaf0e8cfdf46e6453b",
+        "tree": [
+          "qt:ALL",
+          [
+            "decl:1:false:false:false",
+            [
+              "ONEOF",
+              [
+                "sig:this/S0"
+              ]
+            ]
+          ],
+          [
+            "IMPLIES",
+            [
+              "IN",
+              [
+                "bound:1"
+              ],
+              [
+                "sig:this/S1"
+              ]
+            ],
+            [
+              "IN",
+              [
+                "JOIN",
+                [
+                  "sig:this/S1"
+                ],
+                [
+                  "CLOSURE",
+                  [
+                    "field:this/S0/F0"
+                  ]
+                ]
+              ],
+              [
+                "sig:this/S1"
+              ]
+            ]
+          ]
+        ]
+      },
+      "source": {
+        "sha256": "fc2f44b876bd8cd65daf731ab8508894da3a567f0f22f761e5ea09390dd5594f",
+        "tree": [
+          "qt:ALL",
+          [
+            "decl:1:false:false:false",
+            [
+              "ONEOF",
+              [
+                "sig:this/S0"
+              ]
+            ]
+          ],
+          [
+            "IMPLIES",
+            [
+              "IN",
+              [
+                "bound:1"
+              ],
+              [
+                "sig:this/S1"
+              ]
+            ],
+            [
+              "IN",
+              [
+                "JOIN",
+                [
+                  "bound:1"
+                ],
+                [
+                  "CLOSURE",
+                  [
+                    "field:this/S0/F0"
+                  ]
+                ]
+              ],
+              [
+                "sig:this/S1"
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    "unresolved": []
+  },
+  "missingProduct/isolated": {
+    "normalized_candidate": "f537677c1ff29d392940b5edd88c6b2d08ec3c30f0fb46cb9ffe4c922eff93cf",
+    "scope3": {
+      "accepted": true,
+      "bitwidth": 3,
+      "candidate_ast_sha256": "f537677c1ff29d392940b5edd88c6b2d08ec3c30f0fb46cb9ffe4c922eff93cf",
+      "candidate_canonical": "e262815a2ce9a604e5bdbf56c4da877a89c06b11f819daa9115d3280a90e7293",
+      "canonical_equal": false,
+      "carrier_bounds": {
+        "Int": 8,
+        "seq/Int": 3,
+        "this/S3": 3
+      },
+      "command_rules": [],
+      "correctness_reward": 1,
+      "counterexample": false,
+      "id": 27,
+      "maxseq": 3,
+      "negative_sat": true,
+      "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+      "positive_sat": true,
+      "reward": 1.1,
+      "rewarder_score": 1,
+      "scope": 3,
+      "solver": "sat4j",
+      "source_ast_sha256": "06dbc2bee0ad6ebc35d2a1bcc9f1bc33c51e138f19f8601cdbd40b3e17effd0d",
+      "source_canonical": "e5d5e08d8b547a73781177c9df057e10818f3cd6733a78e1c01e2f95a489c6a7",
+      "status": "BOUNDED_EQUIVALENT",
+      "syntax_reward": 0.1,
+      "typed": true
+    },
+    "scopes4_5": [
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 4,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 4,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      },
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 5,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 5,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      }
+    ],
+    "stress": [
+      {
+        "bitwidth": 3,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 16,
+        "solver": "sat4j"
+      }
+    ],
+    "trees": {
+      "candidate": {
+        "sha256": "f537677c1ff29d392940b5edd88c6b2d08ec3c30f0fb46cb9ffe4c922eff93cf",
+        "tree": [
+          "qt:ALL",
+          [
+            "decl:1:false:false:false",
+            [
+              "ONEOF",
+              [
+                "sig:this/S0"
+              ]
+            ]
+          ],
+          [
+            "decl:1:false:false:false",
+            [
+              "ONEOF",
+              [
+                "sig:this/S0"
+              ]
+            ]
+          ],
+          [
+            "ONE",
+            [
+              "MINUS",
+              [
+                "ARROW",
+                [
+                  "bound:2"
+                ],
+                [
+                  "bound:1"
+                ]
+              ],
+              [
+                "field:this/S3/F0"
+              ]
+            ]
+          ]
+        ]
+      },
+      "source": {
+        "sha256": "06dbc2bee0ad6ebc35d2a1bcc9f1bc33c51e138f19f8601cdbd40b3e17effd0d",
+        "tree": [
+          "qt:ALL",
+          [
+            "decl:1:false:false:false",
+            [
+              "ONEOF",
+              [
+                "sig:this/S0"
+              ]
+            ]
+          ],
+          [
+            "decl:1:false:false:false",
+            [
+              "ONEOF",
+              [
+                "sig:this/S0"
+              ]
+            ]
+          ],
+          [
+            "NOT_IN",
+            [
+              "ARROW",
+              [
+                "bound:2"
+              ],
+              [
+                "bound:1"
+              ]
+            ],
+            [
+              "field:this/S3/F0"
+            ]
+          ]
+        ]
+      }
+    },
+    "unresolved": []
+  },
+  "missingProduct/original": {
+    "normalized_candidate": "b6b8653eee472eb9cef6714b6e04d5847cf356cc0f44cebd3657ccf6797f02bb",
+    "scope3": {
+      "accepted": true,
+      "bitwidth": 3,
+      "candidate_ast_sha256": "b6b8653eee472eb9cef6714b6e04d5847cf356cc0f44cebd3657ccf6797f02bb",
+      "candidate_canonical": "7efdf275461ebd12c90bff5ed95806f3bdee9ea2c883ce9651a793920b5b2416",
+      "canonical_equal": false,
+      "carrier_bounds": {
+        "Int": 8,
+        "seq/Int": 3,
+        "this/S0": 3
+      },
+      "command_rules": [],
+      "correctness_reward": 1,
+      "counterexample": false,
+      "id": 26,
+      "maxseq": 3,
+      "negative_sat": true,
+      "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+      "positive_sat": true,
+      "reward": 1.1,
+      "rewarder_score": 1,
+      "scope": 3,
+      "solver": "sat4j",
+      "source_ast_sha256": "f8d7fc950999cfc931c0f1d3bad6b9c556a77169d9165b2c365621e4fb87cefd",
+      "source_canonical": "dc80931dae82bfaff161c6a8882b25639f4eccc2828d88a7f3f2d1e4a0e04abb",
+      "status": "BOUNDED_EQUIVALENT",
+      "syntax_reward": 0.1,
+      "typed": true
+    },
+    "scopes4_5": [
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 4,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 4,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      },
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 5,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 5,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      }
+    ],
+    "stress": [
+      {
+        "bitwidth": 3,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 16,
+        "solver": "sat4j"
+      }
+    ],
+    "trees": {
+      "candidate": {
+        "sha256": "b6b8653eee472eb9cef6714b6e04d5847cf356cc0f44cebd3657ccf6797f02bb",
+        "tree": [
+          "qt:ALL",
+          [
+            "decl:1:false:false:false",
+            [
+              "ONEOF",
+              [
+                "sig:this/S0"
+              ]
+            ]
+          ],
+          [
+            "decl:1:false:false:false",
+            [
+              "ONEOF",
+              [
+                "sig:this/S0"
+              ]
+            ]
+          ],
+          [
+            "ONE",
+            [
+              "MINUS",
+              [
+                "ARROW",
+                [
+                  "bound:2"
+                ],
+                [
+                  "bound:1"
+                ]
+              ],
+              [
+                "field:this/S0/F0"
+              ]
+            ]
+          ]
+        ]
+      },
+      "source": {
+        "sha256": "f8d7fc950999cfc931c0f1d3bad6b9c556a77169d9165b2c365621e4fb87cefd",
+        "tree": [
+          "qt:ALL",
+          [
+            "decl:1:false:false:false",
+            [
+              "ONEOF",
+              [
+                "sig:this/S0"
+              ]
+            ]
+          ],
+          [
+            "decl:1:false:false:false",
+            [
+              "ONEOF",
+              [
+                "sig:this/S0"
+              ]
+            ]
+          ],
+          [
+            "NOT_IN",
+            [
+              "ARROW",
+              [
+                "bound:2"
+              ],
+              [
+                "bound:1"
+              ]
+            ],
+            [
+              "field:this/S0/F0"
+            ]
+          ]
+        ]
+      }
+    },
+    "unresolved": []
+  },
+  "subtractOnRight/isolated": {
+    "normalized_candidate": "17403d57931357a71103eba532ae06e73f7f93fc4eb8d98e102253ca64834838",
+    "scope3": {
+      "accepted": true,
+      "bitwidth": 3,
+      "candidate_ast_sha256": "17403d57931357a71103eba532ae06e73f7f93fc4eb8d98e102253ca64834838",
+      "candidate_canonical": "f4b449163f635ea0ba660a2f0dca48961ea056fb0158cd4ef3b9aa63920af6d8",
+      "canonical_equal": false,
+      "carrier_bounds": {
+        "Int": 8,
+        "seq/Int": 3,
+        "this/S3": 3
+      },
+      "command_rules": [],
+      "correctness_reward": 1,
+      "counterexample": false,
+      "id": 6,
+      "maxseq": 3,
+      "negative_sat": true,
+      "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+      "positive_sat": true,
+      "reward": 1.1,
+      "rewarder_score": 1,
+      "scope": 3,
+      "solver": "sat4j",
+      "source_ast_sha256": "9c09bc31f99184c5d76a7f9126a9d0ad2284d80e65fef51ba1048a00e924008f",
+      "source_canonical": "80bd7be5ef4ebd69fe32aa8fdf191e6e62d53c64c342283712ce3c2ac76aeeed",
+      "status": "BOUNDED_EQUIVALENT",
+      "syntax_reward": 0.1,
+      "typed": true
+    },
+    "scopes4_5": [
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 4,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 4,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      },
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 5,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 5,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      }
+    ],
+    "stress": [
+      {
+        "bitwidth": 3,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 16,
+        "solver": "sat4j"
+      }
+    ],
+    "trees": {
+      "candidate": {
+        "sha256": "17403d57931357a71103eba532ae06e73f7f93fc4eb8d98e102253ca64834838",
+        "tree": [
+          "IN",
+          [
+            "MINUS",
+            [
+              "sig:this/S0"
+            ],
+            [
+              "sig:this/S2"
+            ]
+          ],
+          [
+            "MINUS",
+            [
+              "sig:this/S1"
+            ],
+            [
+              "sig:this/S2"
+            ]
+          ]
+        ]
+      },
+      "source": {
+        "sha256": "9c09bc31f99184c5d76a7f9126a9d0ad2284d80e65fef51ba1048a00e924008f",
+        "tree": [
+          "IN",
+          [
+            "MINUS",
+            [
+              "sig:this/S0"
+            ],
+            [
+              "sig:this/S2"
+            ]
+          ],
+          [
+            "sig:this/S1"
+          ]
+        ]
+      }
+    },
+    "unresolved": []
+  },
+  "subtractOnRight/original": {
+    "normalized_candidate": "17403d57931357a71103eba532ae06e73f7f93fc4eb8d98e102253ca64834838",
+    "scope3": {
+      "accepted": true,
+      "bitwidth": 3,
+      "candidate_ast_sha256": "17403d57931357a71103eba532ae06e73f7f93fc4eb8d98e102253ca64834838",
+      "candidate_canonical": "6bead8a71f3ce9476e11d5531c26e7bdf2b644c968c43f88bb4fe9b66c3f5a9a",
+      "canonical_equal": false,
+      "carrier_bounds": {
+        "Int": 8,
+        "seq/Int": 3,
+        "this/S0": 3
+      },
+      "command_rules": [],
+      "correctness_reward": 1,
+      "counterexample": false,
+      "id": 5,
+      "maxseq": 3,
+      "negative_sat": true,
+      "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+      "positive_sat": true,
+      "reward": 1.1,
+      "rewarder_score": 1,
+      "scope": 3,
+      "solver": "sat4j",
+      "source_ast_sha256": "9c09bc31f99184c5d76a7f9126a9d0ad2284d80e65fef51ba1048a00e924008f",
+      "source_canonical": "cf446412e26df4b355d9c9e0485a2a4f1b6d16b780b336328cc7644dd2374e05",
+      "status": "BOUNDED_EQUIVALENT",
+      "syntax_reward": 0.1,
+      "typed": true
+    },
+    "scopes4_5": [
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 4,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 4,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      },
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 5,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 5,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      }
+    ],
+    "stress": [
+      {
+        "bitwidth": 3,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 16,
+        "solver": "sat4j"
+      }
+    ],
+    "trees": {
+      "candidate": {
+        "sha256": "17403d57931357a71103eba532ae06e73f7f93fc4eb8d98e102253ca64834838",
+        "tree": [
+          "IN",
+          [
+            "MINUS",
+            [
+              "sig:this/S0"
+            ],
+            [
+              "sig:this/S2"
+            ]
+          ],
+          [
+            "MINUS",
+            [
+              "sig:this/S1"
+            ],
+            [
+              "sig:this/S2"
+            ]
+          ]
+        ]
+      },
+      "source": {
+        "sha256": "9c09bc31f99184c5d76a7f9126a9d0ad2284d80e65fef51ba1048a00e924008f",
+        "tree": [
+          "IN",
+          [
+            "MINUS",
+            [
+              "sig:this/S0"
+            ],
+            [
+              "sig:this/S2"
+            ]
+          ],
+          [
+            "sig:this/S1"
+          ]
+        ]
+      }
+    },
+    "unresolved": []
+  },
+  "subtractTwice/isolated": {
+    "normalized_candidate": "f28ad28932c82ae9dc16ddfb344d509cc1490f87f34e445b4903932138b5b737",
+    "scope3": {
+      "accepted": true,
+      "bitwidth": 3,
+      "candidate_ast_sha256": "f28ad28932c82ae9dc16ddfb344d509cc1490f87f34e445b4903932138b5b737",
+      "candidate_canonical": "05f651c32af77e4b5986a65156dbd013d2eac8587a3bd21513e6fbfc1b71e8e5",
+      "canonical_equal": false,
+      "carrier_bounds": {
+        "Int": 8,
+        "seq/Int": 3,
+        "this/S3": 3
+      },
+      "command_rules": [],
+      "correctness_reward": 1,
+      "counterexample": false,
+      "id": 12,
+      "maxseq": 3,
+      "negative_sat": true,
+      "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+      "positive_sat": true,
+      "reward": 1.1,
+      "rewarder_score": 1,
+      "scope": 3,
+      "solver": "sat4j",
+      "source_ast_sha256": "9c09bc31f99184c5d76a7f9126a9d0ad2284d80e65fef51ba1048a00e924008f",
+      "source_canonical": "80bd7be5ef4ebd69fe32aa8fdf191e6e62d53c64c342283712ce3c2ac76aeeed",
+      "status": "BOUNDED_EQUIVALENT",
+      "syntax_reward": 0.1,
+      "typed": true
+    },
+    "scopes4_5": [
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 4,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 4,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      },
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 5,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 5,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      }
+    ],
+    "stress": [
+      {
+        "bitwidth": 3,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 16,
+        "solver": "sat4j"
+      }
+    ],
+    "trees": {
+      "candidate": {
+        "sha256": "f28ad28932c82ae9dc16ddfb344d509cc1490f87f34e445b4903932138b5b737",
+        "tree": [
+          "IN",
+          [
+            "MINUS",
+            [
+              "MINUS",
+              [
+                "sig:this/S0"
+              ],
+              [
+                "sig:this/S1"
+              ]
+            ],
+            [
+              "sig:this/S2"
+            ]
+          ],
+          [
+            "sig:this/S1"
+          ]
+        ]
+      },
+      "source": {
+        "sha256": "9c09bc31f99184c5d76a7f9126a9d0ad2284d80e65fef51ba1048a00e924008f",
+        "tree": [
+          "IN",
+          [
+            "MINUS",
+            [
+              "sig:this/S0"
+            ],
+            [
+              "sig:this/S2"
+            ]
+          ],
+          [
+            "sig:this/S1"
+          ]
+        ]
+      }
+    },
+    "unresolved": []
+  },
+  "subtractTwice/original": {
+    "normalized_candidate": "f28ad28932c82ae9dc16ddfb344d509cc1490f87f34e445b4903932138b5b737",
+    "scope3": {
+      "accepted": true,
+      "bitwidth": 3,
+      "candidate_ast_sha256": "f28ad28932c82ae9dc16ddfb344d509cc1490f87f34e445b4903932138b5b737",
+      "candidate_canonical": "6d7bc63a656abd8b9bb78dac5e4762db78183617e7a7e33ee5255fc5d3f840cc",
+      "canonical_equal": false,
+      "carrier_bounds": {
+        "Int": 8,
+        "seq/Int": 3,
+        "this/S0": 3
+      },
+      "command_rules": [],
+      "correctness_reward": 1,
+      "counterexample": false,
+      "id": 11,
+      "maxseq": 3,
+      "negative_sat": true,
+      "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+      "positive_sat": true,
+      "reward": 1.1,
+      "rewarder_score": 1,
+      "scope": 3,
+      "solver": "sat4j",
+      "source_ast_sha256": "9c09bc31f99184c5d76a7f9126a9d0ad2284d80e65fef51ba1048a00e924008f",
+      "source_canonical": "cf446412e26df4b355d9c9e0485a2a4f1b6d16b780b336328cc7644dd2374e05",
+      "status": "BOUNDED_EQUIVALENT",
+      "syntax_reward": 0.1,
+      "typed": true
+    },
+    "scopes4_5": [
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 4,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 4,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      },
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 5,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 5,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      }
+    ],
+    "stress": [
+      {
+        "bitwidth": 3,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 16,
+        "solver": "sat4j"
+      }
+    ],
+    "trees": {
+      "candidate": {
+        "sha256": "f28ad28932c82ae9dc16ddfb344d509cc1490f87f34e445b4903932138b5b737",
+        "tree": [
+          "IN",
+          [
+            "MINUS",
+            [
+              "MINUS",
+              [
+                "sig:this/S0"
+              ],
+              [
+                "sig:this/S1"
+              ]
+            ],
+            [
+              "sig:this/S2"
+            ]
+          ],
+          [
+            "sig:this/S1"
+          ]
+        ]
+      },
+      "source": {
+        "sha256": "9c09bc31f99184c5d76a7f9126a9d0ad2284d80e65fef51ba1048a00e924008f",
+        "tree": [
+          "IN",
+          [
+            "MINUS",
+            [
+              "sig:this/S0"
+            ],
+            [
+              "sig:this/S2"
+            ]
+          ],
+          [
+            "sig:this/S1"
+          ]
+        ]
+      }
+    },
+    "unresolved": []
+  },
+  "subtractUnion/isolated": {
+    "normalized_candidate": "cb858e5c0a54bac6ee43ca96042a0929d125ef857157508b998995f090b568ae",
+    "scope3": {
+      "accepted": true,
+      "bitwidth": 3,
+      "candidate_ast_sha256": "cb858e5c0a54bac6ee43ca96042a0929d125ef857157508b998995f090b568ae",
+      "candidate_canonical": "05f651c32af77e4b5986a65156dbd013d2eac8587a3bd21513e6fbfc1b71e8e5",
+      "canonical_equal": false,
+      "carrier_bounds": {
+        "Int": 8,
+        "seq/Int": 3,
+        "this/S3": 3
+      },
+      "command_rules": [],
+      "correctness_reward": 1,
+      "counterexample": false,
+      "id": 10,
+      "maxseq": 3,
+      "negative_sat": true,
+      "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+      "positive_sat": true,
+      "reward": 1.1,
+      "rewarder_score": 1,
+      "scope": 3,
+      "solver": "sat4j",
+      "source_ast_sha256": "9c09bc31f99184c5d76a7f9126a9d0ad2284d80e65fef51ba1048a00e924008f",
+      "source_canonical": "80bd7be5ef4ebd69fe32aa8fdf191e6e62d53c64c342283712ce3c2ac76aeeed",
+      "status": "BOUNDED_EQUIVALENT",
+      "syntax_reward": 0.1,
+      "typed": true
+    },
+    "scopes4_5": [
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 4,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 4,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      },
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 5,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 5,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      }
+    ],
+    "stress": [
+      {
+        "bitwidth": 3,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 16,
+        "solver": "sat4j"
+      }
+    ],
+    "trees": {
+      "candidate": {
+        "sha256": "cb858e5c0a54bac6ee43ca96042a0929d125ef857157508b998995f090b568ae",
+        "tree": [
+          "IN",
+          [
+            "MINUS",
+            [
+              "sig:this/S0"
+            ],
+            [
+              "PLUS",
+              [
+                "sig:this/S1"
+              ],
+              [
+                "sig:this/S2"
+              ]
+            ]
+          ],
+          [
+            "sig:this/S1"
+          ]
+        ]
+      },
+      "source": {
+        "sha256": "9c09bc31f99184c5d76a7f9126a9d0ad2284d80e65fef51ba1048a00e924008f",
+        "tree": [
+          "IN",
+          [
+            "MINUS",
+            [
+              "sig:this/S0"
+            ],
+            [
+              "sig:this/S2"
+            ]
+          ],
+          [
+            "sig:this/S1"
+          ]
+        ]
+      }
+    },
+    "unresolved": []
+  },
+  "subtractUnion/original": {
+    "normalized_candidate": "cb858e5c0a54bac6ee43ca96042a0929d125ef857157508b998995f090b568ae",
+    "scope3": {
+      "accepted": true,
+      "bitwidth": 3,
+      "candidate_ast_sha256": "cb858e5c0a54bac6ee43ca96042a0929d125ef857157508b998995f090b568ae",
+      "candidate_canonical": "6d7bc63a656abd8b9bb78dac5e4762db78183617e7a7e33ee5255fc5d3f840cc",
+      "canonical_equal": false,
+      "carrier_bounds": {
+        "Int": 8,
+        "seq/Int": 3,
+        "this/S0": 3
+      },
+      "command_rules": [],
+      "correctness_reward": 1,
+      "counterexample": false,
+      "id": 9,
+      "maxseq": 3,
+      "negative_sat": true,
+      "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+      "positive_sat": true,
+      "reward": 1.1,
+      "rewarder_score": 1,
+      "scope": 3,
+      "solver": "sat4j",
+      "source_ast_sha256": "9c09bc31f99184c5d76a7f9126a9d0ad2284d80e65fef51ba1048a00e924008f",
+      "source_canonical": "cf446412e26df4b355d9c9e0485a2a4f1b6d16b780b336328cc7644dd2374e05",
+      "status": "BOUNDED_EQUIVALENT",
+      "syntax_reward": 0.1,
+      "typed": true
+    },
+    "scopes4_5": [
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 4,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 4,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      },
+      {
+        "bitwidth": 4,
+        "counterexample": false,
+        "maxseq": 5,
+        "negative_sat": true,
+        "positive_sat": true,
+        "scope": 5,
+        "solver": "sat4j",
+        "status": "BOUNDED_EQUIVALENT"
+      }
+    ],
+    "stress": [
+      {
+        "bitwidth": 3,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 8,
+        "solver": "sat4j"
+      },
+      {
+        "bitwidth": 4,
+        "mismatch": false,
+        "scope": 16,
+        "solver": "sat4j"
+      }
+    ],
+    "trees": {
+      "candidate": {
+        "sha256": "cb858e5c0a54bac6ee43ca96042a0929d125ef857157508b998995f090b568ae",
+        "tree": [
+          "IN",
+          [
+            "MINUS",
+            [
+              "sig:this/S0"
+            ],
+            [
+              "PLUS",
+              [
+                "sig:this/S1"
+              ],
+              [
+                "sig:this/S2"
+              ]
+            ]
+          ],
+          [
+            "sig:this/S1"
+          ]
+        ]
+      },
+      "source": {
+        "sha256": "9c09bc31f99184c5d76a7f9126a9d0ad2284d80e65fef51ba1048a00e924008f",
+        "tree": [
+          "IN",
+          [
+            "MINUS",
+            [
+              "sig:this/S0"
+            ],
+            [
+              "sig:this/S2"
+            ]
+          ],
+          [
+            "sig:this/S1"
+          ]
+        ]
+      }
+    },
+    "unresolved": []
+  }
+}

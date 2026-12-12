@@ -1,0 +1,722 @@
+{
+  "adapters": {
+    "escape-all": "2da4bdce71f0ab1aca61f897305326caa01e34802423875c190a9f6e1cc20770",
+    "rloo-all": "31d703ffa1643e93c2ac10dfbbf79a88d64b76edfa285ae0381e777e09b18ed8",
+    "untuned": null
+  },
+  "bootstrap": {
+    "coverage": "pointwise percentile, conditional on these policies, search seeds and ledger time allocation",
+    "replicates": 10000,
+    "seed": 7493,
+    "unit": "eligible human parent retaining variants, all seeds and arms"
+  },
+  "borderline": [
+    {
+      "candidate": "((some V6 : S82 | ( some ( V134 . ( V66 . F15 ) ) ))) iff (some S82)",
+      "input_key": "2dc95547dc95264c0e95a8df8a58bfc217de7d682c2f13abcf9c4fef5aa298eb",
+      "normalized_candidate": "cd72951882e2ee1da6cc136a1ebcd22ae65e23e398f44961cb97d3b977dd6d3b",
+      "replay_outcome": "unresolved"
+    }
+  ],
+  "estimates": {
+    "archive": {
+      "escape-all": {
+        "clean": {
+          "interval95": [
+            29.0,
+            77.33333333333334
+          ],
+          "mean": 51.333333333333336,
+          "parents": 232,
+          "per_seed": [
+            47.0,
+            54.0,
+            53.0
+          ]
+        },
+        "cuda_stream_s": {
+          "interval95": [
+            2091.019509033572,
+            2272.5834610617544
+          ],
+          "mean": 2181.1872289225266,
+          "parents": 232,
+          "per_seed": [
+            2215.900720581054,
+            2152.234128356933,
+            2175.4268378295933
+          ]
+        },
+        "direct": {
+          "interval95": [
+            54.33333333333332,
+            85.67499999999991
+          ],
+          "mean": 69.66666666666667,
+          "parents": 232,
+          "per_seed": [
+            79.0,
+            64.0,
+            66.0
+          ]
+        },
+        "human_direct": {
+          "interval95": [
+            29.0,
+            52.00000000000001
+          ],
+          "mean": 40.0,
+          "parents": 217,
+          "per_seed": [
+            41.0,
+            38.0,
+            41.0
+          ]
+        },
+        "human_hits": {
+          "interval95": [
+            22.999999999999993,
+            39.00000000000001
+          ],
+          "mean": 30.666666666666668,
+          "parents": 217,
+          "per_seed": [
+            32.0,
+            32.0,
+            28.0
+          ]
+        },
+        "pairs": {
+          "interval95": [
+            224.3333333333334,
+            362.3333333333333
+          ],
+          "mean": 291.3333333333333,
+          "parents": 232,
+          "per_seed": [
+            308.0,
+            269.0,
+            297.0
+          ]
+        },
+        "sat_calls": {
+          "interval95": [
+            29729.266666666666,
+            37102.51666666668
+          ],
+          "mean": 33320.333333333336,
+          "parents": 232,
+          "per_seed": [
+            34264.0,
+            32057.0,
+            33640.0
+          ]
+        },
+        "wall_s": {
+          "interval95": [
+            2245.9161911714423,
+            2442.688380635638
+          ],
+          "mean": 2344.374041610998,
+          "parents": 232,
+          "per_seed": [
+            2389.529556310998,
+            2312.8649722399987,
+            2330.727596281998
+          ]
+        }
+      },
+      "escape-all minus untuned": {
+        "clean": {
+          "interval95": [
+            -18.66666666666666,
+            26.666666666666668
+          ],
+          "mean": 3.0,
+          "parents": 232,
+          "per_seed": [
+            -18.0,
+            15.0,
+            12.0
+          ]
+        },
+        "cuda_stream_s": {
+          "interval95": [
+            254.4474309937257,
+            283.58600392886643
+          ],
+          "mean": 268.9954726155607,
+          "parents": 232,
+          "per_seed": [
+            261.74907757568474,
+            264.2108281250006,
+            281.0265121459967
+          ]
+        },
+        "direct": {
+          "interval95": [
+            -7.666666666666669,
+            15.999999999999996
+          ],
+          "mean": 4.0,
+          "parents": 232,
+          "per_seed": [
+            1.0,
+            11.0,
+            0.0
+          ]
+        },
+        "human_direct": {
+          "interval95": [
+            -11.000000000000002,
+            7.000000000000003
+          ],
+          "mean": -2.0,
+          "parents": 217,
+          "per_seed": [
+            -4,
+            3,
+            -5
+          ]
+        },
+        "human_hits": {
+          "interval95": [
+            -7.666666666666666,
+            4.333333333333334
+          ],
+          "mean": -1.6666666666666667,
+          "parents": 217,
+          "per_seed": [
+            -3,
+            5,
+            -7
+          ]
+        },
+        "pairs": {
+          "interval95": [
+            -31.0,
+            65.33333333333333
+          ],
+          "mean": 17.0,
+          "parents": 232,
+          "per_seed": [
+            0.0,
+            47.0,
+            4.0
+          ]
+        },
+        "sat_calls": {
+          "interval95": [
+            -326.44999999999936,
+            4130.291666666662
+          ],
+          "mean": 1950.6666666666667,
+          "parents": 232,
+          "per_seed": [
+            1846.0,
+            2421.0,
+            1585.0
+          ]
+        },
+        "wall_s": {
+          "interval95": [
+            256.33923967589857,
+            293.11985149168106
+          ],
+          "mean": 274.3779479016652,
+          "parents": 232,
+          "per_seed": [
+            261.04224523599737,
+            276.3128246820006,
+            285.77877378699753
+          ]
+        }
+      },
+      "rloo-all": {
+        "clean": {
+          "interval95": [
+            35.66666666666667,
+            86.66666666666667
+          ],
+          "mean": 59.666666666666664,
+          "parents": 232,
+          "per_seed": [
+            58.0,
+            57.0,
+            64.0
+          ]
+        },
+        "cuda_stream_s": {
+          "interval95": [
+            2144.697475214996,
+            2329.602735771456
+          ],
+          "mean": 2236.9982564697248,
+          "parents": 232,
+          "per_seed": [
+            2367.8873641357377,
+            2161.1309160156247,
+            2181.9764892578123
+          ]
+        },
+        "direct": {
+          "interval95": [
+            53.33333333333334,
+            86.99999999999999
+          ],
+          "mean": 69.66666666666667,
+          "parents": 232,
+          "per_seed": [
+            70.0,
+            74.0,
+            65.0
+          ]
+        },
+        "human_direct": {
+          "interval95": [
+            31.666666666666664,
+            56.666666666666664
+          ],
+          "mean": 43.666666666666664,
+          "parents": 217,
+          "per_seed": [
+            43.0,
+            49.0,
+            39.0
+          ]
+        },
+        "human_hits": {
+          "interval95": [
+            22.33333333333333,
+            38.99999999999999
+          ],
+          "mean": 30.333333333333332,
+          "parents": 217,
+          "per_seed": [
+            30.0,
+            34.0,
+            27.0
+          ]
+        },
+        "pairs": {
+          "interval95": [
+            215.33333333333331,
+            358.00000000000006
+          ],
+          "mean": 284.3333333333333,
+          "parents": 232,
+          "per_seed": [
+            281.0,
+            298.0,
+            274.0
+          ]
+        },
+        "sat_calls": {
+          "interval95": [
+            28608.783333333336,
+            36016.69166666667
+          ],
+          "mean": 32201.0,
+          "parents": 232,
+          "per_seed": [
+            32095.0,
+            32124.0,
+            32384.0
+          ]
+        },
+        "wall_s": {
+          "interval95": [
+            2307.4323683967723,
+            2512.9380658923096
+          ],
+          "mean": 2411.1930165553367,
+          "parents": 232,
+          "per_seed": [
+            2552.851316341003,
+            2340.8126440570045,
+            2339.915089268003
+          ]
+        }
+      },
+      "rloo-all minus untuned": {
+        "clean": {
+          "interval95": [
+            -11.666666666666666,
+            36.33333333333332
+          ],
+          "mean": 11.333333333333334,
+          "parents": 232,
+          "per_seed": [
+            -7.0,
+            18.0,
+            23.0
+          ]
+        },
+        "cuda_stream_s": {
+          "interval95": [
+            308.58590382164186,
+            340.96662177783764
+          ],
+          "mean": 324.80650016275905,
+          "parents": 232,
+          "per_seed": [
+            413.735721130367,
+            273.10761578369244,
+            287.57616357421773
+          ]
+        },
+        "direct": {
+          "interval95": [
+            -8.333333333333334,
+            16.666666666666668
+          ],
+          "mean": 4.0,
+          "parents": 232,
+          "per_seed": [
+            -8.0,
+            21.0,
+            -1.0
+          ]
+        },
+        "human_direct": {
+          "interval95": [
+            -8.666666666666668,
+            11.666666666666664
+          ],
+          "mean": 1.6666666666666667,
+          "parents": 217,
+          "per_seed": [
+            -2,
+            14,
+            -7
+          ]
+        },
+        "human_hits": {
+          "interval95": [
+            -8.666666666666664,
+            4.333333333333332
+          ],
+          "mean": -2.0,
+          "parents": 217,
+          "per_seed": [
+            -5,
+            7,
+            -8
+          ]
+        },
+        "pairs": {
+          "interval95": [
+            -42.666666666666664,
+            63.666666666666664
+          ],
+          "mean": 10.0,
+          "parents": 232,
+          "per_seed": [
+            -27.0,
+            76.0,
+            -19.0
+          ]
+        },
+        "sat_calls": {
+          "interval95": [
+            -1556.1166666666663,
+            3169.0083333333246
+          ],
+          "mean": 831.3333333333334,
+          "parents": 232,
+          "per_seed": [
+            -323.0,
+            2488.0,
+            329.0
+          ]
+        },
+        "wall_s": {
+          "interval95": [
+            316.8106308712854,
+            368.18292138783454
+          ],
+          "mean": 341.1969228460014,
+          "parents": 232,
+          "per_seed": [
+            424.3640052660034,
+            304.2604964990051,
+            294.9662667729959
+          ]
+        }
+      },
+      "untuned": {
+        "clean": {
+          "interval95": [
+            30.666666666666664,
+            69.0
+          ],
+          "mean": 48.333333333333336,
+          "parents": 232,
+          "per_seed": [
+            65.0,
+            39.0,
+            41.0
+          ]
+        },
+        "cuda_stream_s": {
+          "interval95": [
+            1833.5718653180809,
+            1990.888167731221
+          ],
+          "mean": 1912.1917563069665,
+          "parents": 232,
+          "per_seed": [
+            1954.15164300537,
+            1888.0233002319335,
+            1894.400325683596
+          ]
+        },
+        "direct": {
+          "interval95": [
+            52.00000000000002,
+            79.99999999999999
+          ],
+          "mean": 65.66666666666667,
+          "parents": 232,
+          "per_seed": [
+            78.0,
+            53.0,
+            66.0
+          ]
+        },
+        "human_direct": {
+          "interval95": [
+            31.666666666666664,
+            53.333333333333336
+          ],
+          "mean": 42.0,
+          "parents": 217,
+          "per_seed": [
+            45.0,
+            35.0,
+            46.0
+          ]
+        },
+        "human_hits": {
+          "interval95": [
+            24.666666666666675,
+            40.333333333333336
+          ],
+          "mean": 32.333333333333336,
+          "parents": 217,
+          "per_seed": [
+            35.0,
+            27.0,
+            35.0
+          ]
+        },
+        "pairs": {
+          "interval95": [
+            212.33333333333337,
+            341.6666666666666
+          ],
+          "mean": 274.3333333333333,
+          "parents": 232,
+          "per_seed": [
+            308.0,
+            222.0,
+            293.0
+          ]
+        },
+        "sat_calls": {
+          "interval95": [
+            27801.88333333334,
+            35184.76666666666
+          ],
+          "mean": 31369.666666666668,
+          "parents": 232,
+          "per_seed": [
+            32418.0,
+            29636.0,
+            32055.0
+          ]
+        },
+        "wall_s": {
+          "interval95": [
+            1983.126823096591,
+            2156.9323237360445
+          ],
+          "mean": 2069.9960937093333,
+          "parents": 232,
+          "per_seed": [
+            2128.4873110749986,
+            2036.5521475580008,
+            2044.9488224950012
+          ]
+        }
+      }
+    }
+  },
+  "incidents": 0,
+  "runs": {
+    "7494/escape-all": {
+      "clean": 47,
+      "clean_direct": 13,
+      "clean_edit_templates": 47,
+      "clean_human_hits": 10,
+      "cuda_stream_s": 2215.900720581055,
+      "direct": 79,
+      "human_direct": 41,
+      "human_hits": 32,
+      "pairs": 308,
+      "sat_calls": 34264.0,
+      "typed": 3312,
+      "typed_rate": 0.637904468412943,
+      "typed_repeat_rate": 0.36443236714975846,
+      "typed_repeats": 1207,
+      "wall_s": 2389.5295563109976
+    },
+    "7494/rloo-all": {
+      "clean": 58,
+      "clean_direct": 14,
+      "clean_edit_templates": 57,
+      "clean_human_hits": 11,
+      "cuda_stream_s": 2367.8873641357372,
+      "direct": 70,
+      "human_direct": 43,
+      "human_hits": 30,
+      "pairs": 281,
+      "sat_calls": 32095.0,
+      "typed": 3275,
+      "typed_rate": 0.6307781201848999,
+      "typed_repeat_rate": 0.3786259541984733,
+      "typed_repeats": 1240,
+      "wall_s": 2552.8513163410025
+    },
+    "7494/untuned": {
+      "clean": 65,
+      "clean_direct": 21,
+      "clean_edit_templates": 65,
+      "clean_human_hits": 13,
+      "cuda_stream_s": 1954.1516430053703,
+      "direct": 78,
+      "human_direct": 45,
+      "human_hits": 35,
+      "pairs": 308,
+      "sat_calls": 32418.0,
+      "typed": 2994,
+      "typed_rate": 0.5766563944530047,
+      "typed_repeat_rate": 0.3790915163660655,
+      "typed_repeats": 1135,
+      "wall_s": 2128.487311075
+    },
+    "7495/escape-all": {
+      "clean": 54,
+      "clean_direct": 15,
+      "clean_edit_templates": 54,
+      "clean_human_hits": 11,
+      "cuda_stream_s": 2152.2341283569335,
+      "direct": 64,
+      "human_direct": 38,
+      "human_hits": 32,
+      "pairs": 269,
+      "sat_calls": 32057.0,
+      "typed": 3311,
+      "typed_rate": 0.6377118644067796,
+      "typed_repeat_rate": 0.3651464814255512,
+      "typed_repeats": 1209,
+      "wall_s": 2312.8649722400005
+    },
+    "7495/rloo-all": {
+      "clean": 57,
+      "clean_direct": 14,
+      "clean_edit_templates": 57,
+      "clean_human_hits": 9,
+      "cuda_stream_s": 2161.130916015625,
+      "direct": 74,
+      "human_direct": 49,
+      "human_hits": 34,
+      "pairs": 298,
+      "sat_calls": 32124.0,
+      "typed": 3308,
+      "typed_rate": 0.6371340523882897,
+      "typed_repeat_rate": 0.38210399032648124,
+      "typed_repeats": 1264,
+      "wall_s": 2340.812644057005
+    },
+    "7495/untuned": {
+      "clean": 39,
+      "clean_direct": 15,
+      "clean_edit_templates": 37,
+      "clean_human_hits": 10,
+      "cuda_stream_s": 1888.0233002319328,
+      "direct": 53,
+      "human_direct": 35,
+      "human_hits": 27,
+      "pairs": 222,
+      "sat_calls": 29636.0,
+      "typed": 2978,
+      "typed_rate": 0.5735747303543913,
+      "typed_repeat_rate": 0.38482202820685024,
+      "typed_repeats": 1146,
+      "wall_s": 2036.552147558
+    },
+    "7496/escape-all": {
+      "clean": 53,
+      "clean_direct": 14,
+      "clean_edit_templates": 53,
+      "clean_human_hits": 8,
+      "cuda_stream_s": 2175.426837829592,
+      "direct": 66,
+      "human_direct": 41,
+      "human_hits": 28,
+      "pairs": 297,
+      "sat_calls": 33640.0,
+      "typed": 3343,
+      "typed_rate": 0.6438751926040062,
+      "typed_repeat_rate": 0.3742147771462758,
+      "typed_repeats": 1251,
+      "wall_s": 2330.7275962819986
+    },
+    "7496/rloo-all": {
+      "clean": 64,
+      "clean_direct": 16,
+      "clean_edit_templates": 64,
+      "clean_human_hits": 10,
+      "cuda_stream_s": 2181.976489257813,
+      "direct": 65,
+      "human_direct": 39,
+      "human_hits": 27,
+      "pairs": 274,
+      "sat_calls": 32384.0,
+      "typed": 3331,
+      "typed_rate": 0.6415639445300462,
+      "typed_repeat_rate": 0.38877214049834885,
+      "typed_repeats": 1295,
+      "wall_s": 2339.9150892679972
+    },
+    "7496/untuned": {
+      "clean": 41,
+      "clean_direct": 13,
+      "clean_edit_templates": 41,
+      "clean_human_hits": 10,
+      "cuda_stream_s": 1894.4003256835954,
+      "direct": 66,
+      "human_direct": 46,
+      "human_hits": 35,
+      "pairs": 293,
+      "sat_calls": 32055.0,
+      "typed": 3021,
+      "typed_rate": 0.5818567026194145,
+      "typed_repeat_rate": 0.37040714995034757,
+      "typed_repeats": 1119,
+      "wall_s": 2044.9488224950012
+    }
+  },
+  "sources": {
+    "evidence/v3.7/next-native-audit/SHA256SUMS": "71db3f288eca0c0b43c30a765c48db0e2a1dc174c46a581c7c11cb7f74913f1e",
+    "evidence/v3.7/untuned-residual/design.json": "e42022cd2fca9614651cac985bb2c2ac87d5813001a16e9362905be6937e1fab",
+    "scripts/v37_law_quality.py": "29b0921aecc3e10337f209aadf469a2dea9906caf1ed70b5c1279b76dc7c29fc",
+    "scripts/v37_next_compare.py": "1030808dedff23ce612b3acd3eadf313b7f8b4709210240ff9c2eaf45ba38738"
+  },
+  "verdicts": {
+    "counterexample": 178,
+    "outside_selection": 1509,
+    "passed_all_stress_bounds": 6
+  }
+}

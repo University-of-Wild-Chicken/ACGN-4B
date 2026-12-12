@@ -8,6 +8,12 @@ ACGN-4B investigates what still escapes mature e-graph-backed Alloy canonicalize
 
 ---
 
+## Learning from hard CPU misses on v3.7
+
+On three fresh search seeds, Qwen3.5-4B trained on multiple verified demonstrations per hard training input and then on live verifier rewards reached **73.7 of 217 human CPU misses** per run. Standard RLOO reached **30.0**. The paired 95% interval for the gain was **32.7 to 54.7 inputs**. The demonstration stage used mostly symbolic examples. Search used 46% more SAT calls and had a higher typed repeat rate. A separate test of failure feedback on 146 historical misses also improved coverage.
+
+[Four-phase results and resource curves](evidence/v3.7/next-round/) · [Reproduction guide](docs/v37-next-round.md) · [Formal catalog](evidence/v3.7/escape-families/) · [Lean proofs](proofs/EscapeLawsV37.lean)
+
 ## Headline Results
 
 All evaluations share **649 held-out Alloy predicates** (`lts` and `trash`: **303 human Alloy4Fun**, **346 synthetic**). Every credited rewrite must parse, type-check, differ from the input and known teacher answers after normalization, trigger explicit CanDis disagreement, pass SAT4J equivalence and polarity-witness checks at scopes 3–5, and receive ACGN Rewarder credit. Post-search audits re-check all explicit cardinality (`#`) spellings at scope/bitwidth `8/3`, `8/4`, and `16/4`.

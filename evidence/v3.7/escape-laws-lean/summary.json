@@ -1,0 +1,10 @@
+{
+  "counterexamples": 7,
+  "cuda_stream_s": 0,
+  "human_inputs": 8,
+  "human_pairs": 13,
+  "isolated": 14,
+  "lean_theorems": 14,
+  "total_sat_calls": 483,
+  "wall_s": 5.5450636880000275
+}

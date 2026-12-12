@@ -1,0 +1,12 @@
+{
+  "acgn": "f80b6012ba8082c8ec1c8f826276e78a35e8d434",
+  "key": "sha256(alpha(declarations) + LF + v3.7 normalized_sha256). Also compare full contextual alpha keys and family names.",
+  "policy": "Group only identical contexts and sources. Preserve every teacher exclusion. Check train and bank endpoints against all test sources and teachers before use.",
+  "sha256": {
+    "evidence/v3.7/full-menu-multiseed/menus/references.json": "382a716171fd91f174e027592dc77e650f40af2fb31653179f5649563a6d6ed3",
+    "evidence/v3.7/full-menu-multiseed/retrieval/initial-bank.jsonl.gz": "f3d88206b989857685340264143b3eb127738ce1b96c135cdd5b8d6dce0836d0",
+    "replication/inputs/cohort/dataset/examples.jsonl.gz": "5ac59d5f766c0534f03f23b178319b3adebe788bbaf858d5d22592e509af89ac",
+    "replication/inputs/schedules/heldout.jsonl.gz": "f1c655c9458c3ec70003987a194dc8655f3996061cdc6d5fd71afa5beedd8efc",
+    "scripts/v37_embargo.py": "39e776390834f72e7ba6d5210d44cf70254a6e88f5687599227681f8971c5e05"
+  }
+}
