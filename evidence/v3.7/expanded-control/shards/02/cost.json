@@ -1,0 +1,13 @@
+{
+  "alloy_commands": 18129,
+  "attempts": 749,
+  "cuda_stream_s": 0,
+  "incidents": 0,
+  "inputs": 68,
+  "phase": "independent-replay",
+  "provisional_promotions": 263,
+  "rewarder_alloy_commands": 1662,
+  "rewarder_sat_calls": 5067,
+  "sat_calls": 19897,
+  "wall_s": 83.29163177699957
+}

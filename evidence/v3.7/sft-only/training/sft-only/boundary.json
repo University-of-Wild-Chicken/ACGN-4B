@@ -1,0 +1,11 @@
+{
+  "checkpoint_sha256": "b5929881131eeac9b0bd0384f89c94054fc01fd36783d29576320f0a66a9f57e",
+  "completed": 2732,
+  "decision": "The exact-restore guard stopped before evaluation. Retain the entire completed supervised prefix under the separately authorized replica protocol.",
+  "deletion_ledger": [],
+  "exact_match": false,
+  "ledger_sha256": "c9c8cd5997569ea86111562cf862b42a8a932f7780c85a0153fda91623458f2a",
+  "note": "No partial training run discarded. The optimizer checkpoint is local.",
+  "rest_adapter_sha256": "12eea0f50b94352e795782e6cca8adcc5b7a11bef4717866558df01605dfcf77",
+  "stage": "rest"
+}

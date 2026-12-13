@@ -1,0 +1,88 @@
+{
+  "design_sha256": "20b932b3150c39916977f456d17d782b425abc947d6b78af19092548df3dcaec",
+  "code_sha256": "a355b2ff5b3dda4d6649a3bf71cc08bb4e5fd4be148ce229f500bc1acda8f6b8",
+  "failure": "ValueError: Unresolved generated normalizations 9f655252358a0014163b956a: ['( all V0 : S0 , V1 , V2 : S0 | ( ( not ( ( ( ( ( ( ( V0 -> V1 ) ) & ( F0 ) ) = ( ( V0 -> V1 ) ) ) ) ) and not ( ( (not (all V3: (( V1 -> V2 )) | V3 in (F0))) ) ) ) ) ) )']",
+  "stopped": "Coordinator 2416192 and both children exited. Transient Java instrument directories removed by workers.",
+  "diagnosis": "Coverage enumerates higher-order unscored syntax where the normalizer returns a key but cannot justify removing an operand. Requiring a complete normalization proof for a dictionary entry halted publication.",
+  "resolution": "Keep literal returned key plus AST and unresolved obligation hashes for coverage only. Keep the original proof requirement for all credited outputs. Restart from scratch.",
+  "removed": [
+    {
+      "file": "shards/00/generated.jsonl.partial",
+      "sha256": "a1b7412bcea9be942b34a3ae0dbd151e997ec94a133f5c9c4ffe77587e1d5e49",
+      "bytes": 8461
+    },
+    {
+      "file": "shards/01/generated.jsonl.partial",
+      "sha256": "6be2685ef9dfc0b02857a0e072c568051a42ad4831f29428c75c281d9368bce9",
+      "bytes": 127473
+    },
+    {
+      "file": "shards/02/generated.jsonl.partial",
+      "sha256": "694207cb367ffbd57f1793218606bf6109243f89b906de6b11aff46fcd1c407c",
+      "bytes": 31035
+    },
+    {
+      "file": "shards/03/generated.jsonl.partial",
+      "sha256": "4220ffc688cbbb28e1d1440a63f48f0248d13d4a39683e7025d8c51a23b9dd11",
+      "bytes": 52362
+    },
+    {
+      "file": "shards/04/generated.jsonl.partial",
+      "sha256": "74e4ef0d258740b658b6eb60bdc86c7e42176613a0f4678a3dfc64444cb1fa3e",
+      "bytes": 34615
+    },
+    {
+      "file": "shards/05/generated.jsonl.partial",
+      "sha256": "69308260857b5cfc642c9345835a457c189f12d755f97ec0b9b6b8d958c603b6",
+      "bytes": 12857
+    }
+  ],
+  "completed_search_sha256": {
+    "00": "a69def013955e0ad650d0335bbd524b0662064cea0a124506d8c600fd2d7e4c6",
+    "01": "19c6af3c2507c7aa6044c3eac0fe5cac54410342956d775d195a831bbfb91dba",
+    "02": "124005b7d259de97bd479fdca8511203128936330cfc3f71369a46dc804c59ef",
+    "03": "398f7f3a77f2858d4029743e56d56f6e7105640ca0b2aadcc05c8835fcd6f15c",
+    "04": "125d3adc69351daa29ea25f8e45d4968379dfc518dd943553ee76f5b9e60c511",
+    "05": "4e9f6db8bc91bf25da65d1c13f2939994757132efd55d82de2de23ce952b52af"
+  },
+  "replacement_sha256": "ae0f63ee8668e01faf1cf020fed56c88a3cd5a70f90b57feb0724c454e1913a4",
+  "identical_search_ledgers": 6,
+  "removed_duplicate_ledgers": [
+    {
+      "file": "shards/00/ledger.jsonl.gz",
+      "bytes": 114294,
+      "sha256": "a69def013955e0ad650d0335bbd524b0662064cea0a124506d8c600fd2d7e4c6",
+      "kept_identical": "evidence/v3.7/expanded-control/shards/00/ledger.jsonl.gz"
+    },
+    {
+      "file": "shards/01/ledger.jsonl.gz",
+      "bytes": 113095,
+      "sha256": "19c6af3c2507c7aa6044c3eac0fe5cac54410342956d775d195a831bbfb91dba",
+      "kept_identical": "evidence/v3.7/expanded-control/shards/01/ledger.jsonl.gz"
+    },
+    {
+      "file": "shards/02/ledger.jsonl.gz",
+      "bytes": 111561,
+      "sha256": "124005b7d259de97bd479fdca8511203128936330cfc3f71369a46dc804c59ef",
+      "kept_identical": "evidence/v3.7/expanded-control/shards/02/ledger.jsonl.gz"
+    },
+    {
+      "file": "shards/03/ledger.jsonl.gz",
+      "bytes": 116529,
+      "sha256": "398f7f3a77f2858d4029743e56d56f6e7105640ca0b2aadcc05c8835fcd6f15c",
+      "kept_identical": "evidence/v3.7/expanded-control/shards/03/ledger.jsonl.gz"
+    },
+    {
+      "file": "shards/04/ledger.jsonl.gz",
+      "bytes": 120443,
+      "sha256": "125d3adc69351daa29ea25f8e45d4968379dfc518dd943553ee76f5b9e60c511",
+      "kept_identical": "evidence/v3.7/expanded-control/shards/04/ledger.jsonl.gz"
+    },
+    {
+      "file": "shards/05/ledger.jsonl.gz",
+      "bytes": 113075,
+      "sha256": "4e9f6db8bc91bf25da65d1c13f2939994757132efd55d82de2de23ce952b52af",
+      "kept_identical": "evidence/v3.7/expanded-control/shards/05/ledger.jsonl.gz"
+    }
+  ]
+}

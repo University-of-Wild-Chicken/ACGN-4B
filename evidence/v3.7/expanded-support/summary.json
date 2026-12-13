@@ -1,0 +1,15 @@
+{
+  "child_spellings": 187226,
+  "cuda_stream_s": 0,
+  "eligible_roots": 5068,
+  "human": 217,
+  "inputs": 409,
+  "keys": 149641,
+  "root_spellings": 5853,
+  "sat_calls": 89456,
+  "sat_queries": 105739,
+  "spellings": 194712,
+  "unresolved": 5822,
+  "untyped": 8914,
+  "wall_s": 107.17419627199706
+}

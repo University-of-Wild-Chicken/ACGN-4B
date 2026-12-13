@@ -1,0 +1,71 @@
+[
+  {
+    "candidate": "((some S85) iff (some F88)) iff (some S85) iff (some F88) iff (not (no S85)) iff (some F88) iff (no S82) iff (no F88) iff (no S85) iff (some F88)",
+    "input_key": "3fdba4333928d6df0dc9de21658af78cf1fd56add072dc1cdd839b4ad21bd4fb",
+    "label": "7498/hard-a",
+    "replay": {
+      "assignments": {
+        "F88": [
+          [
+            "S82$0",
+            "S82$0"
+          ]
+        ],
+        "this/S70": [],
+        "this/S82": [
+          [
+            "S82$0"
+          ]
+        ],
+        "this/S85": [
+          [
+            "S82$0"
+          ]
+        ]
+      },
+      "bitwidth": 3,
+      "candidate": false,
+      "mismatch": true,
+      "scope": 3,
+      "solver": "sat4j",
+      "source": true
+    },
+    "slot": 81,
+    "verification": {
+      "accepted": false,
+      "bitwidth": 3,
+      "candidate_ast_sha256": "aa77dddceda6ef80fb83933cc4e0ad6913bdc3eaa0be8ba9cfd4fb080d160403",
+      "canonical_equal": null,
+      "canonical_status": "TIMEOUT",
+      "correctness_reward": 0,
+      "counterexample": true,
+      "counterexample_instance": "---Trace---\n------State 0 (loop)-------\nuniv={S82$0, -4, -3, -2, -1, 0, 1, 2, 3}\nInt={-4, -3, -2, -1, 0, 1, 2, 3}\nseq/Int={0, 1, 2}\nString={}\nnone={}\nthis/S82={S82$0}\nthis/S82<:F88={S82$0->S82$0}\nthis/S85={S82$0}\nthis/S70={}\n",
+      "id": 4849,
+      "maxseq": 3,
+      "negative_sat": true,
+      "positive_sat": true,
+      "recovery": "strict-double-timeout-concrete-mismatch",
+      "recovery_policy_sha256": "4ae10182c51ad47ab72a3d6d78d7558868e1a14f6a4c7c06ae9596f438c63f6f",
+      "reward": 0.1,
+      "rewarder_score": 0,
+      "scope": 3,
+      "solver": "sat4j",
+      "source_ast_sha256": "a8a4399ee0e93a5d49266fbb665dc3a4d243cf88085f3ca179af0f70aa0b5ac4",
+      "status": "COUNTEREXAMPLE",
+      "strict_timeout_attempts": [
+        {
+          "seconds": 60.09385498899792,
+          "status": "TIMEOUT",
+          "typed": true
+        },
+        {
+          "seconds": 60.08856808299606,
+          "status": "TIMEOUT",
+          "typed": true
+        }
+      ],
+      "syntax_reward": 0.1,
+      "typed": true
+    }
+  }
+]

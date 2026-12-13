@@ -1,0 +1,22 @@
+{
+  "expanded": {
+    "accepted": 1934,
+    "failures": [],
+    "manifest_sha256": "ae0f63ee8668e01faf1cf020fed56c88a3cd5a70f90b57feb0724c454e1913a4",
+    "matched": 1934,
+    "matched_expanded": 1934,
+    "missing_reference_by_input": {},
+    "shared": 1934
+  },
+  "hard": {
+    "accepted": 7546,
+    "failures": [],
+    "manifest_sha256": "21622eda0e1b1b6fefc2b2fef9921985a467df708d7ac2b60270b2f7028d05a8",
+    "matched": 20,
+    "matched_hard-b": 20,
+    "missing_reference_by_input": {
+      "2dc95547dc95264c0e95a8df8a58bfc217de7d682c2f13abcf9c4fef5aa298eb": 5
+    },
+    "shared": 20
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "base_revision": "3efbe5f7fd84073273f92253f81390a2212a7738",
+  "contrasts": [
+    "hard-b minus sft-only",
+    "sft-only minus untuned",
+    "sft-only minus rloo-all",
+    "sft-only minus hard-a"
+  ],
+  "evaluation": "Add SFT-only at Arm B's pre-RLVR tensor digest. Use the earlier four policies as fixed references and the exact original per-input handoff and schedules. Require audited original-endpoint v3.7 plus 3\u20135 and cardinality 8/3, 8/4, 16/4. Pool key vetoes across every arm.",
+  "human": 217,
+  "inference": "Resample human parents retaining variants, fixed seeds and policies. 10,000 paired percentile replicates, RNG seed 7493. Pointwise intervals. Descriptive pooled counts. No inference over training variation.",
+  "inputs": 409,
+  "mutation_slots": 15576,
+  "neural_draws": 5192,
+  "novelty": "Per input and normalized candidate, report separation from verified generator hits and all generated candidates. Require absence from the entire original one-step menu and the overapproximation of every possible two-step expansion, regardless of sampled pass order, for the strict support exclusion. Reuse v37_robustness exclusions of Boolean and whole-endpoint wrappers in addition to Phase 1 filtering for the strict quality subset. Separate direct model hits from mutation descendants. Report pooled unions separately.",
+  "previously_evaluated_seeds": [
+    7497,
+    7498,
+    7499
+  ],
+  "purpose": "Two follow-up controls. No new RL training, policy tuning, or model selection.",
+  "references": {
+    "evidence/v3.7/full-menu-multiseed/SHA256SUMS": "b4a1672219a1f7c295a0bd20212c5ac20b4222a325f85dcac305b8d8025b69d6",
+    "evidence/v3.7/hard-experts/SHA256SUMS": "c79654c2a4cba53e90c04387292c4f9d8806504737ae929556558b2e5ca1c105",
+    "evidence/v3.7/hard-residual/SHA256SUMS": "13e247d7f2d862cdf4c39c6bcad20f54afc8acdfd9a1dc890982ec747c4a1e8b",
+    "evidence/v3.7/hard-sensitivity/SHA256SUMS": "2bed2f0d5a7549ac726259bfd5a54b296a883a109ec886fa419e70f5eaae6d6e",
+    "evidence/v3.7/next-native-audit/SHA256SUMS": "71db3f288eca0c0b43c30a765c48db0e2a1dc174c46a581c7c11cb7f74913f1e",
+    "scripts/v37_hard_experts.py": "aab48324d84f86ba1b8b8e5f093b74309447e4e1a5f3d625adf82693590c3013",
+    "scripts/v37_hard_train.py": "a260b34f64f5edd67c6d009d7c13e74168ed59acf38040f7220615dacaa01f14",
+    "scripts/v37_next_compare.py": "1030808dedff23ce612b3acd3eadf313b7f8b4709210240ff9c2eaf45ba38738",
+    "scripts/v37_next_search.py": "aed5eda5594dff3258282a2c510da1738a46bc851983f9ee8c74c2fcfbcd5b75",
+    "scripts/v37_robustness.py": "0234995c15d508e67932780b87fcab23e110d6652b73d162114a47add32c956f",
+    "scripts/v37_sft_restore.py": "2df24b797a5c35598d282c7a233e251191e7dc0cf051cb48ccb9bc9971b1aa12"
+  },
+  "registered_utc": "2026-12-13T03:46:50.437004+00:00",
+  "symbolic": "Direct v37_hard_experts symbolic generator on the CPU residual, no initial pivots, no Qwen. Preserve the generator's own three shuffled passes with shared history, six attempts per pass and early exit after two successes. Count unique verified outputs before demonstration truncation. These dependent passes form one control, not independent runs or equal-cost arms."
+}

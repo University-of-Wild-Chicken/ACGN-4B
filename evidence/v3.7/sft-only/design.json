@@ -1,0 +1,151 @@
+{
+  "allocation": "Reuse exact v3.7 CPU zero-hit handoff, 284 inputs with 13 neural draws and 125 with 12. Every neural draw has three companion symbolic slots.",
+  "allocation_seed": 7493,
+  "analysis": "Resample human parents retaining variants, fixed seeds and policies. 10,000 paired percentile replicates, RNG seed 7493. Pointwise intervals. Descriptive pooled counts. No inference over training variation. The matched SFT-only replica follows the same supervised training schedule, but its final tensors differ from Hard B's recorded pre-RLVR state. The comparison includes numerical replay drift and cannot isolate the effect of the 706 RLVR updates.",
+  "arms": {
+    "sft-only": {
+      "adapter": "evidence/v3.7/sft-only/training/sft-only/adapter",
+      "training_baseline": "v3.7"
+    }
+  },
+  "audit": "Require fresh native checks of typing, novelty, non-vacuity, explicit CanDis nonmembership, scope 3 Rewarder and SAT4J at scopes 3\u20135. Stress every credited surface with a resolved source or candidate cardinality operator at 8/3, 8/4, 16/4. Pool counterexamples by input and normalized key. Exclude unresolved pairs. Apply the Phase 1 Z3 quality filter to first-promoted spellings per arm.",
+  "baseline_sha256": {
+    "audit/pairs.jsonl.gz": "689696deaf4f29ef3ea1a96d5ed4be44a6bdacba95264b460dea16b03ff00e7b",
+    "audit/stress.jsonl.gz": "a968fd23bc16b364f416705e2a749a6686531127ad55151cbf3d4788981e6bea",
+    "cpu-screen/SHA256SUMS": "2d92bf6585ef5dcc448a6725e216993dbcbdf3dd85dc4b1eeae95826b4921c21",
+    "design.json": "fc852bf24b3dd3c907e08007805ca8b7b0228b4cf75348fc440e5d3091d7b357",
+    "full-root/SHA256SUMS": "6afb2830aa02247ba8fda3464374c3b36aeb308bc56826dd5edee0ba62dc3282",
+    "handoff.json": "61544fa194b00ea45a3f32d74dcf31451332a835e7a066518b0a8e529cacc928",
+    "menus/SHA256SUMS": "9750314fb9d16b6c8caf7fa715d7e5a588f70dcae1ec3e979acb15a4fb6b628d",
+    "retrieval/initial-bank.jsonl.gz": "f3d88206b989857685340264143b3eb127738ce1b96c135cdd5b8d6dce0836d0",
+    "retrieval/training-bank.json": "cca92b83fab7a2fdd26cde7267a538078999190a09e2f37d907bbaaf7078ccb0",
+    "statistics.json": "befb9d977536832388a65ebaf4a243a607fb34cf5a0d9fa5f6babf5e79da0e83"
+  },
+  "checkpoint_mode": "matched-replica",
+  "contrasts": [
+    "hard-b minus sft-only",
+    "sft-only minus untuned",
+    "sft-only minus rloo-all",
+    "sft-only minus hard-a"
+  ],
+  "controls": {
+    "arms": [
+      "untuned",
+      "rloo-all",
+      "hard-a",
+      "hard-b"
+    ],
+    "study": "evidence/v3.7/hard-residual",
+    "study_sha256": "13e247d7f2d862cdf4c39c6bcad20f54afc8acdfd9a1dc890982ec747c4a1e8b"
+  },
+  "draws_per_seed_arm": 5192,
+  "evaluation_baseline": "evidence/v3.7/full-menu-multiseed",
+  "followup_design_sha256": "809c2e12432f23161b8d7032cf988e615196cab9e83273fb79245e8283be6148",
+  "human_residual_predicates": 217,
+  "initialization": "Repeat Hard B's 2,732 supervised updates on the original 10,926 expert demonstrations. Pin the resulting replica weights before generation.",
+  "larger_bounds": [
+    [
+      8,
+      3
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      16,
+      4
+    ]
+  ],
+  "ledger": "Preserve the unmodified historical engine. For the published ledger, replace only its legacy arm label with the registered arm in every row, protocol and summary, then recompute their hashes.",
+  "mutation_slots_per_seed_arm": 15576,
+  "novelty": "Per input and normalized candidate, report separation from verified generator hits and all generated candidates. Require absence from the entire original one-step menu and the overapproximation of every possible two-step expansion, regardless of sampled pass order, for the strict support exclusion. Reuse v37_robustness exclusions of Boolean and whole-endpoint wrappers in addition to Phase 1 filtering for the strict quality subset. Separate direct model hits from mutation descendants. Report pooled unions separately.",
+  "pair_order": [
+    [
+      "sft-only"
+    ],
+    [
+      "sft-only"
+    ],
+    [
+      "sft-only"
+    ]
+  ],
+  "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+  "primary": [
+    "Human residual inputs with a surviving rewrite, out of 217.",
+    "Distinct human direct neural pivots surviving the same adjudication.",
+    "Distinct surviving normalized input-rewrite pairs whose first promoted spelling in that run passes the Phase 1 nontrivial Z3 law filter.",
+    "Wall seconds, SAT calls and CUDA stream seconds on the search ledger, including measured startup. Report training separately."
+  ],
+  "protocol_deviation": "The matched SFT-only replica follows the same supervised training schedule, but its final tensors differ from Hard B's recorded pre-RLVR state. The comparison includes numerical replay drift and cannot isolate the effect of the 706 RLVR updates.",
+  "question": "How does a matched SFT-only replica compare with Hard B and the other fixed policies?",
+  "registered_utc": "2026-12-13T06:54:17.039435+00:00",
+  "registration_code_sha256": "573e262edfc8fc94f82b7ad3d74e1dcb70547d973800c24c94036900b991e288",
+  "release": {
+    "commit": "f80b6012ba8082c8ec1c8f826276e78a35e8d434",
+    "tag": "v3.7",
+    "tag_object": "6d8f7a3e01447ba2bf27f51e20b6cbe4b251b304",
+    "url": "https://github.com/AlexandervonWu/ACGN.git"
+  },
+  "residual_predicates": 409,
+  "search": {
+    "base": "Qwen/Qwen3.5-4B",
+    "base_receipt_sha256": "dec07a514468e6ba55cbef7a4ca9de89cc05d54ed0c6c417b3dae374184c6f56",
+    "batch_size": 8,
+    "condition": "frontier",
+    "context": 2048,
+    "embargo_sha256": "d5fd79641da9ab4c5111a17ac11c685ec436fccf56a429ae107cb9ad8df93b20",
+    "entries": 733,
+    "exclusion": "all-sampled",
+    "horizon": 96,
+    "pivot_reserve": 144,
+    "reference_protocol_sha256": "3d79b738dc948a570e0eda861caa27037492a5267b74ef46c6158853044c4e59",
+    "retrieval": "source-first BM25",
+    "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "source_sha256": {
+      "scripts/frontier_feedback_audit.py": "e340f1b0dfffda8ce551430f44d793403383e1aa3716c002c01bebb91257dc03",
+      "scripts/full_menu_series.py": "182493bba1ad589855e51c7889d6ec174db4b8506b5d97c441365d06c51cafdc",
+      "scripts/replicate.py": "b3ab670650e5dd50946db464f84b5d50c11cb5d10c15b25bf7e5fc04a65951f0",
+      "scripts/residual_feedback_audit.py": "65468d2a4ce8d027a5d46e77b27ed8e67d2d83ecd59e06ed523039165d2e940b",
+      "scripts/v37_cpu.py": "47815bbcc4bf3b01d3f697c79f80b5c90a177ed5f65675d50ce25000ee627a36",
+      "scripts/v37_model.py": "07fdc59a7070445b8b4eb27e8b9e1263c3bedcb3d9aa9ae89df6409f887b8e7d",
+      "scripts/v37_next_search.py": "aed5eda5594dff3258282a2c510da1738a46bc851983f9ee8c74c2fcfbcd5b75",
+      "scripts/v37_timeout.py": "4ae10182c51ad47ab72a3d6d78d7558868e1a14f6a4c7c06ae9596f438c63f6f",
+      "scripts/v37_trained_search.py": "c621a0e2bce5d1cac428df6f784690d52f1dc6d87447197d1b04dd91c73449f8"
+    },
+    "temperature": 0.8,
+    "timeout_recovery_sha256": "4ae10182c51ad47ab72a3d6d78d7558868e1a14f6a4c7c06ae9596f438c63f6f"
+  },
+  "search_policy": "Resume the complete v3.7 CPU handoff and all prior histories. Generate pairs of neural probes with six symbolic slots for five rounds, then single probes with three symbolic slots. Frontier feedback uses earlier verified pivots. Mask every sampled body, including malformed attempts. Replay all prompts and masks before archiving.",
+  "secondary": [
+    "Distinct surviving normalized input-rewrite pairs and direct neural pivots, all 409 inputs.",
+    "Typed neural draws / 5192, and typed normalized repeats / typed neural draws, with CPU history retained.",
+    "Search wall seconds, SAT calls and CUDA-stream seconds including separately measured startup."
+  ],
+  "seeds": [
+    7497,
+    7498,
+    7499
+  ],
+  "timeout_recovery": "Use the pinned v37_timeout guard. Two typed timeouts require a concrete counterexample under the original declarations for negative adjudication. Never grant a timeout any positive credit.",
+  "training": {
+    "hard_b_report_sha256": "b369ddd811dbb4557628302386368f12b015101471e5477e718a1c5b3104381f",
+    "original_rest_adapter_sha256": "b0ba9e27dd4ebc686a300cb4331edca7c281143286d377a021f15e0e886a99e1",
+    "policy": {
+      "adapter": "evidence/v3.7/sft-only/training/sft-only/adapter",
+      "adapter_algorithm": "SFT",
+      "adapter_config_sha256": "1e484ff7f889167da4f7ddd054460641be0a44a8917f305e848f64bc27cf1cc8",
+      "adapter_sha256": "79b8b4005a0602a9c76de464255982272e4fab09fd4b80861710d5ab244b881a",
+      "adapter_training_groups": 0,
+      "adapter_updates": 2732,
+      "correctness_policy": null,
+      "training_baseline": "v3.7",
+      "training_report_sha256": "0aa22aa0973a9f7294bdc378715f9cf69bdc6d0f373e31351e8e718695a9a25f"
+    },
+    "replica": true,
+    "rest_adapter_sha256": "12eea0f50b94352e795782e6cca8adcc5b7a11bef4717866558df01605dfcf77",
+    "rest_examples": 10926,
+    "training_manifest_sha256": "71e87d16169a1f82e4a745e9a0c8ee329a23ce71eb40ab2c6c0e934e26b74a1d"
+  }
+}

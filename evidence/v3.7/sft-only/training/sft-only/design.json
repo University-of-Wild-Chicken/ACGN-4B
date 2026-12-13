@@ -1,0 +1,16 @@
+{
+  "amendment_sha256": "517b47b0628d049b66b1e0eebffbd152150226076ae2469c7e85be1b993a1cb4",
+  "checkpoint": "after the supervised prefix and before any RLVR",
+  "comparison": "matched-replica",
+  "exact_attempt": {
+    "evaluation": "Use 7497, 7498, 7499 and 5,192 neural draws plus 15,576 symbolic slots per seed on the identical 409 inputs, with independent replay.",
+    "expected_tensor_sha256": "b0ba9e27dd4ebc686a300cb4331edca7c281143286d377a021f15e0e886a99e1",
+    "parent_report_sha256": "b369ddd811dbb4557628302386368f12b015101471e5477e718a1c5b3104381f",
+    "parent_sha256": "13e247d7f2d862cdf4c39c6bcad20f54afc8acdfd9a1dc890982ec747c4a1e8b",
+    "plan": "Replay only the supervised training prefix. Stop at its last checkpoint. Require the exact parameter digest of Arm B before any RL step.",
+    "prefix": 2732,
+    "script_sha256": "2df24b797a5c35598d282c7a233e251191e7dc0cf051cb48ccb9bc9971b1aa12"
+  },
+  "limitation": "The original pre-RLVR adapter was overwritten. Even with identical supervision, the fixed-checkpoint contrast includes training variation and cannot isolate RLVR.",
+  "script_sha256": "6f1e01c842c605d3fa821865ebcf47b93a3d3ac839f0e9c9c36a3f0dadffa77e"
+}

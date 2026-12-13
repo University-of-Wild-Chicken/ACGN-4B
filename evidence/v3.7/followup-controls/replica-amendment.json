@@ -1,0 +1,25 @@
+{
+  "before_any_new_neural_search": true,
+  "comparison": "matched-replica",
+  "difference": "Use the completed same-recipe SFT-only replica if the recorded pre-RLVR digest differs. Preserve its adapter and bind its distinct hash before any evaluation. No second training run or selection among replicas.",
+  "final_arm_b_tensor_sha256": "0abfeddc9ba48bc2759843ce7d571cca17c0a95e0ddf0c805c4fd6158d439ba7",
+  "first_three_steps": {
+    "changed_step_one_fields": [
+      "gradient_norm"
+    ],
+    "first_step_forward_equal": true,
+    "interpretation": "The observed first divergence is in the gradient norm. This is consistent with nondeterministic CUDA backward computation with BF16, without identifying a specific kernel.",
+    "matched_example_records": 12,
+    "numeric_differences": 3,
+    "original_step_one_gradient_norm": 4.907731533050537,
+    "original_step_two_loss": 1.1649935661105935,
+    "replica_step_one_gradient_norm": 4.907841205596924,
+    "replica_step_two_loss": 1.164821939730863,
+    "step_one_gradient_delta": 0.00010967254638671875
+  },
+  "inference": "Same inputs, search seeds and budgets. Includes independent training variation in the supervised stage. Do not interpret differences as a causal effect of 706 updates.",
+  "original_design_sha256": "809c2e12432f23161b8d7032cf988e615196cab9e83273fb79245e8283be6148",
+  "original_tensor_sha256": "b0ba9e27dd4ebc686a300cb4331edca7c281143286d377a021f15e0e886a99e1",
+  "reason": "The rolling Arm B optimizer checkpoint was overwritten by the final RLVR update. Its tensor hash matches the final adapter. The author confirmed no other copy of the pre-RLVR weights exists and requested evaluation of this supervised replica.",
+  "registered_utc": "2026-12-13T03:51:51.689223+00:00"
+}

@@ -1,0 +1,40 @@
+{
+  "adapter_sha256": null,
+  "archives": {
+    "evidence/v3.7/expanded-control": "ae0f63ee8668e01faf1cf020fed56c88a3cd5a70f90b57feb0724c454e1913a4",
+    "evidence/v3.7/expanded-support": "e43453ffbb4fb6e782a3c9e0bbfe833458672375274865678be111b656e6aec2",
+    "evidence/v3.7/full-menu-multiseed": "b4a1672219a1f7c295a0bd20212c5ac20b4222a325f85dcac305b8d8025b69d6",
+    "evidence/v3.7/hard-residual/audit": "21622eda0e1b1b6fefc2b2fef9921985a467df708d7ac2b60270b2f7028d05a8"
+  },
+  "commit": "f80b6012ba8082c8ec1c8f826276e78a35e8d434",
+  "counts": {
+    "inputs": 409,
+    "typed": 205287,
+    "untyped": 9426
+  },
+  "deadline_s": 60,
+  "exclusion": "Any failed spelling or inconsistent identity invalidates all canonical novelty credit on its input. Digest differences do not imply semantic inequivalence.",
+  "max_worker_heap_mib": 768,
+  "method": "Same synthetic module, profile, MASG, both prepare calls and digest() as EqualityVerifier. Skip its identity gates to include all typed spellings. No command comparison, solver or Rewarder. Observe SAT4J and Alloy command entry points without calibration solves.",
+  "model": null,
+  "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+  "provenance_bits": {
+    "1": "expanded-support",
+    "2": "expanded-control/generated",
+    "4": "original raw menu"
+  },
+  "selection": "All original raw menu, two-hop support and generated queue spellings with a recorded non-null normalized key, separately by input and exact spelling, including unresolved removals and unattempted tails. No new proposal, decision or equivalence claim.",
+  "source_sha256": {
+    "build/v3.7/verifier/build.json": "bdfe9c609924c0e0d753323c05fd53cd0aab3d236c271381ba8d34a21922a504",
+    "replication/inputs/schedules/heldout.jsonl.gz": "f1c655c9458c3ec70003987a194dc8655f3996061cdc6d5fd71afa5beedd8efc",
+    "rl/equality_explorer/EqualityVerifier.java": "db66787e14cc6a3cade741b7c0d4f4a74a466222e4fcd74fdd37bf07c25d8737",
+    "rl/equality_explorer/FormulaShape.java": "8533b9f1f4e33e30517649cb50cd0a22a9c007bd9ce81270778fe461cece418b",
+    "scripts/ExpandedForms.java": "b631eafefa3e90ffc13d6987b276cd7bf3dbfefaf67b52013a71b65727d7ff18",
+    "scripts/frontier_meter.py": "30b70cf08556d26b775bd09741ff663ea59f51d41782a06b48524e8c07700aac",
+    "scripts/instrumentation/SatCounter.java": "0926ae95f61f360b3b2b6bde03b77a31e66813596f9e5023e430ec7c19416f69",
+    "scripts/v37_expanded_forms.py": "5186b121d667a3a310b8d51c9cc90fac7995162772fd58c255bbfd8216f9750e"
+  },
+  "validation": "Independently compare both ASTs and canonical digests with the expanded-control native audit and all shared spellings in hard-residual/audit. Compare the SFT replay when available.",
+  "wall_limit_s": 8700,
+  "workers": 3
+}

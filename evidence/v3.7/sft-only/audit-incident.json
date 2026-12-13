@@ -1,0 +1,17 @@
+{
+  "attempt": "First joint SFT-only audit after all three sealed searches",
+  "cause": "In-memory event pairs were tuples. Gzip JSON reloads each pair as a list. Reproduced using the first measured discovery of 7497.",
+  "deletion_ledger": [
+    "TemporaryDirectory automatically removed its unsealed scratch replay after the exception. No published files removed."
+  ],
+  "error": "ValueError: Inconsistent resource-curves",
+  "fix": "Compare the canonical JSON encoding of the full cost traces. Repeat the joint native replay only. No search or adjudication rules changed.",
+  "log_sha256": "9790b2bac67f9cc91bd2a823e36b304d89b7272e2cd5bfd743a30fa7d1633080",
+  "preserved": {
+    "seed-7497/sft-only/SHA256SUMS": "fd75ef545dcfa0aa9f6f119627308bc52882c32b2b2f864f608beb03a9317d7b",
+    "seed-7498/sft-only/SHA256SUMS": "a0b9431a16ecfacba9cac398524f44bf4d1a0732da0683bb09ee37f79e5a8db7",
+    "seed-7499/sft-only/SHA256SUMS": "35f2f124ee43597ac501862e1915f4c2eeb31c61b8486c64a2facc7526b453fe"
+  },
+  "script_sha256": "c2eb1f90dcc404ce059ea18020f5d4f7a72e0b85fb468e1f845f15a716ed9d9a",
+  "workers": "Service exited with no worker or control group remaining. All 15 sealed search ledgers preserved."
+}

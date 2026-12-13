@@ -1,0 +1,11 @@
+{
+  "classes": {
+    "classes/explorer/ExpandedForms.class": "5a9400838ded06d869cc9604a1d400ac6b52a05e89d6b6a02fa0ba57d9f3f39a",
+    "instrumentation/frontier/SatCounter$1$1$1.class": "d5f6a3212a0741b41b070c1912cab9e27cff5f39ac764df83c2f009ac7775bbf",
+    "instrumentation/frontier/SatCounter$1$1.class": "bc4ffc87c3e8aba9a1f31636bc89a19291555db81b4427ea8cebd3ae37c867e3",
+    "instrumentation/frontier/SatCounter$1.class": "fda4d959d9bfc43d780bb3b48fa04a41b2260acfb9bac01a170ad2a14d006e3a",
+    "instrumentation/frontier/SatCounter$Target.class": "760f526c14889a652f6187ea405cab78f3696fc52081753b8de330ead7f4536b",
+    "instrumentation/frontier/SatCounter.class": "bbfc7d902adfc368e43a66cfe0a67bf9be2ad8949ece90be8c005fddd82f11f7"
+  },
+  "java": "openjdk version \"17.0.21.1\" 2026-11-17\nOpenJDK Runtime Environment (build 17.0.21.1+2-1-24.04.1-Ubuntu)\nOpenJDK 64-Bit Server VM (build 17.0.21.1+2-1-24.04.1-Ubuntu, mixed mode, sharing)"
+}

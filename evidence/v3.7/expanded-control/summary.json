@@ -1,0 +1,89 @@
+{
+  "coverage_unresolved": 544,
+  "coverage_unresolved_inputs": 69,
+  "cuda_stream_s": 0,
+  "generated_spellings": 60457,
+  "generated_untyped": 2436,
+  "incidence": 0,
+  "inputs": 409,
+  "measured_by_phase": {
+    "coverage": {
+      "alloy_commands": 37365,
+      "sat_calls": 31994
+    },
+    "independent-replay": {
+      "alloy_commands": 22839,
+      "rewarder_alloy_commands": 3868,
+      "rewarder_sat_calls": 11430,
+      "sat_calls": 29051
+    },
+    "search": {
+      "alloy_commands": 32422,
+      "rewarder_alloy_commands": 6000,
+      "rewarder_sat_calls": 18895,
+      "sat_calls": 43006
+    }
+  },
+  "nontrivial": {
+    "human_inputs": 206,
+    "human_pairs": 988,
+    "inputs": 339,
+    "pairs": 1649
+  },
+  "nontrivial_by_pass": {
+    "18731": {
+      "human_inputs": 203,
+      "human_pairs": 379,
+      "inputs": 330,
+      "pairs": 603
+    },
+    "18732": {
+      "human_inputs": 177,
+      "human_pairs": 345,
+      "inputs": 301,
+      "pairs": 571
+    },
+    "18733": {
+      "human_inputs": 139,
+      "human_pairs": 264,
+      "inputs": 255,
+      "pairs": 475
+    }
+  },
+  "nontrivial_by_stage": {
+    "pivot": {
+      "human_inputs": 173,
+      "human_pairs": 312,
+      "inputs": 277,
+      "pairs": 467
+    },
+    "root": {
+      "human_inputs": 206,
+      "human_pairs": 676,
+      "inputs": 339,
+      "pairs": 1182
+    }
+  },
+  "normalized_expanded_root": 5223,
+  "normalized_generated_pairs": 52818,
+  "normalized_scored": 4164,
+  "pooled_stress": {
+    "outside_selection": 1934
+  },
+  "sat_calls": 104051,
+  "scored_spellings": 4700,
+  "statuses": {
+    "collapsed": 888,
+    "excluded": 63,
+    "filtered": 40,
+    "quality_veto": 285,
+    "rejected": 1775,
+    "verified": 1649
+  },
+  "survived": {
+    "human_inputs": 207,
+    "human_pairs": 1101,
+    "inputs": 341,
+    "pairs": 1934
+  }
+}

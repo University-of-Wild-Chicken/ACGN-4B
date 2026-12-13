@@ -4,6 +4,8 @@ This directory contains all technical guides for understanding, auditing, and re
 
 ## Choose Your Path
 
+* **Which rewrites go beyond the expanded symbolic generator?** See the [SFT-only and symbolic controls](../evidence/v3.7/followup-controls/), [per-rewrite comparison](../evidence/v3.7/followup-controls/strict-escapes.tsv) and [replication guide](v37-followup.md).
+
 * **Studying the hard v3.7 residual?** Start with the [four-phase results](../evidence/v3.7/next-round/), [reproduction instructions](v37-next-round.md) and [verifier feedback protocol](v37-diagnostic.md).
 
 * **Want the complete research narrative?** Read the [anonymous ACM manuscript](../paper/paper.pdf) ([build guide](../paper/README.md)) or start with [escape-search.md](escape-search.md), [human-pivots.md](human-pivots.md), and the [v3.7 transfer](../evidence/v3.7/full-menu-multiseed/results.md) / [v3.7 retrained](../evidence/v3.7/trained-multiseed/results.md) reports.

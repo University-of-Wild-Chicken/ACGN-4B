@@ -8,6 +8,12 @@ ACGN-4B investigates what still escapes mature e-graph-backed Alloy canonicalize
 
 ---
 
+## Two follow-up controls on v3.7
+
+The expanded symbolic generator alone reached **207 of 217 human CPU misses**. The SFT-only replica and Hard B added rewrites on already reached inputs. Across the same three seeds the replica found **887** distinct rewrites outside the expanded generator after strict filtering. Hard B found **541**. Only 19 were shared. The supervised replica used the original recipe with numerically different weights, so the contrast includes training variation.
+
+[Control results](evidence/v3.7/followup-controls/) · [Strict rewrites](evidence/v3.7/followup-controls/strict-escapes.tsv) · [SFT-only checkpoint](evidence/v3.7/sft-only/training/sft-only/adapter/) · [Reproduction](docs/v37-followup.md)
+
 ## Learning from hard CPU misses on v3.7
 
 On three fresh search seeds, Qwen3.5-4B trained on multiple verified demonstrations per hard training input and then on live verifier rewards reached **73.7 of 217 human CPU misses** per run. Standard RLOO reached **30.0**. The paired 95% interval for the gain was **32.7 to 54.7 inputs**. The demonstration stage used mostly symbolic examples. Search used 46% more SAT calls and had a higher typed repeat rate. A separate test of failure feedback on 146 historical misses also improved coverage.

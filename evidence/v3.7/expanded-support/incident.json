@@ -1,0 +1,11 @@
+{
+  "attempt": "expanded-support first pass",
+  "status": "stopped at first unsupported higher-order normalization, no outputs reused",
+  "failure": "Unresolved normalized candidate 191689b19793cf8377f9f971064853a01ce82a2afe16d8786d3df01340d64627",
+  "cause": "Solver did not prove two term removals. Novelty key is still returned unchanged.",
+  "repair": "Keep the returned key conservatively and record the unresolved obligation digests.",
+  "removed_after_exit": {
+    "design.json": "042f151ab819472c93f8a798f4fda76ba190dd08a9d45652197314810debb766",
+    "surfaces.jsonl.partial": "31e017b9e775bf2d61024b78db4dc6f31f6ec55970f2212291e5b26ebbde46bd"
+  }
+}

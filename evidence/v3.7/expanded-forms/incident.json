@@ -1,0 +1,14 @@
+{
+  "completed_before_validation": {
+    "build.json": "91a1d6e4ac79571f094ea048bf3ea5441bc136a322959661c84a2d4d13058acb",
+    "design.json": "465d98dee27dbd8a5d419ea2b8bd6644019214eede89295a56d144e3fa4e9698",
+    "forms.jsonl.gz": "9dcff9ba949ab9a42faf953d1176ac4410acaff3b195d28e07c618b5e9dac621",
+    "resource-curves.json": "ef7f7d5abe721db03b800010dd0061354842f11f0e7c325dd6ccc6633e403583",
+    "spellings.jsonl.gz": "684e9fd8056cc7699fd8ae327849dc554ea1902f11a06f7f9d313db2ff4ab511"
+  },
+  "deleted": [],
+  "failure": "After all 409 inputs finished, validation stopped on a Hard replay without canonical fields. KeyError: 'pipeline' at compare_audit before exact membership was known.",
+  "investigation": "Five scope-3 Hard records for 2dc95547dc95264c0e95a8df8a58bfc217de7d682c2f13abcf9c4fef5aa298eb have pinned CANONICAL_ERROR and a separate SAT decision, without pipeline or canonical digests. No such spelling overlaps this inventory.",
+  "resolution": "Verify canonical records by exact spelling. Report unavailable references separately. Require the pinned pipeline and both digests for every match. Recount and finalize the intact extraction offline.",
+  "run": "expanded-forms"
+}

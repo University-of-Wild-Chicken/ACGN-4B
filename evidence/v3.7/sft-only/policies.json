@@ -1,0 +1,20 @@
+{
+  "acgn_commit": "f80b6012ba8082c8ec1c8f826276e78a35e8d434",
+  "base_receipt_sha256": "dec07a514468e6ba55cbef7a4ca9de89cc05d54ed0c6c417b3dae374184c6f56",
+  "design_sha256": "1f1fab5d520cef453a5246bf05b56c29835b282fc31d9ffd0efd6fd1df50de10",
+  "driver_sha256": "aed5eda5594dff3258282a2c510da1738a46bc851983f9ee8c74c2fcfbcd5b75",
+  "embargo_sha256": "d5fd79641da9ab4c5111a17ac11c685ec436fccf56a429ae107cb9ad8df93b20",
+  "policies": {
+    "sft-only": {
+      "adapter": "evidence/v3.7/sft-only/training/sft-only/adapter",
+      "adapter_algorithm": "SFT",
+      "adapter_config_sha256": "1e484ff7f889167da4f7ddd054460641be0a44a8917f305e848f64bc27cf1cc8",
+      "adapter_sha256": "79b8b4005a0602a9c76de464255982272e4fab09fd4b80861710d5ab244b881a",
+      "adapter_training_groups": 0,
+      "adapter_updates": 2732,
+      "correctness_policy": null,
+      "training_baseline": "v3.7",
+      "training_report_sha256": "0aa22aa0973a9f7294bdc378715f9cf69bdc6d0f373e31351e8e718695a9a25f"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "adapter_sha256": null,
+  "budget": 6,
+  "commit": "f80b6012ba8082c8ec1c8f826276e78a35e8d434",
+  "costs": "CPU worker wall and metered SAT4J curves separately mark scheduled search, enumeration, and independent replay. Concurrent workers overlap. No language-model weights loaded.",
+  "cpu_handoff": {
+    "cpu_draws_sha256": "f6b0d65a2e6cc7fe54e87a8a58d01c383cdea95e82854d39d74aa04b0cdfbba6",
+    "cpu_protocol_sha256": "09af8339583f545731019bf277c565ae2125828a9d15f95ad267180fced8fb4f",
+    "full_root_cost_sha256": "fb7212497f6c1858602732d933578fbf6e81f23f79dbea22ba9baf72953fef1f",
+    "full_root_inventory_sha256": "8392b1925fbb9dd08faa4c88e80088c82914c467845111e7467f052cdbaefe3c",
+    "full_root_native_sha256": "821e3b0c8bbe60b99e8ea32ec9203b34ff1b3373e1ced0a66658ae4db1d4cec6",
+    "full_root_summary_sha256": "b593d69cb303e090e2d322521b699b883cd88866f21503eb212b21d9d2d6478f",
+    "full_root_verified_sha256": "00042a82a1288871c4ad140dacf3d7edd41d79fea2e8b8813b83fc0183990ea7",
+    "menu_sha256": "53117f6aca05de4087cf5555bdb121e9be9d7b7c17c757138d958cfdc519e362",
+    "normalizer_sha256": "1fce281ea9e621d6ed6cea7e06c00614dae745f05972200e2abf0bf455fe5256",
+    "references_sha256": "382a716171fd91f174e027592dc77e650f40af2fb31653179f5649563a6d6ed3",
+    "schedule_sha256": "4b6f5125798f05734041c1e9f92b6c2c525d5886b78ec936fd7855e7f2c5a4f7",
+    "verifier_sha256": "bdfe9c609924c0e0d753323c05fd53cd0aab3d236c271381ba8d34a21922a504"
+  },
+  "cuda_stream_s": 0,
+  "expert_manifest_sha256": "c79654c2a4cba53e90c04387292c4f9d8806504737ae929556558b2e5ca1c105",
+  "expert_source": {
+    "replication/qwen3.5-4b.json": "dec07a514468e6ba55cbef7a4ca9de89cc05d54ed0c6c417b3dae374184c6f56",
+    "rl/equality_explorer/proposals.py": "4c19a2adf60c727486760b8662733346f4827f1b82adc6e313159c2fba3b8ded",
+    "scripts/audit_pivot32.py": "7bed6c5a843f542f34be0d646617193baff64f361dafcc9c63a502af05910936",
+    "scripts/escape_families/EscapeTerms.java": "038eb538f5318b0ecfcf692f3f2e7d8db68e2174afbfa18cd87605577753f350",
+    "scripts/escape_families/classify.py": "a73e69a3770e28e8e062baf4caec86cb6e422746f1c7a4aea1581085382a9db5",
+    "scripts/escape_families/logic.py": "383449682582f65c620228d2e82dd4c3641031cb8cc2fdfa26b5172d0815b384",
+    "scripts/escape_families/stress.py": "4729fec70e7506a17d2bc7f1b97958e16a46ad09f5238cf1a49fae1e752ed5a1",
+    "scripts/frontier_feedback_audit.py": "e340f1b0dfffda8ce551430f44d793403383e1aa3716c002c01bebb91257dc03",
+    "scripts/frontier_meter.py": "30b70cf08556d26b775bd09741ff663ea59f51d41782a06b48524e8c07700aac",
+    "scripts/fullmenu406_verify.py": "4fdc7f426c3b271844b735d867573c004b4f35668c2ab1ffe2e3ff64780bd37a",
+    "scripts/v37_audit_native.py": "eea975a9f977757ba6efc4b3ad5d87ff5ce3e9cacc3720d8014cfff8dc28bcf7",
+    "scripts/v37_embargo.py": "39e776390834f72e7ba6d5210d44cf70254a6e88f5687599227681f8971c5e05",
+    "scripts/v37_hard_experts.py": "aab48324d84f86ba1b8b8e5f093b74309447e4e1a5f3d625adf82693590c3013",
+    "scripts/v37_hard_screen.py": "5fcd60501872e3bf874af5a9d76be6196cc5d736fb298abcba9474839c246897",
+    "scripts/v37_law_quality.py": "29b0921aecc3e10337f209aadf469a2dea9906caf1ed70b5c1279b76dc7c29fc",
+    "scripts/v37_next_native.py": "47db3e15d7ec60a64177753e7763c7bcde5d841cbfc710308dcf2bb8a743bd58",
+    "scripts/v37_timeout.py": "4ae10182c51ad47ab72a3d6d78d7558868e1a14f6a4c7c06ae9596f438c63f6f"
+  },
+  "horizon_including_eos": 96,
+  "human": 217,
+  "inputs": 409,
+  "inventory": "Separately normalize every expansion from the source, every generated child of every promoted pivot including discarded queues, and any constructed collapse-probe list. Include unscored, repeated, oversized, teacher and source spellings, irrespective of verification. Record exact spellings once per input with every generator path. Retain literal keys and ASTs with unresolved obligations in coverage. Never count them as verified outputs. Use the union with the ordinary root menu when measuring strict novelty.",
+  "model": null,
+  "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+  "seeds": [
+    18731,
+    18732,
+    18733
+  ],
+  "selection": "Use the sealed expert explore and scorer on all 409 frozen v3.7 misses. Empty neural proposals, empty initial frontier and no training eligibility filters. No demonstrations. Across three successive seeded orders share the attempted spellings and visited keys. Each order ends on two promoted pivots, six slots or exhaustion. Keep the original optional collapse probes. The three passes are one search, not independent replicates.",
+  "shards": 6,
+  "sources": {
+    "scripts/instrumentation/CounterProbe.java": "b93c322df7003a7bbb38e08cd44d50e1c4cd359fce8a2b0a1a41e59bd0aae625",
+    "scripts/instrumentation/SatCounter.java": "0926ae95f61f360b3b2b6bde03b77a31e66813596f9e5023e430ec7c19416f69",
+    "scripts/v37_expanded_control.py": "a596a664b76744a4430b31b973cf25f46260d40fa2c1f90aa5b4486dc5fede51",
+    "scripts/v37_search_audit.py": "e10051d7885e48829ac9e2f646c7c977badcb5a65822415c00adba839d05886b"
+  },
+  "verification": "Keep every distinct nonteacher off-root bounded hit before demonstration filters. Fresh CanDis v3.7 and SAT4J at 3/3,4/4,5/4 on original endpoints. Any # in either resolved endpoint also requires 8/3,8/4,16/4. Pool counterexamples per input/key. Exclude all vetoed pairs, then apply the sealed Phase 1 Z3 quality definition. All timeout handling follows v37_timeout. Unresolved replay checks stop publication."
+}
