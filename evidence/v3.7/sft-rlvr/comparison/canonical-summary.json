@@ -1,0 +1,633 @@
+{
+  "child_absent_from_any_parent": {
+    "human": 97,
+    "human_inputs": 51,
+    "inputs": 74,
+    "unique": 133
+  },
+  "eligible": 332,
+  "human_eligible": 174,
+  "incomplete_inputs": [
+    "023b7cfa2217985efd7d0575ce57a6fdddee9041b22eb1cff5826eb5041e822f",
+    "03d18b75df416b799917aa1e1ee07dac9dc1346fc4516760cd5c66e0b9ce48e6",
+    "0655a74b36fb2260ba726a6a18511ea4badd615d415dd476185275eecf039939",
+    "090375a9bdb8a63d5fecb574c2225a9fcb0e725cc5a80de99e6226cc3c3b4fa1",
+    "091e41269deb1ac87d26b45a9a1520cf97e200699c4d6aecea2f36b905376d61",
+    "0aed94fe88827558e5c5334c8b13543bb90fbc0acf651685d3ef591c9a809449",
+    "1553ecc3c922d8245c2edf284815258b1b90cf2c93927492e198ecbdc812fc79",
+    "223e6e91b65a2ba64d48ef6bd6fbf46d87532a11530ccba00d4183d1d6fee1e8",
+    "228ef556ead42a0c27e4d73eb5d6d0c7bfe96128ecc9c753e38377831ca52cf6",
+    "2eaad7cc063b805c1898581335506407e055ff96e41ece857db73b4ec359c8c6",
+    "305c150007a49f34c0d4ab4d5f04694a7c4dcfd813a6924a92cc3f8c70547997",
+    "33509ffaa970298b31caeb1fce490ddf0c5cedef20c2b32b2a56e3b424e46654",
+    "39f63cda43c5275befc0b0af9e723069166a46f82a3b7f2e4a0ed268eba900f1",
+    "3d12587d8459ecee3c413271b488585f4f2ddbe0386a024cfa0a472ef98709b3",
+    "3fb4e8f0238b7e3fc533bca8561f7bca3c4d8d8fc9abda121ff3d0ce900887f3",
+    "41b6f73809d2792bd8d787f6c2e3ef099dd128a2bd39dfcaae25873348435b0e",
+    "44be5c259fc88c33a491a24ad803d17313f261e2d0f747e9a5801d688f196214",
+    "459b36222dd083d1c5a3d6c8301e641a123081d73f2a2ee61aa6124dd5c66f7b",
+    "4c23618b48d3592b60a36e39901f28ad993cd5e63952e42078e82140a7741b8a",
+    "4fa133cdbee4c0e2abf9100a7497a900ed594881e6ab5a61e7a7f310a42ade19",
+    "5081bdedb369d6195c2dd46731044dab4b2d02709ee960883fb4c9a6ee2ef7d5",
+    "517bf9a0ca6ee656f94d39b861c24604dedf620dd341df240022037aa0f06d9b",
+    "57fb7ff40cbe61f934ff6865636c358cb26f806757a1f7d5f1bbfc92e2298e14",
+    "5dc4a347e793c171ed31e472685b9c24d8255c6c7a3e2d54e3887ca358e11db5",
+    "5e9bff85618b8cc6f4991540cb6c470f0822fa2659c3f9188415fa32e8118b49",
+    "68a29c5b8ee682bd3606b5132cba2eb7de07e6115c2927d24c9c7fdbbce81b98",
+    "6e487a5cdac646880d3685d5738d0502ec2ce880d0a553979d4e612232c292a2",
+    "6eb8899a7f17decaee4a5e1f13c105f6f1ef5d3146ac676e152758f57782f954",
+    "738c8641b1dcb0bc02d5a4b6abb3e265ef33384941dfa7f67c90a6cefb67695d",
+    "745463b53c60a4714cc20274eba474a358c52fdb01a9e11678eefa3896b2b7a3",
+    "7cb42ab626281fac13dfdf8c11359af78ba8b0b7ef964fcf083bc44e11f6594c",
+    "7cb4fb2668591f579c23de2f8c16c9969ecabcac837d209092b3f09c3b9c1c0a",
+    "8136a67694fd68be21f90cb296a755807a666e50e0af1f95d4b4d1c15e7b2d96",
+    "81cd9b8b19f1a4c34f53fb872e3d5596a8a84bea4e940de92607a78f02f12f4f",
+    "86a5e50f410b74ba5e06967ff6789b6e3732b686ebe1be1068cff8f26f27f61b",
+    "87d45665d830e47819c39c7095f334e59a515dd341a45b4a2f43260e66292cbf",
+    "87f83f3d898011c6a5fea0496de20e2d0a6162131ecb62431908732de7421214",
+    "883c895a03f8376c028496401bf997afbe7ef4b16ee152d0e0aec3c2e2dbf2c7",
+    "90e53ea8e166e8b1ddc70742511f8bcb7cae4f3d891750d0c3f3533c06af28ff",
+    "90eba83146cf23c7f6e719445e4bf98d5adf8a71a2cc706244901926acc120b0",
+    "925208dc8a7e7c9a623c4642f0457140b2ece7532392bd476cd46faa574c09c2",
+    "95c12cc8f5d9486aaa8facaad10fbfb28d30aa76977150115c986d9a23bb8834",
+    "9acc1da44e7c58c8574db8842a19a3530d922b06513d90c7074b7fbbf1f6c4a5",
+    "9bf271a39c24afe28d48b71f3f7d55a6b457ba08b59f2ccb5c9da1f9942c6c4a",
+    "9e488f050706e975c35f241e9ec265e4b209a5fb7373a472d99b768b1ef46fb6",
+    "9f1c84288e3a8568352a0546f8e8dfaf5828134c90d7429a8c7ecb923e5a6650",
+    "9f4190b309a35c8c438c58a3397e6da49d8e28fe708c23859476a17f0e32dc2c",
+    "a26d6d6a27d715c812c94e2221ee9e3d52d72e7a4f58f6e1594c96eb731a3d27",
+    "a46c31b4940441e3453d54c3f61b6d292038d1d2db04fbb10d02621adbd23578",
+    "a764e3d9b20cf3f498801024d89a0eca8d60332068e391d196b5a8ad78a9a859",
+    "a86958dfc9523f6a5d77e487624de45add03a032105aa9f81d3a9aeaab411e1d",
+    "a88d004081838c742918acb3de0b1641b9ed4f0e5126c18fb046c7aec841d8fc",
+    "aaab781e8359c8037eaa4552e7790dffd19e0c47e147a2b2fb29b1ffb0eedf1b",
+    "aceec82b677d4b31802f3f340ed91b62ec781e1415cc8ab3193ad4a068026219",
+    "b42959c8b052d2f160c28f017024ccbe6c8c68feadaf5a9f99c9af5951ab7da7",
+    "b7c8b22a035c7f1424a88cf6e629f75b981fd456913df7f4d8431ed3ddb974db",
+    "bb074b3b88cbd21141bad047f66b7d52cbfc19f3d845c433c43b33dae46fddfb",
+    "c1653889fae06140e88cbefe0339bf1aa5e1bccf017070a6a3daf071215f143b",
+    "c22c78eaa6088bf6de1a5347c8b263623798b07ea72c71c104c8b08e4c72c7b4",
+    "c5bb17e2b4674524344315314ca56bd3cb7e24fe36e505226704f9c6e91db6d0",
+    "c62e89eac23dd03e73c932f4134a1f71c67663818273e734a13853a39c1dd3fa",
+    "c63f25acdebff9af78ae6baadf7c8181b1d49d159c56ca60bb617122bcbe2b03",
+    "c98aa56dbd3f2a238d59614b59eab8bdc3b5ec1b05373d921e5445138502890b",
+    "d0799a8545ecdccdd285974790d40c5f8742ee732f5ec3fd1547c0dfd9b49762",
+    "d1d8fe15346e7ce80da129754aab72a3c7db87ba6da9cc18f7704ed34e8f0aaf",
+    "d39fd3d135eed13064570ffc5b6b0c250ea4df93eacd16fdc854a1742b822750",
+    "d811446f12c935614093c5121a17fc21f12eea0beb9223a79132e6bdc44442d1",
+    "db768d4ef4fec7c75df2f1a381786344e0a02f8d2ceb263db9b95fbd9751f7b9",
+    "e0bb9920a70eab997202a499db7d45cdce91b5c3baa75c432f6023f53caab391",
+    "e816f760d92c982c9a4203694cd2f5ec3302f799d410d403768ec1f67722eb3c",
+    "eb71e6ffd6a3c1f91833da28940cb8038ef0bced4628a4b202c69de32fd33a0e",
+    "f6a1245b863d9f2fd15ebb812044668a8a849ec614fa71ceeda4bba02fb21ad3",
+    "f91b52d42c63863a2d0b8cfa1792c7bc7cd94ade55111b6912d2ca5146e5456c",
+    "fb1e2feaa8bdd1d61de48eea0f90badd2e8c0ff26ee9d537cbf8bdfab704afef",
+    "ff75b1ab19afd29ab54f88aa46eedc853ebf20c2552165afe4998ba4ce256a6f",
+    "ffbb15f77c079255f7265d7ce779d779bf48e56837805e4789ef4710a5d750be",
+    "ffe732b36ce65836c486b689fad96f1a2393d2af16112d148e09f6d9274c777a"
+  ],
+  "paired": {
+    "sft-only": {
+      "strict_direct_forms": {
+        "mean": 33.666666666666664,
+        "paired95": [
+          26.333333333333325,
+          41.99999999999999
+        ],
+        "parents": 192,
+        "per_seed": [
+          27,
+          31,
+          43
+        ]
+      },
+      "strict_forms": {
+        "mean": 60.666666666666664,
+        "paired95": [
+          46.333333333333336,
+          77.33333333333333
+        ],
+        "parents": 192,
+        "per_seed": [
+          47,
+          58,
+          77
+        ]
+      }
+    },
+    "sft-rlvr": {
+      "strict_direct_forms": {
+        "mean": 25.333333333333332,
+        "paired95": [
+          18.66666666666667,
+          32.333333333333336
+        ],
+        "parents": 192,
+        "per_seed": [
+          26,
+          23,
+          27
+        ]
+      },
+      "strict_forms": {
+        "mean": 55.0,
+        "paired95": [
+          42.0,
+          69.33333333333331
+        ],
+        "parents": 192,
+        "per_seed": [
+          66,
+          43,
+          56
+        ]
+      }
+    },
+    "sft-rlvr minus sft-only": {
+      "strict_direct_forms": {
+        "mean": -8.333333333333334,
+        "paired95": [
+          -17.666666666666668,
+          0.6666666666666671
+        ],
+        "parents": 192,
+        "per_seed": [
+          -1,
+          -8,
+          -16
+        ]
+      },
+      "strict_forms": {
+        "mean": -5.666666666666667,
+        "paired95": [
+          -23.66666666666667,
+          10.333333333333334
+        ],
+        "parents": 192,
+        "per_seed": [
+          19,
+          -15,
+          -21
+        ]
+      }
+    }
+  },
+  "parent_absent_from_any_child": {
+    "human": 93,
+    "human_inputs": 52,
+    "inputs": 93,
+    "unique": 153
+  },
+  "runs": {
+    "7497/sft-only": {
+      "observed": {
+        "canonical": {
+          "human": 72,
+          "human_inputs": 55,
+          "inputs": 77,
+          "unique": 99
+        },
+        "descendants_only": {
+          "human": 45,
+          "human_inputs": 35,
+          "inputs": 45,
+          "unique": 56
+        },
+        "direct_canonical": {
+          "human": 27,
+          "human_inputs": 26,
+          "inputs": 39,
+          "unique": 43
+        },
+        "normalized": {
+          "human": 118,
+          "human_inputs": 55,
+          "inputs": 77,
+          "unique": 175
+        }
+      },
+      "support": {
+        "canonical": {
+          "human": 31,
+          "human_inputs": 25,
+          "inputs": 37,
+          "unique": 47
+        },
+        "descendants_only": {
+          "human": 17,
+          "human_inputs": 12,
+          "inputs": 15,
+          "unique": 20
+        },
+        "direct_canonical": {
+          "human": 14,
+          "human_inputs": 14,
+          "inputs": 24,
+          "unique": 27
+        },
+        "normalized": {
+          "human": 55,
+          "human_inputs": 25,
+          "inputs": 37,
+          "unique": 90
+        }
+      }
+    },
+    "7497/sft-rlvr": {
+      "observed": {
+        "canonical": {
+          "human": 83,
+          "human_inputs": 46,
+          "inputs": 63,
+          "unique": 110
+        },
+        "descendants_only": {
+          "human": 56,
+          "human_inputs": 36,
+          "inputs": 46,
+          "unique": 71
+        },
+        "direct_canonical": {
+          "human": 27,
+          "human_inputs": 22,
+          "inputs": 33,
+          "unique": 39
+        },
+        "normalized": {
+          "human": 177,
+          "human_inputs": 46,
+          "inputs": 63,
+          "unique": 229
+        }
+      },
+      "support": {
+        "canonical": {
+          "human": 45,
+          "human_inputs": 22,
+          "inputs": 34,
+          "unique": 66
+        },
+        "descendants_only": {
+          "human": 29,
+          "human_inputs": 17,
+          "inputs": 24,
+          "unique": 40
+        },
+        "direct_canonical": {
+          "human": 16,
+          "human_inputs": 13,
+          "inputs": 22,
+          "unique": 26
+        },
+        "normalized": {
+          "human": 77,
+          "human_inputs": 22,
+          "inputs": 34,
+          "unique": 114
+        }
+      }
+    },
+    "7498/sft-only": {
+      "observed": {
+        "canonical": {
+          "human": 70,
+          "human_inputs": 56,
+          "inputs": 95,
+          "unique": 120
+        },
+        "descendants_only": {
+          "human": 46,
+          "human_inputs": 39,
+          "inputs": 58,
+          "unique": 68
+        },
+        "direct_canonical": {
+          "human": 24,
+          "human_inputs": 24,
+          "inputs": 50,
+          "unique": 52
+        },
+        "normalized": {
+          "human": 147,
+          "human_inputs": 56,
+          "inputs": 95,
+          "unique": 249
+        }
+      },
+      "support": {
+        "canonical": {
+          "human": 30,
+          "human_inputs": 27,
+          "inputs": 49,
+          "unique": 58
+        },
+        "descendants_only": {
+          "human": 14,
+          "human_inputs": 13,
+          "inputs": 23,
+          "unique": 27
+        },
+        "direct_canonical": {
+          "human": 16,
+          "human_inputs": 16,
+          "inputs": 30,
+          "unique": 31
+        },
+        "normalized": {
+          "human": 61,
+          "human_inputs": 27,
+          "inputs": 49,
+          "unique": 119
+        }
+      }
+    },
+    "7498/sft-rlvr": {
+      "observed": {
+        "canonical": {
+          "human": 73,
+          "human_inputs": 45,
+          "inputs": 68,
+          "unique": 101
+        },
+        "descendants_only": {
+          "human": 42,
+          "human_inputs": 28,
+          "inputs": 41,
+          "unique": 56
+        },
+        "direct_canonical": {
+          "human": 31,
+          "human_inputs": 28,
+          "inputs": 42,
+          "unique": 45
+        },
+        "normalized": {
+          "human": 157,
+          "human_inputs": 45,
+          "inputs": 68,
+          "unique": 220
+        }
+      },
+      "support": {
+        "canonical": {
+          "human": 31,
+          "human_inputs": 20,
+          "inputs": 30,
+          "unique": 43
+        },
+        "descendants_only": {
+          "human": 16,
+          "human_inputs": 10,
+          "inputs": 14,
+          "unique": 20
+        },
+        "direct_canonical": {
+          "human": 15,
+          "human_inputs": 14,
+          "inputs": 22,
+          "unique": 23
+        },
+        "normalized": {
+          "human": 57,
+          "human_inputs": 20,
+          "inputs": 30,
+          "unique": 83
+        }
+      }
+    },
+    "7499/sft-only": {
+      "observed": {
+        "canonical": {
+          "human": 98,
+          "human_inputs": 55,
+          "inputs": 90,
+          "unique": 146
+        },
+        "descendants_only": {
+          "human": 55,
+          "human_inputs": 31,
+          "inputs": 49,
+          "unique": 77
+        },
+        "direct_canonical": {
+          "human": 43,
+          "human_inputs": 37,
+          "inputs": 58,
+          "unique": 69
+        },
+        "normalized": {
+          "human": 161,
+          "human_inputs": 55,
+          "inputs": 90,
+          "unique": 253
+        }
+      },
+      "support": {
+        "canonical": {
+          "human": 52,
+          "human_inputs": 26,
+          "inputs": 44,
+          "unique": 77
+        },
+        "descendants_only": {
+          "human": 26,
+          "human_inputs": 11,
+          "inputs": 18,
+          "unique": 34
+        },
+        "direct_canonical": {
+          "human": 26,
+          "human_inputs": 24,
+          "inputs": 38,
+          "unique": 43
+        },
+        "normalized": {
+          "human": 81,
+          "human_inputs": 26,
+          "inputs": 44,
+          "unique": 136
+        }
+      }
+    },
+    "7499/sft-rlvr": {
+      "observed": {
+        "canonical": {
+          "human": 83,
+          "human_inputs": 54,
+          "inputs": 78,
+          "unique": 117
+        },
+        "descendants_only": {
+          "human": 51,
+          "human_inputs": 38,
+          "inputs": 52,
+          "unique": 70
+        },
+        "direct_canonical": {
+          "human": 32,
+          "human_inputs": 30,
+          "inputs": 44,
+          "unique": 47
+        },
+        "normalized": {
+          "human": 220,
+          "human_inputs": 54,
+          "inputs": 78,
+          "unique": 279
+        }
+      },
+      "support": {
+        "canonical": {
+          "human": 41,
+          "human_inputs": 28,
+          "inputs": 40,
+          "unique": 56
+        },
+        "descendants_only": {
+          "human": 22,
+          "human_inputs": 15,
+          "inputs": 21,
+          "unique": 29
+        },
+        "direct_canonical": {
+          "human": 19,
+          "human_inputs": 19,
+          "inputs": 27,
+          "unique": 27
+        },
+        "normalized": {
+          "human": 91,
+          "human_inputs": 28,
+          "inputs": 40,
+          "unique": 115
+        }
+      }
+    }
+  },
+  "shared": {
+    "human": 13,
+    "human_inputs": 8,
+    "inputs": 11,
+    "unique": 16
+  },
+  "shared_spelling_replay": {
+    "accepted": 5441,
+    "failures": [],
+    "manifest_sha256": "de5c22dd173eb9dc24d4fa59c0c4c058fedb1f61fbf5865e6a7cc147bb83ffc6",
+    "matched": 156,
+    "matched_sft-only": 141,
+    "matched_sft-rlvr": 19,
+    "missing_reference_by_input": {},
+    "shared": 156
+  },
+  "unions": {
+    "sft-only": {
+      "observed": {
+        "canonical": {
+          "human": 219,
+          "human_inputs": 105,
+          "inputs": 171,
+          "unique": 335
+        },
+        "descendants_only": {
+          "human": 129,
+          "human_inputs": 73,
+          "inputs": 107,
+          "unique": 178
+        },
+        "direct_canonical": {
+          "human": 90,
+          "human_inputs": 70,
+          "inputs": 120,
+          "unique": 157
+        },
+        "normalized": {
+          "human": 406,
+          "human_inputs": 105,
+          "inputs": 171,
+          "unique": 651
+        }
+      },
+      "support": {
+        "canonical": {
+          "human": 106,
+          "human_inputs": 58,
+          "inputs": 101,
+          "unique": 170
+        },
+        "descendants_only": {
+          "human": 52,
+          "human_inputs": 28,
+          "inputs": 46,
+          "unique": 74
+        },
+        "direct_canonical": {
+          "human": 54,
+          "human_inputs": 45,
+          "inputs": 79,
+          "unique": 96
+        },
+        "normalized": {
+          "human": 190,
+          "human_inputs": 58,
+          "inputs": 101,
+          "unique": 335
+        }
+      }
+    },
+    "sft-rlvr": {
+      "observed": {
+        "canonical": {
+          "human": 215,
+          "human_inputs": 98,
+          "inputs": 143,
+          "unique": 288
+        },
+        "descendants_only": {
+          "human": 129,
+          "human_inputs": 70,
+          "inputs": 96,
+          "unique": 166
+        },
+        "direct_canonical": {
+          "human": 86,
+          "human_inputs": 67,
+          "inputs": 99,
+          "unique": 122
+        },
+        "normalized": {
+          "human": 527,
+          "human_inputs": 98,
+          "inputs": 143,
+          "unique": 689
+        }
+      },
+      "support": {
+        "canonical": {
+          "human": 110,
+          "human_inputs": 57,
+          "inputs": 83,
+          "unique": 151
+        },
+        "descendants_only": {
+          "human": 64,
+          "human_inputs": 36,
+          "inputs": 50,
+          "unique": 82
+        },
+        "direct_canonical": {
+          "human": 46,
+          "human_inputs": 40,
+          "inputs": 60,
+          "unique": 69
+        },
+        "normalized": {
+          "human": 221,
+          "human_inputs": 57,
+          "inputs": 83,
+          "unique": 305
+        }
+      }
+    }
+  }
+}

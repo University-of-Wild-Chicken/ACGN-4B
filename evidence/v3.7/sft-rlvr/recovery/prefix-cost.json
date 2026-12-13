@@ -1,0 +1,9 @@
+{
+  "guard_sha256": "fbc11798a74c7568c88789bd2ecde4a3d8c3cd90f3b184a9648af4e93f291c9c",
+  "stopped": "The failed service exited. Main PID was zero, its control group was gone and no search or verifier descendants remained.",
+  "through_last_completed_slot": {
+    "cumulative_sat_calls": 984,
+    "inclusive_cumulative_gpu_s": 130.10923876953123,
+    "inclusive_cumulative_wall_s": 155.81476390300668
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "allocation": "Reuse exact v3.7 CPU zero-hit handoff, 284 inputs with 13 neural draws and 125 with 12. Every neural draw has three companion symbolic slots.",
+  "allocation_seed": 7493,
+  "analysis": "Reuse the three evaluated parent runs. Compare child minus parent per seed and on the mean with 10000 paired input bootstrap resamples (7493). Use pooled vetoes, prior nontriviality and wrapper filters, and subtract both expanded support and all materialized candidates per input. Report cross-seed unions separately. Seeds previously inspected.",
+  "analysis_code_sha256": {
+    "v37_control_forms.py": "acf6a36d7b4c80f02a8ee4667dca4c11f3a45a673dde50e02ba0d4378c560a69",
+    "v37_control_novelty.py": "750dfec0246e93deac807bd912d1944a0cf0fbc43aca4cfe80c597e444f8f2bb",
+    "v37_next_compare.py": "1030808dedff23ce612b3acd3eadf313b7f8b4709210240ff9c2eaf45ba38738",
+    "v37_next_search.py": "aed5eda5594dff3258282a2c510da1738a46bc851983f9ee8c74c2fcfbcd5b75",
+    "v37_sft_replica.py": "6f1e01c842c605d3fa821865ebcf47b93a3d3ac839f0e9c9c36a3f0dadffa77e"
+  },
+  "arms": {
+    "sft-rlvr": {
+      "adapter": "evidence/v3.7/sft-rlvr/training/sft-rlvr/adapter",
+      "training_baseline": "v3.7"
+    }
+  },
+  "audit": "Require fresh native checks of typing, novelty, non-vacuity, explicit CanDis nonmembership, scope 3 Rewarder and SAT4J at scopes 3\u20135. Stress every credited surface with a resolved source or candidate cardinality operator at 8/3, 8/4, 16/4. Pool counterexamples by input and normalized key. Exclude unresolved pairs. Apply the Phase 1 Z3 quality filter to first-promoted spellings per arm.",
+  "baseline_sha256": {
+    "audit/pairs.jsonl.gz": "689696deaf4f29ef3ea1a96d5ed4be44a6bdacba95264b460dea16b03ff00e7b",
+    "audit/stress.jsonl.gz": "a968fd23bc16b364f416705e2a749a6686531127ad55151cbf3d4788981e6bea",
+    "cpu-screen/SHA256SUMS": "2d92bf6585ef5dcc448a6725e216993dbcbdf3dd85dc4b1eeae95826b4921c21",
+    "design.json": "fc852bf24b3dd3c907e08007805ca8b7b0228b4cf75348fc440e5d3091d7b357",
+    "full-root/SHA256SUMS": "6afb2830aa02247ba8fda3464374c3b36aeb308bc56826dd5edee0ba62dc3282",
+    "handoff.json": "61544fa194b00ea45a3f32d74dcf31451332a835e7a066518b0a8e529cacc928",
+    "menus/SHA256SUMS": "9750314fb9d16b6c8caf7fa715d7e5a588f70dcae1ec3e979acb15a4fb6b628d",
+    "retrieval/initial-bank.jsonl.gz": "f3d88206b989857685340264143b3eb127738ce1b96c135cdd5b8d6dce0836d0",
+    "retrieval/training-bank.json": "cca92b83fab7a2fdd26cde7267a538078999190a09e2f37d907bbaaf7078ccb0",
+    "statistics.json": "befb9d977536832388a65ebaf4a243a607fb34cf5a0d9fa5f6babf5e79da0e83"
+  },
+  "curriculum_origins": {
+    "alloy4fun": 353,
+    "synthetic": 353
+  },
+  "demonstration_examples": 0,
+  "draws_per_seed_arm": 5192,
+  "evaluation_baseline": "evidence/v3.7/full-menu-multiseed",
+  "evidence_sha256": {
+    "escape-families": "69381ed9d99d99df37c647fecb4f24da11fdc293a881d96a0b26cb70ed75d032",
+    "expanded-control": "ae0f63ee8668e01faf1cf020fed56c88a3cd5a70f90b57feb0724c454e1913a4",
+    "expanded-forms": "7a0956565e7f84b11747eb33931c723f9c387803395540679a3bfe7e099a0452",
+    "expanded-support": "e43453ffbb4fb6e782a3c9e0bbfe833458672375274865678be111b656e6aec2",
+    "followup-controls": "8277fea0dacf301ab1e708c1e6a3c930ffc619ba44d05fcbafa6df940b6e188b",
+    "hard-experts": "c79654c2a4cba53e90c04387292c4f9d8806504737ae929556558b2e5ca1c105",
+    "hard-proposals": "6c01e936baa0ba67bb038b1ded29aa222d61eaebac49207b1e8707d7f1a39089",
+    "hard-residual": "13e247d7f2d862cdf4c39c6bcad20f54afc8acdfd9a1dc890982ec747c4a1e8b",
+    "hard-screen": "d75e2c66e12d4c3266d998ef144205c31a4e2fce0d1670eb9f19f6682c7ea4e3",
+    "sft-only": "d86e8b5b3639793ad315d3ae9c57ed2fec9eaa972ca8580744125fb0673808fc",
+    "trained-multiseed": "8489f22fb89968ddbbdf1daa3530e6fea9396de62fce6f3c4a2b746eae834bdc",
+    "untuned-residual": "aea63b4cc32490e3899d5d5df94691668499ac22bd27e9f224935c6999de25c3"
+  },
+  "human_residual_predicates": 217,
+  "initialization": "Start at the evaluated, sealed SFT replica. Load its trainable LoRA and reset AdamW and the repeat controller at the RLVR boundary. No supervised updates in this continuation.",
+  "larger_bounds": [
+    [
+      8,
+      3
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      16,
+      4
+    ]
+  ],
+  "ledger": "Preserve the unmodified historical engine. For the published ledger, replace only its legacy arm label with the registered arm in every row, protocol and summary, then recompute their hashes.",
+  "mutation_slots_per_seed_arm": 15576,
+  "pair_order": [
+    [
+      "sft-rlvr"
+    ],
+    [
+      "sft-rlvr"
+    ],
+    [
+      "sft-rlvr"
+    ]
+  ],
+  "parent": {
+    "adapter_config_sha256": "1e484ff7f889167da4f7ddd054460641be0a44a8917f305e848f64bc27cf1cc8",
+    "adapter_sha256": "79b8b4005a0602a9c76de464255982272e4fab09fd4b80861710d5ab244b881a",
+    "study_sha256": "d86e8b5b3639793ad315d3ae9c57ed2fec9eaa972ca8580744125fb0673808fc",
+    "tensor_sha256": "12eea0f50b94352e795782e6cca8adcc5b7a11bef4717866558df01605dfcf77",
+    "training_report_sha256": "0aa22aa0973a9f7294bdc378715f9cf69bdc6d0f373e31351e8e718695a9a25f",
+    "training_sha256": "71e87d16169a1f82e4a745e9a0c8ee329a23ce71eb40ab2c6c0e934e26b74a1d"
+  },
+  "pipeline": "canonical-alloy-pipeline-v45-projected-support",
+  "primary": [
+    "strict_outside"
+  ],
+  "question": "How does 706-step RLOO change strict beyond-expanded-symbolic novelty relative to its exact SFT parent?",
+  "reference_artifact": "e6f427838574ff99f619d8ff3908435e4412197c",
+  "registered_utc": "2026-12-13T09:56:49.322435+00:00",
+  "registration_code_sha256": "77342eff707b3c3b85cf7b1ed006ee3d9ea1a9da0b60bbd589ab0d771d3e9901",
+  "release": {
+    "commit": "f80b6012ba8082c8ec1c8f826276e78a35e8d434",
+    "tag": "v3.7",
+    "tag_object": "6d8f7a3e01447ba2bf27f51e20b6cbe4b251b304",
+    "url": "https://github.com/AlexandervonWu/ACGN.git"
+  },
+  "residual_predicates": 409,
+  "reuse": {
+    "parent": "evidence/v3.7/sft-only",
+    "schedule": "evidence/v3.7/hard-residual",
+    "seeds": [
+      7497,
+      7498,
+      7499
+    ]
+  },
+  "search": {
+    "base": "Qwen/Qwen3.5-4B",
+    "base_receipt_sha256": "dec07a514468e6ba55cbef7a4ca9de89cc05d54ed0c6c417b3dae374184c6f56",
+    "batch_size": 8,
+    "condition": "frontier",
+    "context": 2048,
+    "embargo_sha256": "d5fd79641da9ab4c5111a17ac11c685ec436fccf56a429ae107cb9ad8df93b20",
+    "entries": 733,
+    "exclusion": "all-sampled",
+    "horizon": 96,
+    "pivot_reserve": 144,
+    "reference_protocol_sha256": "3d79b738dc948a570e0eda861caa27037492a5267b74ef46c6158853044c4e59",
+    "retrieval": "source-first BM25",
+    "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "source_sha256": {
+      "scripts/frontier_feedback_audit.py": "e340f1b0dfffda8ce551430f44d793403383e1aa3716c002c01bebb91257dc03",
+      "scripts/full_menu_series.py": "182493bba1ad589855e51c7889d6ec174db4b8506b5d97c441365d06c51cafdc",
+      "scripts/replicate.py": "b3ab670650e5dd50946db464f84b5d50c11cb5d10c15b25bf7e5fc04a65951f0",
+      "scripts/residual_feedback_audit.py": "65468d2a4ce8d027a5d46e77b27ed8e67d2d83ecd59e06ed523039165d2e940b",
+      "scripts/v37_cpu.py": "47815bbcc4bf3b01d3f697c79f80b5c90a177ed5f65675d50ce25000ee627a36",
+      "scripts/v37_model.py": "07fdc59a7070445b8b4eb27e8b9e1263c3bedcb3d9aa9ae89df6409f887b8e7d",
+      "scripts/v37_next_search.py": "aed5eda5594dff3258282a2c510da1738a46bc851983f9ee8c74c2fcfbcd5b75",
+      "scripts/v37_timeout.py": "4ae10182c51ad47ab72a3d6d78d7558868e1a14f6a4c7c06ae9596f438c63f6f",
+      "scripts/v37_trained_search.py": "c621a0e2bce5d1cac428df6f784690d52f1dc6d87447197d1b04dd91c73449f8"
+    },
+    "temperature": 0.8,
+    "timeout_recovery_sha256": "4ae10182c51ad47ab72a3d6d78d7558868e1a14f6a4c7c06ae9596f438c63f6f"
+  },
+  "search_policy": "Resume the complete v3.7 CPU handoff and all prior histories. Generate pairs of neural probes with six symbolic slots for five rounds, then single probes with three symbolic slots. Frontier feedback uses earlier verified pivots. Mask every sampled body, including malformed attempts. Replay all prompts and masks before archiving.",
+  "secondary": [
+    "strict_direct_outside",
+    "human inputs reached",
+    "typed and repeated draws",
+    "strict canonical sensitivity on the 332 complete inputs"
+  ],
+  "seeds": [
+    7497,
+    7498,
+    7499
+  ],
+  "selection": "Replay all 706 Hard B RLVR groups in order, matching prompt tokens, retrieval and eight seeds. Use one terminal policy.",
+  "timeout_recovery": "Use the pinned v37_timeout guard. Two typed timeouts require a concrete counterexample under the original declarations for negative adjudication. Never grant a timeout any positive credit.",
+  "training": {
+    "accounting": "One optimizer step per group, including zero gradients reported separately. CUDA events bound model load, grouped generation and gradient replay separately.",
+    "base_receipt_sha256": "dec07a514468e6ba55cbef7a4ca9de89cc05d54ed0c6c417b3dae374184c6f56",
+    "cuda_runtime": "13.0",
+    "curriculum": {
+      "path": "evidence/v3.7/hard-residual/curriculum.jsonl.gz",
+      "sha256": "bd70408eee380a40ba7b17b54654b0932d7edc2859d2ade689fa63d7bd9d4bf4"
+    },
+    "demonstrations": {
+      "path": "evidence/v3.7/hard-experts/demonstrations.jsonl.gz",
+      "sha256": "e3859ccf7cca67df2c554a277b0732153545ceeec21f2564387f142771e65418"
+    },
+    "embargo_sha256": "d5fd79641da9ab4c5111a17ac11c685ec436fccf56a429ae107cb9ad8df93b20",
+    "initialization": "Start at the evaluated, sealed SFT replica. Load its trainable LoRA and reset AdamW and the repeat controller at the RLVR boundary. No supervised updates in this continuation.",
+    "normalizer_sha256": "1fce281ea9e621d6ed6cea7e06c00614dae745f05972200e2abf0bf455fe5256",
+    "objective": "RLOO with all-sampled path masks. Cap ineligible advantages at zero. Exact forward KL to the adapter-disabled NF4 base on the same masked token support.",
+    "packages": {
+      "bitsandbytes": "0.50.2",
+      "peft": "0.20.0",
+      "torch": "2.11.0",
+      "transformers": "5.5.0",
+      "z3-solver": "4.15.4.0"
+    },
+    "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "reward": {
+      "baseline": "RLOO then cap all ineligible advantages at zero",
+      "coverage": "Once per contextual input, normalized novelty split equally among eligible aliases of the highest tier. Reject the entire key if a stress mismatch exists.",
+      "malformed": -1.0,
+      "nontrivial": 2.0,
+      "scopes": [
+        3,
+        4,
+        5
+      ],
+      "stress": [
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          16,
+          4
+        ]
+      ],
+      "trivial": 0.25,
+      "typed": 0.1,
+      "typed_repeat_unit": 1.0,
+      "unrestricted_bonus": 1.0
+    },
+    "screen_sha256": "d75e2c66e12d4c3266d998ef144205c31a4e2fce0d1670eb9f19f6682c7ea4e3",
+    "settings": {
+      "acgn_commit": "f80b6012ba8082c8ec1c8f826276e78a35e8d434",
+      "betas": [
+        0.9,
+        0.95
+      ],
+      "checkpoint_every": 16,
+      "correctness_policy": "verified-z3-tiered",
+      "grad_clip": 1.0,
+      "kl_beta": 0.02,
+      "lr": 1e-06,
+      "max_length": 2048,
+      "max_new_tokens": 96,
+      "optimizer": "AdamW",
+      "pivot_reserve": 144,
+      "rank": 16,
+      "rest": {
+        "arm": "hard-b",
+        "batch": 4,
+        "epochs": 1,
+        "kl_beta": 0.05,
+        "loss": "mean per target token, including EOS",
+        "lr": 5e-07,
+        "order": "provided",
+        "reset_optimizer": true
+      },
+      "samples": 8,
+      "seed": 7493,
+      "steps": 706,
+      "temperature": 0.8,
+      "verifier_pipeline": "canonical-alloy-pipeline-v45-projected-support",
+      "weight_decay": 0.0
+    },
+    "source_sha256": {
+      "rl/equality_explorer/exclusion_decode.py": "577283ea012fb09b2b60e9ac870bf7706e17316629daa604591fe4a5e48bc26b",
+      "rl/equality_explorer/hybrid_neural.py": "b731c07489286fd715a96e1af30215b3a8d64d2abdf850fb0eb277e4c2e29519",
+      "rl/equality_explorer/qlora_train.py": "80e6ad4f07b3a0d583d89b1632184048346beafe61ee1f1ce327268ea54add9e",
+      "rl/equality_explorer/rewrite_normalizer.py": "a4cd1d34b46355de058c32b181577351d40d192858944ab826b434f468eb6aab",
+      "rl/equality_explorer/rewrite_retrieval.py": "12483f9499bbb5f70dfb9ca44c6bf097564df5cdb8103694e67a920f78471d90",
+      "rl/equality_explorer/score_exclusion.py": "65ead3472ea7aa70de16f74e50915b24359be68d2dab96e07332b17b8417c40a",
+      "rl/equality_explorer/transfer_check.py": "417419ccdf8e9a5398ce5a68ccb1c1152b02bc4d274fcd8e43d6367e9ff6fbf2",
+      "rl/equality_explorer/verifier.py": "4662a6489ca5f258d4bd454abd3a8e12b3de5a82f32d2880a36d9b08eb9fb181",
+      "scripts/frontier_meter.py": "30b70cf08556d26b775bd09741ff663ea59f51d41782a06b48524e8c07700aac",
+      "scripts/frontier_model.py": "4f6c2dd54e10563ceef0dba7a2c223f31ca437717b5a0753130243534087867c",
+      "scripts/symmetric_rlvr.py": "10dd5a11541b9d0fdef68e1e12f4f8660fcfda58ff3cbd0a321bc7d8a54fe59c",
+      "scripts/v37_audit_native.py": "eea975a9f977757ba6efc4b3ad5d87ff5ce3e9cacc3720d8014cfff8dc28bcf7",
+      "scripts/v37_cpu.py": "47815bbcc4bf3b01d3f697c79f80b5c90a177ed5f65675d50ce25000ee627a36",
+      "scripts/v37_embargo.py": "39e776390834f72e7ba6d5210d44cf70254a6e88f5687599227681f8971c5e05",
+      "scripts/v37_hard_policy.py": "4a186b5c0c02419f6dd9e4881ffd02ae104b9ed463052e4266fd5eb2772041d0",
+      "scripts/v37_hard_reward.py": "f9acb0ba548f7d3c03e94c1a1fbf1bb3108e675a0e03d7e180a318747497abbd",
+      "scripts/v37_hard_screen.py": "5fcd60501872e3bf874af5a9d76be6196cc5d736fb298abcba9474839c246897",
+      "scripts/v37_hard_train.py": "a260b34f64f5edd67c6d009d7c13e74168ed59acf38040f7220615dacaa01f14",
+      "scripts/v37_law_quality.py": "29b0921aecc3e10337f209aadf469a2dea9906caf1ed70b5c1279b76dc7c29fc",
+      "scripts/v37_model.py": "07fdc59a7070445b8b4eb27e8b9e1263c3bedcb3d9aa9ae89df6409f887b8e7d",
+      "scripts/v37_timeout.py": "4ae10182c51ad47ab72a3d6d78d7558868e1a14f6a4c7c06ae9596f438c63f6f",
+      "scripts/v37_train.py": "7a958717a10e71c355c486ed6c1d29006bf2b1e4afd1c640efed0e03025abca2"
+    },
+    "training_bank_sha256": "f3d88206b989857685340264143b3eb127738ce1b96c135cdd5b8d6dce0836d0",
+    "verifier_build_sha256": "bdfe9c609924c0e0d753323c05fd53cd0aab3d236c271381ba8d34a21922a504"
+  }
+}

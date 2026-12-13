@@ -30,7 +30,7 @@ The original trainer wrote one rolling optimizer checkpoint. Its final tensors m
 
 The replay calls the original trainer on the first 2,732 batches with the original base, LoRA initializer, optimizer, prompts, target token IDs, demonstration order and batch sizes. A hook at the normal checkpoint boundary serializes the adapter and terminates before an RL step. An exact digest mismatch stops the exact path. The separate replica verifier requires every supervised record, the full supervised job count and zero RLVR steps. It checks the adapter against the optimizer checkpoint and publishes the [sealed replica](../evidence/v3.7/sft-only/training/sft-only/). The tensor digest hashes sorted parameter names, shapes, data types and bytes. The safetensors file digest also covers the container. No held-out result selected a replica.
 
-The SFT-only and Hard B contrast measures two fixed adapters. It includes numerical training variation and any effect of 706 subsequent RLVR updates. A causal ablation would require continuing RLVR from the saved replica or an exact recovery of the original parent. Neither was run.
+The SFT-only and Hard B contrast measures two fixed adapters. It includes numerical training variation and any effect of 706 subsequent RLVR updates. A [subsequent study](../evidence/v3.7/sft-rlvr/) continued RLVR directly from the saved replica and reused its sealed searches for a matched comparison. See the [continuation guide](v37-sft-rlvr.md).
 
 ## Two meanings of symbolic coverage
 

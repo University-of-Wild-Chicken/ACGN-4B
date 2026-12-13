@@ -1,0 +1,36 @@
+{
+  "arm": "sft-rlvr",
+  "decision": "Preserve exact typed unsupported semantics on this specific canonical-error fallback. Charge one slot. No SAT determination, correctness, promotion, possibility or replacement draw. No change to the timeout guard.",
+  "deletion_ledger": {
+    "build/v3.7-next/sft-rlvr/seed-7498/sft-rlvr.log": {
+      "bytes": 6921,
+      "sha256": "55049feaf6a57c764edeaa01bcb8fac4db281515eea59fbdd0de41b565a24c29"
+    },
+    "build/v3.7-next/sft-rlvr/seed-7498/sft-rlvr.raw/allocation.json": {
+      "bytes": 60535,
+      "sha256": "02db1310aa30a665f0109f1a6a56b54bebfb918a8a36c16d4032ac47bdc06a4f"
+    },
+    "build/v3.7-next/sft-rlvr/seed-7498/sft-rlvr.raw/draws.partial.gz": {
+      "bytes": 130981,
+      "sha256": "ea7aceed06970854698150861616d18666acb6c006b645b36d848fc6bc84ca54"
+    },
+    "build/v3.7-next/sft-rlvr/seed-7498/sft-rlvr.raw/protocol.json": {
+      "bytes": 5485,
+      "sha256": "e53d58997434745ef562006281dba9f6d702ffedd34ad3b5fdb3da460f684283"
+    }
+  },
+  "design_sha256": "a0ea48f29f1d7852f9d58703d6765d2fca7febc225f86133609410e638c190d4",
+  "error": "RuntimeError: Native verifier failure at 8fe4cb75997aa438935d9336: {'reward': 0.1, 'candidate_ast_sha256': 'aa6546b387a1ec04030543eb4afd34f5d6947a791f815c4d22054a62bc8bd128', 'correctness_reward': 0, 'bitwidth': 3, 'accepted': False, 'canonical_equal': None, 'source_ast_sha256': 'cb3a0f0fd194853310aea009fb824a5879c1e7b20b4704573ec7da4484e9e505', 'typed': True, 'syntax_reward': 0.1, 'rewarder_score': None, 'maxseq': 3, 'scope': 3, 'id': 191, 'detail': 'ErrorType: Analysis cannot be performed since it requires higher-order quantification that could not be skolemized.', 'status': 'SOLVER_ERROR', 'canonical_status': 'CANONICAL_ERROR', 'pinned_candis_error': {'reward': 0.1, 'candidate_ast_sha256': 'aa6546b387a1ec04030543eb4afd34f5d6947a791f815c4d22054a62bc8bd128', 'correctness_reward': 0, 'bitwidth': 3, 'accepted': False, 'canonical_equal': None, 'source_ast_sha256': 'cb3a0f0fd194853310aea009fb824a5879c1e7b20b4704573ec7da4484e9e505', 'typed': True, 'syntax_reward': 0.1, 'rewarder_score': None, 'maxseq': 3, 'scope': 3, 'id': 191, 'detail': 'IllegalStateException: A bound variable occurrence has incompatible declaration type evidence', 'status': 'CANONICAL_ERROR'}}",
+  "failed_prefix": {
+    "neural": 158,
+    "sha256": "483952091808cb55213a21b44959e767a6ee47a1905b586d3ac63ddf0ee4131b",
+    "slots": 602
+  },
+  "original_driver_sha256": "aed5eda5594dff3258282a2c510da1738a46bc851983f9ee8c74c2fcfbcd5b75",
+  "original_protocol_sha256": "e53d58997434745ef562006281dba9f6d702ffedd34ad3b5fdb3da460f684283",
+  "restart": "Discard the incomplete arm after recording its prefix digest. Start the entire preassigned arm from its original seed and require matching generation, endpoints, promotions and masks for the entire saved prefix. All other arms remain intact.",
+  "seed": 7498,
+  "solver_guard_sha256": "4662a6489ca5f258d4bd454abd3a8e12b3de5a82f32d2880a36d9b08eb9fb181",
+  "timeout_guard_sha256": "4ae10182c51ad47ab72a3d6d78d7558868e1a14f6a4c7c06ae9596f438c63f6f",
+  "wrapper_sha256": "6d1aea35684bc59c66e2f8c94733b135aaa19fca4201cf7d1d61a2160b4d74de"
+}

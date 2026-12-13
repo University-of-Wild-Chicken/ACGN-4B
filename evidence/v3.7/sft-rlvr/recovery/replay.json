@@ -1,0 +1,55 @@
+{
+  "draws_sha256": "4825308b6507e10ee695b884bf4a6920ac0531c9b9c13bcabfc100da164f03cb",
+  "unsupported": [
+    {
+      "candidate": "( ( all V169 : S3 | ( ( V169 in S100 ) => ( ( V169 . F100 ) in S100 ) ) ) or ( not (all F100 : F100 | not ((F100) = ((F100) - (F100)))) ) )",
+      "id": "8fe4cb75997aa438935d9336",
+      "input_key": "f026f59d21cda3558a47a6e9c2f7d45a8642cf55affc51ceb3621db36c320666",
+      "ordinal": 58,
+      "residual_slot": 26,
+      "stage": "model",
+      "verification": {
+        "accepted": false,
+        "bitwidth": 3,
+        "candidate_ast_sha256": "aa6546b387a1ec04030543eb4afd34f5d6947a791f815c4d22054a62bc8bd128",
+        "canonical_equal": null,
+        "canonical_status": "CANONICAL_ERROR",
+        "correctness_reward": 0,
+        "detail": "ErrorType: Analysis cannot be performed since it requires higher-order quantification that could not be skolemized.",
+        "fallback_guard_sha256": "6d1aea35684bc59c66e2f8c94733b135aaa19fca4201cf7d1d61a2160b4d74de",
+        "fallback_original_status": "SOLVER_ERROR",
+        "id": 191,
+        "maxseq": 3,
+        "pinned_candis_error": {
+          "accepted": false,
+          "bitwidth": 3,
+          "candidate_ast_sha256": "aa6546b387a1ec04030543eb4afd34f5d6947a791f815c4d22054a62bc8bd128",
+          "canonical_equal": null,
+          "correctness_reward": 0,
+          "detail": "IllegalStateException: A bound variable occurrence has incompatible declaration type evidence",
+          "id": 191,
+          "maxseq": 3,
+          "reward": 0.1,
+          "rewarder_score": null,
+          "scope": 3,
+          "source_ast_sha256": "cb3a0f0fd194853310aea009fb824a5879c1e7b20b4704573ec7da4484e9e505",
+          "status": "CANONICAL_ERROR",
+          "syntax_reward": 0.1,
+          "typed": true
+        },
+        "reward": 0.1,
+        "rewarder_score": null,
+        "scope": 3,
+        "source_ast_sha256": "cb3a0f0fd194853310aea009fb824a5879c1e7b20b4704573ec7da4484e9e505",
+        "status": "HIGHER_ORDER_UNSUPPORTED",
+        "syntax_reward": 0.1,
+        "typed": true
+      }
+    }
+  ],
+  "verified_prefix": {
+    "neural": 158,
+    "sha256": "483952091808cb55213a21b44959e767a6ee47a1905b586d3ac63ddf0ee4131b",
+    "slots": 602
+  }
+}

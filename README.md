@@ -8,6 +8,12 @@ ACGN-4B investigates what still escapes mature e-graph-backed Alloy canonicalize
 
 ---
 
+## Continuing RLVR from the exact SFT parent
+
+After 706 matched updates, strict rewrites beyond expanded symbolic support averaged **293.0** per seed versus **305.3** for the SFT parent. The paired change of **−12.3** had a 95% interval of **[−63.3, +38.0]**. Direct model discoveries fell from 86.0 to 61.7, while mutation descendants rose from 219.3 to 231.3. Strict human coverage fell on every seed. Both policies used 5,192 neural draws per seed on the same 409 inputs.
+
+[Paired results](evidence/v3.7/sft-rlvr/) · [Strict rewrites](evidence/v3.7/sft-rlvr/comparison/strict-escapes.tsv) · [Child checkpoint](evidence/v3.7/sft-rlvr/training/sft-rlvr/adapter/) · [Reproduction](docs/v37-sft-rlvr.md)
+
 ## Two follow-up controls on v3.7
 
 The expanded symbolic generator alone reached **207 of 217 human CPU misses**. The SFT-only replica and Hard B added rewrites on already reached inputs. Across the same three seeds the replica found **887** distinct rewrites outside the expanded generator after strict filtering. Hard B found **541**. Only 19 were shared. The supervised replica used the original recipe with numerically different weights, so the contrast includes training variation.

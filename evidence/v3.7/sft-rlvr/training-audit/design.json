@@ -1,0 +1,38 @@
+{
+  "adapters": {
+    "sft-rlvr": "4f5e47cfd9d8276787df444751855e6e844ed1675fa23bdeac7a12e27131b7af"
+  },
+  "curriculum": {
+    "path": "evidence/v3.7/hard-residual/curriculum.jsonl.gz",
+    "sha256": "bd70408eee380a40ba7b17b54654b0932d7edc2859d2ade689fa63d7bd9d4bf4"
+  },
+  "dependencies": {
+    "fullmenu406_verify.py": "4fdc7f426c3b271844b735d867573c004b4f35668c2ab1ffe2e3ff64780bd37a",
+    "v37_audit_native.py": "eea975a9f977757ba6efc4b3ad5d87ff5ce3e9cacc3720d8014cfff8dc28bcf7",
+    "v37_hard_credit_audit.py": "d8dcf29fdd5f3027f22edc005617a7678e76db9611fccb708d180a711957f4c7",
+    "v37_hard_policy.py": "4a186b5c0c02419f6dd9e4881ffd02ae104b9ed463052e4266fd5eb2772041d0",
+    "v37_hard_reward.py": "f9acb0ba548f7d3c03e94c1a1fbf1bb3108e675a0e03d7e180a318747497abbd",
+    "v37_hard_train.py": "a260b34f64f5edd67c6d009d7c13e74168ed59acf38040f7220615dacaa01f14",
+    "v37_law_quality.py": "29b0921aecc3e10337f209aadf469a2dea9906caf1ed70b5c1279b76dc7c29fc",
+    "v37_next_compare.py": "1030808dedff23ce612b3acd3eadf313b7f8b4709210240ff9c2eaf45ba38738",
+    "v37_timeout.py": "4ae10182c51ad47ab72a3d6d78d7558868e1a14f6a4c7c06ae9596f438c63f6f"
+  },
+  "parent": {
+    "adapter_config_sha256": "1e484ff7f889167da4f7ddd054460641be0a44a8917f305e848f64bc27cf1cc8",
+    "adapter_sha256": "79b8b4005a0602a9c76de464255982272e4fab09fd4b80861710d5ab244b881a",
+    "study_sha256": "d86e8b5b3639793ad315d3ae9c57ed2fec9eaa972ca8580744125fb0673808fc",
+    "tensor_sha256": "12eea0f50b94352e795782e6cca8adcc5b7a11bef4717866558df01605dfcf77",
+    "training_report_sha256": "0aa22aa0973a9f7294bdc378715f9cf69bdc6d0f373e31351e8e718695a9a25f",
+    "training_sha256": "71e87d16169a1f82e4a745e9a0c8ee329a23ce71eb40ab2c6c0e934e26b74a1d"
+  },
+  "reference_ledger": "70be2201491905fd61fa074ed23c3e4c94d3ddd605b7fc2ded8814e4de5bef9a",
+  "reference_manifest": "13e247d7f2d862cdf4c39c6bcad20f54afc8acdfd9a1dc890982ec747c4a1e8b",
+  "scope": "706 RLVR groups only. Compare prompts and sampler seeds with Hard B, replay masks, alias shares and the RLOO floor. Check all credited spellings with fresh v3.7 workers at scopes 3\u20135, cardinality 8/3, 8/4, 16/4 and the original Z3 tiers.",
+  "source": "e49c557364f652b15e1ba6892afad0168a8c40b2ef283f7755bf4657579642df",
+  "stop_ids": [
+    248044,
+    248046
+  ],
+  "training_design": "a0ea48f29f1d7852f9d58703d6765d2fca7febc225f86133609410e638c190d4",
+  "training_sha256": "f47983f06db0d2a3cb7ae4be888bf2209699943a6448ed6dd5976823965ab0d0"
+}

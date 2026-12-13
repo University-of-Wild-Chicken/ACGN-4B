@@ -1,0 +1,13 @@
+{
+  "sft-rlvr": {
+    "credited_keys": 240,
+    "draws": 5648,
+    "failed_stress": 12,
+    "groups_with_credit": 204,
+    "nontrivial_keys": 208,
+    "positive_advantages": 272,
+    "positive_rejected_after_cap": 0,
+    "positive_rejected_before_cap": 2298,
+    "stress_tested": 35
+  }
+}

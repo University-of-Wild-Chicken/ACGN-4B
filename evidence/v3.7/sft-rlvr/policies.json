@@ -1,0 +1,20 @@
+{
+  "acgn_commit": "f80b6012ba8082c8ec1c8f826276e78a35e8d434",
+  "base_receipt_sha256": "dec07a514468e6ba55cbef7a4ca9de89cc05d54ed0c6c417b3dae374184c6f56",
+  "design_sha256": "a0ea48f29f1d7852f9d58703d6765d2fca7febc225f86133609410e638c190d4",
+  "driver_sha256": "aed5eda5594dff3258282a2c510da1738a46bc851983f9ee8c74c2fcfbcd5b75",
+  "embargo_sha256": "d5fd79641da9ab4c5111a17ac11c685ec436fccf56a429ae107cb9ad8df93b20",
+  "policies": {
+    "sft-rlvr": {
+      "adapter": "evidence/v3.7/sft-rlvr/training/sft-rlvr/adapter",
+      "adapter_algorithm": "RLOO",
+      "adapter_config_sha256": "1e484ff7f889167da4f7ddd054460641be0a44a8917f305e848f64bc27cf1cc8",
+      "adapter_sha256": "4f5e47cfd9d8276787df444751855e6e844ed1675fa23bdeac7a12e27131b7af",
+      "adapter_training_groups": 706,
+      "adapter_updates": 706,
+      "correctness_policy": "verified-z3-tiered",
+      "training_baseline": "v3.7",
+      "training_report_sha256": "427b0500f5c7093f57aa759641e01e127737e9f506929d22f0c6549d9111293d"
+    }
+  }
+}
