@@ -8,6 +8,12 @@ ACGN-4B investigates what still escapes mature e-graph-backed Alloy canonicalize
 
 ---
 
+## Alternating SFT and RLVR on a shared frontier
+
+At 5,192 neural draws per seed, the 50/50 mix averaged **324.0 strict rewrites** beyond expanded symbolic support. SFT alone averaged 305.3 and its RLVR child averaged 293.0. The mix led on each of three seeds, although both paired intervals for the gains include zero. **SFT covered the most human predicates** at the strict threshold, averaging 83.0 of 217 versus 76.3 for the mix and 67.3 for RLVR.
+
+[Results and costs](evidence/v3.7/sft-mix/) · [Per-rewrite table](evidence/v3.7/sft-mix/comparison/strict-escapes.tsv) · [Reproduction](docs/v37-mix.md)
+
 ## Continuing RLVR from the exact SFT parent
 
 After 706 matched updates, strict rewrites beyond expanded symbolic support averaged **293.0** per seed versus **305.3** for the SFT parent. The paired change of **−12.3** had a 95% interval of **[−63.3, +38.0]**. Direct model discoveries fell from 86.0 to 61.7, while mutation descendants rose from 219.3 to 231.3. Strict human coverage fell on every seed. Both policies used 5,192 neural draws per seed on the same 409 inputs.

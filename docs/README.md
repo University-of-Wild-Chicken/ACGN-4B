@@ -4,6 +4,8 @@ This directory contains all technical guides for understanding, auditing, and re
 
 ## Choose Your Path
 
+* **What happens when both policies share one frontier?** See the [50/50 comparison](../evidence/v3.7/sft-mix/), [search lineage](../evidence/v3.7/sft-mix/lineage.json) and [reproduction guide](v37-mix.md).
+
 * **Does RLVR change strict novelty from the same supervised checkpoint?** See the [matched continuation](../evidence/v3.7/sft-rlvr/), [per-rewrite evidence](../evidence/v3.7/sft-rlvr/comparison/strict-escapes.tsv) and [reproduction guide](v37-sft-rlvr.md).
 
 * **Which rewrites go beyond the expanded symbolic generator?** See the [SFT-only and symbolic controls](../evidence/v3.7/followup-controls/), [per-rewrite comparison](../evidence/v3.7/followup-controls/strict-escapes.tsv) and [replication guide](v37-followup.md).

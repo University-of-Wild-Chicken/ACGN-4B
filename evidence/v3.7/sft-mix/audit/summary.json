@@ -1,0 +1,946 @@
+{
+  "adapters": {
+    "sft-mix": "ce368315ea2f81149bc58b6aa8b66c4248be01d4bcf8afe54748b32645b49382",
+    "sft-only": "79b8b4005a0602a9c76de464255982272e4fab09fd4b80861710d5ab244b881a",
+    "sft-rlvr": "4f5e47cfd9d8276787df444751855e6e844ed1675fa23bdeac7a12e27131b7af"
+  },
+  "additional_vetoes": [],
+  "audit_scripts": {
+    "fullmenu406_verify.py": "4fdc7f426c3b271844b735d867573c004b4f35668c2ab1ffe2e3ff64780bd37a",
+    "v37_audit_native.py": "eea975a9f977757ba6efc4b3ad5d87ff5ce3e9cacc3720d8014cfff8dc28bcf7",
+    "v37_child_audit.py": "b631af06f7f4636f9aaef96f9712c76cba19dfdadfa8be70a785ad2deb67729c",
+    "v37_control_novelty.py": "750dfec0246e93deac807bd912d1944a0cf0fbc43aca4cfe80c597e444f8f2bb",
+    "v37_law_quality.py": "29b0921aecc3e10337f209aadf469a2dea9906caf1ed70b5c1279b76dc7c29fc",
+    "v37_mix_audit.py": "565104aa96a6c00b569a6d40d168ed4bcdf7900e4d8939c1becc25864945b015",
+    "v37_mix_search.py": "12f6f3b0bb9ac0c14d1a85cef1f83fc71d3bf26faa67986ed6a497658a308b3a",
+    "v37_next_compare.py": "1030808dedff23ce612b3acd3eadf313b7f8b4709210240ff9c2eaf45ba38738",
+    "v37_next_search.py": "aed5eda5594dff3258282a2c510da1738a46bc851983f9ee8c74c2fcfbcd5b75",
+    "v37_search_audit.py": "e10051d7885e48829ac9e2f646c7c977badcb5a65822415c00adba839d05886b"
+  },
+  "borderline": [],
+  "child_design_sha256": "a0ea48f29f1d7852f9d58703d6765d2fca7febc225f86133609410e638c190d4",
+  "design_sha256": "1f653c4e2cf33edc29e0b5b6e5be15ba11d3ee2ffb22510c54df0030b09c56e2",
+  "estimates": {
+    "sft-mix": {
+      "clean": {
+        "interval95": [
+          630.3333333333333,
+          817.0
+        ],
+        "mean": 720.3333333333334,
+        "parents": 232,
+        "per_seed": [
+          701.0,
+          712.0,
+          748.0
+        ]
+      },
+      "cuda_stream_s": {
+        "interval95": [
+          2231.8383619809847,
+          2425.4137004211925
+        ],
+        "mean": 2328.6535145255725,
+        "parents": 232,
+        "per_seed": [
+          2452.439371932984,
+          2329.640208331583,
+          2203.8809633121505
+        ]
+      },
+      "direct": {
+        "interval95": [
+          299.6666666666668,
+          361.66666666666646
+        ],
+        "mean": 330.3333333333333,
+        "parents": 232,
+        "per_seed": [
+          320.0,
+          340.0,
+          331.0
+        ]
+      },
+      "human_direct": {
+        "interval95": [
+          198.99999999999991,
+          238.6666666666667
+        ],
+        "mean": 218.66666666666666,
+        "parents": 217,
+        "per_seed": [
+          218.0,
+          218.0,
+          220.0
+        ]
+      },
+      "human_hits": {
+        "interval95": [
+          123.66666666666666,
+          143.33333333333334
+        ],
+        "mean": 133.66666666666666,
+        "parents": 217,
+        "per_seed": [
+          137.0,
+          131.0,
+          133.0
+        ]
+      },
+      "pairs": {
+        "interval95": [
+          863.3333333333335,
+          1091.0
+        ],
+        "mean": 975.6666666666666,
+        "parents": 232,
+        "per_seed": [
+          974.0,
+          951.0,
+          1002.0
+        ]
+      },
+      "sat_calls": {
+        "interval95": [
+          53708.53333333334,
+          64738.04166666664
+        ],
+        "mean": 59120.666666666664,
+        "parents": 232,
+        "per_seed": [
+          58347.0,
+          57325.0,
+          61690.0
+        ]
+      },
+      "wall_s": {
+        "interval95": [
+          2497.4067271999747,
+          2710.2671393192995
+        ],
+        "mean": 2603.466009832998,
+        "parents": 232,
+        "per_seed": [
+          2713.2519281320015,
+          2593.7132069240038,
+          2503.432894442989
+        ]
+      }
+    },
+    "sft-mix minus sft-only": {
+      "clean": {
+        "interval95": [
+          -96.0,
+          12.333333333333329
+        ],
+        "mean": -41.0,
+        "parents": 232,
+        "per_seed": [
+          -12.0,
+          -61.0,
+          -50.0
+        ]
+      },
+      "cuda_stream_s": {
+        "interval95": [
+          -314.86128594635306,
+          -276.2783336379533
+        ],
+        "mean": -295.34039408445454,
+        "parents": 232,
+        "per_seed": [
+          -409.6772315826416,
+          -254.9171575131448,
+          -221.42679315757724
+        ]
+      },
+      "direct": {
+        "interval95": [
+          -39.66666666666667,
+          6.000000000000003
+        ],
+        "mean": -16.666666666666668,
+        "parents": 232,
+        "per_seed": [
+          -11.0,
+          7.0,
+          -46.0
+        ]
+      },
+      "human_direct": {
+        "interval95": [
+          -27.999999999999996,
+          10.66666666666667
+        ],
+        "mean": -8.333333333333334,
+        "parents": 217,
+        "per_seed": [
+          2,
+          7,
+          -34
+        ]
+      },
+      "human_hits": {
+        "interval95": [
+          -20.0,
+          -3.3333333333333313
+        ],
+        "mean": -11.666666666666666,
+        "parents": 217,
+        "per_seed": [
+          -10,
+          -10,
+          -15
+        ]
+      },
+      "pairs": {
+        "interval95": [
+          4.991666666666662,
+          149.3333333333333
+        ],
+        "mean": 76.0,
+        "parents": 232,
+        "per_seed": [
+          113.0,
+          38.0,
+          77.0
+        ]
+      },
+      "sat_calls": {
+        "interval95": [
+          1525.6083333333331,
+          8039.674999999992
+        ],
+        "mean": 4757.333333333333,
+        "parents": 232,
+        "per_seed": [
+          5692.0,
+          3211.0,
+          5369.0
+        ]
+      },
+      "wall_s": {
+        "interval95": [
+          -339.5448718871696,
+          -277.06384483877036
+        ],
+        "mean": -307.676252589338,
+        "parents": 232,
+        "per_seed": [
+          -462.0737982430006,
+          -270.20239198899066,
+          -190.7525675360228
+        ]
+      }
+    },
+    "sft-mix minus sft-rlvr": {
+      "clean": {
+        "interval95": [
+          77.66666666666666,
+          199.6666666666667
+        ],
+        "mean": 138.33333333333334,
+        "parents": 232,
+        "per_seed": [
+          120.0,
+          167.0,
+          128.0
+        ]
+      },
+      "cuda_stream_s": {
+        "interval95": [
+          -110.11331541151812,
+          -70.19340129216964
+        ],
+        "mean": -90.11721596352378,
+        "parents": 232,
+        "per_seed": [
+          -315.72183229065297,
+          16.58433577298823,
+          28.785848627093376
+        ]
+      },
+      "direct": {
+        "interval95": [
+          26.00000000000001,
+          73.66666666666663
+        ],
+        "mean": 49.666666666666664,
+        "parents": 232,
+        "per_seed": [
+          26.0,
+          65.0,
+          58.0
+        ]
+      },
+      "human_direct": {
+        "interval95": [
+          12.66666666666667,
+          50.3333333333333
+        ],
+        "mean": 31.333333333333332,
+        "parents": 217,
+        "per_seed": [
+          18,
+          35,
+          41
+        ]
+      },
+      "human_hits": {
+        "interval95": [
+          10.333333333333332,
+          27.666666666666657
+        ],
+        "mean": 19.0,
+        "parents": 217,
+        "per_seed": [
+          20,
+          25,
+          12
+        ]
+      },
+      "pairs": {
+        "interval95": [
+          -33.66666666666667,
+          119.3333333333333
+        ],
+        "mean": 42.666666666666664,
+        "parents": 232,
+        "per_seed": [
+          17.0,
+          54.0,
+          57.0
+        ]
+      },
+      "sat_calls": {
+        "interval95": [
+          -2342.7083333333326,
+          3961.791666666666
+        ],
+        "mean": 808.0,
+        "parents": 232,
+        "per_seed": [
+          -1369.0,
+          956.0,
+          2837.0
+        ]
+      },
+      "wall_s": {
+        "interval95": [
+          -130.7113824185484,
+          -83.61933141407789
+        ],
+        "mean": -107.0811418443434,
+        "parents": 232,
+        "per_seed": [
+          -357.2435933729868,
+          10.315563899988707,
+          25.684603939967865
+        ]
+      }
+    },
+    "sft-only": {
+      "clean": {
+        "interval95": [
+          665.6583333333333,
+          861.9999999999999
+        ],
+        "mean": 761.3333333333334,
+        "parents": 232,
+        "per_seed": [
+          713.0,
+          773.0,
+          798.0
+        ]
+      },
+      "cuda_stream_s": {
+        "interval95": [
+          2515.708750276988,
+          2732.0931425485933
+        ],
+        "mean": 2623.993908610026,
+        "parents": 232,
+        "per_seed": [
+          2862.116603515623,
+          2584.557365844727,
+          2425.3077564697282
+        ]
+      },
+      "direct": {
+        "interval95": [
+          313.3333333333334,
+          381.66666666666663
+        ],
+        "mean": 347.0,
+        "parents": 232,
+        "per_seed": [
+          331.0,
+          333.0,
+          377.0
+        ]
+      },
+      "human_direct": {
+        "interval95": [
+          205.66666666666674,
+          248.66666666666663
+        ],
+        "mean": 227.0,
+        "parents": 217,
+        "per_seed": [
+          216.0,
+          211.0,
+          254.0
+        ]
+      },
+      "human_hits": {
+        "interval95": [
+          135.0,
+          155.33333333333337
+        ],
+        "mean": 145.33333333333334,
+        "parents": 217,
+        "per_seed": [
+          147.0,
+          141.0,
+          148.0
+        ]
+      },
+      "pairs": {
+        "interval95": [
+          792.3249999999999,
+          1016.0000000000001
+        ],
+        "mean": 899.6666666666666,
+        "parents": 232,
+        "per_seed": [
+          861.0,
+          913.0,
+          925.0
+        ]
+      },
+      "sat_calls": {
+        "interval95": [
+          49118.600000000006,
+          59784.033333333326
+        ],
+        "mean": 54363.333333333336,
+        "parents": 232,
+        "per_seed": [
+          52655.0,
+          54114.0,
+          56321.0
+        ]
+      },
+      "wall_s": {
+        "interval95": [
+          2789.8409220936237,
+          3033.129139076753
+        ],
+        "mean": 2911.1422624223374,
+        "parents": 232,
+        "per_seed": [
+          3175.3257263750015,
+          2863.9155989129954,
+          2694.1854619790147
+        ]
+      }
+    },
+    "sft-rlvr": {
+      "clean": {
+        "interval95": [
+          496.66666666666674,
+          674.3333333333333
+        ],
+        "mean": 582.0,
+        "parents": 232,
+        "per_seed": [
+          581.0,
+          545.0,
+          620.0
+        ]
+      },
+      "cuda_stream_s": {
+        "interval95": [
+          2314.8370424493974,
+          2523.224596747299
+        ],
+        "mean": 2418.770730489097,
+        "parents": 232,
+        "per_seed": [
+          2768.161204223638,
+          2313.0558725585947,
+          2175.095114685057
+        ]
+      },
+      "direct": {
+        "interval95": [
+          249.66666666666663,
+          312.66666666666663
+        ],
+        "mean": 280.6666666666667,
+        "parents": 232,
+        "per_seed": [
+          294.0,
+          275.0,
+          273.0
+        ]
+      },
+      "human_direct": {
+        "interval95": [
+          166.66666666666666,
+          208.34166666666664
+        ],
+        "mean": 187.33333333333334,
+        "parents": 217,
+        "per_seed": [
+          200.0,
+          183.0,
+          179.0
+        ]
+      },
+      "human_hits": {
+        "interval95": [
+          104.66666666666669,
+          124.66666666666667
+        ],
+        "mean": 114.66666666666667,
+        "parents": 217,
+        "per_seed": [
+          117.0,
+          106.0,
+          121.0
+        ]
+      },
+      "pairs": {
+        "interval95": [
+          816.0000000000003,
+          1051.3333333333335
+        ],
+        "mean": 933.0,
+        "parents": 232,
+        "per_seed": [
+          957.0,
+          897.0,
+          945.0
+        ]
+      },
+      "sat_calls": {
+        "interval95": [
+          52930.64166666665,
+          63779.70833333335
+        ],
+        "mean": 58312.666666666664,
+        "parents": 232,
+        "per_seed": [
+          59716.0,
+          56369.0,
+          58853.0
+        ]
+      },
+      "wall_s": {
+        "interval95": [
+          2597.600958452884,
+          2825.307379496228
+        ],
+        "mean": 2710.547151677341,
+        "parents": 232,
+        "per_seed": [
+          3070.495521504987,
+          2583.397643024015,
+          2477.74829050302
+        ]
+      }
+    }
+  },
+  "incidents": 0,
+  "model_policy": "Current neural proposal, or nearest neural ancestor for a mutation. Null if none.",
+  "new_solo_vetoes": [],
+  "parent": {
+    "adapter_config_sha256": "1e484ff7f889167da4f7ddd054460641be0a44a8917f305e848f64bc27cf1cc8",
+    "adapter_sha256": "79b8b4005a0602a9c76de464255982272e4fab09fd4b80861710d5ab244b881a",
+    "study_sha256": "d86e8b5b3639793ad315d3ae9c57ed2fec9eaa972ca8580744125fb0673808fc",
+    "tensor_sha256": "12eea0f50b94352e795782e6cca8adcc5b7a11bef4717866558df01605dfcf77",
+    "training_report_sha256": "0aa22aa0973a9f7294bdc378715f9cf69bdc6d0f373e31351e8e718695a9a25f",
+    "training_sha256": "71e87d16169a1f82e4a745e9a0c8ee329a23ce71eb40ab2c6c0e934e26b74a1d"
+  },
+  "parent_design_sha256": "1f1fab5d520cef453a5246bf05b56c29835b282fc31d9ffd0efd6fd1df50de10",
+  "routes": {
+    "7497/sft-mix": {
+      "batches": 675,
+      "conditioned": {
+        "mutation to sft-only": 469,
+        "mutation to sft-rlvr": 469,
+        "sft-only to sft-only": 114,
+        "sft-only to sft-rlvr": 193,
+        "sft-rlvr to sft-only": 151,
+        "sft-rlvr to sft-rlvr": 79
+      },
+      "draws_sha256": "341d602c59f77fe2f605e868aed8dfe0e690ee33baa69924d5076f535d80efdf",
+      "human_neural": {
+        "sft-only": 1378,
+        "sft-rlvr": 1379
+      },
+      "inputs": 409,
+      "neural": {
+        "sft-only": 2596,
+        "sft-rlvr": 2596
+      },
+      "unsupported": [],
+      "with_cross_masks": {
+        "sft-only": 2395,
+        "sft-rlvr": 2388
+      }
+    },
+    "7498/sft-mix": {
+      "batches": 675,
+      "conditioned": {
+        "mutation to sft-only": 437,
+        "mutation to sft-rlvr": 420,
+        "sft-only to sft-only": 138,
+        "sft-only to sft-rlvr": 244,
+        "sft-rlvr to sft-only": 144,
+        "sft-rlvr to sft-rlvr": 74
+      },
+      "draws_sha256": "9ee4dede9f1a14e00a91eddbbb25abdc89941a5cd5b7c6490c0e686e6cca6b45",
+      "human_neural": {
+        "sft-only": 1379,
+        "sft-rlvr": 1378
+      },
+      "inputs": 409,
+      "neural": {
+        "sft-only": 2596,
+        "sft-rlvr": 2596
+      },
+      "unsupported": [
+        [
+          "f026f59d21cda3558a47a6e9c2f7d45a8642cf55affc51ceb3621db36c320666",
+          58
+        ]
+      ],
+      "with_cross_masks": {
+        "sft-only": 2388,
+        "sft-rlvr": 2395
+      }
+    },
+    "7499/sft-mix": {
+      "batches": 675,
+      "conditioned": {
+        "mutation to sft-only": 476,
+        "mutation to sft-rlvr": 479,
+        "sft-only to sft-only": 138,
+        "sft-only to sft-rlvr": 222,
+        "sft-rlvr to sft-only": 138,
+        "sft-rlvr to sft-rlvr": 72
+      },
+      "draws_sha256": "2ef80a1801fb4e1391e91a1441f659196479e03129135fb702445bee69eb353d",
+      "human_neural": {
+        "sft-only": 1378,
+        "sft-rlvr": 1379
+      },
+      "inputs": 409,
+      "neural": {
+        "sft-only": 2596,
+        "sft-rlvr": 2596
+      },
+      "unsupported": [],
+      "with_cross_masks": {
+        "sft-only": 2395,
+        "sft-rlvr": 2388
+      }
+    }
+  },
+  "run_sha256": {
+    "7497/sft-mix": "f414f5998b988b43d67366e0c1d4978aaf76435a0c2fa2fb5a391ae5b5acbafa",
+    "7497/sft-only": "fd75ef545dcfa0aa9f6f119627308bc52882c32b2b2f864f608beb03a9317d7b",
+    "7497/sft-rlvr": "38c6d84dc9fc46f5f9e74d31ce85f4c501addde95ca52d6e4ee50b21d04d6387",
+    "7498/sft-mix": "e9df1ffeca3d116d98bec03c9c8813f9f1e453f6b3b34a91326cebcedb8a969c",
+    "7498/sft-only": "a0b9431a16ecfacba9cac398524f44bf4d1a0732da0683bb09ee37f79e5a8db7",
+    "7498/sft-rlvr": "1bda304b6d19d3cddbbf03394c595c6d36480354011a0b7170c95923f51b3c66",
+    "7499/sft-mix": "effd70b12e076a6ed1ebe940b38480b3078bb4bf48dad8817ca2f26106764080",
+    "7499/sft-only": "35f2f124ee43597ac501862e1915f4c2eeb31c61b8486c64a2facc7526b453fe",
+    "7499/sft-rlvr": "6b23238c0a7d02ae77cf0ffd155f1406543cf8fc643901c8e399321dc1c50927"
+  },
+  "runs": {
+    "7497/sft-mix": {
+      "clean": 701,
+      "clean_direct": 269,
+      "clean_edit_templates": 586,
+      "clean_human_hits": 126,
+      "cuda_stream_s": 2452.439371932984,
+      "direct": 320,
+      "human_direct": 218,
+      "human_hits": 137,
+      "pairs": 974,
+      "sat_calls": 58347.0,
+      "typed": 3366,
+      "typed_rate": 0.6483050847457628,
+      "typed_repeat_rate": 0.4209744503862151,
+      "typed_repeats": 1417,
+      "wall_s": 2713.2519281319983
+    },
+    "7497/sft-only": {
+      "clean": 713,
+      "clean_direct": 304,
+      "clean_edit_templates": 571,
+      "clean_human_hits": 146,
+      "cuda_stream_s": 2862.1166035156257,
+      "direct": 331,
+      "human_direct": 216,
+      "human_hits": 147,
+      "pairs": 861,
+      "sat_calls": 52655.0,
+      "typed": 2406,
+      "typed_rate": 0.46340523882896767,
+      "typed_repeat_rate": 0.29010806317539484,
+      "typed_repeats": 698,
+      "wall_s": 3175.3257263749983
+    },
+    "7497/sft-rlvr": {
+      "clean": 581,
+      "clean_direct": 200,
+      "clean_edit_templates": 487,
+      "clean_human_hits": 99,
+      "cuda_stream_s": 2768.161204223637,
+      "direct": 294,
+      "human_direct": 200,
+      "human_hits": 117,
+      "pairs": 957,
+      "sat_calls": 59716.0,
+      "typed": 4335,
+      "typed_rate": 0.8349383667180277,
+      "typed_repeat_rate": 0.4975778546712803,
+      "typed_repeats": 2157,
+      "wall_s": 3070.495521504985
+    },
+    "7498/sft-mix": {
+      "clean": 712,
+      "clean_direct": 279,
+      "clean_edit_templates": 597,
+      "clean_human_hits": 122,
+      "cuda_stream_s": 2329.640208331582,
+      "direct": 340,
+      "human_direct": 218,
+      "human_hits": 131,
+      "pairs": 951,
+      "sat_calls": 57325.0,
+      "typed": 3367,
+      "typed_rate": 0.648497688751926,
+      "typed_repeat_rate": 0.4039204039204039,
+      "typed_repeats": 1360,
+      "wall_s": 2593.7132069240033
+    },
+    "7498/sft-only": {
+      "clean": 773,
+      "clean_direct": 305,
+      "clean_edit_templates": 646,
+      "clean_human_hits": 138,
+      "cuda_stream_s": 2584.557365844727,
+      "direct": 333,
+      "human_direct": 211,
+      "human_hits": 141,
+      "pairs": 913,
+      "sat_calls": 54114.0,
+      "typed": 2439,
+      "typed_rate": 0.4697611710323575,
+      "typed_repeat_rate": 0.28044280442804426,
+      "typed_repeats": 684,
+      "wall_s": 2863.915598912994
+    },
+    "7498/sft-rlvr": {
+      "clean": 545,
+      "clean_direct": 197,
+      "clean_edit_templates": 463,
+      "clean_human_hits": 89,
+      "cuda_stream_s": 2313.055872558594,
+      "direct": 275,
+      "human_direct": 183,
+      "human_hits": 106,
+      "pairs": 897,
+      "sat_calls": 56369.0,
+      "typed": 4327,
+      "typed_rate": 0.8333975346687211,
+      "typed_repeat_rate": 0.4846313843309452,
+      "typed_repeats": 2097,
+      "wall_s": 2583.3976430240145
+    },
+    "7499/sft-mix": {
+      "clean": 748,
+      "clean_direct": 277,
+      "clean_edit_templates": 639,
+      "clean_human_hits": 123,
+      "cuda_stream_s": 2203.88096331215,
+      "direct": 331,
+      "human_direct": 220,
+      "human_hits": 133,
+      "pairs": 1002,
+      "sat_calls": 61690.0,
+      "typed": 3424,
+      "typed_rate": 0.6594761171032357,
+      "typed_repeat_rate": 0.4068341121495327,
+      "typed_repeats": 1393,
+      "wall_s": 2503.432894442987
+    },
+    "7499/sft-only": {
+      "clean": 798,
+      "clean_direct": 358,
+      "clean_edit_templates": 641,
+      "clean_human_hits": 147,
+      "cuda_stream_s": 2425.307756469727,
+      "direct": 377,
+      "human_direct": 254,
+      "human_hits": 148,
+      "pairs": 925,
+      "sat_calls": 56321.0,
+      "typed": 2484,
+      "typed_rate": 0.47842835130970723,
+      "typed_repeat_rate": 0.2822061191626409,
+      "typed_repeats": 701,
+      "wall_s": 2694.18546197901
+    },
+    "7499/sft-rlvr": {
+      "clean": 620,
+      "clean_direct": 193,
+      "clean_edit_templates": 542,
+      "clean_human_hits": 95,
+      "cuda_stream_s": 2175.0951146850566,
+      "direct": 273,
+      "human_direct": 179,
+      "human_hits": 121,
+      "pairs": 945,
+      "sat_calls": 58853.0,
+      "typed": 4292,
+      "typed_rate": 0.8266563944530047,
+      "typed_repeat_rate": 0.49976700838769805,
+      "typed_repeats": 2145,
+      "wall_s": 2477.7482905030192
+    }
+  },
+  "sources": {
+    "diagnostic-feedback": "b8aac064604d9943709aa0bfc038172ee49bcc80361eb0ac9eb09993433f2435",
+    "expanded-control": "ae0f63ee8668e01faf1cf020fed56c88a3cd5a70f90b57feb0724c454e1913a4",
+    "hard-residual": "13e247d7f2d862cdf4c39c6bcad20f54afc8acdfd9a1dc890982ec747c4a1e8b",
+    "next-native-audit": "71db3f288eca0c0b43c30a765c48db0e2a1dc174c46a581c7c11cb7f74913f1e",
+    "sft-only": "d86e8b5b3639793ad315d3ae9c57ed2fec9eaa972ca8580744125fb0673808fc",
+    "sft-rlvr": "5678ae932d61ca2d51c32efb6b3e25f43f965c372cb1f51763b9cbabb3a2a3f1",
+    "untuned-residual": "aea63b4cc32490e3899d5d5df94691668499ac22bd27e9f224935c6999de25c3"
+  },
+  "training_stamp": {
+    "accounting": "One optimizer step per group, including zero gradients reported separately. CUDA events bound model load, grouped generation and gradient replay separately.",
+    "base_receipt_sha256": "dec07a514468e6ba55cbef7a4ca9de89cc05d54ed0c6c417b3dae374184c6f56",
+    "cuda_runtime": "13.0",
+    "curriculum": {
+      "path": "evidence/v3.7/hard-residual/curriculum.jsonl.gz",
+      "sha256": "bd70408eee380a40ba7b17b54654b0932d7edc2859d2ade689fa63d7bd9d4bf4"
+    },
+    "demonstrations": {
+      "path": "evidence/v3.7/hard-experts/demonstrations.jsonl.gz",
+      "sha256": "e3859ccf7cca67df2c554a277b0732153545ceeec21f2564387f142771e65418"
+    },
+    "embargo_sha256": "d5fd79641da9ab4c5111a17ac11c685ec436fccf56a429ae107cb9ad8df93b20",
+    "initialization": "Start at the evaluated, sealed SFT replica. Load its trainable LoRA and reset AdamW and the repeat controller at the RLVR boundary. No supervised updates in this continuation.",
+    "normalizer_sha256": "1fce281ea9e621d6ed6cea7e06c00614dae745f05972200e2abf0bf455fe5256",
+    "objective": "RLOO with all-sampled path masks. Cap ineligible advantages at zero. Exact forward KL to the adapter-disabled NF4 base on the same masked token support.",
+    "packages": {
+      "bitsandbytes": "0.50.2",
+      "peft": "0.20.0",
+      "torch": "2.11.0",
+      "transformers": "5.5.0",
+      "z3-solver": "4.15.4.0"
+    },
+    "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "reward": {
+      "baseline": "RLOO then cap all ineligible advantages at zero",
+      "coverage": "Once per contextual input, normalized novelty split equally among eligible aliases of the highest tier. Reject the entire key if a stress mismatch exists.",
+      "malformed": -1.0,
+      "nontrivial": 2.0,
+      "scopes": [
+        3,
+        4,
+        5
+      ],
+      "stress": [
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          16,
+          4
+        ]
+      ],
+      "trivial": 0.25,
+      "typed": 0.1,
+      "typed_repeat_unit": 1.0,
+      "unrestricted_bonus": 1.0
+    },
+    "screen_sha256": "d75e2c66e12d4c3266d998ef144205c31a4e2fce0d1670eb9f19f6682c7ea4e3",
+    "settings": {
+      "acgn_commit": "f80b6012ba8082c8ec1c8f826276e78a35e8d434",
+      "betas": [
+        0.9,
+        0.95
+      ],
+      "checkpoint_every": 16,
+      "correctness_policy": "verified-z3-tiered",
+      "grad_clip": 1.0,
+      "kl_beta": 0.02,
+      "lr": 1e-06,
+      "max_length": 2048,
+      "max_new_tokens": 96,
+      "optimizer": "AdamW",
+      "pivot_reserve": 144,
+      "rank": 16,
+      "rest": {
+        "arm": "hard-b",
+        "batch": 4,
+        "epochs": 1,
+        "kl_beta": 0.05,
+        "loss": "mean per target token, including EOS",
+        "lr": 5e-07,
+        "order": "provided",
+        "reset_optimizer": true
+      },
+      "samples": 8,
+      "seed": 7493,
+      "steps": 706,
+      "temperature": 0.8,
+      "verifier_pipeline": "canonical-alloy-pipeline-v45-projected-support",
+      "weight_decay": 0.0
+    },
+    "source_sha256": {
+      "rl/equality_explorer/exclusion_decode.py": "577283ea012fb09b2b60e9ac870bf7706e17316629daa604591fe4a5e48bc26b",
+      "rl/equality_explorer/hybrid_neural.py": "b731c07489286fd715a96e1af30215b3a8d64d2abdf850fb0eb277e4c2e29519",
+      "rl/equality_explorer/qlora_train.py": "80e6ad4f07b3a0d583d89b1632184048346beafe61ee1f1ce327268ea54add9e",
+      "rl/equality_explorer/rewrite_normalizer.py": "a4cd1d34b46355de058c32b181577351d40d192858944ab826b434f468eb6aab",
+      "rl/equality_explorer/rewrite_retrieval.py": "12483f9499bbb5f70dfb9ca44c6bf097564df5cdb8103694e67a920f78471d90",
+      "rl/equality_explorer/score_exclusion.py": "65ead3472ea7aa70de16f74e50915b24359be68d2dab96e07332b17b8417c40a",
+      "rl/equality_explorer/transfer_check.py": "417419ccdf8e9a5398ce5a68ccb1c1152b02bc4d274fcd8e43d6367e9ff6fbf2",
+      "rl/equality_explorer/verifier.py": "4662a6489ca5f258d4bd454abd3a8e12b3de5a82f32d2880a36d9b08eb9fb181",
+      "scripts/frontier_meter.py": "30b70cf08556d26b775bd09741ff663ea59f51d41782a06b48524e8c07700aac",
+      "scripts/frontier_model.py": "4f6c2dd54e10563ceef0dba7a2c223f31ca437717b5a0753130243534087867c",
+      "scripts/symmetric_rlvr.py": "10dd5a11541b9d0fdef68e1e12f4f8660fcfda58ff3cbd0a321bc7d8a54fe59c",
+      "scripts/v37_audit_native.py": "eea975a9f977757ba6efc4b3ad5d87ff5ce3e9cacc3720d8014cfff8dc28bcf7",
+      "scripts/v37_cpu.py": "47815bbcc4bf3b01d3f697c79f80b5c90a177ed5f65675d50ce25000ee627a36",
+      "scripts/v37_embargo.py": "39e776390834f72e7ba6d5210d44cf70254a6e88f5687599227681f8971c5e05",
+      "scripts/v37_hard_policy.py": "4a186b5c0c02419f6dd9e4881ffd02ae104b9ed463052e4266fd5eb2772041d0",
+      "scripts/v37_hard_reward.py": "f9acb0ba548f7d3c03e94c1a1fbf1bb3108e675a0e03d7e180a318747497abbd",
+      "scripts/v37_hard_screen.py": "5fcd60501872e3bf874af5a9d76be6196cc5d736fb298abcba9474839c246897",
+      "scripts/v37_hard_train.py": "a260b34f64f5edd67c6d009d7c13e74168ed59acf38040f7220615dacaa01f14",
+      "scripts/v37_law_quality.py": "29b0921aecc3e10337f209aadf469a2dea9906caf1ed70b5c1279b76dc7c29fc",
+      "scripts/v37_model.py": "07fdc59a7070445b8b4eb27e8b9e1263c3bedcb3d9aa9ae89df6409f887b8e7d",
+      "scripts/v37_timeout.py": "4ae10182c51ad47ab72a3d6d78d7558868e1a14f6a4c7c06ae9596f438c63f6f",
+      "scripts/v37_train.py": "7a958717a10e71c355c486ed6c1d29006bf2b1e4afd1c640efed0e03025abca2"
+    },
+    "training_bank_sha256": "f3d88206b989857685340264143b3eb127738ce1b96c135cdd5b8d6dce0836d0",
+    "verifier_build_sha256": "bdfe9c609924c0e0d753323c05fd53cd0aab3d236c271381ba8d34a21922a504"
+  },
+  "verdicts": {
+    "counterexample": 17,
+    "outside_selection": 5357,
+    "passed_all_stress_bounds": 19
+  }
+}

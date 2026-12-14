@@ -1,0 +1,38 @@
+{
+  "arm": "sft-mix",
+  "complete": true,
+  "conditioned": 1475,
+  "cpu_draws_sha256": "f6b0d65a2e6cc7fe54e87a8a58d01c383cdea95e82854d39d74aa04b0cdfbba6",
+  "decode_gpu_s": 2450.3255818634043,
+  "decoded_batches": 675,
+  "draws_sha256": "341d602c59f77fe2f605e868aed8dfe0e690ee33baa69924d5076f535d80efdf",
+  "draws_with_extra_sampled_masks": 4757,
+  "neural_draws": 5192,
+  "repeated_bodies": 0,
+  "routes": {
+    "batches": 675,
+    "conditioned": {
+      "mutation to sft-only": 469,
+      "mutation to sft-rlvr": 469,
+      "sft-only to sft-only": 114,
+      "sft-only to sft-rlvr": 193,
+      "sft-rlvr to sft-only": 151,
+      "sft-rlvr to sft-rlvr": 79
+    },
+    "draws_sha256": "341d602c59f77fe2f605e868aed8dfe0e690ee33baa69924d5076f535d80efdf",
+    "human_neural": {
+      "sft-only": 1378,
+      "sft-rlvr": 1379
+    },
+    "inputs": 409,
+    "neural": {
+      "sft-only": 2596,
+      "sft-rlvr": 2596
+    },
+    "unsupported": [],
+    "with_cross_masks": {
+      "sft-only": 2395,
+      "sft-rlvr": 2388
+    }
+  }
+}
