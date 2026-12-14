@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering\small
+\caption{Mean pairs beyond expanded symbolic support. The first three rows apply cumulative filters at full budget. The last three count strict pairs up to a common resource cap, varying one limit at a time. Time limits are rounded for display.}
+\label{tab:limits}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Criterion & SFT & Child & Mix \\
+\midrule
+Verified & 433.0 & 663.0 & 589.0 \\
+Filtered & 311.7 & 327.0 & 350.0 \\
+Strict & 305.3 & 293.0 & 324.0 \\
+\midrule
+52,655 SAT calls & 295.3 & 269.7 & 295.0 \\
+2,478 wall s & 264.3 & 280.3 & 311.3 \\
+2,175 CUDA s & 252.3 & 277.7 & 307.7 \\
+\bottomrule
+\end{tabular*}
+\end{table}

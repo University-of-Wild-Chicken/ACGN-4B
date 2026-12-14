@@ -276,11 +276,11 @@ def render(study):
         r"\midrule",
         " & ".join(map(str, seed_table[-1])) + r" \\",
         r"\bottomrule\end{tabular}\end{table}",
-        rf"Table~\ref{{tab:trainedv37}} confirms the null result for Escape RLOO: Escape minus Standard averaged ${p_rw['mean_difference']:+.1f}$ rewrites (95\% parent-cluster CI $[{p_rw['interval95'][0]:+.1f}, {p_rw['interval95'][1]:+.1f}]$) and ${p_hu['mean_difference']:+.1f}$ human inputs ($[{p_hu['interval95'][0]:+.1f}, {p_hu['interval95'][1]:+.1f}]$). "
+        rf"Table~\ref{{tab:trainedv37}} shows uncertainty about the effect of reward gating. Escape minus Standard averaged ${p_rw['mean_difference']:+.1f}$ rewrites (95\% parent-cluster CI $[{p_rw['interval95'][0]:+.1f}, {p_rw['interval95'][1]:+.1f}]$) and ${p_hu['mean_difference']:+.1f}$ human inputs ($[{p_hu['interval95'][0]:+.1f}, {p_hu['interval95'][1]:+.1f}]$). "
         f"Typed neural repeat rates remained steady ({repeat_rate_tex[0]} Standard vs.\\ {repeat_rate_tex[1]} Escape), direct neural discoveries tied exactly across all three seeds ({attribution[0]['model_first']} vs.\\ {attribution[1]['model_first']}; mutation {attribution[0]['mutation_first']} vs.\\ {attribution[1]['mutation_first']}), and pooled residual human coverage again reached \\textbf{{{pool}/217}} (152/303 with CPU), with zero verifier timeouts across all six arms. "
         f'Larger-scope checks again refuted \\textbf{{all {stress.get("counterexample", 0)} of {stress.get("counterexample", 0)}}} cardinality-bearing spellings ({excluded} normalized pairs, zero inconclusive).',
         f"Comparing v3.7-trained against v3.6-trained weights on the identical v3.7 search showed no significant shift: ${o_std_rw['mean_difference']:+.1f}$ pairs ($[{o_std_rw['interval95'][0]:+.1f}, {o_std_rw['interval95'][1]:+.1f}]$) for Standard RLOO and ${o_esc_rw['mean_difference']:+.1f}$ pairs ($[{o_esc_rw['interval95'][0]:+.1f}, {o_esc_rw['interval95'][1]:+.1f}]$) for Escape RLOO. "
-        f"Rescoring the exact v3.6 training completions under v3.7 explains why: upgrading the canonicalizer changed only {changed[0]} of 5,648 Standard-RLOO rewards and {changed[1]} of 5,648 Escape-RLOO rewards.",
+        f"Rescoring the same v3.6 training completions under v3.7 changed only {changed[0]} of 5,648 Standard-RLOO rewards and {changed[1]} of 5,648 Escape-RLOO rewards.",
     ]
     return "\n\n".join(report) + "\n", "\n".join(tex) + "\n"
 

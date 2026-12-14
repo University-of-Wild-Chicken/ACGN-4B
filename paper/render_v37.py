@@ -206,12 +206,12 @@ def render(root):
     cpu_absorbed = cpu_before - cpu_after
     neural_absorbed = before - after
     latex = [
-        r"\subsection{Transfer to CanDis v3.7 (RexGen Quotient)}",
+        r"\subsection{Transfer to CanDis v3.7}",
         r"\label{sec:v37}",
         r"CanDis~v3.7 (\texttt{f80b6012}) extends v3.6 by formalizing in Lean~4 and integrating guarded generalizations of the RexGen (ABZ'18) relational-algebra rewrite catalog~\cite{wang2018rexgen}---covering set containment and difference, product/join/converse distribution, closure and transitivity, and carrier-guarded endpoint support---into typed normalization and e-graph saturation. "
         "We repeated both CPU stages on all 649 inputs under frozen CanDis~v3.7 while holding the two v3.6-trained adapters fixed. "
         f'CPU search found {cpu["all"]["discoveries"]:,} surviving pairs across {cpu["all"]["hit_inputs"]} inputs ({cpu["alloy4fun"]["hit_inputs"]} human, {routing["cpu_wall_s"]/60:.1f}\\,min, {routing["cpu_sat_calls"]:,} SAT calls, 0 GPU\\,s), absorbing {cpu_absorbed} of {cpu_before:,} old CPU pairs ({100.0 * cpu_absorbed / cpu_before:.1f}\\%) and leaving {routing["residual"]} CPU misses ({human} human). '
-        f'Replaying the six v3.6 neural-residual runs under v3.7 showed that the new relational-algebra quotient absorbed only {neural_absorbed} of {before:,} surviving pairs ({100.0 * neural_absorbed / before:.1f}\\%, on {old_neural["any_recognized_spelling"]["human_inputs"]} human inputs), leaving {after:,} ({100.0 * after / before:.1f}\\%) outside v3.7. Requalifying the BM25 bank retained {bank["entries"]} of {bank["candidate_examples"]} training examples.',
+        f'Replaying the six v3.6 neural-residual runs under v3.7 showed that the new rules absorbed {neural_absorbed} of {before:,} surviving pairs ({100.0 * neural_absorbed / before:.1f}\\%, on {old_neural["any_recognized_spelling"]["human_inputs"]} human inputs), leaving {after:,} ({100.0 * after / before:.1f}\\%) outside v3.7. Requalifying the BM25 bank retained {bank["entries"]} of {bank["candidate_examples"]} training examples.',
         r"\begin{table}[t]\centering\small",
         rf"\caption{{Matched residual search on CanDis~v3.7 using the v3.6-trained checkpoints (5,192 neural draws + 15,576 mutations per seed on {routing['residual']} CPU misses; human coverage out of {human}).}}",
         r"\label{tab:v37matched}",

@@ -9,12 +9,17 @@ FULL_MENU_EVIDENCE = ../evidence/v3.6/full-menu-406
 MATCHED_SEEDS = ../evidence/v3.6/full-menu-multiseed
 V37_STUDY = ../evidence/v3.7/full-menu-multiseed
 V37_TRAINED = ../evidence/v3.7/trained-multiseed
-SOURCES = paper.tex related.tex escape-results.tex references.bib \
+FOLLOWUP_STUDIES = hard-residual sft-mix sft-only sft-rlvr
+FOLLOWUP_FILES = SHA256SUMS design.json audit/summary.json comparison/summary.json \
+	comparison/novelty.jsonl.gz seed-749[789]/*/summary.json
+FOLLOWUP_DEPS = $(foreach study,$(FOLLOWUP_STUDIES),$(wildcard $(addprefix ../evidence/v3.7/$(study)/,$(FOLLOWUP_FILES))))
+FOLLOWUP_OUTPUTS = hard-table.tex mixture-table.tex resource-table.tex mixture-effects.pdf
+SOURCES = paper.tex followup-results.tex $(FOLLOWUP_OUTPUTS) related.tex escape-results.tex references.bib \
 	pipeline-overview.pdf budget-table.tex budget-results.tex \
 	frontier-table.tex frontier-costs.pdf attrition-table.tex \
 	families-table.tex escape-table.tex full-menu-table.tex multiseed-table.tex v37-results.tex v37-trained-results.tex
 
-.PHONY: all table archive
+.PHONY: all table archive check
 all: paper.pdf
 
 paper.pdf: $(SOURCES)
@@ -52,8 +57,19 @@ v37-results.tex: render_v37.py render_escape.py $(V37_STUDY)/statistics.json $(V
 v37-trained-results.tex: render_v37_trained.py render_escape.py $(V37_TRAINED)/statistics.json $(V37_TRAINED)/training-comparison.json $(V37_TRAINED)/prefixes.json $(V37_TRAINED)/audit/summary.json $(V37_TRAINED)/design.json $(wildcard $(V37_TRAINED)/training/*/report.json $(V37_TRAINED)/seed-*/*/summary.json)
 	python3 render_v37_trained.py $(V37_TRAINED) --tex "$@"
 
-table: pipeline-overview.pdf frontier-table.tex attrition-table.tex families-table.tex escape-table.tex full-menu-table.tex multiseed-table.tex v37-results.tex v37-trained-results.tex
-	python3 render_table.py ../evidence/v3.6/exploration-budgets/tables/budget-table.json budget-table.tex
+hard-table.tex mixture-table.tex resource-table.tex &: render_followup.py $(FOLLOWUP_DEPS)
+	python3 render_followup.py
+
+mixture-effects.pdf: render_mixture.py ../evidence/v3.7/sft-mix/SHA256SUMS ../evidence/v3.7/sft-mix/design.json ../evidence/v3.7/sft-mix/comparison/summary.json
+	python3 render_mixture.py "$@"
+
+budget-table.tex: render_table.py ../evidence/v3.6/exploration-budgets/tables/budget-table.json
+	python3 render_table.py ../evidence/v3.6/exploration-budgets/tables/budget-table.json "$@"
+
+table: budget-table.tex $(FOLLOWUP_OUTPUTS) pipeline-overview.pdf frontier-table.tex attrition-table.tex families-table.tex escape-table.tex full-menu-table.tex multiseed-table.tex v37-results.tex v37-trained-results.tex
+
+check: table
+	python3 check_overlap.py
 
 archive: paper.pdf
 	mkdir -p "$(BUILDDIR)"

@@ -8,9 +8,13 @@ ACGN-4B investigates what still escapes mature e-graph-backed Alloy canonicalize
 
 ---
 
+## What does the model add beyond the expanded generator?
+
+The [revised paper](paper/paper.pdf) compares input coverage, distinct rewrites and reusable laws. Across the nine matched searches, the supervised model, its RLVR child and their mixture collectively reached 325 inputs, including 199 human inputs. The [expanded symbolic generator](evidence/v3.7/expanded-control/) reached all 325 at its own search budget. The [worked example and overlap check](paper/check_overlap.py) show how the mixture still supplied two new expressions for one familiar law.
+
 ## Alternating SFT and RLVR on a shared frontier
 
-At 5,192 neural draws per seed, the 50/50 mix averaged **324.0 strict rewrites** beyond expanded symbolic support. SFT alone averaged 305.3 and its RLVR child averaged 293.0. The mix led on each of three seeds, although both paired intervals for the gains include zero. **SFT covered the most human predicates** at the strict threshold, averaging 83.0 of 217 versus 76.3 for the mix and 67.3 for RLVR.
+At 5,192 neural draws per seed, the 50/50 mix averaged **324.0 strict rewrites** beyond expanded symbolic support. SFT alone averaged 305.3 and its RLVR child averaged 293.0. The mix led on each of three seeds, although both paired intervals for the gains include zero. **SFT covered the most human predicates** at the strict threshold, averaging 83.0 of 217 versus 76.3 for the mix and 67.3 for RLVR. At 52,655 SAT calls, the mix and SFT averaged 295.0 and 295.3 strict rewrites respectively.
 
 [Results and costs](evidence/v3.7/sft-mix/) · [Per-rewrite table](evidence/v3.7/sft-mix/comparison/strict-escapes.tsv) · [Reproduction](docs/v37-mix.md)
 

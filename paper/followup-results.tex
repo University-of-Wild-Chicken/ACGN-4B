@@ -1,0 +1,106 @@
+\section{What Does the Model Add Beyond a Stronger Generator? (RQ5)}
+\label{sec:followup}
+
+The small reward differences in RQ4 motivated a change in the training examples. We first ask whether a model learns more from demonstrations on several valid alternatives. We then test how much the demonstration generator can accomplish on its own. Finally, we compare one supervised checkpoint, its exact RLVR child and an alternating policy at the same total draw budget.
+
+\subsection{From Verified Pairs to Training Examples}
+\label{sec:catalog}
+\paragraph{Which pairs are worth learning from?}
+We independently replayed 1,780 candidate spellings from the twelve v3.7 searches in RQ4. After 180 cardinality failures and deduplication, 1,416 pairs on 124 inputs remained. All passed a first-order equivalence check in our Z3 translation. We excluded 1,107 pairs with edits such as introducing a constant operand, a redundant guard or a quantifier over an unused or singleton variable. For example, if \(x\) is a singleton, replacing \(x\in R\) with Alloy's \texttt{x in lone R} adds an already valid multiplicity condition.
+
+The filter retained \textbf{309 pairs on 45 inputs}. Of these, 220 held without declaration premises and 89 required guards in our analysis. Of 181 direct model pivots on human inputs, 55 survived on 33 inputs. Only two retained pairs shared a certified pattern across parents in this anti-unification search. Both replaced singleton nonmembership with universal disequality. Separately, we proved laws corresponding to 13 selected human pivots on eight inputs in Lean~4. Seven countermodels demonstrate failures when individual premises are dropped. These checks motivate a quality filter while also showing how little raw yield tells us about the number of general laws.
+
+\input{hard-table}
+
+\paragraph{Matched training.}
+We merged 3,708 training rows into 3,568 distinct inputs with their declarations and teacher exclusions. Of these, 2,226 were misses of the original CPU search. We selected 353 human and 353 synthetic misses, excluding test-source matches. Both new policies saw these 706 inputs once, in the same order, with eight completions per update. Retrieval excludes the query, its problem group and identical source shapes. No held-out answers or mined test rules entered training.
+
+Arm~A starts from untuned Qwen. Arm~B first takes 2,732 supervised updates on 10,926 verified targets from 2,837 training inputs, two to four alternatives per input. Of these targets, \textbf{only seven} came from the untuned model sampler. An expanded symbolic generator supplied the rest. In 4,967 examples the prompt also showed a prior attempt that CanDis had recognized. Arm~B resets its optimizer before RLVR. Of the 706 RLVR inputs, 598 had supervised demonstrations.
+
+Both arms use RLOO with a KL penalty to the base model (\(\beta=0.02\)), blocking previous token sequences within the group. A valid typed completion receives \(+0.1\), a malformed or unresolved one \(-1\). Repeated typed keys incur an adaptive penalty. Eligible aliases share one quality award per normalized key at the best attained tier. A proved trivial edit earns \(0.25\), a nontrivial one \(2\), with an extra \(1\) for a declaration-free proof. A cardinality counterexample vetoes the key. To address the rejected siblings observed in RQ3, we cap the advantage of every ineligible completion at zero after computing its leave-one-out baseline.
+
+\paragraph{Matched search.}
+We retain the 409 v3.7 CPU misses, including 217 human inputs, and the 733-example training-only BM25 bank. Each policy receives 5,192 neural draws and 15,576 mutation slots per seed. An exhausted mutation slot still counts. Each query gets 12 or 13 neural attempts. We block every earlier sampled token sequence for that input. Typed repeat rates count previously attempted normalized keys, including the CPU history, among well-typed neural draws.
+
+We report means over seeds 7497--7499. For paired differences we draw 10,000 bootstrap samples of human parents with their synthetic variants, keeping all arms and seeds together. We use 232 clusters for the full cohort and 217 for human coverage. Brackets give pointwise 95\% percentile intervals conditional on these checkpoints and seeds.
+
+\paragraph{Demonstrations and feedback.}
+Table~\ref{tab:hard} separates all verified pairs after cardinality checks from \emph{filtered} pairs that also pass the first-order and artifact checks above. Arm~A reached 2.0 more human inputs than Standard RLOO on average \([-4.7,8.7]\). Adding demonstrations in B increased coverage by 41.7 inputs over A \([30.3,53.0]\) and by 43.7 over Standard \([32.7,54.7]\). B repeated more often and used 46\% more SAT calls than Standard. At a common cap of 29,935 SAT calls it still averaged 180.7 filtered pairs against 57.3 for Standard.
+
+A separate experiment targeted 146 human inputs missed by all twelve earlier v3.7 searches. Untuned Qwen could see its last failed attempt and a short diagnostic, such as a counterexample or a CanDis match. With 1,854 neural draws and 5,562 mutation slots per seed, this prompt reached 14.3 inputs against 6.3 without feedback, a gain of 8.0 \([3.3,12.7]\). This result concerns the combined message on that selected subset.
+
+\subsection{Run the Demonstration Generator Directly}
+\label{sec:support}
+The origin of the supervised targets suggests a stronger baseline. We ran the same generator on all 409 misses with no model proposals. It expands source-level identities, including Boolean and relational transformations, and explores children of verified pivots. Three seeded orderings shared one history. Each pass used up to six main attempts per input, stopping at the second success, with the original optional fallback probes. This is one search at the generator's native budget.
+
+Across 4,700 scored spellings and 43,006 online SAT calls, the expanded generator found \textbf{1,934 pairs on 341 inputs}, including \textbf{207 of 217 human inputs}, with no GPU use. Including the original CPU stage yields 581 of 649 inputs and 293 of 303 human inputs. Of the new pairs, 1,649 passed the quality filter and 1,422 also survived stronger checks for Boolean identities and wrappers. Including the proposal census and independent replay, the run used 104,051 SAT calls and 279 seconds. We compare reach and inventory overlap here because its budget differs from that of the neural policies.
+
+\paragraph{Defining strict novelty.}
+Counting only rewrites absent from the generator's verified hits would reward the model for drawing options the generator had queued but never tried. For each input \(p\), we construct an exclusion set \(E_p\) from the original mutation menu, all eligible first steps of the expanded generator, their possible children and fallback options. We include children even when verification would have rejected the proposed parent. This conservative enumeration contributes 149,641 contextual keys. We add 13,277 further materialized keys, including discarded queue tails, for 162,918 exclusions in total.
+
+A \emph{strict pair} passes the filtered criterion on its first promoted spelling, introduces neither a whole-endpoint wrapper nor a purely propositional identity, and satisfies \(N_\Gamma(q)\notin E_p\). For example, the stronger filter excludes \(Q\Leftrightarrow(Q\Leftrightarrow p)\) as a replacement for \(p\). The inventory bounds the comparison to this generator and stopping rule. A different symbolic procedure could still derive the same result.
+
+The distinction between visited and available candidates is substantial. We recorded 52,818 normalized keys during the generator run, including queued alternatives. To cover unchosen first steps, we also expanded every parsable root option that fit the 96-token limit. Even keys with unresolved simplification obligations remain in the exclusion set. They cannot earn a discovery. This separate census required 89,456 normalization queries to SAT4J.
+
+\input{mixture-table}
+
+\subsection{Continuing from the Exact Supervised Parent}
+\label{sec:parent}
+Arm~B had overwritten its supervised checkpoint. We replayed the same initializer, examples, masks and 2,732 update batches. Although the first forward pass matched, the first gradient norms differed (4.90773153 versus 4.90784121), consistent with BF16 backward-pass variation. The tensor SHA-256 prefixes differed (\texttt{b0ba9e27} and \texttt{12eea0f5}). This supervised replica averaged 305.3 strict pairs versus 186.3 for B. The gap of 119 pairs confounds RLVR with a different supervised training trajectory.
+
+We sealed the replica before evaluation and trained a new child from its exact 256 adapter tensors. We reset the optimizer and repeat controller and repeated B's 706 RLVR updates. All prompts, retrieval examples and 5,648 sampler seeds matched. Independent replay found 208 nontrivial training keys for the new child, compared with 163 for B and 20 for A. The matched inputs allowed different samples and gradients as the weights changed. Table~\ref{tab:mix} uses this parent and child throughout. The child improved typing from 47.05\% to 83.17\%, while repeats among typed outputs rose from 28.43\% to 49.40\%.
+
+The child's change in strict yield was \(+16,-50,-3\) pairs by seed, averaging \(-12.3\) \([-63.3,38.0]\). The clearer losses concern where the rewrites came from. The model itself first proposed 24.3 fewer strict pairs \([-38.7,-9.7]\), while mutation supplied 12.0 more. The child reached 15.7 fewer human inputs with a strict pair \([-26.0,-5.3]\). Thus the large overall decline suggested by the initial comparison did not recur with the exact parent.
+
+The quality checks explain the difference between verified and strict yield. Before those checks the child averaged 663.0 verified pairs outside symbolic support, compared with 433.0 for its parent. Only 44.2\% of the child's pairs passed both filters, compared with 70.5\% for SFT. Even then, just 48 of the parent's 887 distinct strict pairs across seeds also occurred among the child's 824. The small overlap motivates trying both policies within a single budget.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.97\textwidth]{mixture-effects.pdf}
+\caption{Separate searches at the same draw budget. Each line connects results for the same seed. Alternation yields the most strict pairs on every seed (left), while SFT alone reaches the most human predicates with a strict pair (right).}
+\Description{On seeds 7497, 7498 and 7499 the mixture yields 289, 323 and 360 strict pairs. SFT yields 262, 321 and 333. The child yields 278, 271 and 330. Strict human coverage averages 76.3 for the mixture, 83 for SFT and 67.3 for the child.}
+\label{fig:mix}
+\end{figure*}
+
+\subsection{Alternating Checkpoints on One Frontier}
+\label{sec:mix}
+We alternate the frozen adapters on successive neural turns for each input. They share the verified pivots, mutation pool, normalized attempt history and token exclusion trie. Each takes six draws per input and the extra draw on 142 of the 284 inputs allocated a thirteenth attempt, for \textbf{2,596 draws each}. Five rounds each allocate two neural draws followed by six mutation slots. Each remaining round allocates one draw and three mutation slots. We balance starting policies across decoder batches, reverse starts on seed 7498 and use a fresh balanced assignment on 7499. All 1,227 opening samples matched the chosen solo policy. Of 4,457 pivot-conditioned prompts, 1,092 used a pivot directly supplied by the other adapter.
+
+We jointly replayed 6,580 spellings from the three new searches and six archived solo searches. For explicit cardinality on either endpoint, we checked scope/bitwidth combinations 8/3, 8/4 and 16/4. A counterexample for any spelling vetoed its normalized pair across runs. Seventeen pairs failed and 19 passed these extra checks. All previously surviving solo pairs retained their status. One unsupported higher-order proposal on seed 7498 consumed its slot without a discovery.
+
+\paragraph{Yield and reach move in opposite directions.}
+Figure~\ref{fig:mix} shows the same ordering at the top of each panel for all three seeds. The mixture gained 18.7 strict pairs over SFT \([-19.3,58.3]\) and 31.0 over the child \([-4.7,67.3]\). Both intervals include zero. Relative to SFT, mutations supplied 25.7 more strict pairs and the model supplied 7.0 fewer. On human inputs alone, the mixture gained 31.7 strict pairs but reached 6.7 fewer inputs \([-15.0,1.7]\). It reached 9.0 more than the child \([0.3,17.7]\).
+
+At the broader verified threshold the nine searches together reached 325 distinct predicates, including 199 human predicates. \textbf{All 325 were among the expanded generator's 341 hits.} This comparison uses only input identities. We next compare the expressions produced for each input.
+
+\paragraph{How much overlap remains?}
+Of the mixture's 945 distinct strict pairs across seeds, 370 were absent even from the union of all verified solo outputs. The six solo searches together cost twice the neural draws of the mixture. Among these 370 pairs, 182 had a path involving both adapters. The mixture found strict pairs on six human inputs where neither solo policy did. Conversely, the solo union found strict pairs on 41 human inputs missed by the mixture. This trace evidence cannot separate the effects of shared pivots, exclusion history and adapter order.
+
+For a stronger comparison, we removed candidates sharing a CanDis digest with a symbolic option and deduplicated the remainder by input and candidate digest. We restricted this analysis to 332 inputs with complete symbolic digest inventories (174 human). SFT, the child and the mixture averaged 60.7, 55.0 and 65.3 distinct forms respectively. The paired gains for the mixture were \(4.7\) \([-8.7,19.3]\) over SFT and \(10.3\) \([-3.7,25.7]\) over the child. Across seeds the mixture retained 74 forms absent from either solo's verified results.
+
+\input{resource-table}
+
+\paragraph{Accounting for resources.}
+Table~\ref{tab:limits} shows how both the filter and the budget change the ranking. SFT, the child and the mixture consumed 54,363, 58,313 and 59,121 SAT calls per seed on average. At a common cap of 52,655 calls they yielded \textbf{295.3, 269.7 and 295.0} strict pairs. The mixture's advantage over SFT at equal draws disappeared. The mixture retained the highest mean at matched wall time and GPU time. Counts use the unrounded caps and include startup and adapter switching. Time comparisons are descriptive because the solo runs occurred earlier.
+
+These online costs assume that the checkpoints already exist. Training A took 6,775 seconds and training B took 18,261 seconds, including supervision. Harvesting the expert examples used another 636,001 SAT calls plus the separate neural proposal stage. Running the expanded generator directly avoids this training expense.
+
+\paragraph{Two discoveries, one law.}
+On a human \texttt{trash} input in seed 7498, declarations require \(B,C\subseteq A\). The source says that every \(x\in A\) outside \(C\) belongs to \(B\). We write the recorded proposals in set notation.
+\begin{center}
+\small
+\begin{tabular}{@{}rll@{}}
+\toprule
+Slot & Proposer & Predicate \\
+\midrule
+33 & SFT & \(\{x\in A\mid x\notin C\land x\notin B\}=\varnothing\) \\
+34 & RLVR child & \(A=B\cup C\) \\
+36 & Mutation & \(A\subseteq B\cup C\) \\
+\bottomrule
+\end{tabular}
+\end{center}
+Slot 33 requires the set of counterexamples to be empty. The symbolic generator already included this form. The child saw that pivot in its prompt. Mutation then expanded slot 34. The final two forms were strict discoveries. Even their CanDis digests were absent from all six solo runs. The declarations supply the reverse inclusion \(B\cup C\subseteq A\). The equality instantiates a law from our earlier Lean proofs (Section~\ref{sec:catalog}). Under the two bounds,
+\[
+       (A-C)\subseteq B \quad\Longleftrightarrow\quad B\cup C=A .
+\]
+Dropping \(B\subseteq A\) admits \(A=C=\{1\}\) and \(B=\{0\}\), where the inclusion holds but the equality fails. Novelty relative to an inventory can coexist with a familiar proof.

@@ -1,0 +1,17 @@
+\begin{table*}[t]
+\centering\small
+\caption{The SFT parent, its RLVR child and their mixture at 5,192 draws each. Strict pairs pass additional Boolean and wrapper filters and lie outside expanded symbolic support. Human coverage is out of 217. We average over seeds 7497--7499 and pool distinct strict pairs in the last column.}
+\label{tab:mix}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Neural draws (\%)} & \multicolumn{2}{c}{All verified} & \multicolumn{4}{c}{Strict beyond symbolic support} & Pooled \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-9}\cmidrule(l){10-10}
+Policy & Typed & Repeated & Pairs & Human inputs & Pairs & Direct & Descendants & Human inputs & Strict pairs \\
+\midrule
+SFT-only & 47.05 & 28.43 & 899.7 & 145.3 & 305.3 & 86.0 & 219.3 & 83.0 & 887 \\
+RLVR child & 83.17 & 49.40 & 933.0 & 114.7 & 293.0 & 61.7 & 231.3 & 67.3 & 824 \\
+50/50 mix & 65.21 & 41.06 & 975.7 & 133.7 & 324.0 & 79.0 & 245.0 & 76.3 & 945 \\
+\bottomrule
+\end{tabular*}
+\end{table*}

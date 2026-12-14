@@ -10,7 +10,7 @@ from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
 
 
 def add_box(ax, x, y, w, h, title, body, *, fc, ec, title_color="#111827", body_color="#1f2937",
-            title_size=8.4, body_size=7.15, lw=1.15, radius=0.014):
+            title_size=9.4, body_size=8.3, lw=1.15, radius=0.014):
     box = FancyBboxPatch(
         (x, y), w, h,
         boxstyle=f"round,pad=0.004,rounding_size={radius}",
@@ -54,9 +54,9 @@ def render(out_path: Path) -> None:
 
     # Stage headers across the top
     headers = [
-        (c1_x, c1_w, "STAGE 1: CPU SYMBOLIC SWEEP (0 GPU)", "#1e3a5f", "#e8f0f8"),
-        (c2_x, c2_w, "STAGE 2: RESIDUAL NEURAL-SYMBOLIC", "#7c2d12", "#fef3e8"),
-        (c3_x, c3_w, "STAGE 3: VERIFY, STRESS-AUDIT & LIFT", "#14532d", "#eaf6ee"),
+        (c1_x, c1_w, "1   ORIGINAL SYMBOLIC SEARCH", "#1e3a5f", "#e8f0f8"),
+        (c2_x, c2_w, "2   SEARCH ON MISSED INPUTS", "#7c2d12", "#fef3e8"),
+        (c3_x, c3_w, "3   VERIFICATION AND NOVELTY", "#14532d", "#eaf6ee"),
     ]
     for x, w, text, fg, bg in headers:
         pill = FancyBboxPatch(
@@ -65,7 +65,7 @@ def render(out_path: Path) -> None:
             facecolor=bg, edgecolor=fg, linewidth=0.95, zorder=2,
         )
         ax.add_patch(pill)
-        ax.text(x + w / 2, 0.931, text, ha="center", va="center", fontsize=7.0,
+        ax.text(x + w / 2, 0.931, text, ha="center", va="center", fontsize=8.8,
                 fontweight="bold", color=fg, family="DejaVu Sans", zorder=3)
 
     top_y, top_h = 0.505, 0.335
@@ -74,39 +74,39 @@ def render(out_path: Path) -> None:
     # Stage 1 boxes
     add_box(
         ax, c1_x, top_y, c1_w, top_h,
-        "649 Held-Out Alloy Predicates",
-        "303 human (Alloy4Fun) + 346 synthetic\n"
-        "Multi-hop mutation w/o replacement (32 slots)\n"
-        "1,065 rewrites on 208 inputs (107.9k SAT)",
+        "649 held-out Alloy predicates",
+        "303 human and 346 synthetic inputs\n"
+        "Multi-hop mutation without replacement\n"
+        "32 slots per input",
         fc="#f8fafc", ec="#3b6ea5",
     )
     add_box(
         ax, c1_x, bot_y, c1_w, bot_h,
-        "Unrestricted 1-Step Root Pass",
-        "Lift 512-pos / 32-tok menu caps on misses\n"
-        "+35 rewrites on 35 inputs in 29s (v3.6)\n"
-        "CPU total: 1,100/1,067 pairs, 243/240 inputs",
+        "Full one-step menu",
+        "Remove length limits on missed inputs\n"
+        "v3.6 reaches 243 inputs in total\n"
+        "v3.7 reaches 240 inputs in total",
         fc="#eff6ff", ec="#3b6ea5",
     )
     add_arrow(ax, c1_x + c1_w / 2, top_y - 0.006, c1_x + c1_w / 2, bot_y + bot_h + 0.008, color="#3b6ea5")
-    ax.text(c1_x + c1_w / 2 + 0.010, (top_y + bot_y + bot_h) / 2, "441 zero-hit\ninputs (v3.6)",
+    ax.text(c1_x + c1_w / 2 + 0.010, (top_y + bot_y + bot_h) / 2, "remaining\ninputs",
             ha="left", va="center", fontsize=6.5, fontweight="bold", color="#1e3a5f", family="DejaVu Sans")
 
     # Stage 2 boxes
     add_box(
         ax, c2_x, top_y, c2_w, top_h,
-        "Qwen3.5-4B Residual Probing",
-        "5,192 probes (4-bit NF4 QLoRA, r=16)\n"
-        "BM25 examples + latest verified pivot prompt\n"
-        "All-sampled trie mask (repeats 59% → 37%)",
+        "Local Qwen3.5-4B",
+        "5,192 draws per policy and seed\n"
+        "BM25 examples and verified pivots\n"
+        "Single adapter or alternating adapters",
         fc="#fffaf5", ec="#c2591a",
     )
     add_box(
         ax, c2_x, bot_y, c2_w, bot_h,
-        "Multi-Hop Pivot Expansion",
-        "15,576 mutation slots (3 per neural probe)\n"
-        "Reaches +48–59 inputs / seed (30–39 human)\n"
-        "66–71 residual human hits across 3 seeds (v3.7/v3.6)",
+        "Multi-hop mutation",
+        "15,576 slots per policy and seed\n"
+        "One shared frontier per input\n"
+        "Exclude previously attempted keys",
         fc="#fef3e8", ec="#c2591a",
     )
     # Clean gutter connection from Stage 1 bottom to Stage 2 top
@@ -116,7 +116,7 @@ def render(out_path: Path) -> None:
     ax.plot([c1_x + c1_w + 0.004, gx, gx], [y_from, y_from, y_to], color="#9a3412", lw=1.35, zorder=4)
     add_arrow(ax, gx, y_to, c2_x - 0.005, y_to, color="#9a3412")
     ax.text(
-        gx, (top_y + bot_y + bot_h) / 2, "406/409 misses\n(216/217 human)", ha="center", va="center", fontsize=5.8,
+        gx, (top_y + bot_y + bot_h) / 2, "406 in v3.6\n409 in v3.7", ha="center", va="center", fontsize=6.8,
         fontweight="bold", color="#9a3412", family="DejaVu Sans",
         bbox=dict(boxstyle="round,pad=0.14", fc="white", ec="none", alpha=0.95), zorder=6,
     )
@@ -134,18 +134,18 @@ def render(out_path: Path) -> None:
     # Stage 3 boxes
     add_box(
         ax, c3_x, top_y, c3_w, top_h,
-        "Online Verification Gate (v3.6 / v3.7)",
-        "Parse, type-check & normalize (excl. source/teachers)\n"
-        "CanDis disagreement (v3.7 adds RexGen algebra)\n"
-        "SAT4J scopes 3–5 + polarity witnesses + Rewarder",
+        "Verify against the original",
+        "Parse, type-check and normalize\n"
+        "Exclude teachers and CanDis matches\n"
+        "SAT4J scopes 3–5 and Rewarder",
         fc="#f6fbf8", ec="#2b7a4b",
     )
     add_box(
         ax, c3_x, bot_y, c3_w, bot_h,
-        "Offline Stress Audit & Law Lifting",
-        "Cardinality stress (8/3, 8/4, 16/4): 376/377 refuted\n"
-        "Z3 FOL (666 study): 404 uncond. + 160 decl.-dep.\n"
-        "Anti-unifier: 32 + 4 proved schemas; Lean 4 proofs",
+        "Audit surviving rewrites",
+        "Stress-test explicit cardinalities\n"
+        "Analyze laws with Z3 and Lean\n"
+        "Compare expanded symbolic support",
         fc="#eaf6ee", ec="#2b7a4b",
     )
 
