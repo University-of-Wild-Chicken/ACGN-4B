@@ -15,6 +15,8 @@ SEEDS = (7497, 7498, 7499)
 HARD = "hard-residual"
 MIX = "sft-mix"
 PINS = {
+    "expanded-control": "ae0f63ee8668e01faf1cf020fed56c88a3cd5a70f90b57feb0724c454e1913a4",
+    "expanded-support": "e43453ffbb4fb6e782a3c9e0bbfe833458672375274865678be111b656e6aec2",
     HARD: "13e247d7f2d862cdf4c39c6bcad20f54afc8acdfd9a1dc890982ec747c4a1e8b",
     MIX: "e671f4f416c9cf6017a9f2a8bbb50faddbf7052008f553ac05776aeba008d348",
     "sft-only": "d86e8b5b3639793ad315d3ae9c57ed2fec9eaa972ca8580744125fb0673808fc",
@@ -23,8 +25,8 @@ PINS = {
 HARD_ARMS = {
     "untuned": "Untuned Qwen",
     "rloo-all": "Standard RLOO",
-    "hard-a": "A. Hard RLVR",
-    "hard-b": "B. Expert SFT + hard RLVR",
+    "hard-a": "RLVR on CPU misses",
+    "hard-b": "SFT then RLVR on CPU misses",
 }
 MIX_ARMS = {"sft-only": "SFT-only", "sft-rlvr": "RLVR child", MIX: "50/50 mix"}
 
@@ -101,9 +103,9 @@ def base(arm, records):
 def hard_table():
     lines = [r"""\begin{table*}[t]
 \centering\small
-\caption{Training on hard inputs under CanDis~v3.7. Means over seeds 7497--7499 on 409 CPU misses.
-Repeats count normalized duplicates among typed neural draws. Human coverage counts inputs with any verified pair out of 217.
-Filtered pairs also pass the Z3 and artifact checks. Costs cover online search.}
+\caption{Choosing training data. Each row averages three searches on the same 409 inputs with 5,192 model draws per search.
+Repeats count normalized duplicates among typed neural draws. Human coverage counts predicates with any verified pair out of 217.
+Filtered pairs also pass the first-order and artifact checks. The supervised run in this table has a different training trajectory from the matched parent and child.}
 \label{tab:hard}
 \setlength{\tabcolsep}{3pt}
 \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
@@ -134,12 +136,12 @@ def mixture_table():
             direct_counts[event["label"]] += int(event["direct"])
     lines = [r"""\begin{table*}[t]
 \centering\small
-\caption{The SFT parent, its RLVR child and their mixture at 5,192 draws each. Strict pairs pass additional Boolean and wrapper filters and lie outside expanded symbolic support. Human coverage is out of 217. We average over seeds 7497--7499 and pool distinct strict pairs in the last column.}
+\caption{Choosing a search policy. All three use mutation and 5,192 neural draws per run. Repeats use typed draws as the denominator. Human coverage is out of 217. Each column gives the mean over three seeds except the last, which counts distinct strict pairs in the union.}
 \label{tab:mix}
 \setlength{\tabcolsep}{3pt}
 \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrrrr@{}}
 \toprule
-& \multicolumn{2}{c}{Neural draws (\%)} & \multicolumn{2}{c}{All verified} & \multicolumn{4}{c}{Strict beyond symbolic support} & Pooled \\
+& \multicolumn{2}{c}{Neural draws (\%)} & \multicolumn{2}{c}{All verified} & \multicolumn{4}{c}{Strict pairs and coverage} & Pooled \\
 \cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-9}\cmidrule(l){10-10}
 Policy & Typed & Repeated & Pairs & Human inputs & Pairs & Direct & Descendants & Human inputs & Strict pairs \\
 \midrule"""]

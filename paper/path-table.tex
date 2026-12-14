@@ -1,0 +1,22 @@
+\begin{table*}[t]
+\centering\small
+\caption{Recorded paths to strict rewrites. Each policy and seed counts separately.
+An ancestor is an earlier pivot used for mutation or shown in a model prompt.
+The last two columns restrict mutation-only human cases to those where every strict path
+used a key in the expanded inventory or, more narrowly, a verified hit of the expanded generator.}
+\label{tab:paths}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Strict pair observations} & \multicolumn{4}{c}{Human input observations with a strict rewrite} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-7}
+Policy & Total & Via inventory & Total & Mutation only & All via inventory & All via verified hits \\
+\midrule
+SFT & 916 & 551 & 249 & 107 & 102 & 53 \\
+RLVR child & 879 & 413 & 202 & 90 & 70 & 45 \\
+50/50 mix & 972 & 514 & 229 & 98 & 87 & 52 \\
+\midrule
+Total & 2,767 & 1,478 & 680 & 295 & 259 & 150 \\
+\bottomrule
+\end{tabular*}
+\end{table*}

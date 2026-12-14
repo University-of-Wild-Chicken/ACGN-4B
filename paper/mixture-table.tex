@@ -1,11 +1,11 @@
 \begin{table*}[t]
 \centering\small
-\caption{The SFT parent, its RLVR child and their mixture at 5,192 draws each. Strict pairs pass additional Boolean and wrapper filters and lie outside expanded symbolic support. Human coverage is out of 217. We average over seeds 7497--7499 and pool distinct strict pairs in the last column.}
+\caption{Choosing a search policy. All three use mutation and 5,192 neural draws per run. Repeats use typed draws as the denominator. Human coverage is out of 217. Each column gives the mean over three seeds except the last, which counts distinct strict pairs in the union.}
 \label{tab:mix}
 \setlength{\tabcolsep}{3pt}
 \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrrrr@{}}
 \toprule
-& \multicolumn{2}{c}{Neural draws (\%)} & \multicolumn{2}{c}{All verified} & \multicolumn{4}{c}{Strict beyond symbolic support} & Pooled \\
+& \multicolumn{2}{c}{Neural draws (\%)} & \multicolumn{2}{c}{All verified} & \multicolumn{4}{c}{Strict pairs and coverage} & Pooled \\
 \cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-9}\cmidrule(l){10-10}
 Policy & Typed & Repeated & Pairs & Human inputs & Pairs & Direct & Descendants & Human inputs & Strict pairs \\
 \midrule

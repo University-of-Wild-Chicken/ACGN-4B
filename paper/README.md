@@ -1,37 +1,33 @@
-# Anonymous ACM conference draft
+# When and How to Use a Local Language Model for Alloy Rewrite Search
 
-[Read the paper](paper.pdf) or edit [the LaTeX source](paper.tex). The manuscript uses the anonymous two-column ACM `sigconf` format. Sections 2–5 develop the search, audit and replication protocols on frozen CanDis v3.6 and v3.7.
+[Read the anonymous ACM paper](paper.pdf) · [Main source](paper.tex) · [Hybrid search and training](followup-results.tex)
 
-[Section 6](followup-results.tex) asks what the model contributes beyond the expanded generator used for supervised demonstrations. The comparison distinguishes the original hard-training run from the child trained on the exact sealed SFT replica. It reports the three matched seeds, the effect of filtering, the resource caps and an Alloy4Fun trace through both adapters.
+The paper asks when a local model adds value, which intermediate expressions to keep and how to choose a policy under a limited budget. All reported results use one frozen canonicalizer. The [verifier pin](../deps/acgn-v3.7.json) and [model snapshot](../replication/qwen3.5-4b.json) are kept in the research artifact, outside the anonymous source archive.
 
-| Evidence | Use in the paper |
+## Evidence behind the decisions
+
+| Question | Evidence and check |
 | --- | --- |
-| [Formal audit](../evidence/v3.7/escape-families/) and [selected Lean laws](../evidence/v3.7/escape-laws-lean/) | Quality filter, declaration assumptions and the worked example |
-| [Hard training and diagnostic feedback](../evidence/v3.7/next-round/) | Four policies, matched search and separate 146-input diagnostic |
-| [Expanded generator and SFT control](../evidence/v3.7/followup-controls/) | Native symbolic budget, conservative exclusion set and checkpoint drift |
-| [Exact continuation](../evidence/v3.7/sft-rlvr/) and [shared frontier](../evidence/v3.7/sft-mix/) | Nine-run comparison, per-seed figure, resource caps and pooled overlap |
+| Does the model reach more inputs? | [Initial CPU audit](../evidence/v3.7/full-menu-multiseed/cpu-audit/summary.json), [expanded search](../evidence/v3.7/expanded-control/) and [input overlap check](check_overlap.py). The expanded generator and the hybrids start independently on the same 409 inputs. |
+| Which pivots lead to new expressions? | [Path reconstruction](render_paths.py) and [generated table](path-table.tex). The script follows the pivot in each prompt or mutation, cross-checks each first promotion with the raw draws and joins the paths to the [symbolic inventory](../evidence/v3.7/expanded-support/) and [verified hits](../evidence/v3.7/expanded-control/pairs.jsonl.gz). |
+| What does a verified rewrite mean? | [Human example and overlap check](check_overlap.py), [guarded set law](../proofs/EscapeLawsV37.lean) and [independent replay](../evidence/v3.7/sft-mix/audit/summary.json). The law is called `carrierCover`. A distinct expression need not represent a new law. |
+| What changes with training? | [Four training controls](../evidence/v3.7/hard-residual/), [sealed supervised replica](../evidence/v3.7/sft-only/) and [exact continuation](../evidence/v3.7/sft-rlvr/). The two supervised trajectories are distinguished in the paper. |
+| Which policy fits the budget? | [Shared-frontier study](../evidence/v3.7/sft-mix/), [paired comparison](../evidence/v3.7/sft-mix/comparison/summary.json) and [cost curves](../evidence/v3.7/sft-mix/comparison/resource-curves.jsonl.gz). |
+
+Each policy received 5,192 model draws and 15,576 mutation slots per seed on seeds 7497–7499. The expanded symbolic procedure used its own stopping rule. Path counts describe observed searches. No experiment pruned the pivots and redistributed their slots.
+
+Across nine searches, 1,077 of 2,033 distinct strict pairs had only recorded paths through an intermediate expression in the expanded inventory. Table 1 also counts 2,767 run-level observations because a pair can occur under several policies or seeds. The human columns count a predicate at most once per policy and seed.
 
 ## Build and verify
 
-From this directory, use GNU Make 4.3 or later, Python 3.10+ with Matplotlib and Tectonic. The published build used Matplotlib 3.10.9 and Tectonic 0.17.0. With the TeX bundle cached, run
+From this directory use GNU Make with grouped-target support, Python with Matplotlib, and Tectonic. With a cached TeX bundle, run
 
 ```sh
 make -B TEXFLAGS=--only-cached check archive
 ```
 
-Omit `TEXFLAGS=--only-cached` to let Tectonic populate its cache. The check regenerates the tables and figures, verifies the pinned inputs for the new tables and runs [the overlap audit](check_overlap.py) on the nine neural ledgers and expanded control. The audit also checks the actual proposals, conditioning links, canonical digests and exclusion decisions at slots 33, 34 and 36 of the worked trace. It needs no GPU or model training.
+Omit `TEXFLAGS=--only-cached` to allow Tectonic to populate its cache. The build regenerates the [coverage diagram](render_overview.py), [paired seed figure](render_mixture.py), [training, policy and cost tables](render_followup.py) and [path table](render_paths.py). Checks use the sealed evidence. No GPU or model training is required.
 
-`make archive` writes `../build/paper/anonymous-source.zip` with just the manuscript, bibliography, included tables and three vector figures. In the extracted archive use `SOURCE_DATE_EPOCH=1796428800 tectonic -Z deterministic-mode paper.tex` with the same TeX bundle to reproduce the PDF bytes. The archived sources compile without Python or the research data.
+`make archive` produces `../build/paper/anonymous-source.zip`. Its ten members are the manuscript and included sections, bibliography, four generated tables and two vector figures. The practical guidance table is part of the manuscript. In an extracted archive, use `SOURCE_DATE_EPOCH=1796428800 tectonic -Z deterministic-mode paper.tex` with the same TeX bundle to reproduce the PDF. The standalone archive needs neither Python nor access to the experiment files.
 
-## Generated materials
-
-- [Pipeline overview figure](pipeline-overview.pdf) (`render_overview.py`)
-- [Original five-budget table](budget-table.tex) (`render_table.py` from `../evidence/v3.6/exploration-budgets/tables/budget-table.json`)
-- [Frontier table and resource curves](frontier-table.tex), [frontier-costs.pdf](frontier-costs.pdf) (`render_frontier.py` from `../evidence/v3.6/frontier/`)
-- [Gate-attrition and 666-pair law-classification tables](attrition-table.tex), [families-table.tex](families-table.tex) (`render_audit_tables.py` from `../evidence/v3.6/frontier/pivot-attrition.json` and `../evidence/v3.6/escape-families/summary.json`)
-- [441-input and 406-input CPU-residual tables](escape-table.tex), [full-menu-table.tex](full-menu-table.tex) (`render_escape.py`, `render_full_menu.py`)
-- [v3.6 three-seed matched replication table](multiseed-table.tex) (`render_matched_seeds.py` from `../evidence/v3.6/full-menu-multiseed/`)
-- [CanDis v3.7 transfer results and table](v37-results.tex) (`render_v37.py` from `../evidence/v3.7/full-menu-multiseed/`)
-- [CanDis v3.7 retrained RLOO results and table](v37-trained-results.tex) (`render_v37_trained.py` from `../evidence/v3.7/trained-multiseed/`)
-- [Hard training](hard-table.tex), [exact parent and mixture](mixture-table.tex) and [filter and resource limits](resource-table.tex) from [render_followup.py](render_followup.py)
-- [Paired seed figure](mixture-effects.pdf) from [render_mixture.py](render_mixture.py)
+The [historical report materials](../replication/historical-paper/) are separate from this build. The original frontier command remains available for the archived reproduction instructions.

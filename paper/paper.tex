@@ -1,171 +1,133 @@
 \documentclass[sigconf,anonymous,nonacm]{acmart}
 \usepackage{balance}
 \settopmatter{printfolios=true}
-\title[Finding Equivalences Beyond an Alloy Canonicalizer]{Finding Equivalences Beyond an Alloy Canonicalizer: Neural Pivots, Multi-Hop Search, and Reusable Laws}
+\title[Local Language Models for Alloy Rewrite Search]{When and How to Use a Local Language Model\texorpdfstring{\\}{ }for Alloy Rewrite Search}
 \author{Anonymous Author(s)}
 \renewcommand{\shortauthors}{Anonymous Author(s)}
 \emergencystretch=1em
-\hypersetup{pdfauthor={Anonymous Author(s)},pdftitle={Finding Equivalences Beyond an Alloy Canonicalizer: Neural Pivots, Multi-Hop Search, and Reusable Laws}}
+\hypersetup{pdfauthor={Anonymous Author(s)},pdftitle={When and How to Use a Local Language Model for Alloy Rewrite Search}}
 \begin{document}
 
 \begin{abstract}
-A language model can propose Alloy equivalences that a fixed mutation grammar misses. Does it reach new predicates, find alternative expressions for familiar predicates, or expose reusable laws? We study these outcomes separately on 649 held-out predicates, including 303 human Alloy4Fun submissions, under two frozen versions of the CanDis canonicalizer.
-With CanDis~v3.6, multi-hop mutation finds 1,065 verified rewrites on 208 predicates. Interleaving a local four-billion-parameter model reaches 250 predicates at the same slot budget, at nearly five times the wall time.
-With CanDis~v3.7, we apply the expanded symbolic generator used to construct supervised training targets directly to the 409 misses of the original symbolic search. It reaches 207 of 217 human misses and covers every input reached by the supervised model, its reinforcement-trained child or their mixture across three seeds.
-The models still supply alternative rewrites. After excluding the expanded symbolic inventory and filtering trivial variants, a shared-frontier mixture averages 324 distinct pairs per seed, compared with 305 for the supervised model and 293 for its child. Both paired intervals for the gains include zero. The supervised model reaches the most human inputs under this stricter criterion. At equal solver calls the mixture and supervised model have almost identical yield.
-We prove selected laws in Lean and show how integer overflow can invalidate apparently equivalent predicates.
+A local language model can propose equivalent Alloy predicates outside a fixed mutation grammar. When is the additional search worthwhile? We study 649 predicates under a fixed canonicalizer. Of the 409 inputs missed by initial mutation, an expanded symbolic generator reaches 341 at its native budget. These include all 325 reached across nine searches combining a four-billion-parameter model with mutation.
+
+After verification and quality checks, the hybrid searches yield 2,033 distinct input--rewrite pairs outside a conservative inventory of symbolic proposals. For 1,077 of these pairs, every recorded path passes through an expression already in that inventory. This suggests using different criteria for keeping an intermediate expression and counting a final discovery.
+
+At equal draw budgets, a supervised model reaches the most human-written predicates with a new rewrite, while alternating it with its reinforcement-trained child yields the most pairs on each of three seeds. Both paired intervals for the yield gains include zero. At equal solver cost the mixture and supervised model have nearly identical yield. These results favor symbolic search for a first solution and hybrid search for alternative representations.
 \end{abstract}
 
-\keywords{Alloy, relational logic, equivalence checking, mutation search, reinforcement learning with verifiable rewards, rule inference}
+\keywords{Alloy, equivalence checking, equality saturation, local language models, symbolic search}
 \maketitle
 
 \section{Introduction}
-Consider a human Alloy predicate that requires every element of \(A\) outside \(C\) to belong to \(B\). Our original symbolic search can turn a subset test into an empty difference, but no single edit in its menu both simplifies the left operand and exchanges \(B\) and \(C\). A local language model proposed the middle expression below. A symbolic mutation then produced the last one.
-\[
- (A-(A\cap C))\subseteq B
- \quad\Longleftrightarrow\quad (A-B)\subseteq C
- \quad\Longleftrightarrow\quad (A-B)-C=\varnothing .
-\]
-Both proposals passed verification against the original predicate and escaped CanDis~v3.6. The middle expression is a \emph{pivot}, a verified starting point for further search. Both discoveries follow from the same fact, \(A\subseteq B\cup C\).
+\label{sec:intro}
 
-Equality saturation accumulates equivalent terms using a given rewrite theory~\cite{tate2009equality,willsey2021egg}. For relational specifications in Alloy~\cite{jackson2002alloy}, a practical question is how to find useful equations beyond the rules a canonicalizer already applies. We freeze two releases of CanDis. The second adds guarded relational rules based on RexGen~\cite{wang2018rexgen}. We give a local language model and a symbolic mutator the same declarations and check every proposed rewrite against the source.
+A programmer asks for another way to write a predicate. A developer of an Alloy canonicalizer asks which equivalent forms the existing rules miss. Both can use the same verifier, but they have different reasons to continue searching after the first solution.
 
-A stronger symbolic generator changes the interpretation of a neural discovery. In the v3.6 comparison, the hybrid reaches 33 more human inputs than multi-hop mutation at equal search slots. Later we train with verified demonstrations from an expanded generator. Running that generator directly on held-out inputs covers every predicate reached in the final nine neural searches. Yet the model still supplies hundreds of expressions outside the recorded symbolic inventory. This makes it important to measure \emph{coverage} (distinct inputs), \emph{yield} (distinct normalized rewrites per input) and \emph{generality} (laws that transfer across inputs) separately.
+Consider a predicate from a human Alloy4Fun submission. Two sets \(B\) and \(C\) lie inside a carrier \(A\). The predicate requires every element of \(A\) outside \(C\) to belong to \(B\). One familiar rewrite says that the set of counterexamples is empty. In a recorded search, the model proposed exactly this rewrite. Our symbolic generator could already produce it. Should the search discard it?
 
-We organize the study around five questions.
+Showing this intermediate expression to a second model checkpoint led to \(A=B\cup C\). A symbolic edit then yielded \(A\subseteq B\cup C\). Both final expressions were absent from the generator's inventory for this input. The first expression helped the search even though it contributed no novelty of its own. The two final expressions also illustrate a limitation of counting discoveries. The original declarations supply \(B\cup C\subseteq A\), so both express the same set law.
+
+This distinction matters for equality saturation. An e-graph records equivalences exposed by the rules it applies~\cite{tate2009equality,willsey2021egg}. Two expressions with the same meaning can expose different sites for subsequent edits. A language model can propose an entire expression in one step. Each such proposal costs inference time and may require several solver calls. A fair comparison therefore includes symbolic proposals left untried when the search stopped.
+
+We study a local four-billion-parameter language model (LLM) and a fixed Alloy canonicalizer, CanDis. We use three questions to separate the decisions facing a search designer.
+
 \begin{enumerate}
-  \item[\textbf{RQ1}] What do neural pivots add to multi-hop mutation when we account for search slots, solver calls and time?
-  \item[\textbf{RQ2}] Which bounded discoveries admit general laws, and which require declaration assumptions or fail at larger scopes?
-  \item[\textbf{RQ3}] What changes when we reserve model draws for predicates that the original symbolic search misses?
-  \item[\textbf{RQ4}] How sensitive are the results to search seeds, reward design and the canonicalizer release?
-  \item[\textbf{RQ5}] After training on verified examples, what do supervision, reinforcement learning and alternating the two checkpoints contribute beyond the expanded generator?
+\item[\textbf{RQ1}] \textbf{When should we call the model?} We run the generator that supplied supervised examples directly on held-out inputs and measure whether a hybrid reaches additional predicates.
+\item[\textbf{RQ2}] \textbf{What should we keep exploring?} We trace each new rewrite to the intermediate expressions used by the model and mutator, including expressions inside the symbolic inventory.
+\item[\textbf{RQ3}] \textbf{Which policy fits the goal?} We compare supervision, reinforcement learning and alternating checkpoints under matched search budgets. We distinguish the number of rewrites from the number of human inputs they cover.
 \end{enumerate}
 
-\section{Problem Setup and System Overview}
-\label{sec:setup}
+The central design choice is to separate \emph{search admission} from \emph{discovery credit}. We retain verified alternatives as starting points, or \emph{pivots}. We reserve novelty credit for results that also pass a stricter comparison with a strong symbolic generator. We test how often these two criteria diverge by tracing the expressions used in each recorded search.
 
 \begin{figure*}[t]
 \centering
-\includegraphics[width=\textwidth]{pipeline-overview.pdf}
-\caption{Residual search under two frozen canonicalizers. The original CPU pass defines the inputs for model-assisted search. In RQ5 we also run the expanded demonstration generator independently on the same v3.7 misses to measure overlap.}
-\Description{The original symbolic search leaves 406 misses on v3.6 and 409 on v3.7. A model and mutator share verified pivots on each input. We check candidates against the original formula, audit survivors and compare with the expanded generator.}
+\includegraphics[width=0.97\textwidth]{pipeline-overview.pdf}
+\caption{Input coverage and rewrite yield answer different questions. Panel (a) compares the inputs reached by one expanded symbolic search at its native budget with the union of nine hybrid searches. Panel (b) attributes each strict pair to the step that first proposed it within a run of the alternating policy.}
+\Description{Initial mutation leaves 409 of 649 inputs. Expanded symbolic search reaches 341, including all 325 reached by the hybrids. In the mixture, the model contributes 79 strict pairs and mutation 245 per run on average.}
 \label{fig:pipeline}
 \end{figure*}
 
-Figure~\ref{fig:pipeline} shows the residual procedure developed in RQ3--RQ5. RQ1 starts with a comparison on the entire test cohort. We hold the verifier fixed within each comparison and identify the symbolic generator used for each novelty claim.
+\section{What Counts as a Discovery?}
+\label{sec:design}
 
-\subsection{Corpus and Name Masking}
-Each query consists of Alloy declarations \(\Gamma\) and a Boolean source predicate \(p\)~\cite{jackson2002alloy}. The held-out \texttt{lts} and \texttt{trash} problem families supply 649 inputs. Of these, 303 come from human Alloy4Fun submissions~\cite{macedo2020alloy4fun} and 346 are synthetic variants that add guards or Boolean connectives and rename identifiers. We call an input \emph{human} if it comes from the first group. The unit of coverage is a predicate.
+\subsection{Predicates, Declarations and Coverage}
+An input \(i=(\Gamma,p)\) consists of Alloy declarations and a Boolean source predicate~\cite{jackson2002alloy}. The same formula can have different meanings under different field types or multiplicities. We therefore index every result by its input. Within an input we consistently rename signatures, fields and bound variables using separate pools of 128, 128 and 256 names. This preserves references between declarations and uses. The model reads the resulting Alloy text with its native tokenizer.
 
-Training and retrieval use disjoint problem families from evaluation. The original training set contains 706 inputs (279 human, 427 synthetic) with a verified uniform-mutation witness that we withhold from the prompt. Section~\ref{sec:followup} instead selects 706 misses of the original CPU search and constructs a separate collection of supervised demonstrations.
+Our held-out set contains 303 predicates from human Alloy4Fun submissions~\cite{macedo2020alloy4fun} in the \texttt{lts} and \texttt{trash} problem families, and 346 synthetic variants that rename identifiers or introduce guards and Boolean connectives. We report human coverage separately because a synthetic guard can admit many variations with the same explanation. A \emph{human input} denotes one predicate, so the count makes no claim about the number of authors.
 
-Within each example, the exporter alpha-masks declared identifiers using fixed pools of 128 signature names (\texttt{S0}--\texttt{S127}), 128 field names (\texttt{F0}--\texttt{F127}), and 256 bound-variable names (\texttt{V0}--\texttt{V255}). The language model reads declarations and predicates directly through its native subword tokenizer.
+For candidate \(q\), let \(N_\Gamma(q)\) be its normalized syntax key. Normalization removes redundant conjuncts and carrier intersections under the declarations. We count each pair \((i,N_\Gamma(q))\) once per run. \emph{Yield} counts pairs. \emph{Coverage} counts inputs with at least one pair at the stated threshold. Ten new expressions on a single predicate increase coverage by at most one.
 
-\subsection{Discovery Criteria and CanDis~v3.6 / v3.7 Verification}
-Let \(N_\Gamma(q)\) be the key of a candidate \(q\) after normalization, including removal of redundant conjuncts and carrier intersections. Let \(T_p\) be the normalized known teacher answers for \(p\). We credit a \emph{discovery} once per input and normalized key, \((p,N_\Gamma(q))\), subject to the following checks.
-\begin{enumerate}
-  \item \textbf{Syntax, isolation, and typing:} \(q\) must parse as a single isolated predicate body (preventing predicate escape), type-check as a Boolean formula under the unmodified declarations \(\Gamma\), and resolve without unsupported higher-order or temporal constructs.
-  \item \textbf{Normalized exclusion:} \(N_\Gamma(q)\) must differ from \(N_\Gamma(p)\), from every teacher key in \(T_p\), and from prior discoveries for \(p\). Any candidate with unresolved normalization obligations receives no novelty credit.
-  \item \textbf{Explicit CanDis escape:} The pinned canonicalizer—\textbf{CanDis~v3.6} (commit \texttt{444c4079}) or \textbf{CanDis~v3.7} (commit \texttt{f80b6012})—must return distinct canonical digests for \(p\) and \(q\) with an empty matched command-rule list. Whereas v3.6 performs temporal prenex normalization, slotted e-graph saturation, and verified Boolean/quantifier rules, v3.7 additionally integrates Lean-proved, guarded generalizations of RexGen's static relational-algebra rules~\cite{wang2018rexgen}. Canonicalizer errors or timeouts cannot establish novelty.
-  \item \textbf{Bounded SAT4J equivalence and non-vacuity:} Using Pardinus/Kodkod~\cite{torlak2007kodkod,macedo2022pardinus} with SAT4J, \(\Gamma \land (p \mathbin{\mathrm{xor}} q)\) must be unsatisfiable at scopes 3, 4, and 5 (integer bitwidths 3, 4, and 4), while \(\Gamma \land p\) and \(\Gamma \land \neg p\) must each be satisfiable at every tested scope, ruling out inconsistent contexts and vacuous predicates.
-  \item \textbf{Rewarder agreement:} The ACGN Rewarder must award full correctness credit (1.0) at scope 3.
-\end{enumerate}
-We verify each descendant against \(p\) under the original \(\Gamma\). Later audits may revoke a discovery after larger-scope checks. We distinguish these bounded results from the first-order analyses and selected Lean~4 proofs in Sections~\ref{sec:rules} and~\ref{sec:followup}.
+\subsection{Verifying a Proposed Rewrite}
+\label{sec:verify}
+We keep CanDis and the declarations fixed throughout. CanDis normalizes typed formulas using an e-graph with Boolean, quantifier and guarded relational rules, including rules derived from RexGen~\cite{wang2018rexgen}. We seek equivalences that this canonicalizer fails to recognize.
 
-\subsection{Symbolic Mutation Menu and Local Neural Adapters}
-\paragraph{Symbolic mutation menu.}
-The symbolic generator visits the top-level formula and every nested parenthesized span, proposing fixed single-site edits such as quantifier duality (\texttt{all}/\texttt{some}/\texttt{no}), multiplicity decomposition (\texttt{one}/\texttt{lone}), inclusion-to-difference (\texttt{a in b} $\to$ \texttt{no (a - b)}), operand reversal, and Boolean connective transformations. Many edits are unsound and rely on the verifier to filter counterexamples. The \emph{registered eligible menu} retains edits fitting within the 512-position context and 32-token replacement caps; for menu-membership audits and our Stage~1 unrestricted CPU pass, we also enumerate all candidates before either length cap.
+\paragraph{Search admission.}
+The candidate must parse as a single predicate body and type-check under \(\Gamma\). We reject unresolved normalizations, the source key, known teacher answers and previously credited keys for this input. CanDis must return different canonical digests for source and candidate with no matching command rule. A timeout or unsupported construct cannot establish disagreement.
 
-\paragraph{Local 4B model and RLVR checkpoints.}
-We adapt the text decoder of \texttt{Qwen3.5-4B}~\cite{qwen2026qwen35} with rank-16 QLoRA~\cite{hu2022lora,dettmers2023qlora} on one RTX~5080. The NF4 base uses BF16 computation with adapters on attention and MLP projections and zero dropout. For the original reinforcement learning with verifiable rewards (RLVR) comparisons, we sample eight completions per training input (temperature 0.8, no top-\(k\) or nucleus truncation, 96 tokens, thinking disabled). AdamW uses a learning rate of \(10^{-6}\). All evaluation weights are frozen.
+We use Pardinus/Kodkod~\cite{torlak2007kodkod,macedo2022pardinus} and SAT4J. We check scopes 3, 4 and 5 with respective integer bitwidths 3, 4 and 4. Each check requires
+\[
+\begin{aligned}
+ &\mathrm{UNSAT}\bigl(\Gamma\land(p\mathbin{\mathrm{xor}}q)\bigr),\\
+ &\mathrm{SAT}(\Gamma\land p)
+ \quad\text{and}\quad \mathrm{SAT}(\Gamma\land\neg p).
+\end{aligned}
+\]
+The last two checks require witnesses for each truth value of the source. We also require full correctness credit from the ACGN Rewarder at scope three. Each descendant is checked against the original source, even when the model or mutator worked from a pivot.
 
-Table~\ref{tab:adapters} distinguishes the original supervised fine-tuning (SFT) and RLVR paths. The base scorer awards \(+0.1\) for syntax, \(+1.0\) for accepted correctness and \(+2.0\) for a new verified nonteacher rewrite outside CanDis. A recurrence penalty on typed repeats adapts toward a 50\% repeat rate. Untyped outputs incur a flat \(-1.0\) penalty. We train the two REINFORCE leave-one-out (RLOO) variants from the untuned base separately under v3.6 and v3.7. RQ5 changes the training data and reward criteria.
+\paragraph{Independent replay.}
+We replay credited expressions and test explicit cardinalities on either endpoint at larger scope/bitwidth combinations \(8/3\), \(8/4\) and \(16/4\). For example, eight tuples may give a cardinality of zero under three-bit wraparound. A counterexample to any spelling vetoes the normalized pair throughout the comparison. Unresolved checks earn no credit. We call the pairs surviving this audit \emph{verified}. This is bounded evidence. An intermediate expression admitted during search can subsequently lose credit.
 
-\begin{table}[t]
-\centering\small
-\caption{Original checkpoints for RQ1--RQ4. Each RLVR path uses 706 updates with eight draws per input on the original training set. The later expert SFT path uses a separate dataset.}
-\label{tab:adapters}
-\begin{tabular}{@{}lp{5.65cm}@{}}
-\toprule
-Checkpoint & Training objective \& credit assignment \\
-\midrule
-Untuned & Frozen base \texttt{Qwen3.5-4B} (no LoRA updates). \\
-SFT\,+\,RLVR & 256-step teacher SFT followed by 706 ordered RLVR updates (v3.6). \\
-Ordered RLVR & Direct from base; causal group return-to-go with moving EMA baseline, no KL term (v3.6). \\
-Standard RLOO & Direct from base; group-shared repeat/novelty credit, leave-one-out advantage~\cite{ahmadian2024rloo}, forward KL (\(\beta=0.02\)) to base (trained on v3.6 and retrained on v3.7). \\
-Escape RLOO & Same as Standard RLOO, except the \(+1.0\) correctness credit requires explicit CanDis disagreement (trained on v3.6 and retrained on v3.7). \\
-\bottomrule
-\end{tabular}
-\end{table}
+\paragraph{Quality checks.}
+A \emph{filtered} pair must also pass a first-order equivalence check in a Z3 translation and avoid low-information edits. We flag newly introduced constant operands, redundant guards and unused or singleton binders. For instance, if \(x\) is a singleton, replacing \(x\in R\) by Alloy's \texttt{x in lone R} adds a multiplicity condition that already holds. We check the first promoted spelling of a key in each run, so later variants cannot replace an unfavorable first spelling. Section~\ref{sec:inventory} defines the additional requirements for a \emph{strict} discovery.
 
-\section{Neural Pivots vs.\ Multi-Hop Symbolic Search (RQ1)}
-\label{sec:frontier}
+\section{When to Call the Model (RQ1)}
+\label{sec:reach}
 
-\subsection{Initial Screening and Paired Pivot Continuation}
-\input{budget-table}
-\input{budget-results}
+\subsection{Establish the Symbolic Baseline}
+\paragraph{Initial mutation.}
+Our CPU search visits the whole formula and nested parenthesized expressions. Single-site edits include quantifier duality, multiplicity decomposition, operand reversal and replacing inclusion by an empty difference. Each admitted pivot exposes another menu of edits. The search samples uniformly without replacement from the remaining distinct keys, charging a slot even when the menu is exhausted.
 
-\subsection{Without-Replacement Multi-Hop Search and Resource Costs}
-\input{frontier-table}
-\begin{figure*}[t]
-\centering
-\includegraphics[width=0.96\textwidth]{frontier-costs.pdf}
-\caption{Distinct verified nonteacher rewrites on all 649 held-out inputs under CanDis~v3.6 at equal slot budgets (top left), elapsed wall time (top right), backend SAT4J calls (bottom left), and CUDA-stream time (bottom right). Each resource curve credits only completed search events. Symbolic policies require zero GPU seconds; timings include startup on one workstation.}
-\Description{Four-panel comparison of five search policies showing discoveries versus draw slots per input, elapsed wall time, SAT4J solve calls, and CUDA-stream time. Multi-hop symbolic mutation reaches 1,065 rewrites in 614 seconds with zero GPU time, while BM25 frontier hybrids reach up to 1,110 rewrites across 250 inputs in roughly 3,000 seconds.}
-\label{fig:frontiercost}
-\end{figure*}
+At 32 slots per input with context and replacement limits of 512 positions and 32 tokens, mutation reached 205 of 649 inputs. We then removed both limits and checked the remaining one-step options on the misses. This reached 35 more inputs. The two passes produced 1,067 verified pairs on 240 inputs, including 86 human inputs, in 675 seconds and 108,882 SAT calls. The remaining \textbf{409 predicates}, including 217 human and 192 synthetic inputs, form the common cohort for both branches of Figure~\ref{fig:pipeline}.
 
-The initial study in Table~\ref{tab:budgets} leaves two major confounds: its symbolic baseline sampled finite menus \emph{with replacement} (wasting 63.6\% of typed draws on repeats) and never promoted verified symbolic mutations as depth-2+ parents. To test whether neural pivots remain valuable against a strong symbolic engine, we built a \emph{without-replacement multi-hop} search policy: for each input, it pools all distinct normalized keys across the one-step menus of every verified parent (including descendants), removes \emph{every} evaluated key—failed or verified—from all current and future menus, and consumes exhausted slots without issuing dummy SAT calls.
+\paragraph{Expanded symbolic search.}
+A second generator supplies most of our supervised training material. Its transformations include rewriting a universal quantifier as the absence of counterexamples and replacing a quantified condition with a set comprehension equal to its domain. These edits can change several parts of a formula together. Running this generator directly on held-out inputs controls for structure that a model could learn from its demonstrations.
 
-We compare five policies at 32 slots per input under CanDis~v3.6 (Table~\ref{tab:frontier}, Figure~\ref{fig:frontiercost}): single-hop and multi-hop symbolic search, plus three BM25-assisted hybrids spending two neural draws and six multi-hop mutations per eight-slot block. Each neural prompt retrieves up to two verified training examples from an embargoed BM25 bank using alpha-invariant structural features and blocks previously discovered answer spellings via a token trie. The \emph{frontier prompt} additionally appends the most recent verified discovery when it fits alongside the same BM25 examples.
+We give the generator no model proposals. Three seeded orderings share one attempt history. For each input, a pass uses at most six main attempts and stops at its second verified success. After a first success it can alternate between source expansions and edits of the pivot. The generator retains its fallback probes for finding CanDis-recognized examples. The three passes constitute one search.
 
-\paragraph{Multi-hop expansion increases yield on the same inputs.}
-Eliminating repeats alone lifts one-hop symbolic search from 252 to 282 rewrites (208 inputs, 0\% repeats). Promoting verified symbolic descendants then jumps yield from \textbf{282 to 1,065 rewrites} (+783, 95\% parent-cluster bootstrap CI \([+643,+934]\)) on the same 208 inputs—including 92$\to$391 on 72 human inputs—using zero GPU seconds, 614\,s wall time, and 107,921 SAT4J calls. At eight slots, multi-hop symbolic search already finds 42 off-menu rewrites on 30 human inputs, versus seven on six for direct neural generation.
+\subsection{Does the Hybrid Reach New Inputs?}
+The expanded generator scored 4,700 expressions using 43,006 online SAT calls and no GPU. It produced 1,934 verified pairs on 341 of the 409 inputs, including 207 of 217 human inputs. Of these pairs, 1,649 also passed the quality checks. Together the initial and expanded symbolic procedures reached \textbf{581 of 649 inputs and 293 of 303 human inputs}. With the proposal census and independent replay, the expanded run took 279 seconds and 104,051 SAT calls.
 
-With the ordered adapter, the root-prompt hybrid finds 1,086 rewrites and the frontier-prompt hybrid finds \textbf{1,110 rewrites on 250 inputs}. Compared with multi-hop mutation, the frontier hybrid gains \textbf{+42 inputs} (95\% CI \([+30,+55]\)), pushing human coverage from \textbf{72 to 105 of 303}, while its +45 rewrite difference is statistically uncertain (CI \([-69,+162]\)). The two methods share \textbf{447} rewrites. Multi-hop finds 618 unique rewrites, the hybrid finds \textbf{663} unique rewrites, and \emph{all 55} historical direct-RLVR off-menu pivots remain completely absent from multi-hop's 1,065 discoveries (with four of those six human pivot inputs unhit by multi-hop at 32 slots).
+We compared this set with the union of three hybrid policies run on three seeds each. The policies use a supervised model, its reinforcement-trained child or both, always with mutation (Section~\ref{sec:frontier}). Their union reached 325 inputs, including 199 human inputs. \textbf{Every one of the 325 was among the generator's 341 hits.} Across these nine runs we observed no additional first solution for the 68 remaining inputs.
 
-\paragraph{Cost trade-offs and neural ablations.}
-Figure~\ref{fig:frontiercost} compares resource costs. Multi-hop mutation finishes all 1,065 rewrites in 614\,s (107,921 SAT calls, 0 GPU\,s). At that 614\,s wall-clock cap, the frontier hybrid has reached only 197 rewrites on 49 inputs, needing 3,002\,s (2,321 CUDA-stream seconds) to complete. At equal SAT calls (107,921), however, the frontier hybrid already reaches more inputs (223 vs.\ 208) with nearly matched yield (1,000 vs.\ 1,065).
+This is a comparison of sets at the procedures' respective budgets. The hybrids started from the initial CPU history on all 409 predicates. They did not receive the expanded search results, and we did not reallocate their entire budget to the 68 remaining misses. For a user who needs one verified alternative, the results favor running the expanded symbolic generator first. For a rule developer, a human input that already has a solution may still be worth exploring.
 
-Showing a verified pivot back to the model changed 1,253 of 5,192 prompts and 1,123 outputs, increasing neural discoveries from 133 to 157 (+24 total rewrites, CI \([-17,+64]\), with 52 mutation descendants spawned from feedback proposals) and lifting human off-menu neural coverage from 36/303 to 45/303, while leaving first-hit coverage unchanged at 250 inputs (32 human off-menu first hits in both arms).
+\subsection{Define Novelty Against Available Options}
+\label{sec:inventory}
+A model can appear novel simply by sampling an option that symbolic search left in its queue. We therefore construct an exclusion set \(E_i\) for each input. It contains the initial mutation menu, the expanded generator's root options, possible children and fallback proposals. The generator can accept at most two successes per pass. To cover unchosen first steps, we expand every parsable root within the 96-token limit, even when verification would have rejected it.
 
-Swapping in the fresh v3.6 \emph{Standard RLOO} adapter (trained with leave-one-out group credit, sibling repeat/novelty sharing, and \(\beta=0.02\) forward KL to the base; resumed once at update 688 with 64/72 resampled sequences recurring) yielded 1,085 hybrid rewrites on 247 inputs (167 neural, 918 mutation; human coverage 95/303, synthetic 152/346). In standalone eight-draw direct generation, RLOO+KL sharply improved syntax—raising typing from 68.34\% to 87.08\%—but pushed typed repeats from 35.71\% to 52.16\% and dropped direct discoveries from 62 to 44 (55 to 41 off-menu pivots; human pivots unchanged at seven across six vs.\ seven inputs). On the 2,424 human draws, untyped outputs fell by 391, while counterexamples rose by 233 and equivalents \emph{already recognized by CanDis} rose by 104—motivating the CanDis-gated reward tested in Section~\ref{sec:residual}.
+This enumeration covers 149,641 contextual keys. We add 13,277 further keys actually generated, including discarded queue tails, for \textbf{162,918 exclusions}. Unresolved simplifications retain their returned keys for exclusion only. The separate enumeration used 89,456 internal SAT calls.
 
-\subsection{Why Human Pivots Are Scarce: CanDis Absorption and Synthetic Guards}
-\label{sec:attrition}
-\input{attrition-table}
+A pair is \emph{strict} if it passes the filtered criterion, avoids wrapping an entire endpoint or expressing a bare propositional identity, and satisfies \(N_\Gamma(q)\notin E_i\). For example, \(Q\Leftrightarrow(Q\Leftrightarrow p)\) as a substitute for \(p\) fails this test. We apply \(E_i\) when scoring discoveries. During search, verified expressions in \(E_i\) remain eligible as pivots. Novelty is relative to this finite inventory and stopping rule.
 
-Table~\ref{tab:attrition} diagnoses why the initial eight-draw direct run yielded off-menu pivots on only 6 of 303 human predicates versus 40 of 346 synthetic predicates. The bottleneck on human predicates is \emph{not} syntax: 301/303 inputs produced well-typed formulas (only 19 of 689 untyped draws hit the 96-token cap), and 287/303 produced changed nonteacher formulas. Instead, candidates drop at two semantic gates:
-\begin{enumerate}
-  \item \textbf{Semantic errors:} 1,107 of 2,424 human draws produced a scope-3 counterexample.
-  \item \textbf{CanDis~v3.6 strength:} Of the 187 changed, scope-3-equivalent human draws, frozen CanDis~v3.6 \emph{already collapsed 171} (91.4\%). Only 16 occurrences (12 distinct rewrites, five inside the root menu, seven pivots) escaped. Increasing direct sampling to 32 draws lifts human pivot coverage to 33/303 (10.9\%, 41 pivots, including 3/68 \texttt{lts} inputs) and synthetic coverage to 79/346 (22.8\%, 114 pivots).
-\end{enumerate}
-
-\paragraph{Controlled probe of the synthetic advantage.}
-Why did synthetic inputs escape CanDis far more readily (65/217 equivalent draws)? Tracing all 346 synthetic formulas back to their 303 human parents, we stripped each synthetic Boolean connective and nonemptiness guard, verified alpha-equivalence to the human parent, and submitted the exact unwrapped body to the verifier. Stripping the wrapper alone produced a verified off-menu pivot on \textbf{54 of 346} synthetic inputs (45 of 91 \texttt{guard implies pred}, 9 of 76 \texttt{pred iff guard}, and 0 of 179 \texttt{and}/\texttt{or} wrappers). At eight draws, the model recovered that exact unwrapped key in \textbf{19 of its 48} synthetic pivots (18 from implication guards; e.g., when a nonemptiness guard precedes a universal over the same set, which already holds vacuously when empty). Removing those 19 wrapper-stripping keys cuts synthetic pivot coverage from 40/346 to 25/346 (and at 32 draws, 32 recoveries cut 79/346 to 58/346). Pairing each human parent with a single deterministic synthetic relative yields 36 synthetic-only pivot pairs, five human-only, one both, and 261 neither.
-
-\input{escape-results}
 \input{followup-results}
-
-\section{Scope and Limitations}
-\label{sec:limitations}
-
-\paragraph{What the verifier establishes.}
-The SAT checks concern finite scopes and bitwidths. Among cardinality-bearing spellings in the three early six-run blocks, larger scopes refuted 376 of 377 observations, counting each study separately. The later nine-run audit retained 19 cardinality-bearing normalized pairs. These studies sample different predicates and count different units. Neither rate estimates how often arbitrary Alloy formulas fail. The first-order results depend on the translation and the selected Lean theorems require a manual correspondence to Alloy. A reusable rule must also enforce its declaration assumptions.
-
-\paragraph{Selection and uncertainty.}
-Two held-out problem families supply all test inputs. Generated relatives share structure with human predicates. We resample them together, but this cannot estimate variation across additional families or training runs. We designed later controls after inspecting earlier results on the same cohort. Seeds 7497--7499 were fresh for the hard-training comparison and reused for the supervised controls. Even the exact-parent experiment compares one supervised trajectory and one continuation.
-
-\paragraph{Search and costs.}
-The finite menus, decoding limits and verifier deadlines restrict what can be observed. A failed check cannot earn credit. We measure search to fixed budgets, without establishing that any equivalence class is saturated. Timing depends on hardware, batching and concurrent load. Our online cost comparisons exclude training and the independent audits. A policy that generates more well-typed candidates can consume more SAT calls at identical draw counts. We count completed searches. Arm~B and the exact RLVR child each restarted after unsupported higher-order proposals. Their saved prefixes matched on replay, and both proposals consumed a slot without discovery credit. The abandoned prefixes are excluded from online cost totals.
-
 \input{related}
 
-\section{Conclusion}
-\label{sec:conclusion}
-Together, the original mutator and the expanded demonstration generator reached 293 of 303 human predicates. All nine final neural searches stayed within this coverage. They contributed alternative expressions for mutation and rule analysis.
+\section{Scope and Limitations}
+\label{sec:limits}
+\paragraph{Evidence for a search decision.}
+The held-out predicates come from two problem families. Generated variants share structure with their human parents, and our paired intervals condition on the chosen seeds and checkpoints. We designed the later comparisons after examining results on the same cohort. Neither training variance nor generalization to new families is estimated. The path analysis is descriptive. Eliminating a pivot could change future prompts, mutation options and which alternative would receive the freed slot.
 
-At equal draws, alternating SFT with its RLVR child yielded the most strict rewrites on every seed. SFT alone reached more human inputs. At equal SAT cost the two had nearly identical yield. The next question is which alternatives recur on independent predicates and under what assumptions they hold.
+\paragraph{Evidence for a law.}
+The finite SAT checks can miss larger counterexamples. The first-order results depend on the accuracy of our translation of the supported Alloy fragment. Our correspondence between the worked example and its Lean proof is manual. A distinct normalized key, or even a distinct CanDis digest, can instantiate a familiar law. Measuring the effect of adding mined rules to a canonicalizer on unseen tasks remains open.
+
+\paragraph{Costs and failures.}
+Timing depends on hardware, batching and workload. We charge unsuccessful draws and exhausted mutation slots. The combined training control and the matched RLVR child each restarted one search after an unsupported higher-order proposal. Their saved prefixes matched on replay, and both offending slots consumed budget without discovery credit. The cost totals describe completed runs and exclude abandoned prefixes. The accompanying artifact identifies the exact model weights, solver build, scoring code and search histories. Search budgets are finite, so nothing in this evaluation establishes that an equivalence class is saturated.
+
+\section{Conclusion}
+In our Alloy study, symbolic search reached every input that the final hybrid searches reached. The local model was useful for finding different expressions on those inputs. More than half of the distinct strict pairs had a familiar intermediate on every recorded path. This gives a concrete reason to keep verified pivots available even when they earn no novelty credit.
+
+The best observed policy depended on the objective. Supervision reached the most human inputs with a strict pair. Alternation produced more pairs under a draw limit, with little advantage at equal solver cost. The next test is whether the resulting laws let symbolic search solve new predicates at lower cost.
 
 \clearpage
 \balance

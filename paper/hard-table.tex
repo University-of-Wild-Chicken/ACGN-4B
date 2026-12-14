@@ -1,8 +1,8 @@
 \begin{table*}[t]
 \centering\small
-\caption{Training on hard inputs under CanDis~v3.7. Means over seeds 7497--7499 on 409 CPU misses.
-Repeats count normalized duplicates among typed neural draws. Human coverage counts inputs with any verified pair out of 217.
-Filtered pairs also pass the Z3 and artifact checks. Costs cover online search.}
+\caption{Choosing training data. Each row averages three searches on the same 409 inputs with 5,192 model draws per search.
+Repeats count normalized duplicates among typed neural draws. Human coverage counts predicates with any verified pair out of 217.
+Filtered pairs also pass the first-order and artifact checks. The supervised run in this table has a different training trajectory from the matched parent and child.}
 \label{tab:hard}
 \setlength{\tabcolsep}{3pt}
 \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
@@ -13,8 +13,8 @@ Policy & Typed & Repeated & Pairs & Human inputs & Filtered pairs & SAT calls & 
 \midrule
 Untuned Qwen & 57.71 & 38.12 & 289.7 & 29.3 & 49.7 & 32,189 & 1,926 \\
 Standard RLOO & 63.72 & 37.78 & 294.0 & 30.0 & 62.0 & 32,311 & 2,192 \\
-A. Hard RLVR & 68.41 & 39.99 & 320.0 & 32.0 & 71.3 & 36,112 & 2,115 \\
-B. Expert SFT + hard RLVR & 83.74 & 53.62 & 636.7 & 73.7 & 297.3 & 47,204 & 2,094 \\
+RLVR on CPU misses & 68.41 & 39.99 & 320.0 & 32.0 & 71.3 & 36,112 & 2,115 \\
+SFT then RLVR on CPU misses & 83.74 & 53.62 & 636.7 & 73.7 & 297.3 & 47,204 & 2,094 \\
 \bottomrule
 \end{tabular*}
 \end{table*}

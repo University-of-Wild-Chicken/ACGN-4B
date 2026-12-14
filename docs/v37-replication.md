@@ -53,7 +53,7 @@ python scripts/v37_transfer_audit.py --native --output "$STUDY/transfer"
 python scripts/v37_search_stats.py --study "$STUDY" --write
 python scripts/v37_comparison.py --study "$STUDY" --output "$STUDY/version-comparison.json"
 python scripts/v37_costs.py --study "$STUDY" --write
-python paper/render_v37.py "$STUDY" --markdown "$STUDY/results.md"
+python replication/historical-paper/render_v37.py "$STUDY" --markdown "$STUDY/results.md"
 ```
 
 * **CPU screen design:** Stage 1 runs 32 slots per input without repeating evaluated normalized keys. On zero-hit inputs, Stage 2 scores all remaining eligible full root-menu spellings (including untested spellings sharing a previously tested key). CPU hits and histories are frozen before residual budget allocation.

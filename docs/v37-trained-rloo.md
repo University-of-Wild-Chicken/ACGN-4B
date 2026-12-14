@@ -52,7 +52,7 @@ python scripts/v37_trained_audit.py --study "$STUDY" --native
 python scripts/v37_trained_stats.py --study "$STUDY" --write
 python scripts/multiseed_prefixes.py --study "$STUDY" > "$STUDY/prefixes.json"
 python scripts/v37_costs.py --study "$STUDY" --write
-python paper/render_v37_trained.py "$STUDY" --markdown "$STUDY/results.md"
+python replication/historical-paper/render_v37_trained.py "$STUDY" --markdown "$STUDY/results.md"
 ```
 
 * **Offline CPU replay:** Verify the sealed archive via `(cd evidence/v3.7/trained-multiseed && sha256sum -c SHA256SUMS)` and omit `--native` and `--write` (setting `STUDY=evidence/v3.7/trained-multiseed`) to replay all archived verdicts, paired intervals, and cost curves on CPU without re-running the JVM.

@@ -32,7 +32,7 @@ python scripts/multiseed_verify.py --root "$WORK/sealed"
 cp evidence/v3.6/full-menu-multiseed/{protocol.json,statistical-plan.md} "$WORK/sealed/"
 python scripts/fullmenu_multiseed_statistics.py --study "$WORK/sealed" > "$WORK/sealed/statistics.json"
 python scripts/multiseed_prefixes.py --study "$WORK/sealed" > "$WORK/sealed/prefixes.json"
-python paper/render_matched_seeds.py "$WORK/sealed" "$WORK/multiseed-table.tex" --markdown "$WORK/sealed/results.md"
+python replication/historical-paper/render_matched_seeds.py "$WORK/sealed" "$WORK/multiseed-table.tex" --markdown "$WORK/sealed/results.md"
 ```
 
 ---

@@ -1,12 +1,10 @@
 # ACGN-4B
 
-**Finding equivalences beyond an Alloy canonicalizer with local language models, multi-hop symbolic search, and formal law lifting.**
+**[When and How to Use a Local Language Model for Alloy Rewrite Search](paper/paper.pdf)**
 
-ACGN-4B investigates what still escapes mature e-graph-backed Alloy canonicalizers—**frozen ACGN/CanDis v3.6** (`444c4079`) and **CanDis v3.7** (`f80b6012`), where v3.7 additionally mechanizes in Lean 4 and integrates guarded generalizations of the static relational-algebra pruning catalog of **RexGen** (Wang et al., ABZ 2018). Across both canonicalizer releases, we measure whether a local four-billion-parameter model (`Qwen3.5-4B`, rank-16 NF4 QLoRA) supplies off-menu starting points ("pivots") where symbolic search stalls, how many discoveries lift to reusable formal laws, and how scarce GPU inference should be routed alongside zero-GPU symbolic search.
+Use expanded symbolic search when the goal is one verified rewrite. A local model can help when the goal is to find alternative expressions. Across nine hybrid searches, **1,077 of 2,033 distinct strict rewrites** had a familiar intermediate on every recorded path. This motivates keeping verified expressions available for mutation even when they earn no novelty credit.
 
-> **Start here:** [Anonymous ACM paper (`paper/paper.pdf`)](paper/paper.pdf) · [Documentation index (`docs/README.md`)](docs/README.md) · [Lean 4 law proofs (`proofs/EscapeLaws.lean`)](proofs/EscapeLaws.lean) · [ACGN v3.6 pin (`deps/acgn.json`)](deps/acgn.json) · [ACGN v3.7 pin (`deps/acgn-v3.7.json`)](deps/acgn-v3.7.json)
-
----
+[Paper and build guide](paper/) · [Path analysis](paper/render_paths.py) · [Experiment guides](docs/README.md) · [Set-law proofs](proofs/EscapeLawsV37.lean)
 
 ## What does the model add beyond the expanded generator?
 
@@ -36,7 +34,7 @@ On three fresh search seeds, Qwen3.5-4B trained on multiple verified demonstrati
 
 [Four-phase results and resource curves](evidence/v3.7/next-round/) · [Reproduction guide](docs/v37-next-round.md) · [Formal catalog](evidence/v3.7/escape-families/) · [Lean proofs](proofs/EscapeLawsV37.lean)
 
-## Headline Results
+## Historical experiments across canonicalizer releases
 
 All evaluations share **649 held-out Alloy predicates** (`lts` and `trash`: **303 human Alloy4Fun**, **346 synthetic**). Every credited rewrite must parse, type-check, differ from the input and known teacher answers after normalization, trigger explicit CanDis disagreement, pass SAT4J equivalence and polarity-witness checks at scopes 3–5, and receive ACGN Rewarder credit. Post-search audits re-check all explicit cardinality (`#`) spellings at scope/bitwidth `8/3`, `8/4`, and `16/4`.
 
@@ -147,7 +145,7 @@ See [docs/README.md](docs/README.md) for the complete reading roadmap. Guides ar
 
 | Path | Contents |
 | --- | --- |
-| [`paper/`](paper/README.md) | Anonymous ACM `sigconf` LaTeX source covering both v3.6 and v3.7, evidence-driven table/figure generators, `Makefile`, and compiled [`paper.pdf`](paper/paper.pdf). |
+| [`paper/`](paper/README.md) | Anonymous ACM manuscript on choosing and using a local model for rewrite search, reproducible figures and tables, `Makefile`, and compiled [`paper.pdf`](paper/paper.pdf). |
 | [`docs/`](docs/README.md) | Structured guides covering verification, findings, law lifting, v3.6 reproduction, and v3.7 transfer/retraining. |
 | [`rl/`](rl/) | Core QLoRA/RLVR trainer, verifier JVM bridges, conservative normalizer, mutation menus, trie decoder, BM25 retrieval, and unit tests. |
 | [`scripts/`](scripts/) | Experiment runners, SAT4J/CUDA metering, v3.6 and v3.7 residual/multi-seed harnesses, escape-family Z3/anti-unifier auditors, and replay scripts. |

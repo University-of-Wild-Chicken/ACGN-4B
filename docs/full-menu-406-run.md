@@ -36,7 +36,7 @@ python scripts/fullmenu406_verify.py --root "$WORK" --native
 python scripts/full_menu_cpu_audit.py --native --screen "$WORK/cpu-screen" \
   --full-root "$WORK/full-root" --output "$WORK/cpu-audit"
 python scripts/fullmenu406_intervals.py --study "$WORK" > "$WORK/paired-intervals.json"
-python paper/render_full_menu.py "$WORK" --markdown "$WORK/results.md"
+python replication/historical-paper/render_full_menu.py "$WORK" --markdown "$WORK/results.md"
 ```
 
 ---
