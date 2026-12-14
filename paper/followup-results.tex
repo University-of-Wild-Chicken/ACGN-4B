@@ -2,7 +2,7 @@
 \label{sec:frontier}
 
 \subsection{Use the Model to Propose a Pivot}
-We use a local four-billion-parameter Qwen text decoder on a single RTX~5080. Each prompt includes the original declarations and predicate, with up to two verified examples retrieved by BM25 from a fixed bank of 733 training examples. Retrieval excludes the query, its problem group and identical source shapes. The held-out problem families supply no training examples. We ask the model to return a single equivalent Alloy predicate. We use a 2,048-token context, a 96-token generation limit, temperature 0.8 and batches of eight with thinking disabled.
+We use a local \texttt{Qwen3.5-4B} text decoder~\cite{qwen2026qwen35} on a single RTX~5080. Each prompt includes the original declarations and predicate, with up to two verified examples retrieved by BM25 from a fixed bank of 733 training examples. Retrieval excludes the query, its problem group and identical source shapes. The held-out problem families supply no training examples. We ask the model to return a single equivalent Alloy predicate. We use a 2,048-token context, a 96-token generation limit, temperature 0.8 and batches of eight with thinking disabled.
 
 The \emph{frontier} for an input consists of the verified expressions available for further search. We try the most recent pivot first and then older pivots until one fits without dropping the original predicate or changing the retrieved examples. If none fits, we issue the original prompt. We keep the source in view because the same variables can occur in quite different positions in two equivalent expressions. For a pivot, the last instruction reads “Rewrite this equivalent predicate into a different form. Return a single predicate equivalent to the original.”
 

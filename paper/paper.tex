@@ -60,7 +60,7 @@ For candidate \(q\), let \(N_\Gamma(q)\) be its normalized syntax key. Normaliza
 
 \subsection{Verifying a Proposed Rewrite}
 \label{sec:verify}
-We keep CanDis and the declarations fixed throughout. CanDis normalizes typed formulas using an e-graph with Boolean, quantifier and guarded relational rules, including rules derived from RexGen~\cite{wang2018rexgen}. We seek equivalences that this canonicalizer fails to recognize.
+We keep CanDis~v3.7 and the declarations fixed throughout. CanDis normalizes typed formulas using an e-graph with Boolean, quantifier and guarded relational rules, including rules derived from RexGen~\cite{wang2018rexgen}. We seek equivalences that this canonicalizer fails to recognize.
 
 \paragraph{Search admission.}
 The candidate must parse as a single predicate body and type-check under \(\Gamma\). We reject unresolved normalizations, the source key, known teacher answers and previously credited keys for this input. CanDis must return different canonical digests for source and candidate with no matching command rule. A timeout or unsupported construct cannot establish disagreement.
@@ -76,7 +76,7 @@ We use Pardinus/Kodkod~\cite{torlak2007kodkod,macedo2022pardinus} and SAT4J. We 
 The last two checks require witnesses for each truth value of the source. We also require full correctness credit from the ACGN Rewarder at scope three. Each descendant is checked against the original source, even when the model or mutator worked from a pivot.
 
 \paragraph{Independent replay.}
-We replay credited expressions and test explicit cardinalities on either endpoint at larger scope/bitwidth combinations \(8/3\), \(8/4\) and \(16/4\). For example, eight tuples may give a cardinality of zero under three-bit wraparound. A counterexample to any spelling vetoes the normalized pair throughout the comparison. Unresolved checks earn no credit. We call the pairs surviving this audit \emph{verified}. This is bounded evidence. An intermediate expression admitted during search can subsequently lose credit.
+We replay credited expressions and test explicit cardinalities at larger scope/bitwidth bounds \(8/3\), \(8/4\) and \(16/4\), catching signed wraparound (e.g., eight tuples wrapping to zero at three bits, which refuted nearly all prior cardinality escapes). Any counterexample vetoes the normalized pair across the comparison; unresolved checks earn no credit. Surviving pairs are \emph{verified}---bounded evidence under which an admitted intermediate can later lose credit.
 
 \paragraph{Quality checks.}
 A \emph{filtered} pair must also pass a first-order equivalence check in a Z3 translation and avoid low-information edits. We flag newly introduced constant operands, redundant guards and unused or singleton binders. For instance, if \(x\) is a singleton, replacing \(x\in R\) by Alloy's \texttt{x in lone R} adds a multiplicity condition that already holds. We check the first promoted spelling of a key in each run, so later variants cannot replace an unfavorable first spelling. Section~\ref{sec:inventory} defines the additional requirements for a \emph{strict} discovery.

@@ -92,7 +92,7 @@ def panel(ax, data, title, limits, ticks, above):
             dx = (-5, 0, 5)[x]
             dy = (7 if i in above else -7) if x == 1 else 0
             if x == 2 and limits[0] == 250 and i != 2:
-                dy = 1 if i == 0 else -1
+                dy = 3.5 if i == 0 else -3.5
             ax.annotate(
                 str(val),
                 (x, val),
@@ -151,7 +151,7 @@ def render(output):
         "(b)  Human inputs with a strict hit (of 217)",
         (61, 94),
         range(65, 91, 5),
-        above=(1,),
+        above=(1, 2),
     )
     lines = [
         Line2D([], [], color=col, marker=mark, linestyle=style, markersize=4.8, linewidth=1.3)
